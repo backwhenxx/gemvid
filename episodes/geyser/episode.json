@@ -1,0 +1,564 @@
+{
+ "title": "Как устроен гейзер",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "birds forest ambience",
+   "from": 0,
+   "to": 13,
+   "volume": 0.025
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Кипяток",
+   "*по расписанию*"
+  ],
+  "sub": "как устроен гейзер",
+  "fs": {
+   "world": "geyser",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "erupt": 1,
+   "lvl": 0.6
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "[excited] Каждые полтора часа эта дыра в земле стреляет кипятком выше десятиэтажного дома.",
+   "props": {
+    "world": "geyser",
+    "cam": [
+     "hook",
+     "hook"
+    ],
+    "cont": false,
+    "tod": "day",
+    "erupt": 1,
+    "lvl": 0.45,
+    "heat": 1,
+    "tags": [
+     {
+      "s": "кипяток до 50 м",
+      "t": "top",
+      "dx": -230,
+      "dy": 160,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "banner": "каждые 1,5 часа",
+    "bannerAt": 0.08,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "geyser eruption",
+      "at": 0,
+      "volume": 0.22,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это гейзер Старый Служака в Йеллоустоне.",
+   "props": {
+    "world": "geyser",
+    "cam": [
+     "hook",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "day",
+    "erupt": [
+     1,
+     0.15
+    ],
+    "lvl": [
+     0.45,
+     0.3
+    ],
+    "heat": 1,
+    "tags": [
+     {
+      "s": "Старый Служака",
+      "t": "vent",
+      "dx": -240,
+      "dy": -260,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "banner": "Йеллоустон, США",
+    "bannerAt": 0.08,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Почему по расписанию? Разрежем землю.",
+   "props": {
+    "world": "geyser",
+    "cam": [
+     "wide",
+     "cut"
+    ],
+    "cont": true,
+    "tod": "day",
+    "erupt": [
+     0.15,
+     0,
+     0,
+     0.6
+    ],
+    "lvl": [
+     0.3,
+     0.04
+    ],
+    "heat": 1,
+    "banner": "почему по расписанию?",
+    "bannerAt": 0.08,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Под жерлом — узкий канал метров двадцать и подземная полость.",
+   "props": {
+    "world": "geyser",
+    "cam": [
+     "cut",
+     "cut"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lvl": 0.04,
+    "heat": 1,
+    "tags": [
+     {
+      "s": "канал 20 м",
+      "t": "conduit",
+      "dx": -250,
+      "dy": -120,
+      "at": 0.15,
+      "end": 1
+     },
+     {
+      "s": "полость",
+      "t": "chamber",
+      "dx": 180,
+      "dy": 260,
+      "at": 0.55,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дождь просачивается и заполняет их, а снизу греет раскалённая порода.",
+   "props": {
+    "world": "geyser",
+    "cam": [
+     "cut",
+     "heat"
+    ],
+    "cont": true,
+    "tod": "day",
+    "rain": [
+     1,
+     0,
+     0.3,
+     0.7
+    ],
+    "lvl": [
+     0.04,
+     1,
+     0,
+     0.6
+    ],
+    "heat": [
+     0,
+     1,
+     0.5,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "дождь",
+      "t": "seep",
+      "dx": -160,
+      "dy": -220,
+      "at": 0.05,
+      "end": 0.45
+     },
+     {
+      "s": "раскалённая порода",
+      "t": "hot",
+      "dx": -120,
+      "dy": 240,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "light rain",
+      "at": 0,
+      "volume": 0.1,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "На дне вода горячее ста десяти градусов. [surprised] И не кипит!",
+   "props": {
+    "world": "geyser",
+    "cam": [
+     "heat",
+     "deep"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lvl": 1,
+    "heat": 1,
+    "bub": 0.15,
+    "tags": [
+     {
+      "s": "110 °C",
+      "t": "deep",
+      "dx": -230,
+      "dy": 180,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "banner": "110 °C — и не кипит!",
+    "bannerAt": 0.08,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сверху давит столб воды, а под давлением кипеть труднее.",
+   "props": {
+    "world": "geyser",
+    "cam": [
+     "deep",
+     "press"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lvl": 1,
+    "heat": 1,
+    "press": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "bub": 0.15,
+    "tags": [
+     {
+      "s": "давит столб воды",
+      "t": "water",
+      "dx": -200,
+      "dy": -200,
+      "at": 0.2,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В полости копится пар. Пузыри выплёскивают немного воды из жерла.",
+   "props": {
+    "world": "geyser",
+    "cam": [
+     "press",
+     "refill"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lvl": 1,
+    "heat": 1,
+    "press": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "steam": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "bub": [
+     0.15,
+     1
+    ],
+    "pre": [
+     0,
+     0.6,
+     0.55,
+     1
+    ],
+    "tags": [
+     {
+      "s": "пар",
+      "t": "pocket",
+      "dx": 200,
+      "dy": -200,
+      "at": 0.15,
+      "end": 0.6
+     },
+     {
+      "s": "выплеск",
+      "t": "vent",
+      "dx": 200,
+      "dy": -180,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "boiling water bubbling",
+      "at": 0.1,
+      "volume": 0.14,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "[excited] Столб легчает, давление падает — и вся вода вскипает разом!",
+   "props": {
+    "world": "geyser",
+    "cam": [
+     "refill",
+     "boil"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lvl": [
+     1,
+     0.85
+    ],
+    "heat": 1,
+    "steam": 1,
+    "bub": 1,
+    "boil": [
+     0,
+     1,
+     0.3,
+     0.8
+    ],
+    "pre": [
+     0.6,
+     1
+    ],
+    "erupt": [
+     0,
+     0.15,
+     0.6,
+     1
+    ],
+    "banner": "вскипает разом!",
+    "bannerAt": 0.08,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "water boiling",
+      "at": 0.3,
+      "volume": 0.16,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пар раздувается в полторы тысячи раз и выбрасывает до тридцати тысяч литров.",
+   "props": {
+    "world": "geyser",
+    "cam": [
+     "boil",
+     "erupt"
+    ],
+    "cont": true,
+    "tod": "day",
+    "camDur": 0.85,
+    "lvl": [
+     0.85,
+     0.1
+    ],
+    "heat": 1,
+    "steam": [
+     1,
+     0
+    ],
+    "bub": 1,
+    "boil": [
+     1,
+     0.5
+    ],
+    "erupt": [
+     0.15,
+     1,
+     0,
+     0.4
+    ],
+    "banner": "до 30 000 литров",
+    "bannerAt": 0.08,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "geyser eruption",
+      "at": 0.05,
+      "volume": 0.25,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Канал снова набирается — и через полтора часа всё повторится.",
+   "props": {
+    "world": "geyser",
+    "cam": [
+     "erupt",
+     "refill"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lvl": [
+     0.1,
+     1,
+     0.2,
+     1
+    ],
+    "heat": 1,
+    "boil": [
+     0.5,
+     0,
+     0,
+     0.4
+    ],
+    "erupt": [
+     1,
+     0,
+     0,
+     0.45
+    ],
+    "bub": [
+     1,
+     0.2
+    ],
+    "banner": "и снова через 1,5 часа",
+    "bannerAt": 0.08,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А в Исландии гейзер когда-то будили мылом — и он извергался по заказу.",
+   "props": {
+    "world": "geyser",
+    "cam": [
+     "refill",
+     "soap"
+    ],
+    "cont": true,
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "lvl": 1,
+    "heat": 1,
+    "soap": [
+     0,
+     1,
+     0.3,
+     0.7
+    ],
+    "pre": [
+     0,
+     0.8,
+     0.7,
+     1
+    ],
+    "tags": [
+     {
+      "s": "мыло",
+      "t": "foam",
+      "dx": 210,
+      "dy": -200,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "banner": "Исландия: гейзер на мыле",
+    "bannerAt": 0.08,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А что будет, если заткнуть гейзер камнем? Подпишись!",
+   "props": {
+    "world": "geyser",
+    "cam": [
+     "soap",
+     "end"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "lvl": 1,
+    "heat": 1,
+    "soap": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "pre": [
+     0.8,
+     0.3
+    ],
+    "rock": [
+     0,
+     1,
+     0.25,
+     0.75
+    ],
+    "banner": "камень в жерло — что будет?",
+    "bannerAt": 0.08,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "rock thud",
+      "at": 0.72,
+      "volume": 0.14,
+      "len": 1
+     }
+    ]
+   }
+  }
+ ]
+}
