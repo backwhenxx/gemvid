@@ -47,7 +47,7 @@
     "heat": 1,
     "tags": [
      {
-      "s": "кипяток до 50 м",
+      "s": "кипяток до 56 м",
       "t": "top",
       "dx": -230,
       "dy": 160,
@@ -60,7 +60,7 @@
     "bannerY": 230,
     "sounds": [
      {
-      "q": "geyser eruption",
+      "q": "steam hiss",
       "at": 0,
       "volume": 0.22,
       "len": 3
@@ -428,7 +428,7 @@
     "bannerY": 230,
     "sounds": [
      {
-      "q": "geyser eruption",
+      "q": "water splash big",
       "at": 0.05,
       "volume": 0.25,
       "len": 3

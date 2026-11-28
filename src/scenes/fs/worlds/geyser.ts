@@ -52,14 +52,14 @@ export function build(scene, sky) {
   const holes = []; for (let i = 0; i < 260; i++) { const um = +(-1.0 + i * 0.02 + 0.01).toFixed(3); for (const [y0, y1] of cav(um)) holes.push({x0: um - 0.0099, x1: um + 0.0099, y0, y1}); }
   cutFace(K, LAYERS, base, -40, -1.0, [], 0, 0.25); cutFace(K, LAYERS, base, -1.0, 4.2, holes, 0, 0.02); cutFace(K, LAYERS, base, 4.2, 40, [], 0, 0.25);
   // задние стенки полостей (за срезом)
-  box(0.64, 12.28, 0.04, 'caveBack', 0, (-11.4 + 1.06) / 2, -0.5, {r: 0.001, cast: false});
+  add(new THREE.PlaneGeometry(0.66, 12.49), 'caveBack', 0, (-11.4 + 1.09) / 2, -0.016, {cast: false}); // канал: стенка вплотную к срезу, чтобы земля и бугор за ним не просвечивали
   box(3.9, CTOP - CBOT + 0.3, 0.04, 'caveBack', CX + 0.05, (CTOP + CBOT) / 2, -0.5, {r: 0.001, cast: false});
   box(1.2, 1.0, 0.04, 'caveBack', 0.5, -8.85, -0.5, {r: 0.001, cast: false});
   const pocket = add(new THREE.PlaneGeometry(1, 1), 'steamP', 0, 0, -0.42, {cast: false});
   // вода в канале и полости: меш с цветом по глубине (пересчёт по ключу состояния)
   const wGeo = new THREE.BufferGeometry(); const MAXW = 2 * 16 * 6;
   wGeo.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(MAXW * 3), 3)); wGeo.setAttribute('color', new THREE.Float32BufferAttribute(new Float32Array(MAXW * 3), 3));
-  const wMesh = new THREE.Mesh(wGeo, new THREE.MeshBasicMaterial({vertexColors: true})); wMesh.position.z = -0.3; wMesh.frustumCulled = false; scene.add(wMesh);
+  const wMesh = new THREE.Mesh(wGeo, new THREE.MeshBasicMaterial({vertexColors: true})); wMesh.position.z = -0.01; wMesh.frustumCulled = false; scene.add(wMesh);
   const cBlue = new THREE.Color('#4fa6e6'), cWarm = new THREE.Color('#e8783c'), cWhite = new THREE.Color('#e9f2f6'), tmp = new THREE.Color();
   let wKey = '';
   const setWater = (L, Lc, heat, boil) => {
@@ -73,9 +73,14 @@ export function build(scene, sky) {
   };
 
   // земля, бугор гейзерита (полуконус за срезом) с оранжевым поясом, жерло
-  ground(K, S, 'grass', -60, 60, -60, 0.9);
-  cyl(RT, RB, HT - Y0, 'sinter', 0, (HT + Y0) / 2, 0, {seg: 24, ts: Math.PI / 2, tl: Math.PI, cast: false});
-  cyl(6.0, 7.6, 0.3, 'matO', 0, Y0 + 0.15, 0, {seg: 24, ts: Math.PI / 2, tl: Math.PI, cast: false});
+  { const gm = ground(K, S, 'grass', -60, 60, -60, 0.9), g = gm.geometry, pa = g.attributes.position, ix = g.index.array, keep = [];
+    // под бугром земли нет: иначе её край просвечивает в канале тонкой линией
+    for (let i = 0; i < ix.length; i += 3) { let cx = 0, cz = 0; for (let k = 0; k < 3; k++) { cx += pa.getX(ix[i + k]) / 3; cz += pa.getZ(ix[i + k]) / 3; } if (cx * cx + cz * cz > 4.8 * 4.8) keep.push(ix[i], ix[i + 1], ix[i + 2]); }
+    g.setIndex(keep); }
+  // без нижних крышек: они пересекали бы канал и просвечивали в нём линией
+  cyl(RT, RB, HT - Y0, 'sinter', 0, (HT + Y0) / 2, 0, {seg: 24, ts: Math.PI / 2, tl: Math.PI, cast: false, open: true});
+  add(new THREE.CircleGeometry(RT, 16, 0, Math.PI), 'sinter', 0, HT, 0, {rot: [-Math.PI / 2, 0, 0], cast: false});
+  cyl(6.0, 7.6, 0.3, 'matO', 0, Y0 + 0.15, 0, {seg: 24, ts: Math.PI / 2, tl: Math.PI, cast: false, open: true});
   cyl(0.32, 0.32, 0.06, 'dark', 0, HT + 0.01, 0, {seg: 16, ts: Math.PI / 2, tl: Math.PI, cast: false});
   // мокрые бурые потёки по склону бугра
   { const r = rnd(7); for (let i = 0; i < 7; i++) { const a = Math.PI / 2 + 0.25 + i / 6 * (Math.PI - 0.5), L = 4.6; const g = new THREE.Group(); g.position.set(0, 0, 0); g.rotation.y = a - Math.PI / 2; scene.add(g);
@@ -130,9 +135,9 @@ export function build(scene, sky) {
     const nb = Math.round(26 * Math.min(1, bub * 0.5 + boil));
     bubs.forEach((m, i) => { const inC = i % 3 !== 0, sp = 0.22 + 0.5 * boil, u = ((t * sp + i * 0.137) % 1 + 1) % 1;
       let x, y, top; if (inC) { x = 0.14 * Math.sin(i * 2.3 + t * 2); y = lerp(-11.1, L, u); top = L; } else { x = CX + (((i * 0.37) % 1) - 0.5) * 2.6; y = lerp(CBOT + 0.15, Lc, u); top = Lc; }
-      m.position.set(x, y, -0.15); m.visible = i < nb && y < top - 0.08 && top > -11; m.scale.setScalar(Math.max(0.01, (0.6 + 0.6 * u) * (1 + 0.6 * boil))); });
+      m.position.set(x, y, -0.005); m.visible = i < nb && y < top - 0.08 && top > -11; { const k = Math.max(0.01, (0.6 + 0.6 * u) * (1 + 0.6 * boil)); m.scale.set(k, k, 0.03); } });
     // давление: шевроны вниз по каналу
-    chev.forEach((m, i) => { const u = ((t * 0.35 + i / chev.length) % 1 + 1) % 1, y = lerp(Math.min(L, 0.6), -10.5, u); m.position.set(0, y, -0.1); m.visible = pr > 0.03 && L > -5; m.scale.setScalar(Math.max(0.01, sm(pr * 2) * (1 - sm((u - 0.85) / 0.15)))); });
+    chev.forEach((m, i) => { const u = ((t * 0.35 + i / chev.length) % 1 + 1) % 1, y = lerp(Math.min(L, 0.6), -10.5, u); m.position.set(0, y, -0.004); m.visible = pr > 0.03 && L > -5; { const k = Math.max(0.01, sm(pr * 2) * (1 - sm((u - 0.85) / 0.15))); m.scale.set(k, k, 0.02); } });
     // выплеск у жерла
     splash.forEach((m, i) => { const u = ((t * 1.1 + i / splash.length) % 1 + 1) % 1; m.position.set(0.3 * Math.sin(i * 2.1) * u, HT + 0.05 + pre * 1.9 * Math.sin(u * Math.PI), -0.3 + 0.2 * Math.cos(i * 1.7) * u); m.visible = pre > 0.02; m.scale.setScalar(Math.max(0.01, pre * (0.8 + 0.4 * Math.sin(i)))); });
     // столб
