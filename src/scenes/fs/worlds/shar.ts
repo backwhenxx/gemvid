@@ -87,6 +87,8 @@ export function build(scene, sky) {
   const ballG = new THREE.Group(); tw.add(ballG);
   const discs = []; const dh = (2 * BR) / 41;
   for (let i = 0; i < 41; i++) { const yc = -BR + dh * (i + 0.5), r = Math.sqrt(Math.max(0.0025, BR * BR - yc * yc)); discs.push(cyl(r, r, dh * 1.02, i % 2 ? 'gold' : 'gold2', 0, yc, 0, {parent: ballG, seg: 16})); }
+  const part = add(new THREE.SphereGeometry(BR, 20, 14), 'gold', 0, 0, 0, {parent: ballG}), cap = add(new THREE.CircleGeometry(0.1, 20), 'gold2', 0, 0, 0, {parent: ballG, cast: false});
+  const sph = add(new THREE.SphereGeometry(BR, 20, 14), 'gold', 0, 0, 0, {parent: ballG}); // целый шар: без ступенек дисков (они рябили контуром)
   box(1.0, 0.12, 1.0, 'steel', 0, -BR - 0.08, 0, {parent: ballG, r: 0.03}); // нижняя рама
   box(0.9, 0.1, 0.9, 'steel', 0, BR + 0.04, 0, {parent: ballG, r: 0.03}); // верхняя рама
   // тросы и поршни — единичные цилиндры, тянем между точками
@@ -122,7 +124,12 @@ export function build(scene, sky) {
     tw.rotation.z = -amp * 0.016 * s; // плюс = вправо
     const dx = -bl * amp * 0.55 * s, L = RC - BY, dy = L - Math.sqrt(L * L - dx * dx);
     ballG.position.set(dx, Y(BY + dy), 0);
-    discs.forEach((m, i) => (m.visible = i < nb));
+    discs.forEach((m) => (m.visible = false)); sph.visible = nb >= 41;
+    part.visible = cap.visible = nb > 0 && nb < 41;
+    if (part.visible && part.userData.nb !== nb) { // шар растёт снизу: часть сферы + крышка-срез (ключ = nb, геометрия детерминирована)
+      part.userData.nb = nb; const h = -BR + 2 * BR * nb / 41, th = Math.acos(Math.max(-1, Math.min(1, h / BR)));
+      part.geometry.dispose(); part.geometry = new THREE.SphereGeometry(BR, 20, 14, 0, Math.PI * 2, th, Math.PI - th);
+      cap.geometry.dispose(); cap.geometry = new THREE.CircleGeometry(Math.max(0.01, Math.sqrt(BR * BR - h * h)), 20); cap.geometry.rotateX(-Math.PI / 2); cap.position.y = h; }
     for (let i = 0; i < 4; i++) { const [x, z] = CA[i]; A.set(x, Y(RC - 0.3), z); B.set(dx + x * 0.45, Y(BY + dy + BR), z * 0.45); span(cab[i], A, B); }
     for (let i = 0; i < 8; i++) { const [x, z] = PA[i]; A.set(x, Y(RF + 0.45), z); B.set(dx + x * 0.27, Y(BY + dy - BR - 0.08), z * 0.27); C.lerpVectors(A, B, 0.55); span(pist[i].b, A, C); span(pist[i].r, C, B); }
     streaks.forEach((k) => { const x = ((k.x0 + t * k.v) % 80) - 40; k.m.position.set(x, k.y, k.z); k.m.visible = wind > 0.05; k.m.scale.set(Math.max(0.01, wind), 1, 1); });
