@@ -1,0 +1,579 @@
+{
+ "title": "Как устроен шар в небоскрёбе",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "wind ambience",
+   "from": 0,
+   "to": 50,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Шар",
+   "*в 660 тонн*"
+  ],
+  "sub": "зачем он небоскрёбу",
+  "fs": {
+   "world": "shar",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "amp": 0.4,
+   "ball": 1,
+   "build": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "[excited] Внутри этого небоскрёба висит золотой шар весом шестьсот шестьдесят тонн.",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "hook",
+     "hook"
+    ],
+    "cont": false,
+    "tod": "day",
+    "amp": 0.5,
+    "ball": 1,
+    "wind": 0.6,
+    "build": 1,
+    "tags": [
+     {
+      "s": "660 тонн",
+      "t": "ball",
+      "dx": -250,
+      "dy": -200,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "banner": "шар внутри небоскрёба",
+    "bannerAt": 0.05,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "strong wind howling",
+      "at": 0,
+      "volume": 0.2,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это Тайбэй сто один, пятьсот восемь метров над Тайванем.",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "hook",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "day",
+    "amp": [
+     0.5,
+     0.4
+    ],
+    "ball": 1,
+    "wind": [
+     0.6,
+     0.3
+    ],
+    "build": 1,
+    "tags": [
+     {
+      "s": "508 м",
+      "t": "top",
+      "dx": -230,
+      "dy": 120,
+      "at": 0.5,
+      "end": 1
+     },
+     {
+      "s": "Тайбэй 101",
+      "t": "tower",
+      "dx": 230,
+      "dy": 200,
+      "at": 0.55,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сюда приходят тайфуны.",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "wide",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "day",
+    "amp": [
+     0.4,
+     0.8
+    ],
+    "ball": [
+     1,
+     0
+    ],
+    "wind": [
+     0.3,
+     1
+    ],
+    "build": 1,
+    "banner": "тайфун",
+    "bannerAt": 0.1,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "strong wind gust",
+      "at": 0,
+      "volume": 0.25,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ветер давит на башню, и верхушка раскачивается.",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "wide",
+     "mid"
+    ],
+    "cont": true,
+    "tod": "day",
+    "amp": [
+     0.8,
+     1
+    ],
+    "ball": 0,
+    "wind": 1,
+    "build": [
+     1,
+     0
+    ],
+    "tags": [
+     {
+      "s": "верхушка качается",
+      "t": "top",
+      "dx": -240,
+      "dy": 200,
+      "at": 0.4,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Людей наверху укачивает, а сталь устаёт.",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "mid",
+     "room"
+    ],
+    "cont": true,
+    "tod": "day",
+    "amp": [
+     1,
+     0.3
+    ],
+    "ball": 0,
+    "wind": [
+     1,
+     0.5
+    ],
+    "build": 0,
+    "tags": [
+     {
+      "s": "87–92 этажи",
+      "t": "room",
+      "dx": 230,
+      "dy": -260,
+      "at": 0.6,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому под самой крышей повесили маятник:",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "room",
+     "discs"
+    ],
+    "cont": true,
+    "tod": "day",
+    "amp": 0.3,
+    "ball": 0,
+    "wind": 0.5,
+    "build": [
+     0,
+     0.5
+    ],
+    "sounds": [
+     {
+      "q": "metal clank",
+      "at": 0.3,
+      "volume": 0.18,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "сорок один стальной диск, собранный в шар.",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "discs",
+     "discs"
+    ],
+    "cont": true,
+    "tod": "day",
+    "amp": 0.3,
+    "ball": 0,
+    "wind": 0.5,
+    "build": [
+     0.5,
+     1,
+     0,
+     0.7
+    ],
+    "tags": [
+     {
+      "s": "41 диск",
+      "t": "ball",
+      "dx": -250,
+      "dy": -230,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "banner": "диаметр 5,5 м",
+    "bannerAt": 0.3,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "[curious] И вот хитрость.",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "discs",
+     "room"
+    ],
+    "cont": true,
+    "tod": "day",
+    "amp": [
+     0.3,
+     0.8
+    ],
+    "ball": [
+     0,
+     1
+    ],
+    "wind": [
+     0.5,
+     0.8
+    ],
+    "build": 1,
+    "banner": "хитрость",
+    "bannerAt": 0.1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Башня кренится вправо, а шар отстаёт и тянет её обратно.",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "room",
+     "hook"
+    ],
+    "cont": true,
+    "tod": "day",
+    "amp": 0.8,
+    "ball": 1,
+    "wind": 0.8,
+    "build": 1,
+    "hlC": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "шар отстаёт",
+      "t": "ball",
+      "dx": -250,
+      "dy": -230,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal creak",
+      "at": 0.2,
+      "volume": 0.2,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Снизу его держат восемь поршней.",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "hook",
+     "pist"
+    ],
+    "cont": true,
+    "tod": "day",
+    "amp": 0.8,
+    "ball": 1,
+    "wind": 0.8,
+    "build": 1,
+    "hlC": [
+     1,
+     0
+    ],
+    "hlP": [
+     0,
+     1,
+     0.3,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "8 поршней",
+      "t": "piston",
+      "dx": -260,
+      "dy": -220,
+      "at": 0.5,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Они превращают раскачку в тепло.",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "pist",
+     "pist"
+    ],
+    "cont": true,
+    "tod": "day",
+    "amp": 0.8,
+    "ball": 1,
+    "wind": 0.8,
+    "build": 1,
+    "hlP": [
+     1,
+     0
+    ],
+    "heat": [
+     0,
+     1,
+     0,
+     0.7
+    ],
+    "tags": [
+     {
+      "s": "раскачка → тепло",
+      "t": "piston",
+      "dx": -260,
+      "dy": -220,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "hydraulic hiss",
+      "at": 0.2,
+      "volume": 0.18,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В итоге башня качается на сорок процентов слабее.",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "pist",
+     "mid"
+    ],
+    "cont": true,
+    "tod": "day",
+    "amp": [
+     0.8,
+     0.45
+    ],
+    "ball": 1,
+    "wind": [
+     0.8,
+     0.6
+    ],
+    "build": 1,
+    "heat": [
+     1,
+     0
+    ],
+    "banner": "раскачка −40 %",
+    "bannerAt": 0.25,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В две тысячи пятнадцатом тайфун сдвинул шар на целый метр.",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "mid",
+     "room"
+    ],
+    "cont": true,
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "amp": [
+     0.45,
+     1
+    ],
+    "ball": [
+     1,
+     1.8
+    ],
+    "wind": [
+     0.6,
+     1
+    ],
+    "build": 1,
+    "banner": "тайфун Суделор, 2015",
+    "bannerAt": 0.1,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "strong wind howling",
+      "at": 0,
+      "volume": 0.22,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это рекорд.",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "room",
+     "room"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "amp": 1,
+    "ball": 1.8,
+    "wind": 1,
+    "build": 1,
+    "banner": "шар сдвинулся на 1 м — рекорд",
+    "bannerAt": 0.05,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А туристов пускают прямо к шару — смотреть, как он работает.",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "room",
+     "deck"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "amp": [
+     1,
+     0.4
+    ],
+    "ball": [
+     1.8,
+     1
+    ],
+    "wind": [
+     1,
+     0.2
+    ],
+    "build": 1,
+    "tags": [
+     {
+      "s": "смотровая",
+      "t": "deck",
+      "dx": -230,
+      "dy": -240,
+      "at": 0.45,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "[playful] Пошли бы вы к шару во время тайфуна? Подпишись.",
+   "props": {
+    "world": "shar",
+    "cam": [
+     "deck",
+     "end"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "amp": 0.4,
+    "ball": 1,
+    "wind": 0.2,
+    "build": 1,
+    "banner": "пошли бы?",
+    "bannerAt": 0.15,
+    "bannerY": 230
+   }
+  }
+ ]
+}
