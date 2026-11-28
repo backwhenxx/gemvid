@@ -12,7 +12,7 @@ const hM = (x) => Y0 + (HT - Y0) * Math.min(1, Math.max(0, (RB - Math.abs(x)) / 
 const hR = (x) => Y0 + 0.3 * Math.min(1, Math.max(0, (7.6 - Math.abs(x)) / 1.6));
 const LB = [null, -0.5, -3.2, -12, -16, -34];
 const LAYERS = ['sinter', 'gravel', 'rhyo', 'rhyo2', 'hotrock'];
-const COL = {sinter: '#e6dfd0', gravel: '#b8a78e', rhyo: '#c99a82', rhyo2: '#a87c6c', hotrock: '#a65640', caveBack: '#4a3f3a', matO: '#d98a48', matY: '#e2c25a',
+const COL = {sinter: '#e6dfd0', gravel: '#b8a78e', rhyo: '#b4a493', rhyo2: '#968579', hotrock: '#a65640', caveBack: '#4a3f3a', matO: '#d98a48', matY: '#e2c25a',
   pool: '#3aa7d6', poolDeep: '#2a78bf', spray: '#eef5f8', steamP: '#efeae2', bench: '#8a5a38', grass: '#9bbf62', leafDark: '#3f7f62'};
 const wave = (k, x) => 0.08 * Math.sin(x * 0.7 + k * 1.9);
 const base = (k, x) => (k === 0 ? Math.max(hM(x), hR(x), S(x, 0)) : LB[k] + wave(k, x));
@@ -65,7 +65,7 @@ export function build(scene, sky) {
   const setWater = (L, Lc, heat, boil) => {
     const key = [L, Lc, heat, boil].map((v) => v.toFixed(4)).join('_'); if (key === wKey) return; wKey = key;
     const P = [], C = [];
-    const col = (y) => { tmp.copy(cBlue).lerp(cWarm, 0.6 * heat * sm((-y - 2) / 8)).lerp(cWhite, 0.65 * boil); return [tmp.r, tmp.g, tmp.b]; };
+    const col = (y) => { tmp.copy(cBlue).lerp(cWarm, 0.92 * heat * sm((-y - 3) / 6.5)).lerp(cWhite, 0.65 * boil); return [tmp.r, tmp.g, tmp.b]; };
     const rect = (x0, x1, y0, y1) => { if (y1 - y0 < 0.01) return; for (let i = 0; i < 16; i++) { const a = lerp(y0, y1, i / 16), b = lerp(y0, y1, (i + 1) / 16), ca = col(a), cb = col(b);
       for (const [x, y, c] of [[x0, a, ca], [x1, a, ca], [x1, b, cb], [x0, a, ca], [x1, b, cb], [x0, b, cb]]) { P.push(x, y, 0); C.push(...c); } } };
     rect(-0.34, 0.34, -11.3, L); rect(0.2, 3.85, CBOT - 0.1, Lc);
