@@ -1,0 +1,56 @@
+[
+ {
+  "file": "snd/amb_fdc37faaca.wav",
+  "q": "wind ambience",
+  "title": "Wind ambience",
+  "creator": "haniebal",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/haniebal/sounds/423314"
+ },
+ {
+  "file": "snd/sfx_63938ba709.wav",
+  "q": "strong wind howling",
+  "title": "Ambiance_Wind_Strong_Warehouse_Loop.wav",
+  "creator": "Nox_Sound",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Nox_Sound/sounds/591664"
+ },
+ {
+  "file": "snd/sfx_e6c52d6873.wav",
+  "q": "strong wind gust",
+  "title": "Ambiance_Wind_Strong_Warehouse_Loop.wav",
+  "creator": "Nox_Sound",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Nox_Sound/sounds/591664"
+ },
+ {
+  "file": "snd/sfx_5f59fdb49c.wav",
+  "q": "metal clank",
+  "title": "machete on wood cabinet metal clank clunk.wav",
+  "creator": "rsellick",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/rsellick/sounds/545548"
+ },
+ {
+  "file": "snd/sfx_109c638ec6.wav",
+  "q": "metal creak",
+  "title": "Metal Creak 4.wav",
+  "creator": "ingudios",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/ingudios/sounds/119468"
+ },
+ {
+  "file": "snd/sfx_c488a7d45a.wav",
+  "q": "hydraulic hiss",
+  "title": "Steam.wav",
+  "creator": "SukritSen",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/SukritSen/sounds/398077"
+ }
+]
