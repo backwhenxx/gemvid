@@ -649,7 +649,7 @@
     "heat": 1,
     "tags": [
      {
-      "s": "кипяток до 50 м",
+      "s": "кипяток до 56 м",
       "t": "top",
       "dx": -230,
       "dy": 160,
@@ -662,7 +662,7 @@
     "bannerY": 230,
     "sounds": [
      {
-      "q": "geyser eruption",
+      "q": "steam hiss",
       "at": 0,
       "volume": 0.22,
       "len": 3
@@ -1057,7 +1057,7 @@
     "bannerY": 230,
     "sounds": [
      {
-      "q": "geyser eruption",
+      "q": "water splash big",
       "at": 0.05,
       "volume": 0.25,
       "len": 3
@@ -1202,6 +1202,11 @@
  ],
  "sfx": [
   {
+   "file": "snd/sfx_09d59d5111.wav",
+   "at": 0,
+   "volume": 0.22
+  },
+  {
    "file": "snd/sfx_c50230e513.wav",
    "at": 16.42,
    "volume": 0.1
@@ -1215,6 +1220,11 @@
    "file": "snd/sfx_7d99c02b7d.wav",
    "at": 36.234,
    "volume": 0.16
+  },
+  {
+   "file": "snd/sfx_152213d894.wav",
+   "at": 39.71300000000001,
+   "volume": 0.25
   },
   {
    "file": "snd/sfx_0238f1ffd0.wav",
