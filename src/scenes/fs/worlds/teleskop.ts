@@ -27,7 +27,7 @@ const LAYERS = ['soilTop', 'gravel', 'clay', 'rock', 'deep'];
 export const T = {
   b5: [EF.x, EF.h + 1.6, EF.z + 1.2], b4: [GB.x, GB.h + 1.8, GB.z + 1.2], town: [-29.5, 0.9, -3.2],
   b3: [-18, 0.9, -14 + 6.1], plat: [-18, 5, -14], b2: [6, 1.1, -17 + 10], cab: [6, 4.4, -17], field: [12, 0.3, -1.8], efb: [EF.x + 0.8, 0.8, EF.z + 0.7], panels: [9, 0.2, -14],
-  b1: [36, 0.7, -17 + 11.5], ring: [36 + 11.3, 0.6, -17 + 2], cabin1: [36, 0.8, -12], mount: [52, 24, -118],
+  b1: [36, 0.7, -17 + 11.5], ring: [41.75, 0.6, -7.1], cabin1: [36, 0.8, -12], mount: [52, 24, -118],
 };
 const cam = (x, y, z, d, h) => ({pos: [x + d * 0.22, y + h, z + d], look: [x, y, z], fov: 40});
 export const CAMS = {
