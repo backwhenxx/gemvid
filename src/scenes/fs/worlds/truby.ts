@@ -21,7 +21,7 @@ export const T = {b5: tip(TOWERS[0]), b4: tip(TOWERS[1]), b3: tip(TOWERS[2]), b2
 const cam = (x, y, d) => ({pos: [x + 5, y + 1.5, d], look: [x, y, Z], fov: 40});
 export const CAMS = {
   hook: {pos: [39, 9, 23], look: [32.5, 10.5, Z], fov: 40},
-  hook2: {pos: [8, 10.5, 50], look: [3, 9.5, Z], fov: 40},
+  hook2: {pos: [37.5, 10, 27], look: [32, 10, Z], fov: 40},
   b5: cam(-28, 8, 30), b4: cam(-14, 8, 31), b3: cam(0, 8, 31), b2: cam(14, 8.5, 32), b2cut: {pos: [19, 13, 24], look: [15.5, 10.5, Z], fov: 40}, b1: cam(30, 9, 34),
   wide: {pos: [31, 12, 46], look: [29, 9, Z], fov: 40},
   cover: {pos: [33, 11, 38], look: [30.5, 9.5, Z], fov: 40},
