@@ -1,0 +1,461 @@
+{
+ "title": "Как устроен ветряк",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "wind field ambience",
+   "from": 0,
+   "to": 40,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "В шторм",
+   "*он стоит*"
+  ],
+  "sub": "как устроен ветряк",
+  "fs": {
+   "world": "vetryak",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden"
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "[excited] Кончик этой лопасти несётся почти триста километров в час!",
+   "props": {
+    "world": "vetryak",
+    "cam": [
+     "hook",
+     "hook"
+    ],
+    "cont": false,
+    "tod": "golden",
+    "ts": 48.6,
+    "td": 3.0,
+    "wind": 1,
+    "tags": [
+     {
+      "s": "кончик лопасти",
+      "t": "blade",
+      "dx": 260,
+      "dy": -160,
+      "at": 0.25,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wind turbine blade whoosh",
+      "at": 0,
+      "volume": 0.2,
+      "len": 3
+     }
+    ],
+    "banner": "≈ 300 км/ч",
+    "bannerAt": 0.35,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это ветряк. Одна лопасть — сто пятнадцать метров, длиннее футбольного поля.",
+   "props": {
+    "world": "vetryak",
+    "cam": [
+     "hook",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ts": 48.6,
+    "td": 3.0,
+    "wind": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "tags": [
+     {
+      "s": "ветряк",
+      "t": "tower",
+      "dx": -160,
+      "dy": -200,
+      "at": 0.1,
+      "end": 0.5
+     },
+     {
+      "s": "лопасть 115 м",
+      "t": "spare",
+      "dx": -120,
+      "dy": -190,
+      "at": 0.5,
+      "end": 1
+     },
+     {
+      "s": "поле 105 м",
+      "t": "field",
+      "dx": 60,
+      "dy": -260,
+      "at": 0.65,
+      "end": 1
+     }
+    ],
+    "banner": "ветряк",
+    "bannerAt": 0.05,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А сам ротор крутится лениво: всего несколько оборотов в минуту.",
+   "props": {
+    "world": "vetryak",
+    "cam": [
+     "wide",
+     "rear"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ts": 48.6,
+    "td": 3.0,
+    "banner": "5–10 оборотов в минуту",
+    "bannerAt": 0.3,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Разрежем гондолу.",
+   "props": {
+    "world": "vetryak",
+    "cam": [
+     "rear",
+     "side"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ts": 48.6,
+    "td": 3.0,
+    "cut": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "sounds": [
+     {
+      "q": "metal hatch open",
+      "at": 0,
+      "volume": 0.2,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Медленный вал входит в редуктор, и шестерни раскручивают генератор в десятки раз быстрее.",
+   "props": {
+    "world": "vetryak",
+    "cam": [
+     "side",
+     "gear"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ts": 48.6,
+    "td": 3.0,
+    "cut": 1,
+    "gear": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "вал",
+      "t": "shaft",
+      "dx": 150,
+      "dy": -170,
+      "at": 0.05,
+      "end": 0.45
+     },
+     {
+      "s": "редуктор",
+      "t": "gear",
+      "dx": -170,
+      "dy": -220,
+      "at": 0.3,
+      "end": 1
+     },
+     {
+      "s": "генератор",
+      "t": "gen",
+      "dx": -160,
+      "dy": 210,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "gear mechanism machine",
+      "at": 0.3,
+      "volume": 0.15,
+      "len": 3
+     }
+    ],
+    "banner": "в десятки раз быстрее",
+    "bannerAt": 0.6,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ток бежит по кабелю вниз и в дома. Одного оборота хватит квартире на несколько дней.",
+   "props": {
+    "world": "vetryak",
+    "cam": [
+     "gear",
+     "village"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ts": 48.6,
+    "td": 3.0,
+    "cut": 1,
+    "gear": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "amps": [
+     0,
+     1,
+     0.05,
+     0.3
+    ],
+    "tags": [
+     {
+      "s": "кабель",
+      "t": "cable",
+      "dx": 170,
+      "dy": -120,
+      "at": 0.15,
+      "end": 0.5
+     },
+     {
+      "s": "деревня",
+      "t": "village",
+      "dx": 120,
+      "dy": -200,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "banner": "1 оборот = несколько дней квартире",
+    "bannerAt": 0.55,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "На крыше — флюгер и ветромер. Ветер сменился — и моторы поворачивают всю голову навстречу.",
+   "props": {
+    "world": "vetryak",
+    "cam": [
+     "village",
+     "roof"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ts": 48.6,
+    "td": 3.0,
+    "cut": 1,
+    "amps": 1,
+    "wind": [
+     0,
+     1,
+     0.35,
+     0.5
+    ],
+    "wdir": [
+     0,
+     40,
+     0.45,
+     0.6
+    ],
+    "yaw": [
+     0,
+     40,
+     0.6,
+     1
+    ],
+    "tags": [
+     {
+      "s": "флюгер и ветромер",
+      "t": "vane",
+      "dx": -160,
+      "dy": -230,
+      "at": 0.3,
+      "end": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А лопасти в корне вращаются и ловят ровно столько ветра, сколько нужно.",
+   "props": {
+    "world": "vetryak",
+    "cam": [
+     "roof",
+     "pitch"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ts": 48.6,
+    "td": 3.0,
+    "cut": 1,
+    "amps": 1,
+    "wind": 1,
+    "wdir": 40,
+    "yaw": 40,
+    "pitch": {
+     "k": [
+      0,
+      0.35,
+      0.1
+     ],
+     "at": [
+      0.2,
+      0.6,
+      1
+     ]
+    },
+    "tags": [
+     {
+      "s": "поворот лопасти",
+      "t": "root",
+      "dx": -150,
+      "dy": -220,
+      "at": 0.35,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "[surprised] Но вот парадокс: в сильный шторм ветряк стоит!",
+   "props": {
+    "world": "vetryak",
+    "cam": [
+     "pitch",
+     "storm"
+    ],
+    "cont": true,
+    "tod": [
+     "golden",
+     "dusk"
+    ],
+    "ts": 48.6,
+    "td": 3.0,
+    "cut": 1,
+    "amps": 1,
+    "wind": [
+     1,
+     0
+    ],
+    "wdir": 40,
+    "yaw": 40,
+    "pitch": 0.1,
+    "storm": [
+     0,
+     1
+    ],
+    "sounds": [
+     {
+      "q": "strong wind storm",
+      "at": 0.1,
+      "volume": 0.2,
+      "len": 3
+     }
+    ],
+    "banner": "шторм — ветряк стоит",
+    "bannerAt": 0.4,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ветер сильнее девяноста километров в час — лопасти встают ребром, тормоз, и ротор замирает, чтобы уцелеть.",
+   "props": {
+    "world": "vetryak",
+    "cam": [
+     "storm",
+     "stormc"
+    ],
+    "cont": true,
+    "tod": "dusk",
+    "ts": 48.6,
+    "td": 3.0,
+    "cut": 1,
+    "amps": [
+     1,
+     0,
+     0.5,
+     0.9
+    ],
+    "wdir": 40,
+    "yaw": 40,
+    "pitch": [
+     0.1,
+     1,
+     0.15,
+     0.5
+    ],
+    "storm": 1,
+    "banner": "сильнее 90 км/ч — стоп",
+    "bannerAt": 0.08,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы поставили бы ветряк в трёхстах метрах от дома ради бесплатного света? Подпишись!",
+   "props": {
+    "world": "vetryak",
+    "cam": [
+     "stormc",
+     "end"
+    ],
+    "cont": true,
+    "tod": "dusk",
+    "ts": 48.6,
+    "td": 3.0,
+    "cut": 1,
+    "wdir": 40,
+    "yaw": 40,
+    "pitch": 1,
+    "storm": 1,
+    "banner": "ветряк в 300 м от дома?",
+    "bannerAt": 0.1,
+    "bannerY": 230
+   }
+  }
+ ]
+}
