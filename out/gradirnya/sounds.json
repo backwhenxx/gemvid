@@ -1,0 +1,38 @@
+[
+ {
+  "file": "snd/amb_63b84452d4.wav",
+  "q": "birds field ambience",
+  "title": "Birds In Spring (Scotland)",
+  "creator": "BurghRecords",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/BurghRecords/sounds/463903"
+ },
+ {
+  "file": "snd/sfx_09d59d5111.wav",
+  "q": "steam hiss",
+  "title": "Steam/hiss",
+  "creator": "wubitog",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/wubitog/sounds/234782"
+ },
+ {
+  "file": "snd/sfx_fb64890edf.wav",
+  "q": "heavy stone sliding",
+  "title": "Heavy stone door opens 2",
+  "creator": "PostProdDog",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/PostProdDog/sounds/578491"
+ },
+ {
+  "file": "snd/sfx_fa7bed0f37.wav",
+  "q": "rain on water",
+  "title": "R23-31-Heavy Rain or Water Running.wav",
+  "creator": "craigsmith",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/craigsmith/sounds/486264"
+ }
+]
