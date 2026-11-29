@@ -200,6 +200,8 @@ export function build(scene, sky) {
   const windM = new THREE.MeshBasicMaterial({color: '#ffffff', transparent: true, opacity: 0.75, depthWrite: false});
   const wind = []; { const r = rnd(77); for (let i = 0; i < 26; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.1, 3.2), windM); m.userData = {x: lerp(-9, 9, r()), y: lerp(5, 22, r()), o: r(), sp: lerp(0.8, 1.2, r())}; m.renderOrder = 9; m.frustumCulled = false; scene.add(m); wind.push(m); } }
   const gMat = gB.children[0].material;
+  const CP = Object.values(CAMS).map((c) => c.pos); // точки камер + промежуточные между любыми двумя — штрихи гаснут рядом
+  { const L = CP.slice(); for (let i = 0; i < L.length; i++) for (let j = i + 1; j < L.length; j++) for (const f of [0.25, 0.5, 0.75]) CP.push(L[i].map((v, k) => lerp(v, L[j][k], f))); }
 
   const animate = (q) => {
     const t = q.t ?? 0, cut = q.cut ?? 0, yaw = (q.yaw ?? 0) * Math.PI / 180, wdir = (q.wdir ?? q.yaw ?? 0) * Math.PI / 180, pitch = q.pitch ?? 0, amps = q.amps ?? 0, wd = q.wind ?? 0, st = q.storm ?? 0;
@@ -218,7 +220,8 @@ export function build(scene, sky) {
     wind.forEach((m, i) => { const d = m.userData, u = ((d.o + t * 0.22 * d.sp * sp) % 1 + 1) % 1, s = lerp(16, -12, u);
       const X = d.x * Math.cos(wdir) + s * -dx, Z = TZ - d.x * Math.sin(wdir) + s * -dz;
       m.position.set(X, d.y, Z); m.rotation.y = wdir;
-      const vis = i < 12 ? sm(wd * 1.5) : sm(st * 1.5); m.visible = vis > 0.02; m.scale.set(1, 1, Math.max(0.01, vis * (1 - sm((u - 0.85) / 0.15)) * sm(u / 0.1) * (1 + st))); });
+      let near = 1e9; for (const c of CP) near = Math.min(near, Math.hypot(c[0] - X, c[1] - d.y, c[2] - Z)); const nf = sm((near - 4) / 4);
+      const vis = i < 12 ? sm(wd * 1.5) : sm(st * 1.5); m.visible = vis * nf > 0.02; m.scale.set(1, 1, Math.max(0.01, vis * nf * (1 - sm((u - 0.85) / 0.15)) * sm(u / 0.1) * (1 + st))); });
     gMat.emissive && gMat.emissive.setRGB(0.25 * (q.gear ?? 0), 0.18 * (q.gear ?? 0), 0);
   };
   animate({t: 0});
