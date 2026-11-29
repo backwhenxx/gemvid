@@ -1,0 +1,516 @@
+{
+ "title": "Как устроена градирня",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "birds field ambience",
+   "from": 0,
+   "to": 13,
+   "volume": 0.025
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Не дым,",
+   "*а облако*"
+  ],
+  "sub": "как устроена градирня",
+  "fs": {
+   "world": "gradirnya",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "front": 1,
+   "plume": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "[excited] Из этой башни валит не дым, а настоящее облако.",
+   "props": {
+    "world": "gradirnya",
+    "cam": [
+     "hook",
+     "hook"
+    ],
+    "cont": false,
+    "tod": "day",
+    "front": 1,
+    "plume": 1,
+    "tags": [
+     {
+      "s": "облако, а не дым",
+      "t": "plume",
+      "dx": -220,
+      "dy": 120,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "steam hiss",
+      "at": 0,
+      "volume": 0.18,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это градирня. Она охлаждает воду для электростанции.",
+   "props": {
+    "world": "gradirnya",
+    "cam": [
+     "hook",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "day",
+    "front": 1,
+    "plume": 1,
+    "flow": [
+     0,
+     1,
+     0.3,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "градирня",
+      "t": "tower",
+      "dx": -200,
+      "dy": -160,
+      "at": 0.15,
+      "end": 1
+     },
+     {
+      "s": "электростанция",
+      "t": "hall",
+      "dx": 120,
+      "dy": -220,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "banner": "градирня",
+    "bannerAt": 0.08,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Высотой с небоскрёб — рекорд почти двести двадцать метров.",
+   "props": {
+    "world": "gradirnya",
+    "cam": [
+     "wide",
+     "tall"
+    ],
+    "cont": true,
+    "tod": "day",
+    "front": 1,
+    "plume": 1,
+    "flow": 1,
+    "ruler": [
+     0,
+     1,
+     0.1,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "эта ≈ 170 м",
+      "t": "ruler",
+      "dx": -150,
+      "dy": -120,
+      "at": 0.65,
+      "end": 1
+     }
+    ],
+    "banner": "рекорд — 218,7 м, Китай",
+    "bannerAt": 0.08,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Разрежем её пополам.",
+   "props": {
+    "world": "gradirnya",
+    "cam": [
+     "tall",
+     "cut"
+    ],
+    "cont": true,
+    "tod": "day",
+    "front": [
+     1,
+     0,
+     0.15,
+     0.9
+    ],
+    "plume": 1,
+    "flow": 1,
+    "ruler": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "sounds": [
+     {
+      "q": "heavy stone sliding",
+      "at": 0.2,
+      "volume": 0.14,
+      "len": 2
+     }
+    ],
+    "banner": "разрежем пополам",
+    "bannerAt": 0.08,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Внутри почти пусто. Горячую воду с турбин качают наверх и разбрызгивают.",
+   "props": {
+    "world": "gradirnya",
+    "cam": [
+     "cut",
+     "inside"
+    ],
+    "cont": true,
+    "tod": "day",
+    "front": 0,
+    "plume": 1,
+    "flow": 1,
+    "spray": [
+     0,
+     1,
+     0.45,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "горячая вода",
+      "t": "hot",
+      "dx": -120,
+      "dy": -220,
+      "at": 0.1,
+      "end": 0.6
+     },
+     {
+      "s": "форсунки",
+      "t": "spray",
+      "dx": -160,
+      "dy": -200,
+      "at": 0.65,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "[surprised] Внутри башни идёт настоящий дождь!",
+   "props": {
+    "world": "gradirnya",
+    "cam": [
+     "inside",
+     "rain"
+    ],
+    "cont": true,
+    "tod": "day",
+    "front": 0,
+    "plume": 1,
+    "flow": 1,
+    "spray": 1,
+    "rain": [
+     0,
+     1,
+     0,
+     0.35
+    ],
+    "sounds": [
+     {
+      "q": "rain on water",
+      "at": 0.05,
+      "volume": 0.12,
+      "len": 3
+     }
+    ],
+    "banner": "дождь внутри башни!",
+    "bannerAt": 0.08,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Капли разбиваются о решётки-оросители, чтобы воздух обдувал каждую.",
+   "props": {
+    "world": "gradirnya",
+    "cam": [
+     "rain",
+     "inside"
+    ],
+    "cont": true,
+    "tod": "day",
+    "front": 0,
+    "plume": 1,
+    "flow": 1,
+    "spray": 1,
+    "rain": 1,
+    "tags": [
+     {
+      "s": "ороситель-решётка",
+      "t": "fill",
+      "dx": -60,
+      "dy": 200,
+      "at": 0.2,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А воздух сам затекает снизу, между опорами. Ни одного вентилятора!",
+   "props": {
+    "world": "gradirnya",
+    "cam": [
+     "inside",
+     "air"
+    ],
+    "cont": true,
+    "tod": "day",
+    "front": 0,
+    "plume": 1,
+    "flow": 1,
+    "spray": 1,
+    "rain": 1,
+    "air": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "tags": [
+     {
+      "s": "воздух входит снизу",
+      "t": "gap",
+      "dx": -260,
+      "dy": -200,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "banner": "ни одного вентилятора",
+    "bannerAt": 0.08,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тёплый и влажный, он легче холодного и рвётся вверх, как в печной трубе.",
+   "props": {
+    "world": "gradirnya",
+    "cam": [
+     "air",
+     "updraft"
+    ],
+    "cont": true,
+    "tod": "day",
+    "front": 0,
+    "plume": 1,
+    "flow": 1,
+    "spray": 1,
+    "rain": 1,
+    "air": 1,
+    "up": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "evap": [
+     0,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "тёплый воздух легче",
+      "t": "inside",
+      "dx": -260,
+      "dy": -160,
+      "at": 0.45,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Немного воды испаряется и уносит тепло. Остальная остывает градусов на десять и течёт обратно к турбинам.",
+   "props": {
+    "world": "gradirnya",
+    "cam": [
+     "updraft",
+     "back"
+    ],
+    "cont": true,
+    "tod": "day",
+    "front": 0,
+    "plume": 1,
+    "flow": 1,
+    "spray": 1,
+    "rain": 1,
+    "air": 1,
+    "up": 1,
+    "evap": [
+     0.6,
+     1
+    ],
+    "back": [
+     0,
+     1,
+     0.3,
+     0.7
+    ],
+    "tags": [
+     {
+      "s": "пар уносит тепло",
+      "t": "vapor",
+      "dx": -200,
+      "dy": -180,
+      "at": 0.1,
+      "end": 0.55
+     },
+     {
+      "s": "обратно к турбинам",
+      "t": "cold",
+      "dx": -80,
+      "dy": 200,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "banner": "вода остывает ≈ на 10 °C",
+    "bannerAt": 0.08,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А пар над башней остывает и становится облаком, которое все принимают за дым.",
+   "props": {
+    "world": "gradirnya",
+    "cam": [
+     "back",
+     "plume"
+    ],
+    "cont": true,
+    "tod": "day",
+    "front": 0,
+    "flow": 1,
+    "spray": 1,
+    "rain": 1,
+    "air": 1,
+    "up": 1,
+    "evap": 1,
+    "plume": 1,
+    "back": 1,
+    "tags": [
+     {
+      "s": "облако из пара",
+      "t": "plume",
+      "dx": -240,
+      "dy": 160,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "banner": "не дым, а облако",
+    "bannerAt": 0.08,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тонкая изогнутая оболочка держит ветер без единой внутренней опоры.",
+   "props": {
+    "world": "gradirnya",
+    "cam": [
+     "plume",
+     "shell"
+    ],
+    "cont": true,
+    "tod": "day",
+    "front": 0,
+    "flow": 1,
+    "spray": 1,
+    "rain": 1,
+    "air": 1,
+    "up": 1,
+    "evap": 1,
+    "plume": 1,
+    "back": 1,
+    "wind": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "tags": [
+     {
+      "s": "оболочка без каркаса",
+      "t": "shell",
+      "dx": 120,
+      "dy": -200,
+      "at": 0.3,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы поселились рядом с градирней, раз это просто облако? Подпишись!",
+   "props": {
+    "world": "gradirnya",
+    "cam": [
+     "shell",
+     "end"
+    ],
+    "cont": true,
+    "tod": "day",
+    "front": 0,
+    "flow": 1,
+    "spray": 1,
+    "rain": 1,
+    "air": 1,
+    "up": 1,
+    "evap": 1,
+    "plume": 1,
+    "back": 1,
+    "wind": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "banner": "жили бы рядом?",
+    "bannerAt": 0.08,
+    "bannerY": 230
+   }
+  }
+ ]
+}
