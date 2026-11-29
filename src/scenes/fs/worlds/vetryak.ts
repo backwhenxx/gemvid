@@ -4,10 +4,11 @@
 // вал → шестерни редуктора → генератор, кабель в башне, ток бежит в деревню. Структура как gradirnya.ts.
 // q: t, cut (0 целый → 1 разрез), yaw/wdir (градусы), pitch (0 → 1 = ребром), amps (ток), wind, storm, ts/td (абс. секунды остановки ротора), gear (подсветка).
 import * as THREE from 'three';
-import {makeKit, cutFace, hills, ground, rnd, sm, lerp, vnoise, house} from '../kit';
+import {makeKit, hills, ground, rnd, sm, lerp, vnoise, hash3, house} from '../kit';
 
 export const NEAR = 0.5;
 export function S(x, z) { return 1.2 * sm((-z - 32) / 18) * (0.6 + 0.4 * Math.sin(x * 0.09)) + 0.12 * vnoise(x * 0.3, 2, z * 0.3) * sm((-z - 18) / 6); }
+export function SF(x, z) { return 0.12 * vnoise(x * 0.3, 5, z * 0.3) * sm((z - 6) / 6) + 14 * sm((z - 70) / 70) * (0.55 + 0.45 * Math.sin(x * 0.05 + 1.3)) + 2 * vnoise(x * 0.08, 7, z * 0.08) * sm((z - 60) / 30); }
 const TZ = -4, YH = 14, AY = 0.62, HZ = 1.2, W = 0.8; // башня в z=TZ; ось вала в гондоле на высоте AY; ступица на z=HZ (локально)
 const rTow = (y) => lerp(0.42, 0.22, y / YH);
 const LB = [null, -0.8, -3.5, -9, -30];
@@ -28,17 +29,17 @@ export const CAMS = {
   hook: {pos: [5, 6, 13], look: [0.5, 12.5, TZ], fov: 40},
   wide: {pos: [9, 10, 44], look: [5, 9, -8], fov: 40},
   front: {pos: [0.5, 11, 33], look: [0, 12.5, TZ], fov: 40},
-  rear: {pos: [5.5, 17.5, -10], look: [0, YH + 0.5, TZ - 0.3], fov: 40},
+  rear: {pos: [14, 16, -9], look: [0, YH + 0.5, TZ - 0.3], fov: 40},
   side: {pos: [3.4, 16.0, -7.4], look: [0, YH + 0.45, TZ - 0.4], fov: 40},
   gear: {pos: [1.9, 15.1, -6.2], look: [0, YH + 0.5, TZ - 0.5], fov: 40},
   tower: {pos: [4, 9, 12], look: [0, 8, TZ], fov: 40},
-  village: {pos: [-2, 7, 14], look: [-9, 3, -10], fov: 40},
+  village: {pos: [3, 7, -9], look: [-10, 2, -13], fov: 40},
   roof: {pos: [-3.0, 16.4, -7.4], look: [-0.1, YH + 1.0, TZ - 0.6], fov: 40},
   yaw: {pos: [-9, 18, 9], look: [0, YH + 0.3, TZ], fov: 40},
-  pitch: {pos: [3.2, 17.4, 2.6], look: [0, YH + AY + 0.6, TZ + HZ], fov: 40},
-  storm: {pos: [-7, 9, 30], look: [0, 12.5, TZ], fov: 40},
-  stormc: {pos: [-5, 14, 12], look: [0.6, 14.2, -3.2], fov: 40},
-  end: {pos: [16, 8, 42], look: [3, 10, -6], fov: 40},
+  pitch: {pos: [0.5, 17.6, -8.1], look: [0.77, 15.6, -3.1], fov: 40},
+  storm: {pos: [-22, 10, -20], look: [0, 12, TZ], fov: 40},
+  stormc: {pos: [-6, 15.5, -10], look: [0.6, 14.6, -3.4], fov: 40},
+  end: {pos: [-16, 7, -30], look: [2, 11, -6], fov: 40},
   cover: {pos: [9, 7, 27], look: [1.5, 12, TZ], fov: 40},
 };
 
@@ -63,11 +64,16 @@ function bladeGeo(y0, y1, sc = 1) {
 export function build(scene, sky) {
   const K = makeKit(scene, COL);
   const {add, box, cyl, blob, cloud, fir, tree} = K;
-  cutFace(K, LAYERS, base, -60, 60, [], 0, 0.5);
-  ground(K, S, 'grass', -60, 60, -60, 0.9);
+  ground(K, S, 'grass', -120, 120, -60, 0.9);
+  // земля и холмы ПЕРЕД срезом (z>0): камеры, смотрящие на +z, не видят края мира
+  { const nx = Math.round(240 / 0.9), nz = Math.round(200 / 0.9), P = [], I = [];
+    for (let j = 0; j <= nz; j++) for (let i = 0; i <= nx; i++) { let x = lerp(-120, 120, i / nx), z = lerp(0, 200, j / nz);
+      if (j > 0 && j < nz && i > 0 && i < nx) { x += (hash3(i, j, 11) - 0.5) * 0.5; z += (hash3(i, j, 12) - 0.5) * 0.5; }
+      P.push(x, SF(x, z) + (j > 0 ? (hash3(i, j, 13) - 0.5) * 0.18 : 0), z); }
+    for (let j = 0; j < nz; j++) for (let i = 0; i < nx; i++) { const a = j * (nx + 1) + i, b = a + 1, c = a + nx + 1, d = c + 1; I.push(a, c, b, b, c, d); }
+    const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setIndex(I); g.computeVertexNormals(); add(g, 'grass', 0, 0, 0, {cast: false}); }
   hills(K, 'hillMid', -59.5, -95, (x, z) => S(x, -60) + 6 * sm((-z - 60) / 30) * (0.55 + 0.45 * Math.sin(x * 0.07 + 0.8)) + vnoise(x * 0.12, 0, z * 0.12), 3);
   hills(K, 'hillFar', -92, -180, (x, z) => 3 + 16 * sm((-z - 92) / 60) * (0.55 + 0.45 * Math.sin(x * 0.04 + 2.5)) + 3 * vnoise(x * 0.06, 3, z * 0.06), 6);
-  { const r = rnd(4); for (let i = 0; i < 30; i++) { const x = lerp(-30, 30, r()), y = lerp(-9, -1.3, r()); add(blob(0.12 + r() * 0.22, i, 0.25, 1.3, 1.3, 0.8, 0.5), 'stone', x, y, 0.03, {cast: false, rot: [0, 0, r() * 3]}); } }
 
   // ── башня: задняя половина (снаружи + изнутри + срез), передняя половина — группа tfront
   const TH = 0.03;
@@ -158,7 +164,7 @@ export function build(scene, sky) {
     box(0.06, 0.25, 0.75, 'line', FX + s * (FL / 2 + 0.05), 0.25, FZ, {r: 0.01}); }
   { const c = new THREE.RingGeometry(0.85, 0.97, 32); add(c, 'line', FX, 0.125, FZ, {rot: [-Math.PI / 2, 0, 0], cast: false}); }
   const RZ = -14.5;
-  box(70, 0.06, 1.6, 'road', 0, 0.06, RZ, {r: 0.01, cast: false});
+  box(240, 0.06, 1.6, 'road', 0, 0.06, RZ, {r: 0.01, cast: false});
   { const bl = add(bladeGeo(0.25, 10.8), 'tower', 8.6, 0.55, RZ, {rot: [0, 0, -Math.PI / 2]}); add(bladeGeo(10.8, 11.6), 'tip', 8.6, 0.55, RZ, {rot: [0, 0, -Math.PI / 2]});
     // тягач спереди (у комля) и тележка сзади
     box(0.9, 0.35, 0.5, 'truck', 7.9, 0.33, RZ, {r: 0.05}); box(0.4, 0.3, 0.48, 'glassDark', 7.65, 0.62, RZ, {r: 0.04});
@@ -182,6 +188,9 @@ export function build(scene, sky) {
     if (x * x + (z - TZ) ** 2 < 16) continue; if (x < -9 && x > -21 && z < -9 && z > -19) continue; if (Math.abs(x) < 1 && z < TZ && z > TZ - 11) continue;
     if (x > -12 && x < 3 && z > -14 && z < -3 && Math.abs((z + 4) - (x - 1.25) * 0.65) < 1.2) continue;
     if (r() < 0.6) fir(x, S(x, z) - 0.05, z, 0.32 + r() * 0.15); else tree(x, S(x, z) - 0.05, z, 0.6, 0.32 + r() * 0.12, 20 + n); n++; } }
+  { const r = rnd(31); for (let i = 0; i < 8; i++) { const x = lerp(-60, 60, (i + 0.5) / 8) + (r() - 0.5) * 6, z = lerp(50, 85, r()); box(9 + r() * 5, 0.08, 6 + r() * 4, i % 2 ? 'field2' : 'field3', x, SF(x, z) + 0.2, z, {r: 0.02, cast: false}); }
+    let n = 0; for (let i = 0; i < 400 && n < 60; i++) { const x = lerp(-70, 70, r()), z = lerp(4, 90, r()); if (z < 50 && Math.abs(x - 2) < 28) continue;
+      if (r() < 0.6) fir(x, SF(x, z) - 0.05, z, 0.35 + r() * 0.15); else tree(x, SF(x, z) - 0.05, z, 0.6, 0.34 + r() * 0.12, 300 + n); n++; } }
   const clouds = [cloud(sky, -22, 30, -70, 3.0, 51), cloud(sky, 16, 34, -80, 3.4, 52), cloud(sky, 36, 27, -60, 2.4, 53), cloud(sky, -45, 26, -55, 2.2, 54)];
   const stM = new THREE.MeshLambertMaterial({color: '#7d8494', transparent: true, opacity: 0.0, depthWrite: false});
   const storm = []; { const r = rnd(21); for (let i = 0; i < 10; i++) { const m = add(blob(1, 200 + i, 0.18, 1.3, 1.6, 0.7, 1), 'cloud', 0, 0, 0, {material: stM, cast: false, recv: false}); m.userData = {x: lerp(-60, 60, r()), y: lerp(24, 33, r()), z: lerp(-30, -70, r()), s: lerp(4, 7, r())}; m.renderOrder = 6; storm.push(m); } }
