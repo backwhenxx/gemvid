@@ -27,7 +27,7 @@ export const CAMS = {
   tall: {pos: [-5, 1.5, 40], look: [0.8, 11, -2], fov: 40},
   cut: {pos: [2.5, 7.5, 36], look: [0, 7.5, -2], fov: 40},
   inside: {pos: [1.5, 3.6, 15], look: [0, 2.3, -2], fov: 40},
-  rain: {pos: [0.6, 1.8, 12.5], look: [0, 1.3, -2], fov: 40},
+  rain: {pos: [0.6, 1.4, 8.5], look: [0, 1.2, -2], fov: 40},
   air: {pos: [9, 3.2, 21], look: [3.5, 1.8, -2], fov: 40},
   updraft: {pos: [2, 9, 37], look: [0, 10, -2], fov: 40},
   back: {pos: [-6, 5, 30], look: [4, 3, -6], fov: 40},
@@ -129,15 +129,15 @@ export function build(scene, sky) {
   const sph = (r, color, n, o = {}) => { const mat = new THREE.MeshBasicMaterial({color, ...o}); const L = []; for (let i = 0; i < n; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(r, 10, 8), mat); m.renderOrder = 8; m.frustumCulled = false; scene.add(m); L.push(m); } return L; };
   const hotDots = sph(0.12, '#ffb070', 14), coldDots = sph(0.12, '#bfe0ff', 14);
   const spr = []; { const mat = new THREE.MeshBasicMaterial({color: '#f6c08a', transparent: true, opacity: 0.85, depthWrite: false}); for (const [x, z] of nozz) { const m = new THREE.Mesh(new THREE.ConeGeometry(0.3, 0.45, 8, 1, true), mat); m.position.set(x, YD - 0.45, z); m.renderOrder = 7; scene.add(m); spr.push(m); } }
-  const rainW = new THREE.MeshBasicMaterial({color: '#f2b47e'}), rainC = new THREE.MeshBasicMaterial({color: '#9cc8ee'});
-  const rain = []; { const r = rnd(41); for (let i = 0; i < 110; i++) { const lo = i % 4 !== 0; const m = new THREE.Mesh(new THREE.BoxGeometry(0.035, lo ? 0.32 : 0.2, 0.035), lo ? rainC : rainW);
+  const rainW = new THREE.MeshBasicMaterial({color: '#f0a060'}), rainC = new THREE.MeshBasicMaterial({color: '#3f8fe0'});
+  const rain = []; { const r = rnd(41); for (let i = 0; i < 200; i++) { const lo = i % 4 !== 0; const m = new THREE.Mesh(new THREE.BoxGeometry(0.05, lo ? 0.4 : 0.22, 0.05), lo ? rainC : rainW);
     const x = lerp(-RF + 0.4, RF - 0.4, r()), zm = Math.sqrt(Math.max(0.1, (RF - 0.3) ** 2 - x * x)); m.userData = {x, z: -lerp(0.25, zm, r()), o: r(), lo}; m.renderOrder = 7; m.frustumCulled = false; scene.add(m); rain.push(m); } }
-  const chev = []; { const mat = new THREE.MeshBasicMaterial({color: '#ffd04a'}); for (let i = 0; i < 16; i++) { const m = new THREE.Mesh(new THREE.ConeGeometry(0.28, 0.42, 3), mat); m.renderOrder = 9; m.frustumCulled = false; scene.add(m); chev.push(m); } }
+  const chev = []; { const mat = new THREE.MeshBasicMaterial({color: '#ffd04a'}); for (let i = 0; i < 16; i++) { const m = new THREE.Mesh(new THREE.ConeGeometry(0.45, 0.65, 3), mat); m.renderOrder = 9; m.frustumCulled = false; scene.add(m); chev.push(m); } }
   const cPath = (s, u) => { // снаружи → щель → вверх по оси
     const P = [[s * 12, 1.1], [s * 5.2, 1.1], [s * 2.6, 3.4], [s * 1.6, 9], [s * 1.4, 17.8]];
     const seg = [6.8, 3.5, 5.7, 8.8], tot = seg.reduce((a, b) => a + b), d = u * tot; let acc = 0;
     for (let k = 0; k < 4; k++) { if (d <= acc + seg[k] || k === 3) { const f = Math.min(1, (d - acc) / seg[k]); return [lerp(P[k][0], P[k + 1][0], f), lerp(P[k][1], P[k + 1][1], f), k]; } acc += seg[k]; } };
-  const stM = new THREE.MeshLambertMaterial({color: '#ffffff', emissive: '#dfe3e8', emissiveIntensity: 0.45, transparent: true, opacity: 0.24, depthWrite: false});
+  const stM = new THREE.MeshBasicMaterial({color: '#ffffff', transparent: true, opacity: 0.2, depthWrite: false});
   const vap = []; for (let i = 0; i < 9; i++) { const m = add(blob(1, 110 + i, 0.2, 1.5), 'smoke', 0, 0, 0, {material: stM, cast: false, recv: false}); m.renderOrder = 10; vap.push(m); }
   const plM = new THREE.MeshLambertMaterial({color: '#ffffff', emissive: '#e4e8ee', emissiveIntensity: 0.55, transparent: true, opacity: 0.92, depthWrite: false});
   const plume = []; for (let i = 0; i < 14; i++) { const m = add(blob(1, 130 + i, 0.18, 1.3), 'cloud', 0, 0, 0, {material: plM, cast: false, recv: false}); m.renderOrder = 11; plume.push(m); }
