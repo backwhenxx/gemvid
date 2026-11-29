@@ -1,0 +1,428 @@
+{
+ "title": "Как устроен ледокол",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "arctic wind",
+   "from": 0,
+   "to": 51,
+   "volume": 0.03
+  },
+  {
+   "q": "ship engine room hum",
+   "from": 0,
+   "to": 51,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Ледокол",
+   "*не режет лёд*"
+  ],
+  "sub": "он на него залезает",
+  "fs": {
+   "world": "ledokol",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 1.2
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "[excited] Этот корабль весит тридцать три тысячи тонн — и лёд он не режет.",
+   "props": {
+    "world": "ledokol",
+    "cam": [
+     "hook",
+     "bow"
+    ],
+    "cont": false,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "лёд",
+      "t": "ice",
+      "dx": -230,
+      "dy": -260,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "banner": "33 000 тонн",
+    "bannerAt": 0.05,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "ice cracking",
+      "at": 0.9,
+      "volume": 0.4,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Он на него залезает.",
+   "props": {
+    "world": "ledokol",
+    "cam": [
+     "bow",
+     "nose"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "нос наползает",
+      "t": "bow",
+      "dx": -240,
+      "dy": -230,
+      "at": 0.2,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это «Арктика», самый большой ледокол в мире: сто семьдесят три метра.",
+   "props": {
+    "world": "ledokol",
+    "cam": [
+     "nose",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "«Арктика»",
+      "t": "top",
+      "dx": -220,
+      "dy": -160,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "banner": "173 метра",
+    "bannerAt": 0.6,
+    "bannerY": 230,
+    "len": [
+     0,
+     1,
+     0.45,
+     0.95
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Нос у него не острый, а скошенный, как ложка.",
+   "props": {
+    "world": "ledokol",
+    "cam": [
+     "wide",
+     "bow"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "нос-«ложка»",
+      "t": "nose",
+      "dx": -240,
+      "dy": -250,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "len": [
+     1,
+     0,
+     0,
+     0.3
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ледокол наползает на лёд, и нос поднимается.",
+   "props": {
+    "world": "ledokol",
+    "cam": [
+     "bow",
+     "nose"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "нос поднимается",
+      "t": "bow",
+      "dx": -230,
+      "dy": -250,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ice cracking",
+      "at": 0.7,
+      "volume": 0.35,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вся масса давит сверху — и лёд не выдерживает!",
+   "props": {
+    "world": "ledokol",
+    "cam": [
+     "nose",
+     "under"
+    ],
+    "cont": true,
+    "tod": "day",
+    "banner": "давит весом, а не режет",
+    "bannerAt": 0.1,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "ice cracking",
+      "at": 0.6,
+      "volume": 0.45,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Обломки уходят под днище и всплывают за кормой.",
+   "props": {
+    "world": "ledokol",
+    "cam": [
+     "under",
+     "mid"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "под днищем",
+      "t": "under",
+      "dx": 230,
+      "dy": 240,
+      "at": 0.1,
+      "end": 0.5
+     },
+     {
+      "s": "за кормой",
+      "t": "rubble",
+      "dx": 230,
+      "dy": -250,
+      "at": 0.6,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так «Арктика» проходит лёд толщиной почти три метра.",
+   "props": {
+    "world": "ledokol",
+    "cam": [
+     "mid",
+     "side"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "лёд 2,8 м",
+      "t": "thin",
+      "dx": -230,
+      "dy": 260,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ice cracking",
+      "at": 0.5,
+      "volume": 0.3,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Внутри — два атомных реактора. Им годами не нужна заправка.",
+   "props": {
+    "world": "ledokol",
+    "cam": [
+     "side",
+     "reac"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "2 реактора",
+      "t": "react",
+      "dx": -220,
+      "dy": -280,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "banner": "заправка — раз в годы",
+    "bannerAt": 0.6,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "[curious] А если лёд толще? Ледокол отходит назад…",
+   "props": {
+    "world": "ledokol",
+    "cam": [
+     "reac",
+     "ram"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "лёд толще",
+      "t": "ice2",
+      "dx": -220,
+      "dy": -260,
+      "at": 0.25,
+      "end": 0.75
+     }
+    ],
+    "banner": "задний ход",
+    "bannerAt": 0.55,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "ship engine reverse",
+      "at": 0.5,
+      "volume": 0.2,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "разгоняется — и бьёт с разбега. Снова и снова!",
+   "props": {
+    "world": "ledokol",
+    "cam": [
+     "ram",
+     "side"
+    ],
+    "cont": true,
+    "tod": "day",
+    "banner": "таран",
+    "bannerAt": 0.2,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "ice cracking",
+      "at": 0.33,
+      "volume": 0.5,
+      "len": 2
+     },
+     {
+      "q": "ice cracking",
+      "at": 0.88,
+      "volume": 0.45,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А за ним по чистому каналу идут обычные суда.",
+   "props": {
+    "world": "ledokol",
+    "cam": [
+     "side",
+     "mid2"
+    ],
+    "cont": true,
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "tags": [
+     {
+      "s": "грузовое судно",
+      "t": "conv",
+      "dx": 230,
+      "dy": -250,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ship horn",
+      "at": 0.4,
+      "volume": 0.18,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Лёд в четыре метра. Вы бы таранили, обходили или ждали лета? Пишите.",
+   "props": {
+    "world": "ledokol",
+    "cam": [
+     "mid2",
+     "conv"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "banner": "таранить, обходить или ждать лета?",
+    "bannerAt": 0.3,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись.",
+   "props": {
+    "world": "ledokol",
+    "cam": [
+     "conv",
+     "conv"
+    ],
+    "cont": true,
+    "tod": "golden"
+   }
+  }
+ ]
+}

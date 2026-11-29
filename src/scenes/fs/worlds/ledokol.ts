@@ -14,10 +14,21 @@ const keel = (x) => x >= 17 ? (x - 17) * (1.6 / 4.5) : x >= 10 ? KEEL + (x - 10)
 const deck = (x) => DECK + 0.55 * sm((x - 6) / 15.5);
 const beam = (x) => x > 2 ? 3.75 * Math.sqrt(Math.max(0.006, 1 - Math.pow((x - 2) / 19.7, 2.2))) : x < -16 ? 3.75 - (-16 - x) * 0.06 : 3.75;
 
-// ледяные плиты канала (лёд — в своей системе координат, на экране x - s)
+// путь корабля по времени (абсолютное t, без рывков на стыках сцен): ровный ход V, таран по озвучке —
+// 32.7 упёрся в толстый лёд, 34.3 стоп, 36.2 отошёл назад, 37.6 разбег и удар, дальше снова ровный ход
+export const V = 1.5;
+const KN = [[32.7, 32.7 * V, V], [34.3, 32.7 * V + 0.9, 0], [36.2, 32.7 * V - 2.6, 0], [37.6, 32.7 * V + 2.55, V]];
+export function sOf(t) {
+  if (t <= KN[0][0]) return V * t;
+  for (let i = 0; i < KN.length - 1; i++) { const [t0, s0, v0] = KN[i], [t1, s1, v1] = KN[i + 1]; if (t <= t1) { const T = t1 - t0, u = (t - t0) / T, u2 = u * u, u3 = u2 * u;
+    return (2 * u3 - 3 * u2 + 1) * s0 + (u3 - 2 * u2 + u) * T * v0 + (-2 * u3 + 3 * u2) * s1 + (u3 - u2) * T * v1; } }
+  const L = KN[KN.length - 1]; return L[1] + V * (t - L[0]);
+}
+// ледяные плиты канала (лёд — в своей системе координат, на экране x - s); начинаются за кормой (уже пройденные)
 const BL = [];
-{ const r = rnd(7); let a = 17.6;
-  for (let i = 0; i < 62; i++) { const thick = i >= 23 && i <= 27; const th = thick ? 1.15 : 0.7 + (r() - 0.5) * 0.06; const L = thick ? 3.2 + r() * 0.6 : 2.2 + r() * 0.9;
+{ const r = rnd(7), ATH = 17.2 + KN[0][1]; let a = -34, nth = 0;
+  for (let i = 0; i < 70; i++) { let thick = false, L = 2.2 + r() * 0.9, th = 0.7 + (r() - 0.5) * 0.06;
+    if (a + L + 0.4 > ATH - 0.5 && nth < 3) { if (nth === 0) a = ATH; thick = true; nth++; L = 3.3 + r() * 0.5; th = 1.15; }
     BL.push({a, L, th, ob: 0.5 * L, hm: thick ? 0.95 : 0.42}); a += L + 0.38 * th + 0.06; } }
 
 const camO = (p, l, fov = 40) => ({pos: p, look: l, fov});
@@ -25,19 +36,21 @@ export const CAMS = {
   hook: camO([27, 2.2, 10.5], [16.5, -0.2, -1.2]),
   bow: camO([25, 3.2, 14], [14.5, -0.4, -1.5]),
   wide: camO([46, 16, 40], [1, -1, -3]),
-  side: camO([8, 7, 44], [0, -0.6, -2]),
+  side: camO([10, 7, 44], [3, -0.6, -2]),
   nose: camO([22.5, 1.0, 11], [16.5, -0.6, -0.5]),
   under: camO([17, -1.2, 12], [11, -2.0, -0.5]),
   stern: camO([-13, 1.2, 15], [-24, -1.2, -1]),
   reac: camO([4.5, 1.6, 10], [0.8, -1.2, -1.6]),
   ram: camO([30, 4.5, 17], [15, -0.2, -1.5]),
-  conv: camO([-36, 18, 40], [-58, -1, -4]),
-  end: camO([52, 22, 34], [-14, -1, -5]),
+  conv: camO([-74, 9, 24], [-34, -0.6, -3]),
+  mid2: camO([-26, 8, 38], [-42, -1, -3]),
+  mid: camO([-8, 2.5, 30], [-18, -1.6, -1]),
+  end: camO([-84, 17, 36], [-22, -1, -4]),
   cover: camO([27, 3, 12.5], [15.5, 0.2, -1.2]),
 };
 export const T = {
   bow: [18.5, 0.6, -0.2], ice: [22.5, 0.1, -0.6], nose: [16.8, -0.4, 0], under: [11.5, -3.0, -0.4], deep: [-2, -3.1, -0.4],
-  react: [0.9, -0.9, -1.4], react2: [-0.9, -0.9, -1.4], ship: [6, 4.6, -1.5], len: [0, 2.6, 0.3], rubble: [-27, 0.1, -1.5], conv: [-60, 2.2, -1.2], top: [9, 6.9, -1.5],
+  react: [0.9, -0.9, -1.4], react2: [-0.9, -0.9, -1.4], ship: [6, 4.6, -1.5], len: [0, 2.6, 0.3], rubble: [-25, 0.1, -1.5], conv: [-50, 2.2, -1.2], ice2: [19.5, 0.05, -0.4], thin: [9.8, -3.2, -0.3], top: [9, 6.9, -1.5],
 };
 
 export function build(scene, sky) {
@@ -169,7 +182,7 @@ export function build(scene, sky) {
   const clouds = [cloud(sky, -60, 24, -150, 4.5, 51), cloud(sky, -10, 28, -170, 5, 52), cloud(sky, 40, 23, -140, 3.8, 53), cloud(sky, 90, 27, -160, 4.6, 54), cloud(sky, 140, 25, -180, 5, 55)];
 
   const animate = (q) => {
-    const t = q.t ?? 0, s = q.s ?? 0, smax = Math.max(s, q.sm ?? s);
+    const t = q.t ?? 0, s = q.s ?? sOf(t); let smax = s; if (q.s === undefined) for (let u = 0; u < t; u += 0.05) smax = Math.max(smax, sOf(u)); else smax = Math.max(s, q.sm ?? s);
     clouds.forEach((g, i) => { g.userData.x0 ??= g.position.x; g.position.x = g.userData.x0 - t * (0.25 + 0.06 * i); });
     move.position.x = -s;
     // подъём носа: от плиты, на которую наползаем, и спад после разлома
@@ -199,7 +212,7 @@ export function build(scene, sky) {
       const al = Math.atan(sl), xc = xn + c.cx, ytop = yn - low + sl * c.cx;
       const om = 17.2 - (b.a - smax), br = sm((om - b.ob) / 0.8); // разлом: куски чуть расходятся
       const rub = sm((XS - 3 - xc) / 5); // всплыли за кормой
-      const melt = 1 - sm((-36 - xc) / 9);
+      const melt = 1 - sm((-27 - xc) / 6);
       c.m.visible = melt > 0.02;
       c.m.position.set(xc, ytop - b.th / (2 * Math.cos(al)), c.cz + (c.k ? c.jz * br : 0) * (1 - rub) + (c.jz - 0.2) * rub);
       c.m.rotation.set(0, (c.k ? c.jr * 0.25 * br : 0) + c.jr * rub, al);
@@ -209,7 +222,7 @@ export function build(scene, sky) {
     const R = sm(q.len ?? 0); rg.visible = R > 0.003; bar.scale.x = Math.max(0.001, (XB - XS) * R); t1.position.x = (XB - XS) * R;
     rg.position.y = 5.6 + (XB - XS) * R * th * 0.5;
     // грузовое судно
-    const cv = sm(q.conv ?? 0); cargo.visible = cv > 0.002; cargo.position.set(lerp(-120, -61, cv), 0.03 * Math.sin(t * 0.8 + 1), 0);
+    const cv = sm((t - 35) / 9); cargo.position.set(lerp(-85, -50, cv), 0.03 * Math.sin(t * 0.8 + 1), 0);
   };
   animate({t: 0});
   return {animate, T, wins: Kt.wins, lamps: Kt.lamps};
