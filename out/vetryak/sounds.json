@@ -1,0 +1,38 @@
+[
+ {
+  "file": "snd/amb_3b66c4fa31.wav",
+  "q": "wind field ambience",
+  "title": "busy city 05",
+  "creator": "rucisko",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/rucisko/sounds/462494"
+ },
+ {
+  "file": "snd/sfx_9a035410bc.wav",
+  "q": "metal hatch open",
+  "title": "Opening and closing a small metal hatch",
+  "creator": "Irolan",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Irolan/sounds/488221"
+ },
+ {
+  "file": "snd/sfx_9d7cc39be2.wav",
+  "q": "gear mechanism machine",
+  "title": "gear-spinning-loop",
+  "creator": "newagesoup",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/newagesoup/sounds/336328"
+ },
+ {
+  "file": "snd/sfx_e5a8f51306.wav",
+  "q": "strong wind storm",
+  "title": "Ambiance_Wind_Strong_Warehouse_Loop.wav",
+  "creator": "Nox_Sound",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Nox_Sound/sounds/591664"
+ }
+]
