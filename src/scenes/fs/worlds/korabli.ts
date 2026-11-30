@@ -25,12 +25,12 @@ export const T = Object.assign(
     boxes: [-44 + 1.5, 3.4, ZS + 26], titanic: [-35.5, 2.6, ZS + 14], smoke: [-12, 3.5, ZS + 26], tugs: [3, 1.2, ZS + 48.8 + 9], flare: [3, 8.5, ZS + 48.8 - 1.5], quay: [QX + 2, QY + 0.5, -5]});
 const cam = (s) => ({pos: [s.x + 17, 24, ZS + s.L + 17], look: [s.x - 1, 0.5, ZS + s.L * 0.44], fov: 40});
 export const CAMS = {
-  hook: {pos: [44, 13, -86], look: [10, 23, -28], fov: 40},
-  hook2: {pos: [50, 15, -96], look: [9, 22, -26], fov: 40},
-  p5: cam(SH.p5), p4: cam(SH.p4), p3: cam(SH.p3), p2: cam(SH.p2), p1: cam(SH.p1),
+  hook: {pos: [-22, 14, -92], look: [11, 25, -28], fov: 40},
+  hook2: {pos: [-28, 16, -100], look: [10, 24, -26], fov: 40},
+  p5: cam(SH.p5), p4: cam(SH.p4), p3: cam(SH.p3), p2: cam(SH.p2), p1: {pos: [8.5, 26, ZS + 48.8 + 20], look: [1, 0.5, ZS + 48.8 * 0.44], fov: 40},
   p1b: {pos: [26, 18, ZS + 48.8 + 26], look: [2, 2, ZS + 34], fov: 40},
-  wide: {pos: [8, 52, 62], look: [-26, 0, -12], fov: 40},
-  cover: {pos: [12, 34, 44], look: [-20, 2, -8], fov: 40},
+  wide: {pos: [14, 50, 66], look: [-32, 0, -12], fov: 40},
+  cover: {pos: [14, 40, 58], look: [-26, 0, -10], fov: 40},
 };
 
 export function build(scene, sky) {
