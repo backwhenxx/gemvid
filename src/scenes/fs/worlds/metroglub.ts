@@ -10,7 +10,7 @@ import {makeKit, cutFace, ground, hills, rnd, sm, lerp, vnoise} from '../kit';
 export function S(x, z) {
   return 0.05 * Math.sin(x * 0.9 + z * 0.6) * sm((-z - 1.5) / 3) + 0.9 * sm((-z - 10) / 12);
 }
-const BOT = -40;
+const BOT = -54;
 const B = [
   (x) => S(x, 0),
   (x) => S(x, 0) - 0.35,
@@ -101,7 +101,7 @@ export function build(scene, sky) {
     const HW = 4.0, HH = 1.9, fy = s.y;
     const hallMat = new THREE.MeshBasicMaterial({color: '#e2d2b0'});
     flat(HW, HH, hallMat, hx, fy + HH / 2, 0.03, 4, hall);
-    flat(9.0, 1.0, dark, hx, fy + 0.5, 0.025, 3, hall);
+    flat(6.0, 1.0, dark, hx, fy + 0.5, 0.025, 3, hall);
     for (let k = 0; k < 5; k++) box(0.22, HH - 0.25, 0.1, 'col', hx - HW / 2 + 0.4 + k * (HW - 0.8) / 4, fy + 0.25 + (HH - 0.25) / 2, 0.06, {parent: hall, r: 0.03, cast: false});
     box(HW, 0.2, 0.3, 'concrete', hx, fy + 0.1, 0.09, {parent: hall, cast: false});
     const hl = []; for (let k = 0; k < 3; k++) hl.push(box(0.6, 0.08, 0.06, 'lamp', hx - 1.2 + k * 1.2, fy + HH - 0.12, 0.08, {parent: hall, r: 0.02, cast: false, mat: {emissive: 1, ei: 1.2}}));
@@ -121,7 +121,7 @@ export function build(scene, sky) {
       // свет в зале: закрытая станция — темнее
       const lit = 0.35 + 0.65 * open; hallMat.color.setRGB(lerp(0.32, 0.886, lit), lerp(0.28, 0.824, lit), lerp(0.26, 0.69, lit)); hl.forEach((m) => { m.visible = open > 0.5; });
       // поезд: период 9 с; открытая станция — остановка у платформы, закрытая — мимо без остановки
-      const L = 3.2, xs = hx - 4.5, xe = hx + 4.5, u = (t + i * 2.3) % 9;
+      const L = 3.2, xs = hx - 3.0, xe = hx + 3.0, u = (t + i * 2.3) % 9;
       let c;
       if (open > 0.5) { const a = xs - L / 2, b = xe + L / 2; c = u < 3 ? lerp(a, hx, 1 - (1 - u / 3) ** 2) : u < 4.8 ? hx : u < 7.8 ? lerp(hx, b, ((u - 4.8) / 3) ** 2) : b; }
       else c = lerp(xs - L / 2, xe + L / 2, Math.min(1, u / 4.5));
