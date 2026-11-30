@@ -153,7 +153,7 @@ export function build(scene, sky) {
     popoSmoke(t * 0.4, 1);
     for (const p of PYR) { const v = q[p.key] ?? 0, gr = sm(v / 0.55); const g = groups[p.key]; g.visible = gr > 0.003; g.scale.set(1, Math.max(0.001, gr), 1); tapes[p.key](sm((v - 0.55) / 0.45));
       if (p.key === 'b2') { queens.visible = gr > 0.003; queens.children.forEach((qg, i) => qg.scale.set(1, Math.max(0.001, sm((v - 0.2 - i * 0.08) / 0.3)), 1)); } }
-    tapes.c1(sm(q.c1 ?? 0));
+    tapes.c1(sm(q.c1 ?? 0) * (1 - sm((q.cut ?? 0) / 0.3)));
     const wd = q.wid ?? 0, wy = sm(wd / 0.6), wk = sm((wd - 0.5) / 0.5);
     barY.visible = wy > 0.003; barY.scale.x = Math.max(0.001, (2 * RM) * wy); barK.visible = wk > 0.003; barK.scale.x = Math.max(0.001, 11.5 * wk);
     const cu = sm(q.cut ?? 0); frontG.position.y = yc - 4.6 * cu; frontG.visible = cu < 0.999; sec.visible = cu > 0.001;
