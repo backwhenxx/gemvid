@@ -1,0 +1,29 @@
+[
+ {
+  "file": "snd/amb_7301ff14ae.wav",
+  "q": "harbor waves seagulls",
+  "title": "Harbor during the night (Valparaiso, Chile)",
+  "creator": "felix.blume",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/felix.blume/sounds/501340"
+ },
+ {
+  "file": "snd/sfx_b40af8af99.wav",
+  "q": "ship horn",
+  "title": "Cruise Ship Horn, 3x",
+  "creator": "Kinoton",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Kinoton/sounds/352374"
+ },
+ {
+  "file": "snd/sfx_2f7fa4d7eb.wav",
+  "q": "underwater explosion",
+  "title": "DepthBomb_06.aif",
+  "creator": "ZeSoundResearchInc.",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/ZeSoundResearchInc./sounds/147879"
+ }
+]
