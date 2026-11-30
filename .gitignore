@@ -7,3 +7,4 @@ __pycache__/
 *.pyc
 .DS_Store
 research/style-lab/fsh/out/
+research/style-lab/fsh/lib/

@@ -1,0 +1,634 @@
+{
+ "title": "Почему гидрант в Нью-Йорке пустой",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "city street traffic ambience",
+   "from": 0,
+   "to": 60,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Гидрант",
+   "*пустой внутри*"
+  ],
+  "sub": "как устроен пожарный гидрант Нью-Йорка",
+  "fs": {
+   "world": "gidrant",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "lvl": -1.5
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Из гидранта в Нью-Йорке бьёт больше трёх тонн воды в минуту.",
+   "props": {
+    "world": "gidrant",
+    "cam": [
+     "hook",
+     "hook"
+    ],
+    "cont": false,
+    "tod": "golden",
+    "lvl": 0,
+    "open": 1,
+    "jet": 1,
+    "banner": "больше 3 тонн\nв минуту",
+    "bannerAt": 0.25,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "гидрант",
+      "t": "hydrant",
+      "dx": -160,
+      "dy": -250,
+      "at": 0.1,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "fire hydrant water spray",
+      "at": 0,
+      "volume": 0.14,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А в обычный день внутри у него ни капли.",
+   "props": {
+    "world": "gidrant",
+    "cam": [
+     "hook",
+     "dry"
+    ],
+    "cont": true,
+    "tod": [
+     "golden",
+     "day"
+    ],
+    "open": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "jet": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "lvl": [
+     0,
+     -1.5,
+     0.1,
+     0.8
+    ],
+    "drain": [
+     0,
+     1,
+     0.2,
+     0.5
+    ],
+    "tags": [
+     {
+      "s": "пусто",
+      "t": "barrel",
+      "dx": 170,
+      "dy": -120,
+      "at": 0.6,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода не в нём, а под ним — в трубе на глубине полутора метров.",
+   "props": {
+    "world": "gidrant",
+    "cam": [
+     "dry",
+     "main"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lvl": -1.5,
+    "drain": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "banner": "1,5 м\nпод землёй",
+    "bannerAt": 0.45,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "магистраль",
+      "t": "main",
+      "dx": 150,
+      "dy": -200,
+      "at": 0.35,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Зимой земля здесь промерзает почти на метр.",
+   "props": {
+    "world": "gidrant",
+    "cam": [
+     "main",
+     "frost"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lvl": -1.5,
+    "winter": [
+     0,
+     1
+    ],
+    "frost": [
+     0,
+     1.0,
+     0.2,
+     1
+    ],
+    "tags": [
+     {
+      "s": "промерзание",
+      "t": "frost",
+      "dx": 120,
+      "dy": -260,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "cold winter wind",
+      "at": 0.1,
+      "volume": 0.08,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Будь ствол полным — лёд разорвал бы чугун.",
+   "props": {
+    "world": "gidrant",
+    "cam": [
+     "frost",
+     "frost2"
+    ],
+    "cont": true,
+    "tod": "day",
+    "winter": 1,
+    "frost": 1.0,
+    "lvl": [
+     -1.5,
+     0,
+     0,
+     0.45
+    ],
+    "ice": [
+     0,
+     1,
+     0.45,
+     0.9
+    ],
+    "banner": "лёд рвёт\nчугун",
+    "bannerAt": 0.5,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "ice cracking",
+      "at": 0.55,
+      "volume": 0.12,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому клапан спрятан внизу, ниже мороза.",
+   "props": {
+    "world": "gidrant",
+    "cam": [
+     "frost2",
+     "valve"
+    ],
+    "cont": true,
+    "tod": "day",
+    "winter": 1,
+    "frost": 1.0,
+    "lvl": [
+     0,
+     -1.5,
+     0,
+     0.4
+    ],
+    "ice": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "tags": [
+     {
+      "s": "клапан",
+      "t": "valve",
+      "dx": 160,
+      "dy": -230,
+      "at": 0.45,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Наверху поворачивают гайку.",
+   "props": {
+    "world": "gidrant",
+    "cam": [
+     "valve",
+     "nut"
+    ],
+    "cont": true,
+    "tod": "day",
+    "winter": [
+     1,
+     0
+    ],
+    "frost": [
+     1.0,
+     0
+    ],
+    "lvl": -1.5,
+    "open": [
+     0,
+     0.3,
+     0.4,
+     1
+    ],
+    "tags": [
+     {
+      "s": "гайка",
+      "t": "nut",
+      "dx": -170,
+      "dy": -230,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal valve turning squeak",
+      "at": 0.4,
+      "volume": 0.12,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Длинный шток опускает клапан, и вода взлетает по пустому стволу.",
+   "props": {
+    "world": "gidrant",
+    "cam": [
+     "nut",
+     "rise"
+    ],
+    "cont": true,
+    "tod": "day",
+    "open": [
+     0.3,
+     1,
+     0,
+     0.4
+    ],
+    "lvl": [
+     -1.5,
+     0,
+     0.3,
+     1
+    ],
+    "tags": [
+     {
+      "s": "шток",
+      "t": "stem",
+      "dx": -170,
+      "dy": -200,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water rushing pipe",
+      "at": 0.3,
+      "volume": 0.12,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Закрыли — внизу открывается дренаж: вода уходит в щебень, и ствол снова сухой.",
+   "props": {
+    "world": "gidrant",
+    "cam": [
+     "rise",
+     "drain"
+    ],
+    "cont": true,
+    "tod": "day",
+    "open": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "lvl": [
+     0,
+     -1.5,
+     0.2,
+     1
+    ],
+    "drain": [
+     0,
+     1,
+     0.2,
+     0.4
+    ],
+    "tags": [
+     {
+      "s": "дренаж",
+      "t": "drain",
+      "dx": -150,
+      "dy": -250,
+      "at": 0.35,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А ещё гидрант нарочно сделан хрупким.",
+   "props": {
+    "world": "gidrant",
+    "cam": [
+     "drain",
+     "street"
+    ],
+    "cont": true,
+    "tod": "day",
+    "drain": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "lvl": -1.5,
+    "car": [
+     -26,
+     -12
+    ],
+    "carZ": -2.3,
+    "banner": "слабое место —\nнарочно",
+    "bannerAt": 0.35,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "car passing city street",
+      "at": 0.4,
+      "volume": 0.1,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Врежется такси — он ломается по фланцу у самой земли.",
+   "props": {
+    "world": "gidrant",
+    "cam": [
+     "street",
+     "crash"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lvl": -1.5,
+    "car": {
+     "k": [
+      -12,
+      -2.15
+     ],
+     "at": [
+      0,
+      0.55
+     ]
+    },
+    "carZ": {
+     "k": [
+      -2.3,
+      -2.3,
+      -1.0
+     ],
+     "at": [
+      0,
+      0.2,
+      0.55
+     ]
+    },
+    "brk": {
+     "k": [
+      0,
+      0,
+      1
+     ],
+     "at": [
+      0,
+      0.52,
+      0.85
+     ]
+    },
+    "tags": [
+     {
+      "s": "фланец",
+      "t": "stub",
+      "dx": 160,
+      "dy": -150,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "car crash metal impact",
+      "at": 0.5,
+      "volume": 0.16,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Верх отлетает, а клапан глубоко внизу остаётся закрытым. Никакого фонтана.",
+   "props": {
+    "world": "gidrant",
+    "cam": [
+     "crash",
+     "broken"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lvl": -1.5,
+    "car": -2.15,
+    "carZ": -1.0,
+    "brk": 1,
+    "banner": "никакого\nфонтана",
+    "bannerAt": 0.6,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "клапан закрыт",
+      "t": "valve",
+      "dx": 170,
+      "dy": -200,
+      "at": 0.35,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Летом жители сами открывают гидранты, чтобы спастись от жары.",
+   "props": {
+    "world": "gidrant",
+    "cam": [
+     "broken",
+     "across"
+    ],
+    "cont": true,
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "lvl": -1.5,
+    "car": -2.15,
+    "carZ": -1.0,
+    "brk": 1,
+    "jet2": [
+     0,
+     1,
+     0.4,
+     0.7
+    ],
+    "sounds": [
+     {
+      "q": "fire hydrant water spray",
+      "at": 0.45,
+      "volume": 0.12,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Город просит ставить насадку: она льёт в сорок раз меньше, и пожарным хватает давления.",
+   "props": {
+    "world": "gidrant",
+    "cam": [
+     "across",
+     "across2"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "lvl": -1.5,
+    "car": -2.15,
+    "carZ": -1.0,
+    "brk": 1,
+    "jet2": [
+     1,
+     0,
+     0.15,
+     0.35
+    ],
+    "cap2": [
+     0,
+     1,
+     0.3,
+     0.45
+    ],
+    "spray2": [
+     0,
+     1,
+     0.45,
+     0.65
+    ],
+    "banner": "в 40 раз\nменьше воды",
+    "bannerAt": 0.5,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "насадка",
+      "t": "h2",
+      "dx": -170,
+      "dy": -230,
+      "at": 0.4,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы открыли без насадки? Подпишись.",
+   "props": {
+    "world": "gidrant",
+    "cam": [
+     "across2",
+     "final"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "lvl": -1.5,
+    "car": -2.15,
+    "carZ": -1.0,
+    "brk": 1,
+    "cap2": 1,
+    "spray2": 1
+   }
+  }
+ ]
+}
