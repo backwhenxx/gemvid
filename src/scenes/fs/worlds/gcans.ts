@@ -24,7 +24,7 @@ const B = [
 const LAYERS = ['grass', 'soil', 'clay', 'sandstone', 'aquiferL', 'marl', 'granite'];
 // геометрия
 const SH = [-20, -7, 6];            // центры шахт A, B, C
-const SR = 3, SB = -17.5, ST = -0.3; // радиус, дно (70 м), верх под крышкой
+const SR = 2.4, SB = -17.5, ST = -0.3; // радиус, дно (70 м), верх под крышкой
 const TY = -13.5, TR = 1.25;        // тоннель: центр (≈50 м), радиус (10 м)
 const HX0 = 9, HX1 = 30, HY0 = -10, HY1 = -5.5, HZ = -12; // зал
 const PX0 = 30, PX1 = 39, PY0 = -10, PY1 = -3.5;         // насосная
@@ -36,15 +36,15 @@ export const T = {
 export const CAMS = {
   hook: {pos: [13.2, -7.9, 4.2], look: [21, -7.8, -9], fov: 50},
   hook2: {pos: [16.4, -7.75, 3.0], look: [23.5, -7.9, -9], fov: 50},
-  top: {pos: [20, 7.5, 24], look: [20, -3.6, -4], fov: 40},
-  river: {pos: [-22.5, -2.5, 27], look: [-22, -6.5, 0], fov: 40},
+  top: {pos: [20, 6.2, 15.5], look: [20, -2.4, -5], fov: 40},
+  river: {pos: [-24.5, -1.2, 29], look: [-23.8, -5.6, 0], fov: 40},
   shaftA: {pos: [-19, -9.5, 21], look: [-19, -10.5, 0], fov: 40},
   tunnel: {pos: [-5.5, -11.5, 18], look: [-4.5, -13, 0], fov: 40},
   shaftC: {pos: [11.5, -8.5, 22], look: [12, -9.5, 0], fov: 40},
   hall: {pos: [17, -7.6, 9], look: [20.5, -8.1, -6], fov: 46},
   cols: {pos: [21.5, -9, 6.5], look: [21.5, -9.4, -4], fov: 50},
   pumps: {pos: [34.5, -6.4, 13], look: [34.5, -7.2, -2.5], fov: 42},
-  outlet: {pos: [44, 2.4, 21], look: [44, -1.5, -3], fov: 40},
+  outlet: {pos: [46.5, 2.6, 19], look: [46.2, -1.6, -3], fov: 40},
   final: {pos: [15, 10, 46], look: [15, -3.5, -4], fov: 40},
   cover: {pos: [14.2, -8.0, 5.0], look: [21, -7.8, -9], fov: 48},
 };
@@ -56,7 +56,7 @@ export function build(scene, sky) {
   const {add, box, cyl, blob, tree, cloud, smoke, M} = K;
   const X0 = -44, X1 = 56, Z0 = -34;
   const holes = [
-    {x0: -25.4, x1: -22.9, y0: -2.7, y1: -1.1},              // водослив → шахта A
+    {x0: -25.4, x1: -22.3, y0: -2.7, y1: -1.1},              // водослив → шахта A
     ...SH.map((c) => ({x0: c - SR, x1: c + SR, y0: SB, y1: ST})),
     {x0: X0, x1: HX0, y0: TY - TR, y1: TY + TR},            // тоннель
     {x0: HX0, x1: HX1, y0: HY0, y1: HY1},                   // зал
@@ -68,10 +68,9 @@ export function build(scene, sky) {
   ground(K, S, 'grass', X0, X1, Z0);
   hills(K, 'hillMid', -33.5, -70, (x, z) => S(x, -34) - 0.3 + 5 * sm((-z - 34) / 30) * (0.55 + 0.45 * Math.sin(x * 0.07 + 0.8)) + 0.8 * vnoise(x * 0.15, 0, z * 0.15), 3);
   hills(K, 'hillFar', -66, -150, (x, z) => 2 + 9 * sm((-z - 66) / 50) * (0.55 + 0.45 * Math.sin(x * 0.045 + 2.5)) + 1.4 * vnoise(x * 0.08, 3, z * 0.08), 5);
-  // Фудзи вдали (слева) и Токио у горизонта (справа)
+  // Фудзи вдали (слева)
   add(new THREE.ConeGeometry(34, 26, 14, 1, true), 'fuji', -70, 12, -175, {cast: false, recv: false});
   add(new THREE.ConeGeometry(10.6, 8.2, 14, 1, true), 'fujiSnow', -70, 21.2, -174.6, {cast: false, recv: false});
-  { const r = rnd(77); for (let i = 0; i < 22; i++) { const x = 30 + i * 3.4 + r() * 1.5, h = 4 + r() * 10 + (i === 9 ? 18 : 0); box(2 + r() * 1.5, h, 2 + r() * 1.5, ['bA', 'bB', 'bD'][i % 3], x, 8 + h / 2, -128 - r() * 10, {cast: false, recv: false}); } }
 
   const back = (role) => M(role, {side: THREE.BackSide});
   const dark = new THREE.MeshBasicMaterial({color: '#3d3430'});
@@ -94,7 +93,7 @@ export function build(scene, sky) {
   const duct = (x0, x1, y0, y1, d) => { const g = new THREE.Group(); scene.add(g);
     box(x1 - x0, 0.1, d, 'concDark', (x0 + x1) / 2, y0 + 0.05, -d / 2 - 0.08, {parent: g, cast: false}); box(x1 - x0, y1 - y0, 0.1, 'concD', (x0 + x1) / 2, (y0 + y1) / 2, -d - 0.08, {parent: g, cast: false});
     box(x1 - x0, 0.1, d, 'concD', (x0 + x1) / 2, y1 - 0.05, -d / 2 - 0.08, {parent: g, cast: false}); };
-  duct(-25.4, -22.9, -2.7, -1.1, 2.4); duct(PX1 + 1.2, 42.4, -1.7, -0.45, 2.0);
+  duct(-25.4, -22.3, -2.7, -1.1, 2.4); duct(PX1 + 1.2, 42.4, -1.7, -0.45, 2.0);
   // гребень водослива
   box(0.5, 1.0, 2.3, 'conc', -25.2, -2.2, -1.3, {r: 0.03});
 
@@ -131,7 +130,8 @@ export function build(scene, sky) {
     cyl(0.62, 0.45, 2.7, 'jetD', 0, 0, -0.15, {parent: g, seg: 14, rot: [Math.PI / 2, 0, 0]});
     const fan = new THREE.Group(); fan.position.z = 1.12; g.add(fan);
     add(new THREE.ConeGeometry(0.26, 0.5, 12), 'metal', 0, 0, 0.12, {parent: fan, rot: [Math.PI / 2, 0, 0], cast: false});
-    for (let k = 0; k < 12; k++) { const b = box(0.13, 0.78, 0.04, 'jetD', 0, 0, 0, {parent: fan, r: 0.01, cast: false}); b.geometry = b.geometry.clone(); b.geometry.translate(0, 0.45, 0); b.rotation.set(0, 0.5, k * Math.PI / 6); }
+    for (let k = 0; k < 18; k++) { const b = box(0.2, 0.7, 0.03, 'metal', 0, 0, 0, {parent: fan, r: 0.01, cast: false}); b.geometry = b.geometry.clone(); b.geometry.translate(0, 0.5, 0); b.rotation.set(0, 0.6, k * Math.PI / 9); }
+    add(new THREE.TorusGeometry(0.93, 0.09, 6, 24), 'metal', 0, 0, 1.2, {parent: g, cast: false});
     fans.push(fan);
     box(0.5, 1.6, 0.5, 'concD', x, PY0 + 2.6, z - 0.6, {r: 0.04});
   });
@@ -165,7 +165,7 @@ export function build(scene, sky) {
   const vol = (x0, x1, z1, op = 0.78, ro = 6) => { const m = W(op, ro)(unit()); m.position.set(x0, 0, -0.02); m.scale.set(x1 - x0, 0.01, z1 - 0.02); return m; };
   const river = vol(-29.6, -24.4, 34, 0.82);
   const edo = vol(42.2, 54, 34, 0.82);
-  const weirW = vol(-25.3, -23.0, 2.3, 0.8, 7);
+  const weirW = vol(-25.3, -22.4, 2.3, 0.8, 7);
   const shW = SH.map((c) => vol(c - SR + 0.02, c + SR - 0.02, 2 * SR, 0.72));
   const tunW = vol(X0, HX0, 2 * TR, 0.8, 7);
   const hallW = vol(HX0 + 0.2, HX1 - 0.2, -HZ - 0.15, 0.62, 6);
@@ -208,8 +208,8 @@ export function build(scene, sky) {
     setV(shW[2], SB + 0.05, Math.max(fw > 0.01 ? lvC0 : SB + 0.05, fill > 0.01 ? Math.max(hl, TY + 0.75) : SB));
     setV(hallW, HY0 + 0.02, hl); hallW.visible = fill > 0.005;
     // водопад
-    const fon = ov > 0.02; fall.visible = fon; const fy0 = -2.65, fy1 = Math.max(lvA, SB + 0.3); fall.scale.set(1.1 * ov + 0.01, fy0 - fy1, 1); fall.position.set(-22.3, (fy0 + fy1) / 2, -0.7);
-    foam.forEach((m, i) => { const u = ((t * 0.7 + i / foam.length) % 1); m.visible = fon; m.position.set(-22.3 + Math.sin(i * 2.3) * 1.1 * u, fy1 + 0.15 + u * 0.5, -0.9 - (i % 3) * 0.4); m.scale.setScalar((0.4 + u) * ov); m.material.opacity = 0.9; });
+    const fon = ov > 0.02; fall.visible = fon; const fy0 = -2.65, fy1 = Math.max(lvA, SB + 0.3); fall.scale.set(1.5 * ov + 0.01, fy0 - fy1, 1); fall.position.set(-21.4, (fy0 + fy1) / 2, -0.7);
+    foam.forEach((m, i) => { const u = ((t * 0.7 + i / foam.length) % 1); m.visible = fon; m.position.set(-21.4 + Math.sin(i * 2.3) * 1.1 * u, fy1 + 0.15 + u * 0.5, -0.9 - (i % 3) * 0.4); m.scale.setScalar((0.4 + u) * ov); m.material.opacity = 0.9; });
     // штрихи: в тоннеле до фронта
     streaks.forEach((m, i) => { const u = ((t * 0.18 + i / streaks.length) % 1); const x = lerp(-40, HX0 - 0.5, u); const y = TY - 0.8 + ((i * 7) % 5) * 0.32; m.visible = fw > 0.01 && x < xf - 0.6 && x > X0 + 1 && !SH.some((c) => Math.abs(x - c) < SR + 0.3); m.position.set(x, y, -0.06); });
     // насосы

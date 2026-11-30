@@ -4,7 +4,7 @@
  "whisper": "medium",
  "captionStyle": "word",
  "autoOutro": false,
- "stillPairs": true,
+ "stillPairs": false,
  "ambience": [
   {
    "q": "heavy rain",
@@ -99,8 +99,8 @@
      {
       "s": "футбольное поле",
       "t": "field",
-      "dx": -160,
-      "dy": -220,
+      "dx": 150,
+      "dy": 180,
       "at": 0.15,
       "end": 1
      }
@@ -117,10 +117,7 @@
      "top"
     ],
     "cont": true,
-    "tod": [
-     "day",
-     "dusk"
-    ],
+    "tod": "day",
     "rain": [
      0,
      1,
@@ -143,8 +140,8 @@
      {
       "s": "тайфун",
       "t": "field",
-      "dx": -150,
-      "dy": -240,
+      "dx": 150,
+      "dy": 180,
       "at": 0.3,
       "end": 1
      }
@@ -161,7 +158,7 @@
      "river"
     ],
     "cont": true,
-    "tod": "dusk",
+    "tod": "day",
     "rain": 1,
     "riv": [
      0,
@@ -214,7 +211,7 @@
      "tunnel"
     ],
     "cont": true,
-    "tod": "dusk",
+    "tod": "day",
     "rain": 1,
     "riv": 1,
     "fall": 1,
@@ -237,7 +234,7 @@
      "shaftC"
     ],
     "cont": true,
-    "tod": "dusk",
+    "tod": "day",
     "rain": 1,
     "riv": 1,
     "fall": 1,
@@ -278,7 +275,7 @@
      "hall"
     ],
     "cont": true,
-    "tod": "dusk",
+    "tod": "day",
     "rain": 1,
     "riv": 1,
     "fall": 1,
@@ -312,7 +309,7 @@
      "pumps"
     ],
     "cont": true,
-    "tod": "dusk",
+    "tod": "day",
     "rain": 1,
     "riv": 1,
     "fall": 1,
@@ -354,10 +351,7 @@
      "outlet"
     ],
     "cont": true,
-    "tod": [
-     "dusk",
-     "day"
-    ],
+    "tod": "day",
     "rain": [
      1,
      0.3
