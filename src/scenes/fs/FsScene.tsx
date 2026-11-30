@@ -37,6 +37,7 @@ import * as truby from './worlds/truby';
 import * as teleskop from './worlds/teleskop';
 import * as piramidy from './worlds/piramidy';
 import * as metroglub from './worlds/metroglub';
+import * as gcans from './worlds/gcans';
 import * as korabli from './worlds/korabli';
 import * as geyser from './worlds/geyser';
 import * as shov from './worlds/shov';
@@ -53,7 +54,7 @@ import * as vetryak from './worlds/vetryak';
 
 const {fontFamily: ROUND} = loadFont('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: SERIF} = loadSerif('italic', {weights: ['400'], subsets: ['cyrillic', 'latin']});
-const WORLDS: Record<string, any> = {teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub};
+const WORLDS: Record<string, any> = {teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans};
 const SW = 1080;
 const SH = 1920;
 const SS = 2;

@@ -1,0 +1,507 @@
+{
+ "title": "Как устроен подземный собор под Токио",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": true,
+ "ambience": [
+  {
+   "q": "heavy rain",
+   "from": 6,
+   "to": 40,
+   "volume": 0.035
+  },
+  {
+   "q": "birds countryside",
+   "from": 41,
+   "to": 70,
+   "volume": 0.025
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Храм",
+   "*под футбольным полем*"
+  ],
+  "sub": "как Япония спасает Токио от потопов",
+  "fs": {
+   "world": "gcans",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "fill": 0.15,
+   "flow": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "В Японии под футбольным полем спрятан подземный храм. Колонны — по пятьсот тонн!",
+   "props": {
+    "world": "gcans",
+    "cam": [
+     "hook",
+     "hook2"
+    ],
+    "cont": false,
+    "tod": "day",
+    "fill": [
+     0,
+     0.12
+    ],
+    "flow": 1,
+    "tags": [
+     {
+      "s": "колонна 500 т",
+      "t": "col",
+      "dx": -200,
+      "dy": -260,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "banner": "под землёй, 22 м",
+    "bannerAt": 0.05,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "water rushing tunnel",
+      "at": 0,
+      "volume": 0.2,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И его специально затапливают. Это Джи-Кэнс, защита Токио от потопов.",
+   "props": {
+    "world": "gcans",
+    "cam": [
+     "hook2",
+     "top"
+    ],
+    "cont": true,
+    "tod": "day",
+    "fill": [
+     0.12,
+     0.2
+    ],
+    "flow": 1,
+    "banner": "G-Cans, Япония",
+    "bannerAt": 0.3,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "футбольное поле",
+      "t": "field",
+      "dx": -160,
+      "dy": -220,
+      "at": 0.15,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тайфун: речки выходят из берегов.",
+   "props": {
+    "world": "gcans",
+    "cam": [
+     "top",
+     "top"
+    ],
+    "cont": true,
+    "tod": [
+     "day",
+     "dusk"
+    ],
+    "rain": [
+     0,
+     1,
+     0,
+     0.6
+    ],
+    "riv": 0,
+    "fill": 0,
+    "flow": 0,
+    "camDur": 1,
+    "sounds": [
+     {
+      "q": "thunder",
+      "at": 0.2,
+      "volume": 0.25,
+      "len": 3
+     }
+    ],
+    "tags": [
+     {
+      "s": "тайфун",
+      "t": "field",
+      "dx": -150,
+      "dy": -240,
+      "at": 0.3,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но вода уходит не в дома, а через водослив — в шахту глубиной семьдесят метров.",
+   "props": {
+    "world": "gcans",
+    "cam": [
+     "top",
+     "river"
+    ],
+    "cont": true,
+    "tod": "dusk",
+    "rain": 1,
+    "riv": [
+     0,
+     1,
+     0,
+     0.55
+    ],
+    "fall": [
+     0,
+     1,
+     0.65,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "водослив",
+      "t": "weir",
+      "dx": -200,
+      "dy": -200,
+      "at": 0.55,
+      "end": 1
+     },
+     {
+      "s": "шахта 70 м",
+      "t": "shaftA",
+      "dx": 150,
+      "dy": -240,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "waterfall",
+      "at": 0.35,
+      "volume": 0.2,
+      "len": 3
+     }
+    ],
+    "camDur": 0.75
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Таких шахт пять, в каждую влезла бы статуя Свободы.",
+   "props": {
+    "world": "gcans",
+    "cam": [
+     "river",
+     "tunnel"
+    ],
+    "cont": true,
+    "tod": "dusk",
+    "rain": 1,
+    "riv": 1,
+    "fall": 1,
+    "flow": [
+     0,
+     0.45
+    ],
+    "banner": "5 шахт по 70 м",
+    "bannerAt": 0.1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "На глубине пятидесяти метров их соединяет тоннэль длиной шесть с лишним километров.",
+   "props": {
+    "world": "gcans",
+    "cam": [
+     "tunnel",
+     "shaftC"
+    ],
+    "cont": true,
+    "tod": "dusk",
+    "rain": 1,
+    "riv": 1,
+    "fall": 1,
+    "flow": [
+     0.45,
+     1
+    ],
+    "banner": "глубина 50 м",
+    "bannerAt": 0.05,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "тоннель 6,3 км",
+      "t": "tunnel",
+      "dx": -150,
+      "dy": -230,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water flowing pipe",
+      "at": 0.1,
+      "volume": 0.18,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода несётся к храму: зал сто семьдесят семь метров, пятьдесят девять колонн.",
+   "props": {
+    "world": "gcans",
+    "cam": [
+     "shaftC",
+     "hall"
+    ],
+    "cont": true,
+    "tod": "dusk",
+    "rain": 1,
+    "riv": 1,
+    "fall": 1,
+    "flow": 1,
+    "fill": [
+     0,
+     0.6
+    ],
+    "banner": "177 × 78 м",
+    "bannerAt": 0.1,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "59 колонн",
+      "t": "hall",
+      "dx": 150,
+      "dy": -250,
+      "at": 0.5,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дальше — четыре насоса с турбинами, как у самолёта.",
+   "props": {
+    "world": "gcans",
+    "cam": [
+     "hall",
+     "pumps"
+    ],
+    "cont": true,
+    "tod": "dusk",
+    "rain": 1,
+    "riv": 1,
+    "fall": 1,
+    "flow": 1,
+    "fill": 0.6,
+    "pump": [
+     0,
+     1,
+     0.4,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "турбина 14 000 л.с.",
+      "t": "pump",
+      "dx": -120,
+      "dy": -280,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "jet engine start",
+      "at": 0.4,
+      "volume": 0.2,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Каждую секунду — целый бассейн воды в реку Эдо.",
+   "props": {
+    "world": "gcans",
+    "cam": [
+     "pumps",
+     "outlet"
+    ],
+    "cont": true,
+    "tod": [
+     "dusk",
+     "day"
+    ],
+    "rain": [
+     1,
+     0.3
+    ],
+    "riv": [
+     1,
+     0.6
+    ],
+    "fall": [
+     1,
+     0.4
+    ],
+    "flow": 1,
+    "fill": [
+     0.6,
+     0.3
+    ],
+    "pump": 1,
+    "banner": "200 м³ в секунду",
+    "bannerAt": 0.1,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "река Эдо",
+      "t": "edo",
+      "dx": 120,
+      "dy": -260,
+      "at": 0.5,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А теперь поворот. Пустой зал в мокром грунте — как пустая бочка в воде: его выталкивает вверх.",
+   "props": {
+    "world": "gcans",
+    "cam": [
+     "outlet",
+     "cols"
+    ],
+    "cont": true,
+    "tod": "day",
+    "rain": 0,
+    "riv": 0.3,
+    "fall": 0,
+    "flow": 0,
+    "fill": [
+     0.3,
+     0,
+     0,
+     0.4
+    ],
+    "pump": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "push": [
+     0,
+     1,
+     0.5,
+     0.7
+    ],
+    "banner": "грунтовая вода давит снизу",
+    "bannerAt": 0.6,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Колонны по пятьсот тонн не только держат потолок — они прижимают зал к месту.",
+   "props": {
+    "world": "gcans",
+    "cam": [
+     "cols",
+     "hall"
+    ],
+    "cont": true,
+    "tod": "day",
+    "push": 1,
+    "wgt": [
+     0,
+     1,
+     0.1,
+     0.35
+    ],
+    "tags": [
+     {
+      "s": "500 т",
+      "t": "col",
+      "dx": -180,
+      "dy": -240,
+      "at": 0.3,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Включают его около семи раз в год.",
+   "props": {
+    "world": "gcans",
+    "cam": [
+     "hall",
+     "final"
+    ],
+    "cont": true,
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "push": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "wgt": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "banner": "около 7 раз в год",
+    "bannerAt": 0.15,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вашему городу такое нужно — или проще не строить дома в низинах? Подпишись.",
+   "props": {
+    "world": "gcans",
+    "cam": [
+     "final",
+     "final"
+    ],
+    "cont": true,
+    "tod": "golden"
+   }
+  }
+ ]
+}
