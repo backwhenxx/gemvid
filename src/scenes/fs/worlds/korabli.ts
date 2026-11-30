@@ -16,18 +16,18 @@ export const SHIPS = [
   {key: 'p1', x: 3, L: 48.8, B: 7.4, D: 1.5, F: 2.0, hull: 'flHull', deck: 'flDeck', kind: 'flng'},
 ];
 const SH = Object.fromEntries(SHIPS.map((s) => [s.key, s]));
-const ESB = [22, -30];
+const ESB = [22, 16];
 const tapeX = (s) => s.x + s.B / 2 + 1.1;
 export const T = Object.assign(
   Object.fromEntries(SHIPS.map((s) => [s.key, [tapeX(s), 0.4, ZS + s.L * 0.62]])),
   Object.fromEntries(SHIPS.map((s) => [s.key + 'b', [s.x, s.F + 1.5, ZS + s.L * 0.3]])),
-  {esb: [ESB[0] - 2.2, 30, ESB[1]], esbTop: [ESB[0], 42, ESB[1]], standTop: [3, 47, ZS - 1], plat: [-64, 4.2, ZS + 38.2 - 6.5], legs: [-64 + 1.8, 1.2, ZS + 38.2 - 4],
+  {esb: [ESB[0] - 2.2, 30, ESB[1]], esbTop: [ESB[0], 42, ESB[1]], standTop: [3, 46, ZS + 48.8 + 1.2], plat: [-64, 4.2, ZS + 38.2 - 6.5], legs: [-64 + 1.8, 1.2, ZS + 38.2 - 4],
     boxes: [-44 + 1.5, 3.4, ZS + 26], titanic: [-35.5, 2.6, ZS + 14], smoke: [-12, 3.5, ZS + 26], tugs: [3, 1.2, ZS + 48.8 + 9], flare: [3, 8.5, ZS + 48.8 - 1.5], quay: [QX + 2, QY + 0.5, -5]});
 const cam = (s) => ({pos: [s.x + 17, 24, ZS + s.L + 17], look: [s.x - 1, 0.5, ZS + s.L * 0.44], fov: 40});
 export const CAMS = {
-  hook: {pos: [-22, 14, -92], look: [11, 25, -28], fov: 40},
-  hook2: {pos: [-28, 16, -100], look: [10, 24, -26], fov: 40},
-  p5: cam(SH.p5), p4: cam(SH.p4), p3: cam(SH.p3), p2: cam(SH.p2), p1: {pos: [8.5, 26, ZS + 48.8 + 20], look: [1, 0.5, ZS + 48.8 * 0.44], fov: 40},
+  hook: {pos: [-14, 15, 86], look: [9, 25, 17], fov: 40},
+  hook2: {pos: [-18, 17, 94], look: [8, 24, 15], fov: 40},
+  p5: cam(SH.p5), p4: cam(SH.p4), p3: cam(SH.p3), p2: cam(SH.p2), p1: {pos: [9, 34, ZS + 48.8 + 30], look: [0, 0, ZS + 48.8 * 0.45], fov: 40},
   p1b: {pos: [26, 18, ZS + 48.8 + 26], look: [2, 2, ZS + 34], fov: 40},
   wide: {pos: [14, 50, 66], look: [-32, 0, -12], fov: 40},
   cover: {pos: [14, 40, 58], look: [-26, 0, -10], fov: 40},
@@ -58,7 +58,7 @@ export function build(scene, sky) {
   const bands = (w, d, x, z, y0, y1, step) => { for (let y = y0 + 0.9; y < y1 - 0.4; y += step) { const g1 = new THREE.BoxGeometry(w + 0.32, 0.45, d + 0.32); g1.translate(x, y, z); winG.push(g1); } };
   const tower = (x, z, w, d, h, role) => { box(w, h, d, role, x, QY + h / 2 + 0.03, z, {r: 0.05}); bands(w, d, x, z, QY, QY + h, 1.25); box(w + 0.2, 0.3, d + 0.2, 'quayD', x, QY + h + 0.18, z, {cast: false}); };
   { const r = rnd(41), roles = ['bA', 'bB', 'bC', 'bD', 'bE'];
-    const spots = [[18, 8], [26, 6], [17, -6], [30, -14], [17, -48], [27, -50], [36, -38], [38, 4], [46, -22], [44, -54], [18, 22], [30, 24], [50, 14], [33, -66], [19, -68], [48, -8]];
+    const spots = [[17, -6], [30, -14], [17, -48], [27, -50], [36, -38], [38, 4], [46, -22], [44, -54], [18, -30], [29, -28], [50, 14], [33, -66], [19, -68], [48, -8], [40, 30], [36, 44]];
     spots.forEach(([x, z], i) => { const w = 4 + r() * 3, d = 4 + r() * 3, h = 8 + r() * (x > 35 ? 20 : 14); tower(x, z, w, d, h, roles[i % 5]); }); }
   { const [x, z] = ESB; const y = QY + 0.03;
     const tier = (w, y0, y1) => { box(w, y1 - y0, w, 'esbC', x, y0 + (y1 - y0) / 2, z, {r: 0.04}); for (let k = -2; k <= 2; k++) for (const s of [-1, 1]) {
@@ -168,7 +168,7 @@ export function build(scene, sky) {
       o.g.visible = v > 0.002; o.g.position.z = ZS - 42 * (1 - a); o.wake.visible = mv; o.wake.material.opacity = 0.45;
       tapes[s.key](q['L' + s.key.slice(1)] ?? 0); }
     // хук и финал: «Прелюд» встаёт на корму
-    const st = q.stand ?? 0; ships.p1.g.rotation.x = -sm(st) * Math.PI / 2; ships.p1.g.position.y = sm(st) * 0.6;
+    const st = q.stand ?? 0, th = sm(st) * Math.PI / 2, L1 = SH.p1.L; ships.p1.g.rotation.x = th; ships.p1.g.position.set(SH.p1.x, L1 * Math.sin(th) + sm(st) * 0.6, ZS + L1 - L1 * Math.cos(th));
     // катамаран снимает верхнее строение: +1.3 вверх
     const lift = sm(q.lift5 ?? 0); top.position.y = 2.45 + 1.3 * lift; top.visible = true;
     // контейнеры растут по отсекам от кормы к носу
