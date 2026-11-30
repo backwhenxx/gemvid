@@ -27,7 +27,7 @@ const cam = (s) => ({pos: [s.x + 17, 24, ZS + s.L + 17], look: [s.x - 1, 0.5, ZS
 export const CAMS = {
   hook: {pos: [-14, 15, 86], look: [9, 25, 17], fov: 40},
   hook2: {pos: [-18, 17, 94], look: [8, 24, 15], fov: 40},
-  p5: cam(SH.p5), p4: cam(SH.p4), p3: cam(SH.p3), p2: cam(SH.p2), p1: {pos: [9, 34, ZS + 48.8 + 30], look: [0, 0, ZS + 48.8 * 0.45], fov: 40},
+  p5: cam(SH.p5), p4: cam(SH.p4), p3: cam(SH.p3), p2: cam(SH.p2), p1: {pos: [10, 34, ZS + 48.8 + 39], look: [0, 0, ZS + 48.8 * 0.75], fov: 40},
   p1b: {pos: [26, 18, ZS + 48.8 + 26], look: [2, 2, ZS + 34], fov: 40},
   wide: {pos: [14, 50, 66], look: [-32, 0, -12], fov: 40},
   cover: {pos: [14, 40, 58], look: [-26, 0, -10], fov: 40},
