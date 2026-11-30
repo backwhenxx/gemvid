@@ -61,7 +61,7 @@ const ease = (x: number) => x * x * (3 - 2 * x);
 // число или [от, до] или [от, до, p0, p1] — меняется на участке сцены p0..p1
 const range = (v: any, p: number, d = 0) => (Array.isArray(v) ? v[0] + (v[1] - v[0]) * ease(clamp01(v.length > 2 ? (p - v[2]) / Math.max(1e-6, v[3] - v[2]) : p)) : v ?? d);
 // всё числовое в props (кроме служебного) уходит в мир как параметр кадра
-const RESERVED = new Set(['camDur', 'bannerAt', 'bannerEnd', 'bannerY', 'bannerSize', 'rank', 'rankAt', 'rankY', 'rankSize']);
+const RESERVED = new Set(['camDur', 'bannerAt', 'bannerEnd', 'bannerY', 'bannerSize', 'rank', 'rankAt', 'rankKeep', 'rankY', 'rankSize']);
 const isNum = (v: any) => typeof v === 'number' || (Array.isArray(v) && v.length > 0 && v.every((x) => typeof x === 'number'));
 
 const poseOf = (W: any, P: any, p: number) => {
@@ -191,7 +191,7 @@ export const FsScene: React.FC<SceneProps> = ({scene, durationInFrames, life: li
       <Tags P={P} life={life} />
       {P.rank !== undefined ? (
         // топ: номер места и название пункта (бумажный ярлык в стиле подписей)
-        <div style={{position: 'absolute', left: 48, right: 48, top: P.rankY ?? 170, display: 'flex', alignItems: 'center', gap: 22, opacity: clamp01((frame - (P.rankAt ?? 0) * life) / 8), transform: `translateY(${(1 - clamp01((frame - (P.rankAt ?? 0) * life) / 10)) * -30}px)`}}>
+        <div style={{position: 'absolute', left: 48, right: 48, top: P.rankY ?? 170, display: 'flex', alignItems: 'center', gap: 22, opacity: P.rankKeep ? 1 : clamp01((frame - (P.rankAt ?? 0) * life) / 8), transform: `translateY(${P.rankKeep ? 0 : (1 - clamp01((frame - (P.rankAt ?? 0) * life) / 10)) * -30}px)`}}>
           <div style={{flex: '0 0 auto', width: 168, height: 168, borderRadius: 84, background: '#f6ecd2', border: '5px solid #3b2a1c', boxShadow: '6px 7px 0 rgba(59,42,28,0.35)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: ROUND, fontWeight: 700, fontSize: 104, color: '#c8483a', lineHeight: 1}}>
             {P.rank}
           </div>
