@@ -902,7 +902,7 @@
     "camDur": 1,
     "rank": 1,
     "rankTitle": "Чолула, Мексика",
-    "rankAt": 0.45,
+    "rankAt": 0.3,
     "events": {}
    }
   },
@@ -970,6 +970,9 @@
       "end": 1
      }
     ],
+    "rank": 1,
+    "rankTitle": "Чолула, Мексика",
+    "rankAt": 0,
     "events": {}
    }
   },
@@ -1023,6 +1026,9 @@
       "end": 1
      }
     ],
+    "rank": 1,
+    "rankTitle": "Чолула, Мексика",
+    "rankAt": 0,
     "events": {}
    }
   },
@@ -1057,7 +1063,7 @@
     "banner": "высота\nили объём?",
     "bannerAt": 0.45,
     "bannerEnd": 1,
-    "bannerY": 230,
+    "bannerY": 300,
     "tags": [
      {
       "s": "8 км тоннелей",
@@ -1068,6 +1074,9 @@
       "end": 0.6
      }
     ],
+    "rank": 1,
+    "rankTitle": "Чолула, Мексика",
+    "rankAt": 0,
     "events": {}
    }
   },
@@ -1093,6 +1102,9 @@
     "cut": 1,
     "lay": 1,
     "tun": 1,
+    "rank": 1,
+    "rankTitle": "Чолула, Мексика",
+    "rankAt": 0,
     "events": {}
    }
   }
