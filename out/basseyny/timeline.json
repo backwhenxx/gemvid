@@ -816,6 +816,7 @@
       "end": 1
      }
     ],
+    "rankOut": true,
     "events": {}
    }
   },
@@ -916,6 +917,7 @@
       "end": 1
      }
     ],
+    "rankOut": true,
     "events": {}
    }
   },
@@ -966,8 +968,8 @@
      {
       "s": "пещеры",
       "t": "cave3",
-      "dx": -200,
-      "dy": -200,
+      "dx": -120,
+      "dy": 120,
       "at": 0.82,
       "end": 1
      }
@@ -980,6 +982,7 @@
       "len": 2.5
      }
     ],
+    "rankOut": true,
     "events": {}
    }
   },
@@ -1046,6 +1049,7 @@
       "len": 2.5
      }
     ],
+    "rankOut": true,
     "events": {}
    }
   },
@@ -1186,7 +1190,7 @@
     "world": "basseyny",
     "cam": [
      "p1city",
-     "wide"
+     "hook1b"
     ],
     "tod": "golden",
     "cont": true,
@@ -1217,8 +1221,8 @@
    "props": {
     "world": "basseyny",
     "cam": [
-     "wide",
-     "wide"
+     "hook1b",
+     "hook1b"
     ],
     "tod": "golden",
     "cont": true,
