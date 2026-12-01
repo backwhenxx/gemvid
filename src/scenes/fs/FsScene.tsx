@@ -54,10 +54,11 @@ import * as vetryak from './worlds/vetryak';
 import * as gidrant from './worlds/gidrant';
 import * as koshglaz from './worlds/koshglaz';
 import * as eskalator from './worlds/eskalator';
+import * as kachalka from './worlds/kachalka';
 
 const {fontFamily: ROUND} = loadFont('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: SERIF} = loadSerif('italic', {weights: ['400'], subsets: ['cyrillic', 'latin']});
-const WORLDS: Record<string, any> = {teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator};
+const WORLDS: Record<string, any> = {teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka};
 const SW = 1080;
 const SH = 1920;
 const SS = 2;

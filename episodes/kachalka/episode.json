@@ -1,0 +1,477 @@
+{
+ "title": "Насос нефтяной качалки спрятан на 2 км под землёй",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "desert wind",
+   "from": 0,
+   "to": 4,
+   "volume": 0.03
+  },
+  {
+   "q": "desert wind",
+   "from": 12,
+   "to": 14,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Качалка",
+   "*тянет нефть с 2 км*"
+  ],
+  "sub": "как устроен насос внизу",
+  "fs": {
+   "world": "kachalka",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эта стальная «лошадь» в Техасе кивает круглые сутки.",
+   "props": {
+    "world": "kachalka",
+    "cam": [
+     "hook",
+     "hook2"
+    ],
+    "cont": false,
+    "tod": "golden",
+    "tags": [
+     {
+      "s": "станок-качалка",
+      "t": "head",
+      "dx": -260,
+      "dy": -170,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "oil pump jack",
+      "at": 0.0,
+      "volume": 0.12,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но насос не здесь — он на два километра глубже!",
+   "props": {
+    "world": "kachalka",
+    "cam": [
+     "hook2",
+     "deep"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "banner": "насос — на 2 км глубже",
+    "bannerAt": 0.05,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Мотор крутит кривошипы с тяжёлыми противовесами.",
+   "props": {
+    "world": "kachalka",
+    "cam": [
+     "deep",
+     "motor"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "tags": [
+     {
+      "s": "мотор",
+      "t": "motor",
+      "dx": -200,
+      "dy": -260,
+      "at": 0.35,
+      "end": 1
+     },
+     {
+      "s": "противовес",
+      "t": "cw",
+      "dx": -150,
+      "dy": 240,
+      "at": 0.55,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Они качают балансир, и «голова» тянет вверх блестящий шток.",
+   "props": {
+    "world": "kachalka",
+    "cam": [
+     "motor",
+     "head"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "tags": [
+     {
+      "s": "балансир",
+      "t": "beam",
+      "dx": -240,
+      "dy": -220,
+      "at": 0.25,
+      "end": 1
+     },
+     {
+      "s": "«голова»",
+      "t": "head",
+      "dx": -300,
+      "dy": -120,
+      "at": 0.5,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А за ним в скважину уходит нить стальных штанг.",
+   "props": {
+    "world": "kachalka",
+    "cam": [
+     "head",
+     "rods2"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "tags": [
+     {
+      "s": "штанги",
+      "t": "well",
+      "dx": -260,
+      "dy": -120,
+      "at": 0.45,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сквозь глину, известняк и соль — до песчаника, где нефть сидит в порах, как вода в губке.",
+   "props": {
+    "world": "kachalka",
+    "cam": [
+     "rods2",
+     "layers"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "oilIn": [
+     0,
+     1,
+     0.6,
+     1
+    ],
+    "tags": [
+     {
+      "s": "глина",
+      "t": "redbed",
+      "dx": 160,
+      "dy": -160,
+      "at": 0.05,
+      "end": 0.3
+     },
+     {
+      "s": "известняк",
+      "t": "lime",
+      "dx": 120,
+      "dy": -200,
+      "at": 0.4,
+      "end": 1
+     },
+     {
+      "s": "соль",
+      "t": "salt",
+      "dx": 140,
+      "dy": -120,
+      "at": 0.5,
+      "end": 1
+     },
+     {
+      "s": "песчаник с нефтью",
+      "t": "sand",
+      "dx": -40,
+      "dy": 200,
+      "at": 0.65,
+      "end": 1
+     }
+    ],
+    "banner": "2 км вниз",
+    "bannerAt": 0.05,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Внизу — цилиндр, поршень и два стальных шарика.",
+   "props": {
+    "world": "kachalka",
+    "cam": [
+     "layers",
+     "pump"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "oilIn": 1,
+    "tags": [
+     {
+      "s": "цилиндр",
+      "t": "barrel",
+      "dx": -280,
+      "dy": -200,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "поршень",
+      "t": "plunger",
+      "dx": 200,
+      "dy": -120,
+      "at": 0.6,
+      "end": 1
+     },
+     {
+      "s": "шарик",
+      "t": "sv",
+      "dx": -220,
+      "dy": 160,
+      "at": 0.75,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Шток вверх — нижний шарик открывается, и нефть всасывается в цилиндр.",
+   "props": {
+    "world": "kachalka",
+    "cam": [
+     "pump",
+     "sv"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "oilIn": 1,
+    "valves": [
+     0,
+     1,
+     0,
+     0.2
+    ],
+    "tags": [
+     {
+      "s": "открыт",
+      "t": "sv",
+      "dx": -240,
+      "dy": 150,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "banner": "ход вверх",
+    "bannerAt": 0.05,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Шток вниз — нижний закрыт, верхний открыт, и поршень проходит сквозь нефть.",
+   "props": {
+    "world": "kachalka",
+    "cam": [
+     "sv",
+     "tv"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "oilIn": 1,
+    "valves": 1,
+    "tags": [
+     {
+      "s": "открыт",
+      "t": "tv",
+      "dx": 220,
+      "dy": -150,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "banner": "ход вниз",
+    "bannerAt": 0.05,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так, шаг за шагом, нефть поднимается к поверхности.",
+   "props": {
+    "world": "kachalka",
+    "cam": [
+     "tv",
+     "up"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "valves": [
+     1,
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но вот что странно: штанги тянутся, как резинка!",
+   "props": {
+    "world": "kachalka",
+    "cam": [
+     "up",
+     "rul"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "rul": [
+     0,
+     1,
+     0.4,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "ход штока наверху",
+      "t": "rulT",
+      "dx": -300,
+      "dy": -200,
+      "at": 0.6,
+      "end": 1
+     },
+     {
+      "s": "ход поршня",
+      "t": "rulB",
+      "dx": 120,
+      "dy": 260,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "banner": "сталь тянется",
+    "bannerAt": 0.05,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поршень внизу ходит на десятки сантиметров меньше, чем шток наверху.",
+   "props": {
+    "world": "kachalka",
+    "cam": [
+     "rul",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "rul": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "tags": [
+     {
+      "s": "шток: 2,1 м",
+      "t": "top",
+      "dx": -280,
+      "dy": 120,
+      "at": 0.55,
+      "end": 1
+     },
+     {
+      "s": "поршень: на 40 см меньше",
+      "t": "pump",
+      "dx": -330,
+      "dy": -160,
+      "at": 0.65,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Противовесы уравновешивают тонны штанг — и мотору почти не тяжело.",
+   "props": {
+    "world": "kachalka",
+    "cam": [
+     "wide",
+     "cw2"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "tags": [
+     {
+      "s": "противовесы",
+      "t": "cw",
+      "dx": -220,
+      "dy": -260,
+      "at": 0.6,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сколько нефти даёт одна качалка за сутки: ведро, ванну или цистерну?",
+   "props": {
+    "world": "kachalka",
+    "cam": [
+     "cw2",
+     "field"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "banner": "ведро? ванна? цистерна?",
+    "bannerAt": 0.35,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подписывайся!",
+   "props": {
+    "world": "kachalka",
+    "cam": [
+     "field",
+     "final"
+    ],
+    "cont": true,
+    "tod": "golden"
+   }
+  }
+ ]
+}
