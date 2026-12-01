@@ -1,0 +1,427 @@
+{
+ "title": "Почему «кошачий глаз» на дороге моргает",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "countryside evening ambience",
+   "from": 0,
+   "to": 62,
+   "volume": 0.03
+  },
+  {
+   "q": "light rain ambience",
+   "from": 17,
+   "to": 52,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Кошачий глаз",
+   "*моргает сам*"
+  ],
+  "sub": "как устроен дорожный катафот",
+  "fs": {
+   "world": "koshglaz",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "glow": 1,
+   "water": 0.5,
+   "dirt": 0.3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот глаз на дороге моргает — когда по нему проезжает колесо.",
+   "props": {
+    "world": "koshglaz",
+    "cam": [
+     "hook",
+     "hook"
+    ],
+    "cont": false,
+    "tod": "golden",
+    "glow": 1,
+    "dirt": 0.6,
+    "water": 0.5,
+    "sounds": [
+     {
+      "q": "car passing by slowly",
+      "at": 0.05,
+      "volume": 0.12,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это «кошачий глаз» — дорожный катафот. Придумал его англичанин Перси Шоу в тридцать четвёртом году.",
+   "props": {
+    "world": "koshglaz",
+    "cam": [
+     "hook",
+     "hook2"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "glow": 1,
+    "dirt": 0.6,
+    "water": 0.5,
+    "tags": [
+     {
+      "s": "кошачий глаз",
+      "t": "stud",
+      "dx": -170,
+      "dy": -250,
+      "at": 0.05,
+      "end": 0.55
+     }
+    ],
+    "banner": "1934 год\nПерси Шоу",
+    "bannerAt": 0.55,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Фары бьют в стеклянные линзы, и свет возвращается прямо к водителю.",
+   "props": {
+    "world": "koshglaz",
+    "cam": [
+     "hook2",
+     "beam"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "glow": 1,
+    "dirt": 0.6,
+    "water": 0.5,
+    "ray": [
+     0,
+     1,
+     0.25,
+     0.75
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Его видно даже в ливень, когда разметка тонет в воде.",
+   "props": {
+    "world": "koshglaz",
+    "cam": [
+     "beam",
+     "rain"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "glow": 1,
+    "dirt": 0.6,
+    "water": 0.5,
+    "ray": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "rain": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "wet": [
+     0,
+     1,
+     0,
+     0.6
+    ],
+    "sink": [
+     0,
+     1,
+     0.2,
+     0.85
+    ],
+    "sounds": [
+     {
+      "q": "heavy rain on road",
+      "at": 0.0,
+      "volume": 0.1,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но самое хитрое — под асфальтом. Разрежем.",
+   "props": {
+    "world": "koshglaz",
+    "cam": [
+     "rain",
+     "cut"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "glow": [
+     1,
+     0.3
+    ],
+    "dirt": 0.6,
+    "water": 0.5,
+    "rain": [
+     1,
+     0.6
+    ],
+    "wet": 1,
+    "sink": 1,
+    "tags": [
+     {
+      "s": "асфальт",
+      "t": "asph",
+      "dx": -120,
+      "dy": -200,
+      "at": 0.7,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Внизу чугунный корпус, а в нём — резиновая подушка с линзами.",
+   "props": {
+    "world": "koshglaz",
+    "cam": [
+     "cut",
+     "cut2"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "glow": 0.3,
+    "dirt": 0.6,
+    "water": 0.5,
+    "rain": 0.6,
+    "wet": 1,
+    "sink": 1,
+    "tags": [
+     {
+      "s": "чугунный корпус",
+      "t": "housing",
+      "dx": 60,
+      "dy": 170,
+      "at": 0.08,
+      "end": 1
+     },
+     {
+      "s": "резина",
+      "t": "pad",
+      "dx": -60,
+      "dy": -260,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "линза",
+      "t": "lens",
+      "dx": -40,
+      "dy": -330,
+      "at": 0.7,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Колесо давит сверху, и подушка уходит вниз, почти вровень с дорогой.",
+   "props": {
+    "world": "koshglaz",
+    "cam": [
+     "cut2",
+     "press"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "glow": 0.3,
+    "dirt": [
+     0.6,
+     0.35,
+     0.5,
+     0.9
+    ],
+    "water": 0.5,
+    "rain": 0.6,
+    "wet": 1,
+    "sink": 1,
+    "tags": [
+     {
+      "s": "колесо",
+      "t": "wheel",
+      "dx": -200,
+      "dy": -120,
+      "at": 0.1,
+      "end": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А над линзами — резиновые веки. Пока глаз ныряет, веко стирает с линзы грязь.",
+   "props": {
+    "world": "koshglaz",
+    "cam": [
+     "press",
+     "cutL"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "glow": 0.3,
+    "dirt": [
+     0.35,
+     0,
+     0.6,
+     0.9
+    ],
+    "water": 0.5,
+    "rain": [
+     0.6,
+     0.3
+    ],
+    "wet": 1,
+    "sink": 1,
+    "tags": [
+     {
+      "s": "веко",
+      "t": "lid",
+      "dx": -180,
+      "dy": -200,
+      "at": 0.12,
+      "end": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Воду для мытья даёт дождь: она копится на дне корпуса, и линза протирается мокрой.",
+   "props": {
+    "world": "koshglaz",
+    "cam": [
+     "cutL",
+     "water"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "glow": 0.3,
+    "dirt": 0,
+    "water": [
+     0.5,
+     1,
+     0,
+     0.5
+    ],
+    "rain": [
+     0.3,
+     1,
+     0,
+     0.3
+    ],
+    "wet": 1,
+    "sink": 1,
+    "tags": [
+     {
+      "s": "вода",
+      "t": "water",
+      "dx": 140,
+      "dy": 150,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "rain on road",
+      "at": 0.0,
+      "volume": 0.08,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Машина за машиной — глаз моргает и чистит себя сам. Без единой батарейки.",
+   "props": {
+    "world": "koshglaz",
+    "cam": [
+     "water",
+     "hook2"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "glow": [
+     0.3,
+     1
+    ],
+    "dirt": 0,
+    "water": 1,
+    "rain": [
+     1,
+     0.3
+    ],
+    "wet": 1,
+    "sink": [
+     1,
+     0.4
+    ],
+    "banner": "без батареек\nи проводов",
+    "bannerAt": 0.6,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "По легенде, Шоу спасли в тумане глаза кошки в свете фар. А сам он вспоминал блеск трамвайных рельсов. Кошка или рельсы — кому верите? Подпишись.",
+   "props": {
+    "world": "koshglaz",
+    "cam": [
+     "hook2",
+     "final"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "glow": 1,
+    "dirt": 0,
+    "water": 1,
+    "rain": [
+     0.3,
+     0,
+     0,
+     0.4
+    ],
+    "wet": [
+     1,
+     0.3
+    ],
+    "sink": [
+     0.4,
+     0
+    ],
+    "banner": "кошка\nили рельсы?",
+    "bannerAt": 0.62,
+    "bannerY": 230
+   }
+  }
+ ]
+}
