@@ -144,7 +144,7 @@
     ],
     "sounds": [
      {
-      "q": "water pouring into pool",
+      "q": "pouring water",
       "at": 0.2,
       "volume": 0.12,
       "len": 2.5
@@ -236,7 +236,7 @@
     ],
     "sounds": [
      {
-      "q": "water pouring into pool",
+      "q": "pouring water",
       "at": 0.25,
       "volume": 0.12,
       "len": 2.5
@@ -335,7 +335,7 @@
     ],
     "sounds": [
      {
-      "q": "water pouring into pool",
+      "q": "pouring water",
       "at": 0.15,
       "volume": 0.12,
       "len": 2.5
@@ -398,7 +398,7 @@
     ],
     "sounds": [
      {
-      "q": "water pouring into pool",
+      "q": "pouring water",
       "at": 0.1,
       "volume": 0.12,
       "len": 2.5
