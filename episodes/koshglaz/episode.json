@@ -7,15 +7,15 @@
  "stillPairs": false,
  "ambience": [
   {
-   "q": "countryside evening ambience",
+   "q": "crickets night ambience",
    "from": 0,
-   "to": 62,
+   "to": 10,
    "volume": 0.03
   },
   {
    "q": "light rain ambience",
-   "from": 17,
-   "to": 52,
+   "from": 3,
+   "to": 9,
    "volume": 0.03
   }
  ],
@@ -54,7 +54,7 @@
     "water": 0.5,
     "sounds": [
      {
-      "q": "car passing by slowly",
+      "q": "car passing",
       "at": 0.05,
       "volume": 0.12,
       "len": 3
@@ -153,7 +153,7 @@
     ],
     "sounds": [
      {
-      "q": "heavy rain on road",
+      "q": "rain on asphalt",
       "at": 0.0,
       "volume": 0.1,
       "len": 3
