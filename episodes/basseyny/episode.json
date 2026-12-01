@@ -1,0 +1,590 @@
+{
+ "title": "Топ-5 самых глубоких бассейнов мира",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "indoor swimming pool ambience",
+   "from": 0,
+   "to": 12,
+   "volume": 0.025
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Топ-5",
+   "*самых глубоких бассейнов*"
+  ],
+  "sub": "1-е место — 60 метров",
+  "fs": {
+   "world": "basseyny",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3,
+   "w1": 1,
+   "tw": 1,
+   "w5": 1,
+   "rec": 1,
+   "w4": 1,
+   "gt": 1,
+   "w3": 1,
+   "cv": 1,
+   "w2": 1,
+   "cmp": 1,
+   "rl1": 1,
+   "city": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Это бассейн глубиной с двадцатиэтажный дом.",
+   "props": {
+    "world": "basseyny",
+    "cam": [
+     "hook",
+     "hook1b"
+    ],
+    "tod": "morning",
+    "cont": false,
+    "camDur": 0.9,
+    "w1": 1,
+    "tw": [
+     0.25,
+     1,
+     0.0,
+     0.85
+    ],
+    "tags": [
+     {
+      "s": "60 м вниз",
+      "t": "w1",
+      "dx": -250,
+      "dy": -160,
+      "at": 0.25,
+      "end": 1
+     },
+     {
+      "s": "20 этажей",
+      "t": "tw",
+      "dx": -250,
+      "dy": -120,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "underwater bubbles",
+      "at": 0.0,
+      "volume": 0.12,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Топ-пять самых глубоких бассейнов мира — а на дне первого места спрятан целый город.",
+   "props": {
+    "world": "basseyny",
+    "cam": [
+     "hook1b",
+     "wide"
+    ],
+    "tod": "morning",
+    "cont": true,
+    "camDur": 0.8,
+    "w1": 1,
+    "tw": 1,
+    "banner": "топ-5\nсамых глубоких бассейнов мира",
+    "bannerAt": 0.02,
+    "bannerEnd": 0.75,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пятое место. Южная Корея, «Дип Стейшн»: тридцать шесть метров.",
+   "props": {
+    "world": "basseyny",
+    "cam": [
+     "wide",
+     "p5"
+    ],
+    "tod": "morning",
+    "cont": true,
+    "camDur": 0.55,
+    "w1": 1,
+    "tw": 1,
+    "w5": [
+     0,
+     1,
+     0.2,
+     0.75
+    ],
+    "rank": 5,
+    "rankTitle": "Deep Station, Корея",
+    "rankAt": 0.02,
+    "tags": [
+     {
+      "s": "36 м",
+      "t": "r5",
+      "dx": -230,
+      "dy": -140,
+      "at": 0.65,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water pouring into pool",
+      "at": 0.2,
+      "volume": 0.12,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Двадцать лет назад такая глубина была бы мировым рекордом.",
+   "props": {
+    "world": "basseyny",
+    "cam": [
+     "p5",
+     "p5b"
+    ],
+    "tod": "morning",
+    "cont": true,
+    "camDur": 0.9,
+    "w1": 1,
+    "tw": 1,
+    "w5": 1,
+    "rec": [
+     0,
+     1,
+     0.2,
+     0.6
+    ],
+    "rank": 5,
+    "rankTitle": "Deep Station, Корея",
+    "rankKeep": true,
+    "tags": [
+     {
+      "s": "рекорд 2004 года: 34,5 м",
+      "t": "rec5",
+      "dx": -120,
+      "dy": -260,
+      "at": 0.5,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Четвёртое. Италия, «Игрек сорок»: сорок два метра тёплой термальной воды.",
+   "props": {
+    "world": "basseyny",
+    "cam": [
+     "p5b",
+     "p4"
+    ],
+    "tod": [
+     "morning",
+     "day"
+    ],
+    "cont": true,
+    "camDur": 0.5,
+    "w1": 1,
+    "tw": 1,
+    "w5": 1,
+    "rec": 1,
+    "w4": [
+     0,
+     1,
+     0.25,
+     0.7
+    ],
+    "rank": 4,
+    "rankTitle": "Y-40, Италия",
+    "rankAt": 0.02,
+    "tags": [
+     {
+      "s": "42 м",
+      "t": "r4",
+      "dx": -230,
+      "dy": -140,
+      "at": 0.6,
+      "end": 1
+     },
+     {
+      "s": "вода +32 °C",
+      "t": "w4",
+      "dx": 200,
+      "dy": -200,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water pouring into pool",
+      "at": 0.25,
+      "volume": 0.12,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А сквозь толщу идёт стеклянный тоннель — гуляешь среди ныряльщиков и не мокнешь.",
+   "props": {
+    "world": "basseyny",
+    "cam": [
+     "p4",
+     "p4close"
+    ],
+    "tod": "day",
+    "cont": true,
+    "camDur": 0.6,
+    "w1": 1,
+    "tw": 1,
+    "w5": 1,
+    "rec": 1,
+    "w4": 1,
+    "gt": [
+     0,
+     1,
+     0.15,
+     0.55
+    ],
+    "rank": 4,
+    "rankTitle": "Y-40, Италия",
+    "rankKeep": true,
+    "tags": [
+     {
+      "s": "стеклянный тоннель",
+      "t": "tun4",
+      "dx": -60,
+      "dy": -300,
+      "at": 0.5,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Третье. Польша, «Дипспот»: сорок пять метров, а на глубине — настоящие подводные пещеры.",
+   "props": {
+    "world": "basseyny",
+    "cam": [
+     "p4close",
+     "p3"
+    ],
+    "tod": "day",
+    "cont": true,
+    "camDur": 0.6,
+    "w1": 1,
+    "tw": 1,
+    "w5": 1,
+    "rec": 1,
+    "w4": 1,
+    "gt": 1,
+    "w3": [
+     0,
+     1,
+     0.15,
+     0.5
+    ],
+    "cv": [
+     0,
+     1,
+     0.6,
+     0.9
+    ],
+    "rank": 3,
+    "rankTitle": "Deepspot, Польша",
+    "rankAt": 0.02,
+    "tags": [
+     {
+      "s": "45 м",
+      "t": "r3",
+      "dx": -230,
+      "dy": -140,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "пещеры",
+      "t": "cave3",
+      "dx": -200,
+      "dy": -200,
+      "at": 0.82,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water pouring into pool",
+      "at": 0.15,
+      "volume": 0.12,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Второе. Китай, «Дайвхаб»: сорок шесть метров. На полметра глубже Польши — и о нём почти никто не слышал.",
+   "props": {
+    "world": "basseyny",
+    "cam": [
+     "p3",
+     "p32"
+    ],
+    "tod": "day",
+    "cont": true,
+    "camDur": 0.5,
+    "w1": 1,
+    "tw": 1,
+    "w5": 1,
+    "rec": 1,
+    "w4": 1,
+    "gt": 1,
+    "w3": 1,
+    "cv": 1,
+    "w2": [
+     0,
+     1,
+     0.1,
+     0.4
+    ],
+    "cmp": [
+     0,
+     1,
+     0.45,
+     0.7
+    ],
+    "rank": 2,
+    "rankTitle": "DiveHub, Китай",
+    "rankAt": 0.02,
+    "tags": [
+     {
+      "s": "46 м",
+      "t": "b2",
+      "dx": -120,
+      "dy": -320,
+      "at": 0.38,
+      "end": 1
+     },
+     {
+      "s": "+0,5 м",
+      "t": "cmp2",
+      "dx": 120,
+      "dy": -180,
+      "at": 0.62,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water pouring into pool",
+      "at": 0.1,
+      "volume": 0.12,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И первое место. Дубай, «Дип Дайв»: шестьдесят метров! Четырнадцать миллионов литров — почти шесть олимпийских бассейнов.",
+   "props": {
+    "world": "basseyny",
+    "cam": [
+     "p32",
+     "p1"
+    ],
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": true,
+    "camDur": 0.5,
+    "w1": 1,
+    "tw": 1,
+    "w5": 1,
+    "rec": 1,
+    "w4": 1,
+    "gt": 1,
+    "w3": 1,
+    "cv": 1,
+    "w2": 1,
+    "cmp": 1,
+    "rl1": [
+     0,
+     1,
+     0.2,
+     0.55
+    ],
+    "rank": 1,
+    "rankTitle": "Deep Dive Dubai, ОАЭ",
+    "rankAt": 0.02,
+    "tags": [
+     {
+      "s": "60 м",
+      "t": "r1",
+      "dx": -230,
+      "dy": -140,
+      "at": 0.4,
+      "end": 1
+     },
+     {
+      "s": "14 млн литров",
+      "t": "w1",
+      "dx": 200,
+      "dy": -220,
+      "at": 0.65,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А на дне — затонувший город: заброшенная квартира, библиотека и даже бильярдный стол.",
+   "props": {
+    "world": "basseyny",
+    "cam": [
+     "p1",
+     "p1city"
+    ],
+    "tod": "golden",
+    "cont": true,
+    "camDur": 0.7,
+    "w1": 1,
+    "tw": 1,
+    "w5": 1,
+    "rec": 1,
+    "w4": 1,
+    "gt": 1,
+    "w3": 1,
+    "cv": 1,
+    "w2": 1,
+    "cmp": 1,
+    "rl1": 1,
+    "city": [
+     0,
+     1,
+     0.15,
+     0.4
+    ],
+    "rank": 1,
+    "rankTitle": "Deep Dive Dubai, ОАЭ",
+    "rankKeep": true,
+    "tags": [
+     {
+      "s": "квартира",
+      "t": "house1",
+      "dx": -120,
+      "dy": -330,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "библиотека",
+      "t": "shelf1",
+      "dx": 60,
+      "dy": -420,
+      "at": 0.62,
+      "end": 1
+     },
+     {
+      "s": "бильярд",
+      "t": "table1",
+      "dx": 60,
+      "dy": -260,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "underwater bubbles",
+      "at": 0.1,
+      "volume": 0.1,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Нырнули бы до самого дна? Или хватит стеклянного тоннеля?",
+   "props": {
+    "world": "basseyny",
+    "cam": [
+     "p1city",
+     "wide"
+    ],
+    "tod": "golden",
+    "cont": true,
+    "camDur": 0.9,
+    "w1": 1,
+    "tw": 1,
+    "w5": 1,
+    "rec": 1,
+    "w4": 1,
+    "gt": 1,
+    "w3": 1,
+    "cv": 1,
+    "w2": 1,
+    "cmp": 1,
+    "rl1": 1,
+    "city": 1,
+    "rank": 1,
+    "rankTitle": "Deep Dive Dubai, ОАЭ",
+    "rankKeep": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись.",
+   "props": {
+    "world": "basseyny",
+    "cam": [
+     "wide",
+     "wide"
+    ],
+    "tod": "golden",
+    "cont": true,
+    "camDur": 0.45,
+    "w1": 1,
+    "tw": 1,
+    "w5": 1,
+    "rec": 1,
+    "w4": 1,
+    "gt": 1,
+    "w3": 1,
+    "cv": 1,
+    "w2": 1,
+    "cmp": 1,
+    "rl1": 1,
+    "city": 1,
+    "rank": 1,
+    "rankTitle": "Deep Dive Dubai, ОАЭ",
+    "rankKeep": true
+   }
+  }
+ ]
+}
