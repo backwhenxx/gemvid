@@ -194,7 +194,7 @@ export function build(scene, sky) {
     const mt = sm(q.mt ?? 0), depth = 0 - ST.m3.y0 - 0.1; tapeM.scale.y = Math.max(0.001, depth * mt); tapeM.visible = tapeCap.visible = mt > 0.005;
     const ar = q.arc ?? 0; arches.forEach((ag, k) => { const u = sm(ar * 2.2 - k * 0.075); ag.visible = u > 0.003; ag.scale.set(1, Math.max(0.001, u), 1); });
     const ck = sm(q.ck ?? 0); pitch.visible = ck > 0.003; pitch.scale.set(Math.max(0.001, ck), 1, Math.max(0.001, ck)); wickets.forEach((w) => { w.visible = ck > 0.5; w.scale.y = Math.max(0.001, sm((ck - 0.5) / 0.5)); });
-    const rn = q.rain ?? 0; rainCloud.visible = rn > 0.003; rainCloud.scale.setScalar(Math.max(0.001, 0.4 + 0.6 * sm(rn * 3))); rainCloud.position.y = 9 + 3 * (1 - sm(rn * 3));
+    const rn = q.rain ?? 0; rainCloud.visible = rn > 0.003 && rn < 0.999; rainCloud.scale.setScalar(Math.max(0.001, 0.4 + 0.6 * sm(rn * 3))); rainCloud.position.y = 9 + 3 * (1 - sm(rn * 3)) + 6 * sm((rn - 0.7) / 0.3); rainCloud.position.x = XC - 30 * sm((rn - 0.7) / 0.3);
     const ri = sm(rn * 3) * (1 - sm((rn - 0.75) / 0.25));
     drops.forEach((m) => { const u = ((t * 0.9 + m.userData.ph) % 1 + 1) % 1; m.position.set(XC + m.userData.x - u * 0.8, 8.4 - u * 8.2, ZC + m.userData.z); m.rotation.z = 0.1; m.visible = ri > 0.02 && u > 0.04 && u < 0.96; });
     rainMat.opacity = 0.55 * ri;
