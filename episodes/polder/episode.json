@@ -9,26 +9,14 @@
   {
    "q": "countryside birds",
    "from": 0,
-   "to": 3,
-   "volume": 0.025
+   "to": 11,
+   "volume": 0.022
   },
   {
    "q": "light rain",
    "from": 4,
    "to": 4,
-   "volume": 0.03
-  },
-  {
-   "q": "wind blowing",
-   "from": 5,
-   "to": 7,
-   "volume": 0.02
-  },
-  {
-   "q": "countryside birds",
-   "from": 8,
-   "to": 11,
-   "volume": 0.02
+   "volume": 0.035
   }
  ],
  "cover": {
@@ -193,14 +181,6 @@
       "dy": -220,
       "at": 0.3,
       "end": 1.0
-     }
-    ],
-    "sounds": [
-     {
-      "q": "rain on grass",
-      "at": 0.0,
-      "volume": 0.1,
-      "len": 3
      }
     ]
    }

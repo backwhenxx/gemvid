@@ -37,7 +37,7 @@ export function surf(x, s = 0) {
   return 1.9;
 }
 const COL = {grass: '#8fbf5a', grass2: '#a6c866', dike: '#9fc06a', dikeCut: '#a08a6c', peat: '#5a4032', clay: '#8d918a', sand: '#e2c896',
-  brickM: '#7a4a3c', brick: '#9a5a48', brickIn: '#b48a72', cutC: '#8a6a5a', thatch: '#5e5348', stock: '#ece4d2', lattice: '#6e4a33', cloth: '#f1e6cc', redS: '#c8453a',
+  brickM: '#7a4a3c', brick: '#9a5a48', brickIn: '#e0c2a4', cutC: '#8a6a5a', thatch: '#5e5348', stock: '#ece4d2', lattice: '#6e4a33', cloth: '#f1e6cc', redS: '#c8453a',
   wheel: '#8a5a3a', sea: '#d8453a', hull: '#2f4a6a', cabin: '#f0e8d8', gearC: '#c9a24a', church: '#d9cbb4', spire: '#4a5260'};
 
 export const T = {
@@ -202,16 +202,17 @@ export function build(scene, sky) {
       add(new THREE.TorusGeometry(0.9, 0.08, 6, 16), 'woodDark', x, y0 + 1.2, z - 12.1); for (let i = 0; i < 4; i++) box(1.8, 0.1, 0.1, 'woodDark', x, y0 + 1.2, z - 12.1, {rot: [0, 0, i * Math.PI / 4], r: 0.02}); }
     if (o.cut) {
       const kg = new THREE.Group(); kg.position.set(x, 0, z); scene.add(kg);
-      cyl(0.22, 0.22, H + 0.4, 'woodDark', 0, y0 + H / 2, 0, {parent: kg, seg: 8});
+      cyl(0.3, 0.3, H + 0.4, 'wood', 0, y0 + H / 2, 0, {parent: kg, seg: 8});
       const gear = (r, n, w, parent, horiz) => { const g = new THREE.Group(); parent.add(g); cyl(r, r, w, 'gearC', 0, 0, 0, {parent: g, seg: 20, rot: horiz ? [0, 0, 0] : [Math.PI / 2, 0, 0]});
         for (let i = 0; i < n; i++) { const a = i / n * Math.PI * 2; if (horiz) box(0.14, w + 0.16, 0.14, 'gearC', (r + 0.06) * Math.cos(a), 0.08 * 0, (r + 0.06) * Math.sin(a), {parent: g, r: 0.02}); else box(0.14, 0.14, w + 0.16, 'gearC', (r + 0.06) * Math.cos(a), (r + 0.06) * Math.sin(a), 0, {parent: g, r: 0.02}); } return g; };
       const wall = gear(0.9, 14, 0.3, kg, true); wall.position.y = y0 + 12.45;
       const crown = gear(1.0, 16, 0.3, kg, true); crown.position.y = y0 + 1.25;
       const brake = gear(1.6, 24, 0.3, scene, false); brake.position.set(x, HY, z + 1.05);
       const pin = gear(0.7, 12, 0.3, scene, false); pin.position.set(x, m0.cy, z + 1.15);
-      cyl(0.2, 0.2, -0.95 - (z + 1.15) + 0.6, 'woodDark', x, m0.cy, (z + 1.15 - 0.95) / 2, {rot: [Math.PI / 2, 0, 0], seg: 8});
+      cyl(0.24, 0.24, -0.95 - (z + 1.15) + 0.6, 'wood', x, m0.cy, (z + 1.15 - 0.95) / 2, {rot: [Math.PI / 2, 0, 0], seg: 8});
       for (const yy of [4.5, 9]) cyl(rAt(yy) - 0.27, rAt(yy) - 0.27, 0.2, 'wood', x, y0 + yy, z, {seg: 20, ts: Math.PI / 2, tl: Math.PI, cast: false});
       inner.kg = kg; inner.brake = brake; inner.pin = pin; inner.front = front;
+      inner.fm = []; front.traverse((o2) => { if (o2.isMesh) { o2.material = o2.material.clone(); o2.material.transparent = true; inner.fm.push(o2.material); } });
     }
     return front;
   };
@@ -267,7 +268,7 @@ export function build(scene, sky) {
         const y = m.cy + (R - 0.42) * Math.sin(ang); const on = ang > -Math.PI / 2 - 0.15 && ang < oa && y > lowL - 0.6;
         p.visible = on; if (on) { const k = sm((ang + Math.PI / 2 + 0.15) / 0.3) * sm((oa - ang) / 0.25); p.position.set(m.x + (R - 0.42) * Math.cos(ang), y, -0.95); p.rotation.z = ang; p.scale.set(Math.max(0.05, k), 1, 1); } }); });
     // разрез мельницы 1: передняя половина башни и колпака уходит вверх
-    const k = sm(cut); inner.front.visible = cut < 0.995; inner.front.position.y = 34 * k; inner.front.position.z = 3 * k;
+    const k = sm(cut); inner.front.visible = cut < 0.98; inner.fm.forEach((m) => { m.opacity = 1 - k; m.depthWrite = k < 0.5; });
     inner.kg.rotation.y = a * 1.3; inner.brake.rotation.z = a; inner.pin.rotation.z = wa;
     gearMat.emissive && gearMat.emissive.setRGB(0.3 * (q.gear ?? 0), 0.2 * (q.gear ?? 0), 0);
     peatMat.color.copy(peatC0).lerp(peatC1, sm(q.peat ?? 0));
