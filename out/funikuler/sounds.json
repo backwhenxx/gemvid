@@ -1,0 +1,47 @@
+[
+ {
+  "file": "snd/amb_eee1249c06.wav",
+  "q": "seagulls",
+  "title": "Seagulls / gaviotas clean wildtrack.WAV",
+  "creator": "Soojay",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Soojay/sounds/462462"
+ },
+ {
+  "file": "snd/amb_7015b91408.wav",
+  "q": "sea waves",
+  "title": "Sea - Waves - Wind.wav",
+  "creator": "Globofonia",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Globofonia/sounds/547011"
+ },
+ {
+  "file": "snd/sfx_1ea688b288.wav",
+  "q": "cable car",
+  "title": "SF CABLE CAR TROLLEY.wav",
+  "creator": "jlfenton",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/jlfenton/sounds/632753"
+ },
+ {
+  "file": "snd/sfx_08f37ae6b8.wav",
+  "q": "water pouring",
+  "title": "Water Pouring Over Ice.aif",
+  "creator": "ftpalad",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/ftpalad/sounds/119939"
+ },
+ {
+  "file": "snd/sfx_88d39de5ec.wav",
+  "q": "bell ring",
+  "title": "service bell ring",
+  "creator": "AlaskaRobotics",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/AlaskaRobotics/sounds/221515"
+ }
+]
