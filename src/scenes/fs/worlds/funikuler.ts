@@ -61,19 +61,19 @@ export const T = {
   sea: [-46, 0.2, 4],
 };
 export const CAMS = {
-  rideHook: ride([5.6, 5.0, 10.5], [0.6, 0.1, 0]),
-  rideA: ride([4.2, 4.0, 8.2]),
-  rideLow: ride([2.4, 1.8, 4.8], [0.15, -0.3, 0]),
-  side: {pos: [7, 40, 38], look: [1, 21, -2], fov: 40},
+  rideHook: ride([5.6, 5.0, 10.5], [0.6, 1.6, 0]),
+  rideA: ride([4.2, 4.0, 8.2], [0.3, 1.5, 0]),
+  rideLow: ride([2.4, 1.8, 4.8], [0.15, 0.5, 0]),
+  side: {pos: [7, 40, 38], look: [1, 26, -2], fov: 40},
   wheel: {pos: add3(WTW, [-2.6, 3.8, 7.6]), look: add3(WTW, [-1.6, -0.2, 0]), fov: 40},
-  wide: {pos: [30, 58, 50], look: [-4, 17, -3], fov: 40},
-  top: {pos: add3(TOPC, [3.0, 3.0, 6.6]), look: add3(TOPC, [-0.2, 0.2, 0]), fov: 40},
+  wide: {pos: [30, 58, 50], look: [-4, 23, -3], fov: 40},
+  top: {pos: add3(TOPC, [3.0, 3.0, 6.6]), look: add3(TOPC, [-0.2, 1.0, 0]), fov: 40},
   town: {pos: [27, 50, 15], look: [38, 40.5, -9], fov: 40},
-  tankA: {pos: add3(TOPC, [0.4, 1.6, 5.2]), look: add3(TOPC, [-0.15, 0.0, 0]), fov: 40},
-  tankA2: {pos: add3(TOPC, [2.0, 2.2, 5.6]), look: add3(TOPC, [0.35, 0.4, 0]), fov: 40},
-  over: {pos: [30, 62, 40], look: [-8, 12, -3], fov: 40},
-  end: {pos: [32, 60, 38], look: [-20, 8, -4], fov: 40},
-  final: {pos: [-13, 14, 15], look: [-27, 2.4, -3], fov: 40},
+  tankA: {pos: add3(TOPC, [0.4, 1.6, 5.2]), look: add3(TOPC, [-0.15, 0.7, 0]), fov: 40},
+  tankA2: {pos: add3(TOPC, [2.0, 2.2, 5.6]), look: add3(TOPC, [0.35, 1.1, 0]), fov: 40},
+  over: {pos: [30, 62, 40], look: [-8, 18, -3], fov: 40},
+  end: {pos: [32, 60, 38], look: [-20, 13, -4], fov: 40},
+  final: {pos: [-13, 14, 15], look: [-27, 5.5, -3], fov: 40},
   cover: ride([4.6, 3.8, 8.6]),
 };
 
@@ -122,7 +122,7 @@ export function build(scene, sky) {
   const shed = (lx0, lx1) => { const a = loc(lx0, 0, 0), b = loc(lx1, 0, 0), y = Math.max(a[1], b[1]) + 1.45;
     for (const x of [a[0] + 0.2, b[0] - 0.2]) for (const z of [0.2 - 0.5, ZB - 0.85]) { const yb = Math.min(S(x, z), trackY(x) - 0.3); box(0.12, y - yb, 0.12, 'cabR', x, (y + yb) / 2, z, {r: 0.02}); }
     box(b[0] - a[0] + 0.6, 0.12, 3.0, 'roofS', (a[0] + b[0]) / 2, y + 0.06, ZC, {r: 0.03}); };
-  shed(LT - 0.6, LT + 2.6); shed(-2.6, 0.2);
+  shed(-2.6, 0.2);
   const H = (x, z, sc, ry, wall, seed) => { const g = new THREE.Group(); g.position.set(x, S(x, z) - 0.05, z); g.rotation.y = ry; g.scale.setScalar(sc); scene.add(g); house(K, 0, -1.6, 1.6, {parent: g, wall}); return g; };
   H(31.6, -3.4, 0.42, 0, 'stoneH', 1); H(-29.6, -6.2, 0.4, 0, 'stoneH', 2);
   // Линтон наверху и Линмут внизу
