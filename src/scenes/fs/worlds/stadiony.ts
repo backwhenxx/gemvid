@@ -6,7 +6,7 @@
 import * as THREE from 'three';
 import {makeKit, cutFace, ground, hills, rnd, sm, lerp, hash3, vnoise} from '../kit';
 
-const Z = -10, XC = -31, ZC = -16;
+const Z = -10, XC = 64, ZC = -16;
 // стадионы ряда: x, Rf — край поля, Ro — внешний край трибун, H — высота, kz — сплюснутость, y0 — уровень поля
 export const ST = {
   o5: {x: -6, Rf: 2.5, Rm: 4.4, Ro: 6.0, H: 2.0, kz: 0.86, y0: 0.06},
@@ -38,12 +38,12 @@ export const T = {
 export const CAMS = {
   hook: {pos: [XC + 9, 9.5, ZC + 17], look: [XC, 0.8, ZC], fov: 42},
   hook1b: {pos: [XC + 13, 13, ZC + 24], look: [XC, 1.0, ZC], fov: 42},
-  wide: {pos: [58, 17, 26], look: [16, 0.5, -11], fov: 42},
+  wide: {pos: [60, 19, 16], look: [16, 0, -10], fov: 42},
   o5: {pos: [-6 + 3, 10, Z + 17], look: [-6, 0.6, Z], fov: 40},
   o5b: {pos: [-6 + 8, 8, Z + 14], look: [-6, 0.5, Z], fov: 40},
   b4: {pos: [10 - 3, 10, Z + 18], look: [8, 0.6, Z], fov: 42},
   b4b: {pos: [10 + 3, 11, Z + 17], look: [10, 0.6, Z], fov: 40},
-  m3: {pos: [26.5 + 1.5, 2.2, Z + 15], look: [26.5, 0.5, Z], fov: 40},
+  m3: {pos: [26.5 + 1.5, 4.0, Z + 16], look: [26.5, 0.3, Z], fov: 40},
   m3b: {pos: [26.5 + 2.5, 11.5, Z + 13], look: [26.5, -0.6, Z], fov: 40},
   r2: {pos: [43.5 + 3, 11, Z + 19], look: [43.5, 1.0, Z], fov: 42},
   r2b: {pos: [43.5 - 4, 8, Z + 16], look: [43.5, 1.6, Z], fov: 42},
@@ -59,13 +59,13 @@ export function build(scene, sky) {
     turf: '#6fae4f', turf2: '#83bf5c', wet: '#4f7f4a', pitchC: '#d9c08a', track: '#c8664a', conc: '#d8d2c6', concD: '#b9b2a6', roofW: '#f6f2ea', lot: '#8a8d96',
     scarlet: '#c0392b', navy: '#2c4f8c', maize: '#f2c230', rung: '#e9e4d8', hA: '#e8b04a', hB: '#d9714f', hC: '#6fa8c9', hD: '#efe2c6', hE: '#88b87a', rainC: '#8a93a6', ledC: '#fff2c4'});
   const {add, box, cyl, blob, tree, cloud, smoke} = Kc;
-  cutFace(Kc, LAYERS, (k, x) => B[k](x), -70, 70, []);
-  ground(Kc, S, 'grass', -70, 70, -40, 1.0);
+  cutFace(Kc, LAYERS, (k, x) => B[k](x), -70, 100, []);
+  ground(Kc, S, 'grass', -70, 100, -40, 1.0);
   hills(Kc, 'hillMid', -39.5, -80, (x, z) => S(x, -40) - 0.3 + 5 * sm((-z - 40) / 30) * (0.55 + 0.45 * Math.sin(x * 0.07 + 0.8)) + vnoise(x * 0.12, 0, z * 0.12), 3);
   hills(Kc, 'hillFar', -76, -170, (x, z) => 3 + 12 * sm((-z - 76) / 60) * (0.55 + 0.45 * Math.sin(x * 0.04 + 2.5)) + 2 * vnoise(x * 0.06, 3, z * 0.06), 6);
-  { const r = rnd(3); for (let i = 0; i < 26; i++) { const x = lerp(-66, 66, r()), y = lerp(-9, -1.8, r()), rr = 0.2 + r() * 0.35; add(blob(rr, i, 0.25, 1.3, 1.3, 0.8, 0.5), 'stone', x, y, 0.02, {cast: false, rot: [0, 0, r() * 3]}); } }
+  { const r = rnd(3); for (let i = 0; i < 26; i++) { const x = lerp(-66, 96, r()), y = lerp(-9, -1.8, r()), rr = 0.2 + r() * 0.35; add(blob(rr, i, 0.25, 1.3, 1.3, 0.8, 0.5), 'stone', x, y, 0.02, {cast: false, rot: [0, 0, r() * 3]}); } }
   // дорога вдоль ряда и машины
-  box(140, 0.12, 3.2, 'asphalt', 0, 0.08, -1.8, {r: 0.02, cast: false}); for (let x = -68; x < 68; x += 2.4) box(1.1, 0.03, 0.14, 'white', x, 0.155, -1.8, {cast: false});
+  box(170, 0.12, 3.2, 'asphalt', 15, 0.08, -1.8, {r: 0.02, cast: false}); for (let x = -68; x < 98; x += 2.4) box(1.1, 0.03, 0.14, 'white', x, 0.155, -1.8, {cast: false});
   const cars = []; for (let i = 0; i < 12; i++) { const c = new THREE.Group(); scene.add(c); const bus = i % 4 === 0;
     box(bus ? 1.8 : 0.9, bus ? 0.6 : 0.38, 0.55, bus ? 'white' : ['red', 'white', 'carBody', 'dark'][i % 4], 0, bus ? 0.44 : 0.33, 0, {parent: c, r: 0.08});
     box(bus ? 1.6 : 0.5, bus ? 0.2 : 0.26, 0.57, 'glassDark', bus ? 0 : -0.05, bus ? 0.58 : 0.6, 0, {parent: c, r: 0.04}); cars.push(c); }
@@ -155,17 +155,17 @@ export function build(scene, sky) {
       for (let i = 0; i < Math.floor(w / 0.5); i++) for (let j = 0; j < Math.floor(d / 0.65); j++) if (r() < 0.75) box(0.36, 0.2, 0.22, carC[Math.floor(r() * 6)], cx - w / 2 + 0.3 + i * 0.5, S(cx, cz) + 0.17, cz - d / 2 + 0.33 + j * 0.65, {r: 0.04, cast: false}); } }
   // деревья между стадионами и вдоль дороги
   { const r = rnd(41); let n = 0;
-    for (let i = 0; i < 1500 && n < 60; i++) { const x = lerp(-66, 66, r()), z = lerp(-36, -3.6, r());
+    for (let i = 0; i < 1500 && n < 60; i++) { const x = lerp(-66, 96, r()), z = lerp(-36, -3.6, r());
       if (Object.values(ST).some((s) => Math.hypot(x - s.x, (z - s.z) / s.kz) < s.Ro + 1.4)) continue;
       if ([[-6, -18.6, 9, 2.6], [10, -18.8, 9, 2.6], [26.5, -18.8, 9, 2.6], [2, -4.3, 4.5, 1.3], [18.2, -4.3, 4.6, 1.3], [35, -4.3, 4.5, 1.3]].some(([cx, cz, w, d]) => Math.abs(x - cx) < w / 2 + 0.6 && Math.abs(z - cz) < d / 2 + 0.6)) continue;
-      if (x < -12 && x > -52 && z > -30 && z < -4 && r() < 0.7) continue;
+      if (x > 53 && x < 96 && z > -30 && z < -4 && r() < 0.7) continue;
       tree(x, S(x, z) - 0.03, z, 0.6 + r() * 0.3, 0.42 + r() * 0.2, n + 300); n++; } }
-  // Ахмедабад вокруг Моди: пёстрые дома с плоскими крышами
+  // Ахмедабад вокруг Моди (справа от ряда — №1 в конце, перелёты короче): пёстрые дома с плоскими крышами
   const winsMat = {emissive: 1, win: 1, ei: 0.7};
   { const r = rnd(21); let n = 0;
     for (let i = 0; i < 3000 && n < 44; i++) {
-      const x = lerp(-66, -14, r()), z = lerp(-36, -4.2, r()), w = 1.2 + r() * 1.1, d = 1.2 + r() * 1.0, h = 0.8 + r() * 1.4;
-      if (Math.hypot(x - XC, z - ZC) < ST.n1.Ro + 1.5 + w * 0.7) continue; if (x > -14.5 - w) continue;
+      const x = lerp(54, 97, r()), z = lerp(-36, -4.2, r()), w = 1.2 + r() * 1.1, d = 1.2 + r() * 1.0, h = 0.8 + r() * 1.4;
+      if (Math.hypot(x - XC, z - ZC) < ST.n1.Ro + 1.5 + w * 0.7) continue; if (x < 52.5 + w) continue;
       const y0 = S(x, z); box(w, h, d, ['hA', 'hB', 'hC', 'hD', 'hE'][n % 5], x, y0 + h / 2 - 0.05, z, {r: 0.04}); box(w + 0.08, 0.12, d + 0.08, 'white', x, y0 + h, z, {r: 0.02});
       for (let c = 0; c < Math.max(1, Math.floor(w / 0.6)); c++) if (hash3(n, c, 2) > 0.3) box(0.26, 0.32, 0.05, 'glass', x - w / 2 + 0.4 + c * 0.6, y0 + h * 0.55, z + d / 2 + 0.03, {r: 0.01, cast: false, mat: winsMat});
       n++; } }
@@ -194,13 +194,13 @@ export function build(scene, sky) {
     const mt = sm(q.mt ?? 0), depth = 0 - ST.m3.y0 - 0.1; tapeM.scale.y = Math.max(0.001, depth * mt); tapeM.visible = tapeCap.visible = mt > 0.005;
     const ar = q.arc ?? 0; arches.forEach((ag, k) => { const u = sm(ar * 2.2 - k * 0.075); ag.visible = u > 0.003; ag.scale.set(1, Math.max(0.001, u), 1); });
     const ck = sm(q.ck ?? 0); pitch.visible = ck > 0.003; pitch.scale.set(Math.max(0.001, ck), 1, Math.max(0.001, ck)); wickets.forEach((w) => { w.visible = ck > 0.5; w.scale.y = Math.max(0.001, sm((ck - 0.5) / 0.5)); });
-    const rn = q.rain ?? 0; rainCloud.visible = rn > 0.003 && rn < 0.999; rainCloud.scale.setScalar(Math.max(0.001, 0.4 + 0.6 * sm(rn * 3))); rainCloud.position.y = 9 + 3 * (1 - sm(rn * 3)) + 6 * sm((rn - 0.7) / 0.3); rainCloud.position.x = XC - 30 * sm((rn - 0.7) / 0.3);
+    const rn = q.rain ?? 0; rainCloud.visible = rn > 0.003 && rn < 0.999; rainCloud.scale.setScalar(Math.max(0.001, 0.4 + 0.6 * sm(rn * 3))); rainCloud.position.y = 9 + 3 * (1 - sm(rn * 3)) + 6 * sm((rn - 0.7) / 0.3); rainCloud.position.x = XC + 30 * sm((rn - 0.7) / 0.3);
     const ri = sm(rn * 3) * (1 - sm((rn - 0.75) / 0.25));
     drops.forEach((m) => { const u = ((t * 0.9 + m.userData.ph) % 1 + 1) % 1; m.position.set(XC + m.userData.x - u * 0.8, 8.4 - u * 8.2, ZC + m.userData.z); m.rotation.z = 0.1; m.visible = ri > 0.02 && u > 0.04 && u < 0.96; });
     rainMat.opacity = 0.55 * ri;
     wetMat.opacity = 0.85 * Math.min(sm(rn * 2.2), 1 - sm(q.dry ?? 0)); wet.visible = wetMat.opacity > 0.005;
     ledMat.emissiveIntensity = 0.4 + 3.0 * sm(q.led ?? 0);
-    cars.forEach((c, i) => { const dir = i % 2 ? -1 : 1, u = ((t * 0.03 + i * 0.11) % 1 + 1) % 1; c.position.set(dir * lerp(-68, 68, u), 0.08, -1.8 + dir * 0.75); c.rotation.y = dir > 0 ? 0 : Math.PI; });
+    cars.forEach((c, i) => { const dir = i % 2 ? -1 : 1, u = ((t * 0.03 + i * 0.11) % 1 + 1) % 1; c.position.set(15 + dir * lerp(-83, 83, u), 0.08, -1.8 + dir * 0.75); c.rotation.y = dir > 0 ? 0 : Math.PI; });
   };
   animate({t: 0});
   return {animate, T, wins: Kc.wins, lamps: Kc.lamps};
