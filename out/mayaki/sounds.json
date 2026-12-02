@@ -1,0 +1,29 @@
+[
+ {
+  "file": "snd/amb_c4e2f48a33.wav",
+  "q": "ocean waves shore",
+  "title": "Ocean Noise - Surf",
+  "creator": "amholma",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/amholma/sounds/372181"
+ },
+ {
+  "file": "snd/amb_eee1249c06.wav",
+  "q": "seagulls",
+  "title": "Seagulls / gaviotas clean wildtrack.WAV",
+  "creator": "Soojay",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Soojay/sounds/462462"
+ },
+ {
+  "file": "snd/sfx_cd767a8bfc.wav",
+  "q": "foghorn",
+  "title": "Foghorn *4 BLASTS*",
+  "creator": "SoundsExciting",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/SoundsExciting/sounds/543897"
+ }
+]
