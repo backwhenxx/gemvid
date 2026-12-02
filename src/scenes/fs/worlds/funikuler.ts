@@ -29,18 +29,20 @@ export const caAt = (t) => {
 };
 const carC = (s, z) => { const p = at(s, z); return [p[0], p[1] + 0.6, z]; };
 const add3 = (a, b) => [a[0] + b[0], a[1] + b[1], a[2] + b[2]];
-const ride = (off, lk = [0.2, 0.2, 0], fov = 40) => (t) => { const c = carC(caAt(t), ZA); return {pos: add3(c, off), look: add3(c, lk), fov}; };
+const ride = (off, lk = [0.3, 0.2, 0], fov = 40) => (t) => { const c = carC(caAt(t), ZA); return {pos: add3(c, off), look: add3(c, lk), fov}; };
 
 // ── рельеф: скала 156 м, внизу Линмут у моря, наверху Линтон; вдоль пути — выемка/насыпь
 const C0 = (x, z) => {
-  let h = 0.35 + 39 * sm((x + 30) / 60) + 1.8 * vnoise(x * 0.12, 1, z * 0.12) * sm((x + 28) / 6) * sm((32 - x) / 6)
+  let h = 0.35 + 39 * sm((x + 32) / 66) + 1.8 * vnoise(x * 0.12, 1, z * 0.12) * sm((x + 28) / 6) * sm((20 - x) / 6) * sm((-z - 1) / 4) - 1.5 * sm(z / 8) * sm((x + 30) / 4) * sm((34 - x) / 4)
     + 10 * sm((-z - 25) / 35) * (0.6 + 0.4 * Math.sin(x * 0.07));
   if (x < -36) h -= 2.95 * sm((-36 - x) / 14);
   return h;
 };
 export function S(x, z) {
   const w = sm((Math.abs(z - ZC) - 2.0) / 3), inR = sm((x - X0 + 1) / 2) * sm((X0 + DX + 1 - x) / 2);
-  return lerp(trackY(x) - 0.9, C0(x, z), 1 - (1 - w) * inR);
+  let h = lerp(trackY(x) - 0.9, C0(x, z), 1 - (1 - w) * inR);
+  if (z > 0) h = lerp(h, Math.min(h, trackY(x) - 0.9 - 0.3 * z), inR * sm(z / 2)); // впереди пути склон уходит вниз — вагоны видно спереди
+  return h;
 }
 const TOPC = carC(0.97, ZA), BOTB = carC(0.03, ZB);
 const WTW = loc(WT, 0.05, ZC);
@@ -59,20 +61,20 @@ export const T = {
   sea: [-46, 0.2, 4],
 };
 export const CAMS = {
-  rideHook: ride([3.4, 2.1, 6.6], [0.4, 0.2, 0]),
-  rideA: ride([2.3, 1.3, 5.0]),
-  rideLow: ride([1.25, 0.15, 2.7], [0.05, -0.35, 0]),
-  side: {pos: [4, 27, 30], look: [1, 21, -2], fov: 40},
-  wheel: {pos: add3(WTW, [-1.6, 2.4, 5.0]), look: add3(WTW, [-1.3, -0.2, 0]), fov: 40},
-  wide: {pos: [31, 35, 42], look: [-3, 17, -3], fov: 40},
-  top: {pos: add3(TOPC, [2.4, 1.5, 4.6]), look: add3(TOPC, [-0.2, 0.2, 0]), fov: 40},
-  town: {pos: [29, 46, 11], look: [37, 40.5, -9], fov: 40},
-  tankA: {pos: add3(TOPC, [0.2, 0.6, 3.4]), look: add3(TOPC, [-0.15, 0.15, 0]), fov: 40},
-  tankA2: {pos: add3(TOPC, [1.5, 1.4, 3.8]), look: add3(TOPC, [0.35, 0.45, 0]), fov: 40},
-  over: {pos: [36, 50, 26], look: [-6, 14, -3], fov: 40},
-  end: {pos: [40, 49, 23], look: [-18, 10, -4], fov: 40},
-  final: {pos: [-16, 8, 11], look: [-27, 2.4, -3], fov: 40},
-  cover: {pos: [2.5, 27.5, 9.5], look: [-1.2, 22.6, ZA], fov: 40},
+  rideHook: ride([5.6, 5.0, 10.5], [0.6, 0.1, 0]),
+  rideA: ride([4.2, 4.0, 8.2]),
+  rideLow: ride([2.4, 1.8, 4.8], [0.15, -0.3, 0]),
+  side: {pos: [7, 40, 38], look: [1, 21, -2], fov: 40},
+  wheel: {pos: add3(WTW, [-2.6, 3.8, 7.6]), look: add3(WTW, [-1.6, -0.2, 0]), fov: 40},
+  wide: {pos: [30, 58, 50], look: [-4, 17, -3], fov: 40},
+  top: {pos: add3(TOPC, [3.0, 3.0, 6.6]), look: add3(TOPC, [-0.2, 0.2, 0]), fov: 40},
+  town: {pos: [27, 50, 15], look: [38, 40.5, -9], fov: 40},
+  tankA: {pos: add3(TOPC, [0.4, 1.6, 5.2]), look: add3(TOPC, [-0.15, 0.0, 0]), fov: 40},
+  tankA2: {pos: add3(TOPC, [2.0, 2.2, 5.6]), look: add3(TOPC, [0.35, 0.4, 0]), fov: 40},
+  over: {pos: [30, 62, 40], look: [-8, 12, -3], fov: 40},
+  end: {pos: [32, 60, 38], look: [-20, 8, -4], fov: 40},
+  final: {pos: [-13, 14, 15], look: [-27, 2.4, -3], fov: 40},
+  cover: ride([4.6, 3.8, 8.6]),
 };
 
 export function build(scene, sky) {
@@ -83,14 +85,14 @@ export function build(scene, sky) {
   const {add, box, cyl, tube, blob, tree, cloud, M} = K;
 
   // ── земля, пляж, срез, море
-  ground(K, S, 'grass', -38, 75, -90, 0.8);
-  { const nx = 28, nz = 112, P = [], I = []; for (let j = 0; j <= nz; j++) for (let i = 0; i <= nx; i++) { const x = lerp(-62, -38, i / nx), z = lerp(0, -90, j / nz); P.push(x, Math.max(S(x, z), -2.6), z); }
+  ground(K, (x, z) => S(x, z + 60), 'grass', -38, 75, -150, 0.8).position.z = 60;
+  { const nx = 28, nz = 180, P = [], I = []; for (let j = 0; j <= nz; j++) for (let i = 0; i <= nx; i++) { const x = lerp(-62, -38, i / nx), z = lerp(60, -90, j / nz); P.push(x, Math.max(S(x, z), -2.6), z); }
     for (let j = 0; j < nz; j++) for (let i = 0; i < nx; i++) { const a = j * (nx + 1) + i, b = a + 1, c = a + nx + 1, d = c + 1; I.push(a, b, c, b, d, c); }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setIndex(I); g.computeVertexNormals(); add(g, 'sand', 0, 0, 0, {cast: false}); }
   const LAY = ['soil', 'sandst', 'slate', 'deep'];
-  const BD = (k, x) => { const b0 = Math.max(S(x, 0), -2.6); if (k === 0) return b0; const b1 = b0 - 0.4; if (k === 1) return b1;
+  const BD = (k, x) => { const b0 = Math.max(S(x, 60), -2.6); if (k === 0) return b0; const b1 = b0 - 0.4; if (k === 1) return b1;
     const b2 = Math.min(b1 - 0.3, 0.55 * b0 - 2 + 0.8 * Math.sin(x * 0.3)); if (k === 2) return b2; const b3 = Math.min(b2 - 0.5, -6 + Math.sin(x * 0.2)); if (k === 3) return b3; return -16; };
-  cutFace(K, LAY, BD, -62, 75, [], 0, 0.3);
+  cutFace(K, LAY, BD, -62, 75, [], 60, 0.4);
   { const g = new THREE.PlaneGeometry(400, 600); g.rotateX(-Math.PI / 2); add(g, 'seabed', -237.5, -3, 0, {cast: false}); }
   { const m = new THREE.Mesh(new THREE.PlaneGeometry(400, 600), M('water', {water: 1, opacity: 0.86, smooth: true})); m.geometry.rotateX(-Math.PI / 2); m.position.set(-237.5, 0, 0); m.renderOrder = 5; scene.add(m); }
 
@@ -117,7 +119,7 @@ export function build(scene, sky) {
   const seg = (m, x0, x1) => { m.position.x = x0; m.scale.x = Math.max(0.001, x1 - x0); m.visible = x1 - x0 > 0.02; };
 
   // ── станции: навесы над концами пути, каменные домики
-  const shed = (lx0, lx1) => { const a = loc(lx0, 0, 0), b = loc(lx1, 0, 0), y = Math.max(a[1], b[1]) + 1.9;
+  const shed = (lx0, lx1) => { const a = loc(lx0, 0, 0), b = loc(lx1, 0, 0), y = Math.max(a[1], b[1]) + 1.45;
     for (const x of [a[0] + 0.2, b[0] - 0.2]) for (const z of [0.2 - 0.5, ZB - 0.85]) { const yb = Math.min(S(x, z), trackY(x) - 0.3); box(0.12, y - yb, 0.12, 'cabR', x, (y + yb) / 2, z, {r: 0.02}); }
     box(b[0] - a[0] + 0.6, 0.12, 3.0, 'roofS', (a[0] + b[0]) / 2, y + 0.06, ZC, {r: 0.03}); };
   shed(LT - 0.6, LT + 2.6); shed(-2.6, 0.2);
@@ -135,7 +137,8 @@ export function build(scene, sky) {
   // деревья на склоне (скала Линтона лесистая) и у деревень
   { const r = rnd(31); let n = 0; for (let i = 0; i < 900 && n < 110; i++) { const x = lerp(-37, 62, r()), z = lerp(-45, -0.4, r());
       if (Math.abs(z - ZC) < 4.4 && x > X0 - 3 && x < X0 + DX + 4) continue; if (z > -4.6 && (x < -28 || x > 29)) continue; if (x > 29 && z > -21 && x < 51) continue; if (x < -27 && z > -21) continue;
-      tree(x, S(x, z) - 0.05, z, 0.8 + r() * 0.5, 0.42 + r() * 0.16, 100 + n, {leafA: r() > 0.5 ? 'leaf' : 'leafDark'}); n++; } }
+      tree(x, S(x, z) - 0.05, z, 0.8 + r() * 0.5, 0.42 + r() * 0.16, 100 + n, {leafA: r() > 0.5 ? 'leaf' : 'leafDark'}); n++; }
+    for (let i = 0, m = 0; i < 400 && m < 40; i++) { const x = lerp(-37, 60, r()), z = lerp(14, 52, r()); if (x > -22 && x < 36) continue; tree(x, S(x, z) - 0.05, z, 0.8 + r() * 0.5, 0.42 + r() * 0.16, 300 + m); m++; } }
   { const r = rnd(5); for (let i = 0; i < 26; i++) { const x = lerp(-20, 22, r()), z = lerp(-14, -1.5, r()); if (Math.abs(z - ZC) < 4.2) continue; add(blob(0.4 + r() * 0.4, 200 + i, 0.3, 1.4, 1.3, 0.8, 1), 'slate', x, S(x, z) - 0.1, z, {rot: [0, r() * 3, 0]}); } }
 
   // ── река, водозабор и труба к верхнему вагону
@@ -190,7 +193,7 @@ export function build(scene, sky) {
   const shoeM = M('shoe'); const shoeBase = shoeM.color.clone();
   // лента высоты 152 м (перед срезом)
   const tapeM = new THREE.Mesh((() => { const g = new THREE.PlaneGeometry(0.3, 1); g.translate(0, -0.5, 0); return g; })(), new THREE.MeshBasicMaterial({color: '#ffd23a'}));
-  tapeM.position.set(27.4, Y0 + DY + 0.1, 0.35); tapeM.renderOrder = 6; scene.add(tapeM);
+  tapeM.position.set(27.4, Y0 + DY + 0.1, 0.35); tapeM.visible = false; tapeM.renderOrder = 6; scene.add(tapeM);
   const tapeCap = box(0.9, 0.14, 0.1, 'dark', 27.4, Y0 + DY + 0.17, 0.35, {r: 0.02, cast: false});
   // лодки и облака
   const boats = []; for (let i = 0; i < 3; i++) { const g = new THREE.Group(); scene.add(g); box(1.3, 0.3, 0.45, i % 2 ? 'hull' : 'hull2', 0, 0.08, 0, {parent: g, r: 0.08}); box(0.5, 0.3, 0.35, 'white', -0.15, 0.35, 0, {parent: g, r: 0.04}); boats.push(g); }
