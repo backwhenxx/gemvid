@@ -1,0 +1,472 @@
+{
+ "title": "Почему Нидерланды до сих пор не утонули",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "countryside birds",
+   "from": 0,
+   "to": 3,
+   "volume": 0.025
+  },
+  {
+   "q": "light rain",
+   "from": 4,
+   "to": 4,
+   "volume": 0.03
+  },
+  {
+   "q": "wind blowing",
+   "from": 5,
+   "to": 7,
+   "volume": 0.02
+  },
+  {
+   "q": "countryside birds",
+   "from": 8,
+   "to": 11,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Страна",
+   "*ниже моря*"
+  ],
+  "sub": "и почему она не тонет",
+  "fs": {
+   "world": "polder",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3,
+   "sea": 1,
+   "flood": 0.3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эта мельница не мелет муку. Она не даёт целой стране уйти под воду.",
+   "props": {
+    "world": "polder",
+    "cam": [
+     "hook",
+     "hookB"
+    ],
+    "cont": false,
+    "tod": "golden",
+    "sea": 0,
+    "banner": "мельница, которая держит страну",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "колесо с лопатками",
+      "t": "wheel",
+      "dx": -200,
+      "dy": -260,
+      "at": 0.15,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water wheel",
+      "at": 0.0,
+      "volume": 0.12,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это Киндердейк, Нидерланды: девятнадцать мельниц, им почти триста лет.",
+   "props": {
+    "world": "polder",
+    "cam": [
+     "hookB",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "sea": 0,
+    "banner": "КИНДЕРДЕЙК · 19 мельниц · 1738–1740",
+    "bannerAt": 0.15,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Смотрим в разрез. Видите красную линию? Это уровень моря.",
+   "props": {
+    "world": "polder",
+    "cam": [
+     "wide",
+     "cutA"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "sea": [
+     0,
+     1,
+     0.35,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "уровень моря",
+      "t": "sea",
+      "dx": -160,
+      "dy": -230,
+      "at": 0.75,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Река — выше неё, а поле — ниже.",
+   "props": {
+    "world": "polder",
+    "cam": [
+     "cutA",
+     "cutB"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "tags": [
+     {
+      "s": "река",
+      "t": "river",
+      "dx": -180,
+      "dy": -200,
+      "at": 0.0,
+      "end": 0.45
+     },
+     {
+      "s": "поле",
+      "t": "field",
+      "dx": 150,
+      "dy": -240,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дождь и вода из-под земли стекают в канавы, и поле начинает тонуть.",
+   "props": {
+    "world": "polder",
+    "cam": [
+     "cutB",
+     "rain"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "rain": [
+     0,
+     1,
+     0,
+     0.25
+    ],
+    "flood": [
+     0,
+     1,
+     0.2,
+     1
+    ],
+    "tags": [
+     {
+      "s": "канава",
+      "t": "ditch",
+      "dx": 170,
+      "dy": -220,
+      "at": 0.3,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "rain on grass",
+      "at": 0.0,
+      "volume": 0.1,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дует ветер. Крылья крутят вал, вал через шестерни крутит колесо с лопатками — до семи метров в диаметре.",
+   "props": {
+    "world": "polder",
+    "cam": [
+     "rain",
+     "tower"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "rain": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "flood": 1,
+    "wind": [
+     0,
+     1,
+     0,
+     0.25
+    ],
+    "cut": [
+     0,
+     1,
+     0.2,
+     0.55
+    ],
+    "gear": [
+     0,
+     1,
+     0.35,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "вал",
+      "t": "shaft",
+      "dx": -200,
+      "dy": -120,
+      "at": 0.4,
+      "end": 0.75
+     },
+     {
+      "s": "шестерни",
+      "t": "gears",
+      "dx": -190,
+      "dy": 150,
+      "at": 0.5,
+      "end": 0.85
+     }
+    ],
+    "banner": "колесо: до 7 м в диаметре",
+    "bannerAt": 0.78,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "wooden gears creaking",
+      "at": 0.3,
+      "volume": 0.1,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Лопатки гонят воду вверх, в канал повыше.",
+   "props": {
+    "world": "polder",
+    "cam": [
+     "tower",
+     "wheel"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "cut": 1,
+    "gear": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "wind": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "flood": [
+     1,
+     0.4
+    ],
+    "tags": [
+     {
+      "s": "вода идёт вверх",
+      "t": "wheel",
+      "dx": -190,
+      "dy": -250,
+      "at": 0.35,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water splash",
+      "at": 0.2,
+      "volume": 0.1,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но одно колесо поднимает воду всего на полтора-два метра. Поэтому мельницы стоят цепочкой, как ступеньки лестницы.",
+   "props": {
+    "world": "polder",
+    "cam": [
+     "wheel",
+     "ladder"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "cut": 1,
+    "flood": [
+     0.4,
+     0
+    ],
+    "banner": "одно колесо: +1,5–2 м",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "ступень 1",
+      "t": "wheel",
+      "dx": -150,
+      "dy": -230,
+      "at": 0.55,
+      "end": 1.0
+     },
+     {
+      "s": "ступень 2",
+      "t": "wheel2",
+      "dx": 120,
+      "dy": -300,
+      "at": 0.7,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А теперь подвох. Осушенный торф на воздухе гниёт и оседает.",
+   "props": {
+    "world": "polder",
+    "cam": [
+     "ladder",
+     "peat"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "cut": 1,
+    "peat": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "sink": [
+     0,
+     0.4,
+     0.55,
+     1
+    ],
+    "tags": [
+     {
+      "s": "торф",
+      "t": "peat",
+      "dx": 160,
+      "dy": -200,
+      "at": 0.35,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Чем лучше качаешь — тем ниже уходит земля. И качать приходится ещё сильнее.",
+   "props": {
+    "world": "polder",
+    "cam": [
+     "peat",
+     "sink"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "cut": 1,
+    "peat": [
+     1,
+     0,
+     0.5,
+     1
+    ],
+    "sink": [
+     0.4,
+     1,
+     0,
+     0.75
+    ],
+    "banner": "Роттердам оседает на 1–1,5 см в год",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "wood creak",
+      "at": 0.6,
+      "volume": 0.08,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Самая низкая точка страны уже почти на семь метров ниже моря.",
+   "props": {
+    "world": "polder",
+    "cam": [
+     "sink",
+     "low"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "cut": 1,
+    "sink": 1,
+    "banner": "−6,76 м · польдер Зёйдплас",
+    "bannerAt": 0.3,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы стали жить ниже уровня моря, за дамбой? Подпишись!",
+   "props": {
+    "world": "polder",
+    "cam": [
+     "low",
+     "end"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "cut": 1,
+    "sink": 1,
+    "banner": "жили бы ниже моря?",
+    "bannerAt": 0.2,
+    "bannerY": 250
+   }
+  }
+ ]
+}
