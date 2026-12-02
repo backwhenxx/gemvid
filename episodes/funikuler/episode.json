@@ -1,0 +1,495 @@
+{
+ "title": "Этот вагон 136 лет ездит в гору на воде",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "seagulls",
+   "from": 0,
+   "to": 14,
+   "volume": 0.025
+  },
+  {
+   "q": "sea waves",
+   "from": 44,
+   "to": 68,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Фуникулёр",
+   "*ездит на воде*"
+  ],
+  "sub": "136 лет без электричества",
+  "fs": {
+   "world": "funikuler",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3,
+   "wA": 0.6,
+   "xray": 0.6
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот вагон ползёт в гору по склону круче крыши — и у него нет ни мотора, ни провода.",
+   "props": {
+    "world": "funikuler",
+    "cam": [
+     "rideHook",
+     "rideA"
+    ],
+    "cont": false,
+    "tod": "day",
+    "banner": "уклон 58 % — круче крыши",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "cable car",
+      "at": 0.0,
+      "volume": 0.08,
+      "len": 3
+     }
+    ],
+    "t": 4.41
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это фуникулёр. Как он едет?",
+   "props": {
+    "world": "funikuler",
+    "cam": [
+     "rideA",
+     "side"
+    ],
+    "cont": true,
+    "tod": "day",
+    "banner": "ФУНИКУЛЁР",
+    "bannerAt": 0.0,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "вагон",
+      "t": "carA",
+      "dx": -220,
+      "dy": -200,
+      "at": 0.15,
+      "end": 1.0
+     }
+    ],
+    "t": 9.23
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вагонов два, и они связаны одним тросом через колесо наверху.",
+   "props": {
+    "world": "funikuler",
+    "cam": [
+     "side",
+     "wheel"
+    ],
+    "cont": true,
+    "tod": "day",
+    "hlR": [
+     0,
+     1,
+     0.15,
+     0.5
+    ],
+    "tags": [
+     {
+      "s": "трос",
+      "t": "rope",
+      "dx": -240,
+      "dy": 180,
+      "at": 0.3,
+      "end": 1.0
+     },
+     {
+      "s": "колесо",
+      "t": "wheel",
+      "dx": 200,
+      "dy": -240,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "t": 12.98
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Один катится вниз и своим весом тянет второй вверх. Как качели.",
+   "props": {
+    "world": "funikuler",
+    "cam": [
+     "wheel",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "day",
+    "hlR": [
+     1,
+     0,
+     0.6,
+     1.0
+    ],
+    "banner": "вниз ↓  тянет  ↑ вверх",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "t": 17.7
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но качели в равновесии стоят на месте. Нужен лишний вес.",
+   "props": {
+    "world": "funikuler",
+    "cam": [
+     "wide",
+     "top"
+    ],
+    "cont": true,
+    "tod": "day",
+    "banner": "вес равный — стоим",
+    "bannerAt": 0.1,
+    "bannerEnd": 0.6,
+    "bannerY": 250,
+    "t": 22.76
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И в английском городке Линтон его дают... водой!",
+   "props": {
+    "world": "funikuler",
+    "cam": [
+     "top",
+     "town"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "Линтон, Англия",
+      "t": "town",
+      "dx": -120,
+      "dy": -260,
+      "at": 0.15,
+      "end": 1.0
+     }
+    ],
+    "banner": "ВОДОЙ!",
+    "bannerAt": 0.72,
+    "bannerY": 260,
+    "bannerSize": 90,
+    "t": 26.99
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Под полом каждого вагона — бак на три тысячи литров.",
+   "props": {
+    "world": "funikuler",
+    "cam": [
+     "town",
+     "tankA"
+    ],
+    "cont": true,
+    "tod": "day",
+    "xray": [
+     0,
+     1,
+     0.25,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "бак 3 000 л",
+      "t": "tankA",
+      "dx": -200,
+      "dy": 230,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ],
+    "t": 30.79
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Наверху бак заливают из горной реки.",
+   "props": {
+    "world": "funikuler",
+    "cam": [
+     "tankA",
+     "tankA2"
+    ],
+    "cont": true,
+    "tod": "day",
+    "xray": 1,
+    "wA": [
+     0.35,
+     1,
+     0.12,
+     1.0
+    ],
+    "flowA": {
+     "k": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "at": [
+      0,
+      0.1,
+      0.88,
+      1
+     ]
+    },
+    "tags": [
+     {
+      "s": "вода из реки",
+      "t": "pipe",
+      "dx": -80,
+      "dy": -240,
+      "at": 0.2,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water pouring",
+      "at": 0.05,
+      "volume": 0.12,
+      "len": 2.5
+     }
+    ],
+    "t": 33.99
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Внизу воду сливают прямо в море.",
+   "props": {
+    "world": "funikuler",
+    "cam": [
+     "tankA2",
+     "over"
+    ],
+    "cont": true,
+    "tod": "day",
+    "xray": [
+     1,
+     0,
+     0.3,
+     0.9
+    ],
+    "wA": 1,
+    "wB": [
+     0.35,
+     0.05,
+     0.1,
+     0.9
+    ],
+    "flowB": {
+     "k": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "at": [
+      0,
+      0.12,
+      0.85,
+      1
+     ]
+    },
+    "tags": [
+     {
+      "s": "слив в море",
+      "t": "outlet",
+      "dx": 160,
+      "dy": -260,
+      "at": 0.45,
+      "end": 1.0
+     }
+    ],
+    "t": 36.82
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Верхний вагон становится тяжелее — и катится вниз, вытягивая нижний на сто пятьдесят метров вверх.",
+   "props": {
+    "world": "funikuler",
+    "cam": [
+     "over",
+     "rideA"
+    ],
+    "cont": true,
+    "tod": "day",
+    "wA": 1,
+    "wB": 0.05,
+    "tape": [
+     0,
+     1,
+     0.3,
+     0.85
+    ],
+    "banner": "3 тонны воды тянут вниз",
+    "bannerAt": 0.1,
+    "bannerEnd": 0.55,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "150 м",
+      "t": "tape",
+      "dx": -200,
+      "dy": 0,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "bell ring",
+      "at": 0.0,
+      "volume": 0.12,
+      "len": 1.5
+     }
+    ],
+    "t": 42.63
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А тормоза? Тоже на воде.",
+   "props": {
+    "world": "funikuler",
+    "cam": [
+     "rideA",
+     "rideLow"
+    ],
+    "cont": true,
+    "tod": "day",
+    "wA": 1,
+    "wB": 0.05,
+    "banner": "тормоза — на воде",
+    "bannerAt": 0.4,
+    "bannerY": 250,
+    "t": 46.23
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Водитель всю дорогу держит рукоять. Отпустил — колодки сжимают рельс, и вагон встаёт.",
+   "props": {
+    "world": "funikuler",
+    "cam": [
+     "rideLow",
+     "rideLow"
+    ],
+    "cont": true,
+    "tod": "day",
+    "wA": 1,
+    "wB": 0.05,
+    "hlK": [
+     0,
+     1,
+     0.5,
+     0.62
+    ],
+    "tags": [
+     {
+      "s": "колодки",
+      "t": "shoe",
+      "dx": -180,
+      "dy": -260,
+      "at": 0.62,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "train brake squeal",
+      "at": 0.55,
+      "volume": 0.08,
+      "len": 1.5
+     }
+    ],
+    "t": 51.34
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так он ездит с тысяча восемьсот девяностого года: сто тридцать шесть лет без бензина и без электричества.",
+   "props": {
+    "world": "funikuler",
+    "cam": [
+     "rideLow",
+     "end"
+    ],
+    "cont": true,
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "wA": 1,
+    "wB": 0.05,
+    "hlK": [
+     1,
+     0,
+     0,
+     0.2
+    ],
+    "banner": "с 1890 года · 0 киловатт",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "Линмут",
+      "t": "lynmouth",
+      "dx": 160,
+      "dy": -200,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ],
+    "t": 58.34
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Внизу в вагон набилось сорок человек, а наверху пусто. Сколько воды тогда наливать? Подпишись!",
+   "props": {
+    "world": "funikuler",
+    "cam": [
+     "end",
+     "final"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "wA": 1,
+    "wB": 0.05,
+    "banner": "внизу 40 человек\nнаверху пусто\nсколько воды?",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "t": 65.56
+   }
+  }
+ ]
+}

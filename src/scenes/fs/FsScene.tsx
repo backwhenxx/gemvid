@@ -40,6 +40,7 @@ import * as metroglub from './worlds/metroglub';
 import * as tonneli from './worlds/tonneli';
 import * as rakety from './worlds/rakety';
 import * as mayaki from './worlds/mayaki';
+import * as funikuler from './worlds/funikuler';
 import * as gcans from './worlds/gcans';
 import * as korabli from './worlds/korabli';
 import * as geyser from './worlds/geyser';
@@ -63,7 +64,7 @@ import * as stadiony from './worlds/stadiony';
 
 const {fontFamily: ROUND} = loadFont('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: SERIF} = loadSerif('italic', {weights: ['400'], subsets: ['cyrillic', 'latin']});
-const WORLDS: Record<string, any> = {teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki};
+const WORLDS: Record<string, any> = {teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, funikuler};
 const SW = 1080;
 const SH = 1920;
 const SS = 2;
@@ -75,9 +76,11 @@ const range = (v: any, p: number, d = 0) => (Array.isArray(v) ? v[0] + (v[1] - v
 const RESERVED = new Set(['camDur', 'bannerAt', 'bannerEnd', 'bannerY', 'bannerSize', 'rank', 'rankAt', 'rankKeep', 'rankOut', 'rankY', 'rankSize']);
 const isNum = (v: any) => typeof v === 'number' || (Array.isArray(v) && v.length > 0 && v.every((x) => typeof x === 'number'));
 
-const poseOf = (W: any, P: any, p: number) => {
-  const C: Record<string, Pose> = W.CAMS;
-  const a = C[P.cam[0]], b = C[P.cam[1] ?? P.cam[0]];
+// камера мира может быть функцией глобального времени t (едет вместе с движущимся предметом)
+const poseOf = (W: any, P: any, p: number, t = 0) => {
+  const C: Record<string, any> = W.CAMS;
+  const g = (n: string) => (typeof C[n] === 'function' ? C[n](t) : C[n]);
+  const a = g(P.cam[0]), b = g(P.cam[1] ?? P.cam[0]);
   return camBetween(a, b, ease(clamp01(p / (P.camDur ?? 1))));
 };
 
@@ -102,7 +105,7 @@ const World: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
   }, []);
   useFrame(() => {
     const p = clamp01(frame / life);
-    const c = poseOf(Wm, P, p);
+    const c = poseOf(Wm, P, p, typeof P.t === 'number' ? P.t : t0 + frame / fps);
     const cam = S.camera;
     cam.position.copy(c.pos);
     cam.quaternion.copy(c.q);
@@ -138,13 +141,15 @@ const World: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
 };
 
 // Подписи «как в атласе»: бумажный ярлык, от него линия с точкой к предмету
-const Tags: React.FC<{P: any; life: number}> = ({P, life}) => {
+const Tags: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
   const frame = useCurrentFrame();
+  const {fps} = useVideoConfig();
+  const tt = typeof P.t === 'number' ? P.t : t0 + frame / fps;
   const Wm = WORLDS[P.world ?? 'teplo'];
   const cam = useMemo(() => new THREE.PerspectiveCamera(40, SW / SH, WORLDS[P.world ?? 'teplo'].NEAR ?? 3, 600), []);
   if (!P.tags?.length) return null;
   const p = clamp01(frame / life);
-  const c = poseOf(Wm, P, p);
+  const c = poseOf(Wm, P, p, tt);
   cam.position.copy(c.pos);
   cam.quaternion.copy(c.q);
   cam.fov = c.fov;
@@ -152,7 +157,8 @@ const Tags: React.FC<{P: any; life: number}> = ({P, life}) => {
   cam.updateMatrixWorld();
   const v = new THREE.Vector3();
   const pr = (pt: any) => {
-    const a = typeof pt === 'string' ? Wm.T[pt] : pt;
+    let a = typeof pt === 'string' ? Wm.T[pt] : pt;
+    if (typeof a === 'function') a = a(tt);
     v.set(a[0], a[1], a[2]).project(cam);
     return [(v.x * 0.5 + 0.5) * SW, (1 - (v.y * 0.5 + 0.5)) * SH];
   };
@@ -199,7 +205,7 @@ export const FsScene: React.FC<SceneProps> = ({scene, durationInFrames, life: li
       <ThreeCanvas width={SW} height={SH} camera={{fov: 40, position: [0, 3, 30], near: 3, far: 600}} gl={{preserveDrawingBuffer: true, antialias: false}}>
         <World P={P} life={life} t0={scene.start ?? 0} />
       </ThreeCanvas>
-      <Tags P={P} life={life} />
+      <Tags P={P} life={life} t0={scene.start ?? 0} />
       {P.rank !== undefined ? (
         // топ: номер места и название пункта (бумажный ярлык в стиле подписей)
         <div style={{position: 'absolute', left: 48, right: 48, top: P.rankY ?? 170, display: 'flex', alignItems: 'center', gap: 22, opacity: (P.rankKeep ? 1 : clamp01((frame - (P.rankAt ?? 0) * life) / 8)) * (P.rankOut ? 1 - clamp01((frame - life + 8) / 8) : 1), transform: `translateY(${P.rankKeep ? 0 : (1 - clamp01((frame - (P.rankAt ?? 0) * life) / 10)) * -30}px)`}}>
