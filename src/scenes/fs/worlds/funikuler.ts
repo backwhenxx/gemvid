@@ -83,6 +83,7 @@ export function build(scene, sky) {
     cabR: '#2f5a43', brass: '#d6a845', tankW: '#3f9fe6', stream: '#7cc4f4', shoe: '#2f3238', stoneH: '#cfc6b6', roofS: '#5d6676', roofR: '#b5563e', river: '#5ab4f0',
     hull: '#34507a', hull2: '#b8473c', pipeC: '#4c5560'});
   const {add, box, cyl, tube, blob, tree, cloud, M} = K;
+  if (scene.fog) { scene.fog.near = 75; scene.fog.far = 300; } // большой мир: дальние планы без белой пелены
 
   // ── земля, пляж, срез, море
   ground(K, (x, z) => S(x, z + 60), 'grass', -38, 75, -150, 0.8).position.z = 60;
