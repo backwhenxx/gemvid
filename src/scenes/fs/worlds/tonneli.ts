@@ -63,7 +63,7 @@ export const T = {
   r5: [PL[0].c, ty(0, 0) + 0.95, 0.1], r4: [PL[1].c, ty(1, 0) + 0.95, 0.1], r3: [PL[2].c, ty(2, 0) + 0.95, 0.1], r2: [PL[3].c, ty(3, 0) + 0.95, 0.1], r1: [PL[4].c, ty(4, 0) + 0.95, 0.1],
   air5a: [PL[0].c - PL[0].h - 1.2, 3.2, -4], air5b: [PL[0].c + PL[0].h + 1.2, 3.2, -4], pearl: [PL[0].c - 2, 7, -9],
   sea3: [PL[2].c - 3, -1.2, 0.1], ferry: [PL[2].c, 1.2, -5], sea2: [PL[3].c, -4.5, 0.1], deep2: [PL[3].c, ty(3, 0), 0.1],
-  rock1: [PL[4].c - 2, 13, 0.1], heat1: [PL[4].c + 3, ty(4, 3) + 1.2, 0.1], seoul: [PL[1].c + PL[1].h + 1, 3.5, -6],
+  rock1: [PL[4].c - 2, 13, 0.1], tr1: [PL[4].c - 1.5, ty(4, -1.5), 0.1], heat1: [PL[4].c + 3, ty(4, 3) + 1.2, 0.1], seoul: [PL[1].c + PL[1].h + 1, 3.5, -6],
 };
 export const CAMS = {
   hook: {pos: [G.c - 4, 11.2, 30], look: [G.c - 3.4, 10.8, 0], fov: 40},
@@ -171,7 +171,8 @@ export function build(scene, sky) {
       lamps.forEach(([m, f]) => { m.visible = f < pb - 0.01; }); ends[0].visible = pr > 0.01; ends[1].visible = pr > 0.995;
       // поезд: ровный ход слева направо, период по длине тоннеля
       const on = tr > 0.5 && pb > 0.999, TL = 6 * 1.06, v = 3.2, per = p.L + TL + 3;
-      const front = -p.h + ((t * v + i * 7.3) % per + per) % per;
+      const ph = i === 4 ? p.h + 0.5 : i * 7.3; // Готард: в первом кадре хука поезд уже в кадре
+      const front = -p.h + ((t * v + ph) % per + per) % per;
       cars.forEach((g, k) => {
         const c0 = front - k * 1.06 - 1.0, c1 = c0 + 1.0, l = Math.max(c0, -p.h), r = Math.min(c1, p.h), w = r - l;
         g.visible = on && w > 0.03; if (!g.visible) return;
