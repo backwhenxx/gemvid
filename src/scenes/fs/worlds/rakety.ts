@@ -26,7 +26,7 @@ export const T = {b5: tip(ROCKETS[0]), b4: tip(ROCKETS[1]), b3: tip(ROCKETS[2]),
 const cam = (x, y, d) => ({pos: [x + 5, y + 1.5, d], look: [x, y, Z], fov: 40});
 export const CAMS = {
   hook: {pos: [36, 17, 24], look: [28.5, 16.5, Z], fov: 40},
-  hook2: {pos: [20, 24, 72], look: [18, 12, Z], fov: 40},
+  hook2: {pos: [23, 24, 72], look: [21, 12, Z], fov: 40},
   b5: cam(-28, 10, 34), b4: cam(-14, 10, 35), b3: cam(0, 11, 37), b2: cam(14, 11.5, 39), b1: cam(28, 14, 44),
   wide: {pos: [10, 16, 74], look: [8, 13, Z], fov: 40},
   cover: {pos: [8, 13, 60], look: [6, 13, Z], fov: 40},
