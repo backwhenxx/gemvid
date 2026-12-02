@@ -1,0 +1,38 @@
+[
+ {
+  "file": "snd/amb_eb9aa82c62.wav",
+  "q": "mountain wind",
+  "title": "mountain wind heavy strong gusts Swiss Alps.flac",
+  "creator": "kyles",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/kyles/sounds/454092"
+ },
+ {
+  "file": "snd/sfx_82701d833f.wav",
+  "q": "train passing by",
+  "title": "Long-haul train passing by very fast.wav",
+  "creator": "dersinnsspace",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/dersinnsspace/sounds/417660"
+ },
+ {
+  "file": "snd/sfx_eee1249c06.wav",
+  "q": "seagulls",
+  "title": "Seagull single call",
+  "creator": "steaq",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/steaq/sounds/263786"
+ },
+ {
+  "file": "snd/sfx_b40af8af99.wav",
+  "q": "ship horn",
+  "title": "Cruise Ship Horn, 3x",
+  "creator": "Kinoton",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Kinoton/sounds/352374"
+ }
+]
