@@ -129,7 +129,8 @@
      }
     ],
     "world": "rakety",
-    "cont": true
+    "cont": true,
+    "rankOut": true
    }
   },
   {
@@ -188,7 +189,8 @@
      }
     ],
     "world": "rakety",
-    "cont": true
+    "cont": true,
+    "rankOut": true
    }
   },
   {
@@ -248,7 +250,7 @@
       "dx": 230,
       "dy": -140,
       "at": 0.3,
-      "end": 1
+      "end": 0.5
      }
     ],
     "sounds": [
@@ -260,7 +262,8 @@
      }
     ],
     "world": "rakety",
-    "cont": true
+    "cont": true,
+    "rankOut": true
    }
   },
   {
@@ -307,7 +310,7 @@
      {
       "s": "13 пусков — 0 потерь",
       "t": "b2",
-      "dx": 230,
+      "dx": -260,
       "dy": 330,
       "at": 0.55,
       "end": 1
@@ -315,14 +318,15 @@
      {
       "s": "6 высадок на Луну",
       "t": "moon",
-      "dx": -200,
-      "dy": 140,
+      "dx": 120,
+      "dy": -170,
       "at": 0.85,
       "end": 1
      }
     ],
     "world": "rakety",
-    "cont": true
+    "cont": true,
+    "rankOut": true
    }
   },
   {
@@ -388,7 +392,8 @@
      }
     ],
     "world": "rakety",
-    "cont": true
+    "cont": true,
+    "rankOut": true
    }
   },
   {
