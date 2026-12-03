@@ -13,7 +13,7 @@
    "volume": 0.04
   },
   {
-   "q": "river water flowing",
+   "q": "gentle river stream",
    "from": 6,
    "to": 8,
    "volume": 0.05
@@ -465,10 +465,7 @@
      "b1",
      "raft"
     ],
-    "tod": [
-     "golden",
-     "dusk"
-    ],
+    "tod": "golden",
     "s5": 1,
     "s4": 1,
     "quake": 1,
@@ -513,7 +510,7 @@
     ],
     "sounds": [
      {
-      "q": "river water flowing",
+      "q": "gentle river stream",
       "at": 0.3,
       "volume": 0.08,
       "len": 3.0
@@ -537,7 +534,7 @@
      "raft",
      "dno"
     ],
-    "tod": "dusk",
+    "tod": "golden",
     "s5": 1,
     "s4": 1,
     "quake": 1,

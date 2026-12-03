@@ -25,7 +25,7 @@ const RX = 52, RZ = 17, WL = -0.6, BED = -8.95; // плот Дхаммадзед
 const mid = (b) => [b.x, b.y0 + b.H * 0.5, Z];
 export const T = {b5: mid(BL[0]), b4: mid(BL[1]), b3: mid(BL[2]), b2: [18, 2.3 + 6.5, Z], b1: [36, 1.75 + 3.6, Z],
   log5: [-33.6, 3.0, Z], log2: [22.4, 4.4, Z], tape2: [22.6, 10.2, Z + 3], piece: [40.5, 1.4, -0.3], pagoda: [-3, 14, -46], ivan: [40, 34, -26],
-  cath: [-14, 12, -24], raft: [RX, 1.6, RZ], dno: [RX + 0.6, BED + 2.5, RZ + 0.5], tsarW: [33, 4.2, Z]};
+  cath: [-14, 12, -24], raft: [RX, 1.6, RZ], dno: [RX + 2.1, BED + 3.2, RZ + 0.5], tsarW: [33, 4.2, Z]};
 const cam = (x, y, dz, dx = 5, dy = 2) => ({pos: [x + dx, y + dy, Z + dz], look: [x, y, Z], fov: 40});
 export const CAMS = {
   hook: {pos: [45, 4, 14], look: [36, 4.4, -3], fov: 40},
@@ -36,7 +36,7 @@ export const CAMS = {
   b2: {pos: [23, 7.9, 22], look: [18, 6.4, -3], fov: 40}, b1: {pos: [43, 6.6, 20], look: [37.5, 4.2, -3], fov: 40},
   b1w: {pos: [47, 5.4, 13], look: [37, 3.4, -2], fov: 40},
   raft: {pos: [44, 7, 34], look: [52, -0.5, 16], fov: 40},
-  dno: {pos: [43, 4.5, 33], look: [51, -5.5, 16], fov: 40},
+  dno: {pos: [46, 3.2, 33], look: [54, -6.6, 17.5], fov: 40},
   wide: {pos: [66, 17, 30], look: [12, 3, -4], fov: 40},
   cover: {pos: [50, 8, 20], look: [26, 4.6, -4], fov: 40},
 };
@@ -58,7 +58,7 @@ export function build(scene, sky) {
   { const g = new THREE.PlaneGeometry(600, 400, 50, 40); g.rotateX(-Math.PI / 2); const p = g.attributes.position;
     for (let i = 0; i < p.count; i++) p.setY(i, BED - 0.05 + 0.5 * vnoise(p.getX(i) * 0.06, 1, p.getZ(i) * 0.06));
     g.computeVertexNormals(); add(g, 'seabed', 0, 0, 214, {cast: false}); }
-  const water = new THREE.Mesh(new THREE.PlaneGeometry(600, 400), M('water', {water: 1, opacity: 0.62, smooth: true})); water.geometry.rotateX(-Math.PI / 2); water.position.set(0, WL, 210); water.renderOrder = 5; scene.add(water);
+  const water = new THREE.Mesh(new THREE.PlaneGeometry(600, 400), M('water', {water: 1, opacity: 0.5, smooth: true})); water.geometry.rotateX(-Math.PI / 2); water.position.set(0, WL, 210); water.renderOrder = 5; scene.add(water);
   grid('hillMid', -130, 130, -135, -75, (x, z) => S(x, -75) + 7 * sm((-z - 75) / 40) * (0.55 + 0.45 * Math.sin(x * 0.05 + 0.8)) + vnoise(x * 0.1, 0, z * 0.1), 4);
   grid('hillFar', -220, 220, -270, -135, (x, z) => 6 + 18 * sm((-z - 135) / 90) * (0.55 + 0.45 * Math.sin(x * 0.03 + 2.5)) + 3 * vnoise(x * 0.05, 3, z * 0.05), 8);
   for (const b of BL) box(b.key === 'b2' ? 14 : 11, 0.3, 10, 'stone', b.x, PL - 0.15, Z, {r: 0.04, cast: false});
@@ -202,6 +202,8 @@ export function build(scene, sky) {
   for (let i = 0; i < 8; i++) cyl(0.32, 0.32, 7, 'raftW', 0, 0, -2.6 + i * 0.75, {parent: raft, seg: 8, rot: [0, 0, Math.PI / 2]});
   for (const s of [-2.6, 2.6]) box(0.3, 0.25, 6, 'raftW', s, 0.35, 0, {parent: raft, r: 0.03});
   const dham = mkBell({key: 'bd', x: 0, y0: 0, H: 4.6, D: 4.8, prof: 'ru', role: 'mingun'}); scene.remove(dham); dham.position.set(0, 0, 0); const dhG = new THREE.Group(); dhG.add(dham); scene.add(dhG);
+  { const r = rnd(77); for (let i = 0; i < 14; i++) { const a = r() * 6.28, d = 3.4 + r() * 5, x = RX + 2 + Math.cos(a) * d, z = RZ + 0.5 + Math.sin(a) * d * 0.7;
+      if (i < 8) add(blob(0.5 + r() * 0.7, 500 + i, 0.3, 1.4, 1.2, 0.6, 1), 'cliff', x, BED + 0.1, z); else add(new THREE.ConeGeometry(0.25, 2 + r() * 1.5, 5), 'leafDark', x, BED + 1.2, z, {cast: false}); } }
   // деревья по зонам
   { const r = rnd(41); for (let i = 0, n = 0; i < 400 && n < 46; i++) { const x = lerp(-75, 75, r()), z = lerp(-60, -9, r()); if (BL.some((t) => Math.abs(t.x - x) < 8 && z > -12)) continue; if (x > -10 && x < 8 && z < -14) continue; if (x > 30 && x < 50 && z < -20 && z > -34) continue; if (x > -20 && x < -6 && z < -18 && z > -30) continue;
     if (x > 27) { fir(x, S(x, z) - 0.03, z, 1.8 + r() * 0.6); n++; continue; }
