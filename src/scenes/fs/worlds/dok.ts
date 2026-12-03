@@ -30,18 +30,18 @@ const shipYof = (t) => { const Y = Yof(t), on = Math.abs(shipXof(t)) < 0.5; cons
 
 const camO = (p, l, fov = 40) => ({pos: p, look: l, fov});
 export const CAMS = {
-  hook: camO([27, 5.5, 15], [6, -0.6, -2.6]),
-  hook2: camO([24, 5, 13], [5, -0.9, -2.6]),
+  hook: camO([26, 8.5, 17], [4, -0.8, -2.5]),
+  hook2: camO([23, 8, 15], [4, -1.2, -2.5]),
   wide: camO([34, 15, 32], [-3, -0.5, -3]),
-  tanks: camO([9.5, 0.9, 8.5], [3.5, -1.3, -2.6]),
-  walls: camO([27, 4.2, 18], [2, 0.2, -4]),
-  entry: camO([30, 9, 22], [-8, 0, -3]),
-  mid: camO([4, 4.6, 22], [-8, 1.6, -3]),
-  stern: camO([-14, 2.2, 10.5], [-18.5, 1.3, -1.2]),
+  tanks: camO([9.5, 1.5, 8.5], [3.5, -1.3, -2.6]),
+  walls: camO([26, 6, 18], [2, 0, -4]),
+  entry: camO([30, 11, 24], [-8, 0, -3]),
+  mid: camO([-8, 4.5, 16], [-16, 1.2, -1]),
+  stern: camO([-22.5, 1.0, 8.5], [-17.3, 1.0, 0]),
   mur: camO([42, 20, 50], [0, 1, -12]),
-  low: camO([26, 4.4, 15], [6, 3.2, -3.2]),
+  low: camO([26, 5.5, 15], [6, 3, -3]),
   sink: camO([36, 10, 30], [2, -1, -3]),
-  crane: camO([27, 4.2, 12.5], [16.5, 1.4, -4.4]),
+  crane: camO([27, 6, 13], [16.5, 1.6, -4.2]),
   end: camO([40, 17, 40], [0, -0.5, -6]),
   end2: camO([43, 18.5, 44], [0, -0.5, -6]),
   cover: camO([26, 6.5, 16], [3, 1.6, -2.6]),
@@ -55,7 +55,7 @@ export const T = {
   blocks: (t) => [5.6, Y_(t) + 0.25, -0.5],
   ship: (t) => [shipXof(t) + 4, shipYof(t) + 2.6, -2.4],
   tug: (t) => [tugOf(t), 0.5, -1.2],
-  props: (t) => [-17.3, shipYof(t) - 1.1, -0.9],
+  props: (t) => [-17.4, shipYof(t) - 1.1, 1.8],
   crane: (t) => [CX - 1.6, Y_(t) + WH + 2.0, CZ],
   hole: [15.6, 2.6, -4.6],
   lamp: (t) => [6, Y_(t) + WH + 1.0, -4.8],
@@ -63,8 +63,8 @@ export const T = {
 };
 
 export function build(scene, sky) {
-  const Kt = makeKit(scene, {hullR: '#a8443a', hullB: '#5f6873', deckC: '#6d7178', fdeck: '#5b6068', sec: '#4a4448', secD: '#3a363c', dockW: '#6f7f8f', dockT: '#8d8f88', rust: '#8a6a58',
-    tankW: '#3f8bbd', seabed: '#6c6b60', sed: '#857f72', basalt: '#4f5260', tundra: '#8f8a66', mtn: '#8a95aa', isl: '#7d8590', jet: '#8d96a0', block: '#a7774a', crane: '#e3a73a', tugR: '#c8483a', tugB: '#2f323c'});
+  const Kt = makeKit(scene, {hullR: '#a8443a', hullB: '#5f6873', deckC: '#6d7178', fdeck: '#5b6068', sec: '#6e6468', secD: '#5a5256', dockW: '#6f7f8f', dockT: '#8d8f88', rust: '#8a6a58',
+    tankW: '#3f8bbd', seabed: '#6c6b60', sed: '#9a8f7a', basalt: '#6d6f7c', tundra: '#8f8a66', mtn: '#8a95aa', isl: '#7d8590', jet: '#8d96a0', block: '#a7774a', crane: '#e3a73a', tugR: '#c8483a', tugB: '#2f323c'});
   const {add, box, cyl, blob, cloud, fir, M} = Kt;
   const DS = {side: THREE.DoubleSide};
   if (scene.fog) { scene.fog.near = 75; scene.fog.far = 320; }
@@ -90,27 +90,20 @@ export function build(scene, sky) {
   const beam = (x) => (x > 6 ? 2.4 * Math.sqrt(Math.max(0.01, 1 - ((x - 6) / 13.4) ** 2)) : x < -15 ? 2.4 - (-15 - x) * 0.08 : 2.4);
   const ship = new THREE.Group(); scene.add(ship);
   { const m = new THREE.Mesh(hullGeo(XS, XB, keel, () => HD, beam), [M('hullR', DS), M('hullB', DS), M('deckC', DS)]); m.castShadow = true; m.receiveShadow = true; ship.add(m); }
-  // сечение корпуса на срезе: тёмная сталь, ангар — окно внутрь
-  { const pts = []; for (let x = XS; x <= XB + 1e-6; x += 0.5) pts.push([x, keel(x)]); pts.push([XB, HD], [XS, HD]);
-    add(new THREE.ShapeGeometry(polyXY(pts, [[[-13, 0.5], [9, 0.5], [9, 1.9], [-13, 1.9]]])), 'sec', 0, 0, -0.02, {parent: ship, cast: false, mat: DS}); }
-  box(22, 1.4, 0.1, 'wall', -2, 1.2, -2.05, {parent: ship, cast: false, r: 0.01}); // задняя стена ангара
-  box(22, 0.1, 2.0, 'deckC', -2, 0.47, -1.05, {parent: ship, cast: false, r: 0.01});
-  box(22, 0.1, 2.0, 'secD', -2, 1.93, -1.05, {parent: ship, cast: false, r: 0.01});
-  for (const x of [-12.5, 9]) box(0.12, 1.4, 2.0, 'secD', x - (x > 0 ? -0.06 : 0.06), 1.2, -1.05, {parent: ship, cast: false, r: 0.01});
+  { const g2 = hullGeo(XS, XB, keel, () => HD, beam).scale(1, 1, -1); const m = new THREE.Mesh(g2, [M('hullR', DS), M('hullB', DS), M('deckC', DS)]); m.castShadow = true; m.receiveShadow = true; ship.add(m); }
   // самолёты: силуэт — фюзеляж, крыло-треугольник, киль
   const jet = (x, y, z, ry, s = 1) => { const g = new THREE.Group(); g.position.set(x, y, z); g.rotation.y = ry; g.scale.setScalar(s); ship.add(g);
     box(1.9, 0.2, 0.26, 'jet', 0, 0.12, 0, {parent: g, r: 0.08});
     add(new THREE.ExtrudeGeometry(polyXY([[-0.55, 0], [0.35, 0], [-0.55, 0.75]]), {depth: 0.04, bevelEnabled: false}).rotateX(-Math.PI / 2).translate(0, 0.1, 0), 'jet', 0, 0, 0, {parent: g});
     add(new THREE.ExtrudeGeometry(polyXY([[-0.55, 0], [0.35, 0], [-0.55, -0.75]]), {depth: 0.04, bevelEnabled: false}).rotateX(-Math.PI / 2).translate(0, 0.1, 0), 'jet', 0, 0, 0, {parent: g});
     box(0.35, 0.4, 0.05, 'jet', -0.75, 0.38, 0, {parent: g, r: 0.02}); box(0.3, 0.1, 0.18, 'glassDark', 0.55, 0.25, 0, {parent: g, r: 0.04}); };
-  jet(-6, 0.52, -1.0, 0, 0.8); jet(3.5, 0.52, -1.0, 0, 0.8);
   // полётная палуба со свесом над стенкой дока и трамплин
   const FD = 2.55;
-  add(new THREE.ExtrudeGeometry(polyXY([[-19.3, 0], [-19.3, 3.4], [-16.5, 5.1], [16, 5.1], [17, 2.2], [17, 0]]), {depth: FD - HD, bevelEnabled: false}).rotateX(-Math.PI / 2).translate(0, HD, 0), 'fdeck', 0, 0, 0, {parent: ship});
+  add(new THREE.ExtrudeGeometry(polyXY([[-19.3, -3.4], [-16.5, -5.1], [16, -5.1], [17, -2.2], [17, 2.2], [16, 5.1], [-16.5, 5.1], [-19.3, 3.4]]), {depth: FD - HD, bevelEnabled: false}).rotateX(-Math.PI / 2).translate(0, HD, 0), 'fdeck', 0, 0, 0, {parent: ship});
   { const pts = [[17, HD], [19.45, HD], [19.45, 3.0]]; for (let x = 19.4; x >= 17 - 1e-6; x -= 0.3) pts.push([x, FD + 0.45 * ((x - 17) / 2.45) ** 2]);
-    add(new THREE.ExtrudeGeometry(polyXY(pts), {depth: 2.2, bevelEnabled: false}).translate(0, 0, -2.2), 'fdeck', 0, 0, 0, {parent: ship}); }
+    add(new THREE.ExtrudeGeometry(polyXY(pts), {depth: 4.4, bevelEnabled: false}).translate(0, 0, -2.2), 'fdeck', 0, 0, 0, {parent: ship}); }
   for (let x = -17; x < 9; x += 1.3) box(0.6, 0.02, 0.08, 'white', x, FD + 0.012, -2.9 - (x + 17) * 0.06, {parent: ship, cast: false, r: 0.005, rot: [0, 0.06, 0]});
-  box(30, 0.02, 0.07, 'jarA', -2, FD + 0.012, -0.5, {parent: ship, cast: false, r: 0.005});
+  box(30, 0.02, 0.07, 'jarA', -2, FD + 0.012, 0, {parent: ship, cast: false, r: 0.005});
   for (const [x, z, r] of [[-16, -1.4, 0.1], [-13.6, -1.6, 0.1], [-11.2, -1.4, 0.1], [-8.6, -4.0, -0.5], [10, -3.6, 0.6]]) jet(x, FD, z, r, 1.0);
   // остров (надстройка) у дальнего борта
   box(5.4, 2.2, 1.0, 'isl', 3.6, FD + 1.1, -4.4, {parent: ship, r: 0.05}); box(3.2, 1.0, 0.9, 'isl', 3.8, FD + 2.7, -4.4, {parent: ship, r: 0.05});
@@ -119,10 +112,10 @@ export function build(scene, sky) {
   box(1.0, 0.7, 0.7, 'isl', 1.6, FD + 2.55, -4.4, {parent: ship, r: 0.05}); box(0.7, 0.4, 0.6, 'red', 6.0, FD + 2.4, -4.4, {parent: ship, r: 0.05});
   // винты и рули
   const props = [];
-  for (const z of [-0.8, -1.8]) { cyl(0.08, 0.08, 4, 'metal', -15.6, -1.05, z, {parent: ship, seg: 8, rot: [0, 0, Math.PI / 2]});
+  for (const z of [-1.8, -0.8, 0.8, 1.8]) { cyl(0.08, 0.08, 4, 'metal', -15.6, -1.05, z, {parent: ship, seg: 8, rot: [0, 0, Math.PI / 2]});
     const p = new THREE.Group(); p.position.set(-17.4, -1.12, z); ship.add(p); for (let k = 0; k < 3; k++) add(new THREE.BoxGeometry(0.06, 0.74, 0.2), 'jarA', 0, 0.2 * Math.cos(k * 2.09), 0.2 * Math.sin(k * 2.09), {parent: p, rot: [k * 2.09, 0, 0.3]});
     cyl(0.12, 0.12, 0.3, 'metal', 0, 0, 0, {parent: p, seg: 8, rot: [0, 0, Math.PI / 2]}); props.push(p); }
-  box(0.8, 0.9, 0.08, 'hullR', -18.5, -0.55, -1.3, {parent: ship, r: 0.02});
+  for (const z of [-1.3, 1.3]) box(0.8, 0.9, 0.08, 'hullR', -18.5, -0.55, z, {parent: ship, r: 0.02});
 
   // ── док (локально: y=0 — палуба понтона)
   const dock = new THREE.Group(); scene.add(dock);
@@ -208,7 +201,7 @@ export function build(scene, sky) {
   const wPos = new Float32Array(NC * 36), wCol = new Float32Array(NC * 36);
   const wg = new THREE.BufferGeometry(); wg.setAttribute('position', new THREE.BufferAttribute(wPos, 3)); wg.setAttribute('color', new THREE.BufferAttribute(wCol, 3));
   const wm = new THREE.Mesh(wg, cutMat); wm.renderOrder = 6; wm.frustumCulled = false; scene.add(wm);
-  const ct = new THREE.Color('#8fd2ea'), cb = new THREE.Color('#123866'), cc = new THREE.Color();
+  const ct = new THREE.Color('#8fd2ea'), cb = new THREE.Color('#1a4f84'), cc = new THREE.Color();
   const clouds = [cloud(sky, -60, 30, -170, 5, 51), cloud(sky, -5, 34, -190, 5.5, 52), cloud(sky, 45, 28, -160, 4.2, 53), cloud(sky, 95, 32, -180, 5, 54)];
 
   const animate = (q) => {
