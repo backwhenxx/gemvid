@@ -1,0 +1,580 @@
+{
+ "title": "Мост без раствора, по которому текла река",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "cicadas summer",
+   "from": 0,
+   "to": 13,
+   "volume": 0.025
+  },
+  {
+   "q": "river stream",
+   "from": 1,
+   "to": 4,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Мост",
+   "*без раствора*"
+  ],
+  "sub": "а по крыше текла река",
+  "fs": {
+   "world": "akveduk",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3,
+   "flow": 1,
+   "sinter": 0.03,
+   "lid": 0,
+   "tape": 0,
+   "route": 0,
+   "level": 0,
+   "block": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот мост стоит две тысячи лет без грамма раствора — а по его крыше текла река.",
+   "props": {
+    "world": "akveduk",
+    "cam": [
+     "hookA",
+     "hookB"
+    ],
+    "cont": false,
+    "tod": "golden",
+    "flow": 1,
+    "sinter": 0.03,
+    "lid": 1,
+    "tape": 0,
+    "block": 1,
+    "route": 0,
+    "level": 0,
+    "tags": [
+     {
+      "s": "вода",
+      "t": "water",
+      "dx": -220,
+      "dy": -330,
+      "at": 0.1,
+      "end": 0.6
+     }
+    ],
+    "banner": "2000 лет\nбез раствора",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "stream water flowing",
+      "at": 0.0,
+      "volume": 0.12,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пон-дю-Гар, юг Франции.",
+   "props": {
+    "world": "akveduk",
+    "cam": [
+     "hookB",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "flow": 1,
+    "sinter": 0.03,
+    "lid": [
+     1,
+     0
+    ],
+    "tape": 0,
+    "block": 1,
+    "route": 0,
+    "level": 0,
+    "tags": [
+     {
+      "s": "река Гардон",
+      "t": "river",
+      "dx": -160,
+      "dy": -200,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "banner": "Пон-дю-Гар · Франция\nI век",
+    "bannerAt": 0.1,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сорок девять метров, три яруса арок,",
+   "props": {
+    "world": "akveduk",
+    "cam": [
+     "wide",
+     "tiers"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "flow": 1,
+    "sinter": 0.03,
+    "lid": 0,
+    "tape": [
+     0,
+     1,
+     0,
+     0.45
+    ],
+    "block": 1,
+    "route": 0,
+    "level": 0,
+    "tier": [
+     0,
+     3.4
+    ],
+    "tags": [
+     {
+      "s": "49 м",
+      "t": "tape",
+      "dx": 160,
+      "dy": -160,
+      "at": 0.3,
+      "end": 1.0
+     },
+     {
+      "s": "ярус 1",
+      "t": "tier1",
+      "dx": -200,
+      "dy": 120,
+      "at": 0.2,
+      "end": 0.5
+     },
+     {
+      "s": "ярус 2",
+      "t": "tier2",
+      "dx": -200,
+      "dy": -60,
+      "at": 0.45,
+      "end": 0.75
+     },
+     {
+      "s": "ярус 3",
+      "t": "tier3",
+      "dx": -180,
+      "dy": -230,
+      "at": 0.7,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "камни до шести тонн лежат друг на друге.",
+   "props": {
+    "world": "akveduk",
+    "cam": [
+     "tiers",
+     "stones"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "flow": 1,
+    "sinter": 0.03,
+    "lid": 0,
+    "tape": 1,
+    "block": [
+     0,
+     1,
+     0.2,
+     0.9
+    ],
+    "route": 0,
+    "level": 0,
+    "tags": [
+     {
+      "s": "до 6 тонн",
+      "t": "block",
+      "dx": -230,
+      "dy": -260,
+      "at": 0.35,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "heavy stone thud",
+      "at": 0.85,
+      "volume": 0.15,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Наверху, под плитами, бежит канал.",
+   "props": {
+    "world": "akveduk",
+    "cam": [
+     "stones",
+     "top"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "flow": 1,
+    "sinter": 0.03,
+    "lid": [
+     0,
+     1,
+     0.35,
+     1
+    ],
+    "tape": 1,
+    "block": 1,
+    "route": 0,
+    "level": 0,
+    "tags": [
+     {
+      "s": "плиты",
+      "t": "lid",
+      "dx": -200,
+      "dy": -280,
+      "at": 0.3,
+      "end": 0.7
+     },
+     {
+      "s": "канал 1,2 м",
+      "t": "channel",
+      "dx": 170,
+      "dy": -250,
+      "at": 0.65,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Воду вели в город Ним за пятьдесят километров — без единого насоса, только самотёком.",
+   "props": {
+    "world": "akveduk",
+    "cam": [
+     "top",
+     "map"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "flow": 1,
+    "sinter": 0.03,
+    "lid": 1,
+    "tape": 1,
+    "block": 1,
+    "route": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "level": 0,
+    "tags": [
+     {
+      "s": "родник",
+      "t": "source",
+      "dx": 180,
+      "dy": 140,
+      "at": 0.55,
+      "end": 1.0
+     },
+     {
+      "s": "Ним",
+      "t": "city",
+      "dx": -160,
+      "dy": 160,
+      "at": 0.8,
+      "end": 1.0
+     }
+    ],
+    "banner": "50 км\nбез насосов",
+    "bannerAt": 0.15,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Секрет — уклон. На всём пути вода опускается всего на семнадцать метров.",
+   "props": {
+    "world": "akveduk",
+    "cam": [
+     "map",
+     "map2"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "flow": 1,
+    "sinter": 0.03,
+    "lid": 1,
+    "tape": 1,
+    "block": 1,
+    "route": 1,
+    "level": 0,
+    "drop": [
+     0.02,
+     1
+    ],
+    "tags": [
+     {
+      "s": "+17 м",
+      "t": "source",
+      "dx": 180,
+      "dy": 140,
+      "at": 0.0,
+      "end": 1.0
+     },
+     {
+      "s": "Ним",
+      "t": "city",
+      "dx": -160,
+      "dy": 160,
+      "at": 0.0,
+      "end": 1.0
+     }
+    ],
+    "banner": "уклон: 17 м\nна 50 км",
+    "bannerAt": 0.35,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А по мосту — на два с половиной сантиметра на полкилометра.",
+   "props": {
+    "world": "akveduk",
+    "cam": [
+     "map2",
+     "slope"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "flow": 1,
+    "sinter": 0.03,
+    "lid": 1,
+    "tape": 1,
+    "block": 1,
+    "route": 1,
+    "level": [
+     0,
+     1,
+     0.55,
+     0.85
+    ],
+    "tags": [
+     {
+      "s": "уклон 1 : 18 000",
+      "t": "level",
+      "dx": -60,
+      "dy": -300,
+      "at": 0.75,
+      "end": 1.0
+     }
+    ],
+    "banner": "2,5 см\nна 456 м",
+    "bannerAt": 0.45,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сорок тысяч кубометров в сутки, и каждая капля плывёт двадцать семь часов.",
+   "props": {
+    "world": "akveduk",
+    "cam": [
+     "slope",
+     "flow"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "flow": 1,
+    "sinter": 0.03,
+    "lid": 1,
+    "tape": 1,
+    "block": 1,
+    "route": 1,
+    "level": 1,
+    "tags": [
+     {
+      "s": "27 часов в пути",
+      "t": "water",
+      "dx": -200,
+      "dy": -320,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "banner": "40 000 м³\nв сутки",
+    "bannerAt": 0.08,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А теперь самое странное.",
+   "props": {
+    "world": "akveduk",
+    "cam": [
+     "flow",
+     "section"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "flow": 1,
+    "sinter": 0.03,
+    "lid": 1,
+    "tape": 1,
+    "block": 1,
+    "route": 1,
+    "level": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода здесь жёсткая, и на стенках канала год за годом нарастал камень.",
+   "props": {
+    "world": "akveduk",
+    "cam": [
+     "section",
+     "section2"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "flow": 1,
+    "sinter": [
+     0.03,
+     0.16,
+     0.25,
+     1
+    ],
+    "lid": 1,
+    "tape": 1,
+    "block": 1,
+    "route": 1,
+    "level": 1,
+    "tags": [
+     {
+      "s": "известь",
+      "t": "bands",
+      "dx": -230,
+      "dy": -300,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Слоями, как кольца у дерева, — по ним учёные считают годы работы.",
+   "props": {
+    "world": "akveduk",
+    "cam": [
+     "section2",
+     "bands"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "flow": 1,
+    "sinter": [
+     0.16,
+     0.21
+    ],
+    "lid": 1,
+    "tape": 1,
+    "block": 1,
+    "route": 1,
+    "level": 1,
+    "tags": [
+     {
+      "s": "светлый + тёмный слой = 1 год",
+      "t": "bands",
+      "dx": -120,
+      "dy": -360,
+      "at": 0.3,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Мост пережил империю. А канал задушил собственный камень.",
+   "props": {
+    "world": "akveduk",
+    "cam": [
+     "bands",
+     "mid"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "flow": [
+     1,
+     0.35
+    ],
+    "sinter": [
+     0.21,
+     0.27,
+     0.3,
+     1
+    ],
+    "lid": 1,
+    "tape": 1,
+    "block": 1,
+    "route": 1,
+    "level": 1,
+    "banner": "канал зарос\nкамнем",
+    "bannerAt": 0.5,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Что простоит дольше: этот мост без раствора или современный бетонный? Подпишись.",
+   "props": {
+    "world": "akveduk",
+    "cam": [
+     "mid",
+     "end"
+    ],
+    "cont": true,
+    "tod": [
+     "golden",
+     "dusk"
+    ],
+    "flow": 0.35,
+    "sinter": 0.27,
+    "lid": 1,
+    "tape": 1,
+    "block": 1,
+    "route": 1,
+    "level": 1,
+    "banner": "мост без раствора\nили бетон?",
+    "bannerAt": 0.12,
+    "bannerY": 250
+   }
+  }
+ ]
+}

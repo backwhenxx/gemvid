@@ -42,6 +42,7 @@ import * as rakety from './worlds/rakety';
 import * as mayaki from './worlds/mayaki';
 import * as funikuler from './worlds/funikuler';
 import * as polder from './worlds/polder';
+import * as akveduk from './worlds/akveduk';
 import * as dok from './worlds/dok';
 import * as razvod from './worlds/razvod';
 import * as gcans from './worlds/gcans';
@@ -67,7 +68,7 @@ import * as stadiony from './worlds/stadiony';
 
 const {fontFamily: ROUND} = loadFont('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: SERIF} = loadSerif('italic', {weights: ['400'], subsets: ['cyrillic', 'latin']});
-const WORLDS: Record<string, any> = {teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, funikuler, polder, dok, razvod};
+const WORLDS: Record<string, any> = {teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, funikuler, polder, dok, razvod, akveduk};
 const SW = 1080;
 const SH = 1920;
 const SS = 2;
