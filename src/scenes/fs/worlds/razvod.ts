@@ -31,7 +31,7 @@ export const CAMS = {
   lever: {pos: [-4.5, 3.5, 27], look: [-6.5, 2.2, ZB], fov: 40},
   cw: {pos: [-9.6, 1.4, 8.5], look: [-11.4, 0.4, -1.5], fov: 40},
   gear: {pos: [-7.4, 0.6, 7.5], look: [-9.4, -0.6, -1.5], fov: 40},
-  steam: {pos: [-25, 7.5, 21], look: [-32, 5, -4], fov: 40},
+  steam: {pos: [-23, 10.5, 25], look: [-32, 5, -4], fov: 40},
   open: {pos: [1, 8, 47], look: [1, 7.5, ZB], fov: 40},
   chamber: {pos: [-8, 0.5, 13], look: [-10.8, -0.6, -1.5], fov: 40},
   ship: {pos: [2.5, 7, 22], look: [5.5, 5.5, -14], fov: 40},
