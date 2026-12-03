@@ -72,7 +72,7 @@ function stoneTex(seed) {
 export function build(scene, sky) {
   if (scene.fog) { scene.fog.near = 260; scene.fog.far = 700; }
   scene.traverse((o) => { if (o.isDirectionalLight && o.castShadow) { const c = o.shadow.camera; c.left = -150; c.right = 150; c.top = 150; c.bottom = -150; c.near = -240; c.far = 320; c.updateProjectionMatrix(); o.shadow.mapSize.set(4096, 4096); o.shadow.normalBias = 0.1; } });
-  const Kt = makeKit(scene, {stoneB: '#c9a978', stoneD: '#b59466', sin1: '#f1e6cc', sin2: '#c8ad84', pebble: '#cfc3ad', olive: '#8a9a62', olive2: '#a3ad74',
+  const Kt = makeKit(scene, {stoneB: '#c9a978', stoneD: '#b59466', sin1: '#f1e6cc', sin2: '#c8ad84', sinP: '#e2d2ae', pebble: '#cfc3ad', olive: '#8a9a62', olive2: '#a3ad74',
     cyp: '#3f6a45', scrub: '#7f9150', route: '#2f8fe0', pool: '#3f9fe0', roof: '#c8603e', wall: '#efe0c4', sand: '#e6cf9c', levelY: '#f2c230', vial: '#e6f2ee', bubble: '#bff06a', rope: '#8a6a44', leafO: '#d98a3a'});
   const {add, box, cyl, blob, tree, cloud, tube} = Kt;
 
@@ -154,10 +154,11 @@ export function build(scene, sky) {
   const unit = new THREE.BoxGeometry(1, 1, 1);
   const bands = [];
   for (let k = 0; k < NB; k++) {
-    const role = k % 2 ? 'sin2' : 'sin1';
-    const back = add(unit, role, (XCH0 + XCH1) / 2, 0, 0, {cast: false});
-    const fr = [[XCH0, OX0], [OX1, XCH1]].map(([a, b]) => add(unit, role, (a + b) / 2, 0, 0, {cast: false}));
-    const fl = add(unit, role, (XCH0 + XCH1) / 2, 0, 0, {cast: false});
+    // торцы (±x) — полоски-кольца, видимые поверхности — один цвет (иначе стенка мигает светлым/тёмным при каждом новом слое)
+    const mS = Kt.M(k % 2 ? 'sin2' : 'sin1'), mP = Kt.M('sinP'), mm = [mS, mS, mP, mP, mP, mP];
+    const back = add(unit, 'sinP', (XCH0 + XCH1) / 2, 0, 0, {cast: false, material: mm});
+    const fr = [[XCH0, OX0], [OX1, XCH1]].map(([a, b]) => add(unit, 'sinP', (a + b) / 2, 0, 0, {cast: false, material: mm}));
+    const fl = add(unit, 'sinP', (XCH0 + XCH1) / 2, 0, 0, {cast: false, material: mm});
     bands.push({back, fr, fl});
   }
   const L = XCH1 - XCH0;
@@ -228,7 +229,7 @@ export function build(scene, sky) {
     V.push(new THREE.Vector3(pts[pts.length - 1][0], 0, pts[pts.length - 1][1]));
     const cv = new THREE.CatmullRomCurve3(V); const sp = cv.getSpacedPoints(160).map((p) => new THREE.Vector3(p.x, S(p.x, p.z) + 1.6, p.z));
     const c2 = new THREE.CatmullRomCurve3(sp); const geo = new THREE.TubeGeometry(c2, 320, 1.4, 6);
-    const m = add(geo, 'route', 0, 0, 0, {cast: false, mat: {emissive: 1, ei: 0.3}}); m.material.fog = false; return {m, c: c2, n: geo.index.count};
+    const m = add(geo, 'route', 0, 0, 0, {cast: false, mat: {emissive: 1, ei: 0.3}}); m.material.fog = false; m.material.transparent = true; return {m, c: c2, n: geo.index.count};
   };
   const RL = mkRoute(ROUTE_L), RR = mkRoute(ROUTE_R);
   const dropM = add(blob(3.2, 9, 0.1, 1.2, 1, 1, 1, 1), 'white', 0, 0, 0, {cast: false, mat: {emissive: 1, ei: 0.5}}); dropM.material.fog = false;
@@ -254,8 +255,9 @@ export function build(scene, sky) {
     blk.children[1].visible = bk < 0.995; blk.children[1].scale.y = 1;
     const lv = q.level ?? 0; lvl.visible = lv > 0.01; lvl.scale.set(Math.max(0.01, sm(lv)), 1, 1);
     const rt = q.route ?? 0, a = sm(rt / 0.5), b = sm((rt - 0.5) / 0.5);
-    RL.m.visible = a > 0.002; RL.m.geometry.setDrawRange(0, Math.floor(RL.n * a / 6) * 6);
-    RR.m.visible = b > 0.002; RR.m.geometry.setDrawRange(0, Math.floor(RR.n * b / 6) * 6);
+    const ro = q.ro ?? 1; RL.m.material.opacity = ro;
+    RL.m.visible = a > 0.002 && ro > 0.01; RL.m.geometry.setDrawRange(0, Math.floor(RL.n * a / 6) * 6);
+    RR.m.visible = b > 0.002 && ro > 0.01; RR.m.geometry.setDrawRange(0, Math.floor(RR.n * b / 6) * 6);
     const dr = q.drop ?? -1; dropM.visible = dr > 0 && dr < 1;
     if (dropM.visible) { const p = dr < 0.42 ? RL.c.getPointAt(dr / 0.42) : dr < 0.58 ? BRIDGE.getPointAt((dr - 0.42) / 0.16) : RR.c.getPointAt((dr - 0.58) / 0.42); dropM.position.copy(p).y += 2.6; dropM.scale.setScalar(Math.max(0.01, sm(Math.min(dr, 1 - dr) / 0.03))); }
   };
