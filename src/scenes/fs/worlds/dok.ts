@@ -193,9 +193,9 @@ export function build(scene, sky) {
 
   // ── вода: гладь вне дока, гладь в бассейне дока (когда палуба под водой), срез колонками
   const wM = M('water', {water: 1, opacity: 0.92, smooth: true});
-  const plane = (x0, x1, z0, z1) => { const g = new THREE.PlaneGeometry(x1 - x0, Math.abs(z1 - z0)); g.rotateX(-Math.PI / 2); const m = new THREE.Mesh(g, wM); m.position.set((x0 + x1) / 2, 0, (z0 + z1) / 2); m.renderOrder = 5; scene.add(m); return m; };
+  const plane = (x0, x1, z0, z1, mt = wM) => { const g = new THREE.PlaneGeometry(x1 - x0, Math.abs(z1 - z0)); g.rotateX(-Math.PI / 2); const m = new THREE.Mesh(g, mt); m.position.set((x0 + x1) / 2, 0, (z0 + z1) / 2); m.renderOrder = 5; scene.add(m); return m; };
   plane(-300, -DL - 0.15, -0.02, -300); plane(DL + 0.15, 300, -0.02, -300); plane(-DL - 0.15, DL + 0.15, -WO - 0.15, -300);
-  const basin = plane(-DL + 0.02, DL - 0.02, -0.03, -WI + 0.02), basinW = plane(-DL + 0.02, DL - 0.02, -WI + 0.02, -WO - 0.15);
+  const bM = wM.clone(), bwM = wM.clone(); const basin = plane(-DL + 0.02, DL - 0.02, -0.03, -WI + 0.02, bM), basinW = plane(-DL + 0.02, DL - 0.02, -WI + 0.02, -WO - 0.15, bwM);
   const WX0 = -95, WX1 = 95, WDX = 0.25, NC = Math.round((WX1 - WX0) / WDX);
   const cutMat = new THREE.MeshBasicMaterial({vertexColors: true, transparent: true, opacity: 0.6, depthWrite: false, polygonOffset: true, polygonOffsetFactor: 2, polygonOffsetUnits: 4});
   const wPos = new Float32Array(NC * 36), wCol = new Float32Array(NC * 36);
@@ -226,7 +226,7 @@ export function build(scene, sky) {
     // рулетка
     const R = lenOf(t); rg.visible = R > 0.003; bar.scale.x = Math.max(0.001, 2 * DL * R); t1m.position.x = 2 * DL * R;
     // гладь в бассейне: когда палуба понтона под водой (и над стенками — когда они ушли)
-    basin.visible = Y < -0.04; basinW.visible = Y + WH < -0.04;
+    const fb = sm((-Y - 0.05) / 0.5), fw = sm((-Y - WH - 0.05) / 0.5); basin.visible = fb > 0.01; bM.opacity = 0.92 * fb; basinW.visible = fw > 0.01; bwM.opacity = 0.92 * fw;
     // вода на срезе: под понтоном, в бассейне над палубой (кроме корпуса), снаружи — от дна до глади (кроме корпуса)
     const keelW = (x) => { const lx = x - sx; return lx >= XS && lx <= XB ? sy + keel(lx) : 99; };
     const segs = (x) => { const top0 = Math.min(0, keelW(x)), b = S(x, 0);

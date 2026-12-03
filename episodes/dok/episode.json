@@ -114,7 +114,7 @@
     ],
     "sounds": [
      {
-      "q": "water filling tank",
+      "q": "underwater bubbles",
       "at": 0.5,
       "volume": 0.2,
       "len": 3
@@ -200,7 +200,7 @@
     "bannerY": 250,
     "sounds": [
      {
-      "q": "water pump",
+      "q": "pump motor",
       "at": 0.1,
       "volume": 0.15,
       "len": 3
