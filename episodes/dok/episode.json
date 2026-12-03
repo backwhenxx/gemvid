@@ -1,0 +1,379 @@
+{
+ "title": "Этот док тонет нарочно",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "seagulls",
+   "from": 0,
+   "to": 34,
+   "volume": 0.025
+  },
+  {
+   "q": "harbor waves",
+   "from": 0,
+   "to": 64,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Плавучий док",
+   "*тонет нарочно*"
+  ],
+  "sub": "чтобы поднять корабль",
+  "fs": {
+   "world": "dok",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 31
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "[excited] Чтобы поднять корабль из воды, этот док сначала тонет сам.",
+   "props": {
+    "world": "dok",
+    "cont": false,
+    "cam": [
+     "hook",
+     "hook2"
+    ],
+    "tod": "day",
+    "tags": [
+     {
+      "s": "плавучий док",
+      "t": "dock",
+      "dx": -150,
+      "dy": -330,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water gushing",
+      "at": 0.05,
+      "volume": 0.25,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Плавучий док длиной триста тридцать метров.",
+   "props": {
+    "world": "dok",
+    "cont": true,
+    "cam": [
+     "hook2",
+     "wide"
+    ],
+    "tod": "day",
+    "banner": "330 метров",
+    "bannerAt": 0.35,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В днище — десятки отсеков. Открываем клапаны — и вода заходит внутрь.",
+   "props": {
+    "world": "dok",
+    "cont": true,
+    "cam": [
+     "wide",
+     "tanks"
+    ],
+    "tod": "day",
+    "tags": [
+     {
+      "s": "отсек",
+      "t": "tank",
+      "dx": -120,
+      "dy": -330,
+      "at": 0.3,
+      "end": 1.0
+     },
+     {
+      "s": "клапан",
+      "t": "valve",
+      "dx": 200,
+      "dy": -260,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water filling tank",
+      "at": 0.5,
+      "volume": 0.2,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Док уходит под воду. Но не целиком: высокие стенки остаются сверху и держат его ровно.",
+   "props": {
+    "world": "dok",
+    "cont": true,
+    "cam": [
+     "tanks",
+     "walls"
+    ],
+    "tod": "day",
+    "tags": [
+     {
+      "s": "стенка над водой",
+      "t": "wall",
+      "dx": -120,
+      "dy": -300,
+      "at": 0.45,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Буксиры заводят корабль. Он встаёт точно над опорами на дне.",
+   "props": {
+    "world": "dok",
+    "cont": true,
+    "cam": [
+     "walls",
+     "entry"
+    ],
+    "tod": "day",
+    "tags": [
+     {
+      "s": "буксиры",
+      "t": "tug",
+      "dx": 180,
+      "dy": -260,
+      "at": 0.05,
+      "end": 0.6
+     },
+     {
+      "s": "опоры",
+      "t": "blocks",
+      "dx": -160,
+      "dy": -300,
+      "at": 0.65,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "tugboat horn",
+      "at": 0.05,
+      "volume": 0.12,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Насосы откачивают воду — док всплывает и поднимает корабль на сухую палубу.",
+   "props": {
+    "world": "dok",
+    "cont": true,
+    "cam": [
+     "entry",
+     "mid"
+    ],
+    "tod": "day",
+    "banner": "насосы откачивают воду",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "water pump",
+      "at": 0.1,
+      "volume": 0.15,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Днище сухое — можно чинить винты.",
+   "props": {
+    "world": "dok",
+    "cont": true,
+    "cam": [
+     "mid",
+     "stern"
+    ],
+    "tod": "day",
+    "tags": [
+     {
+      "s": "винты",
+      "t": "props",
+      "dx": 160,
+      "dy": -280,
+      "at": 0.3,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "[serious] А теперь — авария. Мурманск, две тысячи восемнадцатый год.",
+   "props": {
+    "world": "dok",
+    "cont": true,
+    "cam": [
+     "stern",
+     "mur"
+    ],
+    "tod": [
+     "day",
+     "dusk"
+    ],
+    "banner": "Мурманск, 2018",
+    "bannerAt": 0.4,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "На доке — авианосец «Адмирал Кузнецов», почти шестьдесят тысяч тонн.",
+   "props": {
+    "world": "dok",
+    "cont": true,
+    "cam": [
+     "mur",
+     "low"
+    ],
+    "tod": "dusk",
+    "tags": [
+     {
+      "s": "«Адмирал Кузнецов»",
+      "t": "ship",
+      "dx": -60,
+      "dy": -300,
+      "at": 0.15,
+      "end": 1.0
+     }
+    ],
+    "banner": "почти 60 000 тонн",
+    "bannerAt": 0.55,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Скачок напряжения. Насосы встают, отсеки наполняются, и док уходит на дно.",
+   "props": {
+    "world": "dok",
+    "cont": true,
+    "cam": [
+     "low",
+     "sink"
+    ],
+    "tod": "dusk",
+    "banner": "скачок напряжения",
+    "bannerAt": 0.0,
+    "bannerEnd": 0.4,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "electric spark",
+      "at": 0.05,
+      "volume": 0.2,
+      "len": 1
+     },
+     {
+      "q": "water rushing",
+      "at": 0.4,
+      "volume": 0.25,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Авианосец остаётся на плаву, но на него падает кран: дыра в палубе четыре на пять метров.",
+   "props": {
+    "world": "dok",
+    "cont": true,
+    "cam": [
+     "sink",
+     "crane"
+    ],
+    "tod": "dusk",
+    "tags": [
+     {
+      "s": "кран",
+      "t": "crane",
+      "dx": -200,
+      "dy": -260,
+      "at": 0.2,
+      "end": 0.55
+     },
+     {
+      "s": "дыра 4 × 5 м",
+      "t": "hole",
+      "dx": -120,
+      "dy": -300,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal crash",
+      "at": 0.5,
+      "volume": 0.35,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Кто виноват: электричество, старый сварной шов или сама идея? Пишите.",
+   "props": {
+    "world": "dok",
+    "cont": true,
+    "cam": [
+     "crane",
+     "end"
+    ],
+    "tod": "dusk",
+    "banner": "свет? шов? идея?",
+    "bannerAt": 0.2,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись.",
+   "props": {
+    "world": "dok",
+    "cont": true,
+    "cam": [
+     "end",
+     "end2"
+    ],
+    "tod": "dusk"
+   }
+  }
+ ]
+}
