@@ -36,7 +36,7 @@ export const CAMS = {
   chamber: {pos: [-8, 0.5, 13], look: [-10.8, -0.6, -1.5], fov: 40},
   ship: {pos: [2.5, 7, 22], look: [5.5, 5.5, -14], fov: 40},
   bus: {pos: [3, 5.8, 10], look: [-5, 3.4, ZB], fov: 40},
-  busB: {pos: [6, 5.2, 8], look: [0.5, 3.2, ZB], fov: 40},
+  busB: {pos: [7, 5.4, 10], look: [2.2, 3.2, ZB], fov: 40},
   end: {pos: [0, 10, 52], look: [0, 7.5, ZB], fov: 40},
   cover: {pos: [4, 8, 24], look: [-3, 6.5, ZB], fov: 40},
 };
