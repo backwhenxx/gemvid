@@ -1,0 +1,512 @@
+{
+ "title": "Мост весом 1000 тонн поднимают за минуту",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "river water lapping",
+   "from": 0,
+   "to": 10,
+   "volume": 0.02
+  },
+  {
+   "q": "seagulls",
+   "from": 0,
+   "to": 7,
+   "volume": 0.02
+  },
+  {
+   "q": "city traffic distant",
+   "from": 8,
+   "to": 10,
+   "volume": 0.015
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Мост весом",
+   "*1000 тонн*"
+  ],
+  "sub": "встаёт за минуту",
+  "fs": {
+   "world": "razvod",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3,
+   "open": 0.55,
+   "ship": 0.8,
+   "steam": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Это крыло моста весит больше тысячи тонн. А встаёт за минуту.",
+   "props": {
+    "world": "razvod",
+    "cam": [
+     "hook",
+     "hookB"
+    ],
+    "cont": false,
+    "tod": "golden",
+    "open": [
+     0.3,
+     0.65
+    ],
+    "ship": [
+     0.5,
+     0.62
+    ],
+    "steam": 1,
+    "banner": "крыло: больше 1000 тонн",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "крыло моста",
+      "t": "leaf",
+      "dx": -120,
+      "dy": -260,
+      "at": 0.1,
+      "end": 0.95
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ship horn",
+      "at": 0.05,
+      "volume": 0.1,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тауэрский мост, Лондон. Секрет спрятан внутри опоры, ниже уровня Темзы.",
+   "props": {
+    "world": "razvod",
+    "cam": [
+     "hookB",
+     "wide"
+    ],
+    "cont": true,
+    "tod": [
+     "golden",
+     "day"
+    ],
+    "open": [
+     0.65,
+     0
+    ],
+    "ship": [
+     0.62,
+     0.66
+    ],
+    "steam": 1,
+    "banner": "Тауэрский мост, 1894",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "камера в опоре",
+      "t": "chamber",
+      "dx": 160,
+      "dy": 180,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Крыло — это огромные качели на оси. Длинное плечо висит над рекой, короткое уходит в опору.",
+   "props": {
+    "world": "razvod",
+    "cam": [
+     "wide",
+     "lever"
+    ],
+    "cont": true,
+    "tod": "day",
+    "open": [
+     0,
+     0.22,
+     0.3,
+     1
+    ],
+    "ship": 0.66,
+    "steam": 1,
+    "tags": [
+     {
+      "s": "ось",
+      "t": "pivot",
+      "dx": 140,
+      "dy": -200,
+      "at": 0.3,
+      "end": 0.6
+     },
+     {
+      "s": "длинное плечо",
+      "t": "leaf",
+      "dx": 60,
+      "dy": -300,
+      "at": 0.55,
+      "end": 1.0
+     },
+     {
+      "s": "короткое плечо",
+      "t": "tail",
+      "dx": -60,
+      "dy": 260,
+      "at": 0.75,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "На коротком плече — противовес: четыреста двадцать тонн.",
+   "props": {
+    "world": "razvod",
+    "cam": [
+     "lever",
+     "cw"
+    ],
+    "cont": true,
+    "tod": "day",
+    "open": 0.22,
+    "glow": [
+     0,
+     1,
+     0.3,
+     0.7
+    ],
+    "ship": 0.66,
+    "steam": 1,
+    "banner": "противовес — 420 тонн",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "противовес",
+      "t": "cw",
+      "dx": -60,
+      "dy": 300,
+      "at": 0.4,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "heavy metal clank",
+      "at": 0.45,
+      "volume": 0.1,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Он уравновешивает крыло почти целиком. Поэтому всю махину двигают всего восемь шестерён.",
+   "props": {
+    "world": "razvod",
+    "cam": [
+     "cw",
+     "gear"
+    ],
+    "cont": true,
+    "tod": "day",
+    "open": [
+     0.22,
+     0.5
+    ],
+    "glow": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "ship": 0.66,
+    "steam": 1,
+    "banner": "8 шестерён по метру",
+    "bannerAt": 0.6,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "шестерня",
+      "t": "gear",
+      "dx": 150,
+      "dy": 260,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "gears turning",
+      "at": 0.5,
+      "volume": 0.1,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Восемьдесят лет их крутила вода под давлением, а закачивали её паровые машины.",
+   "props": {
+    "world": "razvod",
+    "cam": [
+     "gear",
+     "steam"
+    ],
+    "cont": true,
+    "tod": "day",
+    "open": 0.5,
+    "ship": 0.66,
+    "steam": 1,
+    "banner": "пар — до 1976 года",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "паровая машина",
+      "t": "steam",
+      "dx": 140,
+      "dy": -240,
+      "at": 0.5,
+      "end": 1.0
+     },
+     {
+      "s": "баки с водой",
+      "t": "acc",
+      "dx": -120,
+      "dy": 240,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "steam engine",
+      "at": 0.45,
+      "volume": 0.1,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Крыло встаёт на восемьдесят шесть градусов, а противовес опускается в камеру под рекой.",
+   "props": {
+    "world": "razvod",
+    "cam": [
+     "steam",
+     "open"
+    ],
+    "cont": true,
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "open": [
+     0.5,
+     1
+    ],
+    "ship": [
+     0.66,
+     0.8
+    ],
+    "steam": 1,
+    "banner": "86 градусов",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "противовес внизу",
+      "t": "cw",
+      "dx": -40,
+      "dy": 300,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Корабли здесь главнее машин: мост поднимают около восьмисот раз в год.",
+   "props": {
+    "world": "razvod",
+    "cam": [
+     "open",
+     "ship"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "open": 1,
+    "ship": [
+     0.8,
+     0.97
+    ],
+    "steam": 1,
+    "banner": "около 800 подъёмов в год",
+    "bannerAt": 0.4,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "ship horn",
+      "at": 0.15,
+      "volume": 0.1,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А в пятьдесят втором году мост начал раскрываться прямо под автобусом.",
+   "props": {
+    "world": "razvod",
+    "cam": [
+     "ship",
+     "bus"
+    ],
+    "cont": true,
+    "tod": [
+     "golden",
+     "dusk"
+    ],
+    "open": [
+     1,
+     0,
+     0,
+     0.6
+    ],
+    "ship": [
+     0.97,
+     1
+    ],
+    "bus": [
+     0,
+     0.42,
+     0.3,
+     1
+    ],
+    "steam": 1,
+    "banner": "30 декабря 1952",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "автобус",
+      "t": "bus",
+      "dx": -60,
+      "dy": -220,
+      "at": 0.7,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "bell ringing",
+      "at": 0.6,
+      "volume": 0.08,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Водитель не затормозил. Он прибавил газу и перепрыгнул щель. Никто не погиб.",
+   "props": {
+    "world": "razvod",
+    "cam": [
+     "bus",
+     "busB"
+    ],
+    "cont": true,
+    "tod": "dusk",
+    "aL": [
+     0,
+     5,
+     0,
+     0.45
+    ],
+    "aR": [
+     0,
+     2,
+     0,
+     0.45
+    ],
+    "bus": [
+     0.42,
+     0.88
+    ],
+    "ship": 1,
+    "steam": 1,
+    "banner": "прыжок над щелью",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "щель",
+      "t": "gap",
+      "dx": 150,
+      "dy": -230,
+      "at": 0.25,
+      "end": 0.65
+     }
+    ],
+    "sounds": [
+     {
+      "q": "bus engine",
+      "at": 0.2,
+      "volume": 0.1,
+      "len": 2.5
+     },
+     {
+      "q": "car crash thud",
+      "at": 0.72,
+      "volume": 0.08,
+      "len": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы прыгнули или затормозили? Подпишись.",
+   "props": {
+    "world": "razvod",
+    "cam": [
+     "busB",
+     "end"
+    ],
+    "cont": true,
+    "tod": "dusk",
+    "aL": 5,
+    "aR": 2,
+    "bus": 0.88,
+    "ship": 1,
+    "steam": 1,
+    "banner": "прыгнули бы?",
+    "bannerAt": 0.15,
+    "bannerY": 250
+   }
+  }
+ ]
+}
