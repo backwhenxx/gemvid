@@ -22,15 +22,16 @@ export const T = {b5: top(JT[0]), b4: top(JT[1]), b3: top(JT[2]), b2: top(JT[3])
   b4half: [-30 + 0.03 * 24.8, 24.3, FZ], jetty: [-62.5, 1.2, 6], lh: [-62.5, 3.2, 10.5], alps: [-80, 30, -200], cact: [-37, 3.5, -7],
   cranes: [-6, 9, -13], cont: [6, 2.5, -9], arch: [AX, AH + S(AX, AZ) - 1, AZ], archL: [AX - AW / 2 + 2, 6, AZ], base1: [66, 1.5, FZ], sea: [66, 0.3, 30],
   palms: [60, 4, -4], b2base: [30, 0.8, FZ]};
+// CAMS: числа, не FZ — их читает scripts/camcheck.py
 const camJ = (j, k = 1.8, side = 0.22) => { const d = j.h * k; return {pos: [j.x + d * side, j.h * 0.42 + 2, FZ + d], look: [j.x + j.lean * j.h * 0.5, j.h * 0.52, FZ], fov: 40}; };
 export const CAMS = {
-  hook: {pos: [80, 14, 98], look: [63, 34, FZ], fov: 40},
-  hook2: {pos: [88, 28, 150], look: [60, 38, FZ], fov: 40},
+  hook: {pos: [80, 14, 98], look: [63, 34, 12], fov: 40},
+  hook2: {pos: [88, 28, 150], look: [60, 38, 12], fov: 40},
   b5: camJ(JT[0]), b4: camJ(JT[1]), b3: camJ(JT[2]), b2: camJ(JT[3], 1.75, 0.1), b1: camJ(JT[4], 1.75),
   arch: {pos: [36, 22, 98], look: [30, 26, -10], fov: 40},
   wide: {pos: [104, 40, 140], look: [8, 28, 0], fov: 40},
   row: {pos: [110, 30, 100], look: [0, 28, 0], fov: 40},
-  cover: {pos: [88, 28, 150], look: [60, 38, FZ], fov: 40},
+  cover: {pos: [88, 28, 150], look: [60, 38, 12], fov: 40},
 };
 
 export function build(scene, sky) {
