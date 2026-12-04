@@ -43,7 +43,7 @@ export const CAMS = {
 };
 
 export function build(scene, sky) {
-  const K = makeKit(scene, {silt: '#7d6a58', sand: '#e8cf98', gravelS: '#c4a77c', rock: '#7f86a3', stoneT: '#d8c9ae', stoneD: '#b4a389',
+  const K = makeKit(scene, {silt: '#7d6a58', sand: '#e8cf98', gravelS: '#c4a77c', rock: '#7f86a3', stoneT: '#d8c9ae', stoneD: '#b4a389', stoneC: '#cbb999',
     woodL: '#b88654', woodD: '#8a5e3a', wallC: '#6e4a33', iron: '#4a4d55', ruler: '#f3ead2', dash: '#2f2b33', concC: '#b7b2a8',
     barge: '#6b4a3a', blueTruss: '#7d6f5e', yellowCab: '#f2c230', slateR: '#5f6b78', tug: '#c8483a', cable: '#5a5f68', deckC: '#6a6460', bld1: '#c9a487', bld2: '#a9aab4', bld3: '#d8cdbb', bld4: '#8f7f78', quay: '#9f978a'});
   const {add, box, cyl, tree, cloud, blob} = K;
@@ -108,7 +108,7 @@ export function build(scene, sky) {
   const conc = box(2 * CW - 1.0, 1, -CZ - 0.5, 'concC', 0, 0, CZ / 2 - 0.3, {parent: cg, r: 0.01}); conc.geometry.translate(0, 0.5, 0);
 
   // ---- кладка башни (растёт от крыши) и шахты
-  const mas = box(2 * TX, 1, TZ1 - TZ0, 'stoneT', 0, 0, TZC, {r: 0.02}); mas.geometry.translate(0, 0.5, 0);
+  const CRS = 0.9, courses = []; for (let k = 0; k < 13; k++) { const m = box(2 * TX, CRS, TZ1 - TZ0, k % 2 ? 'stoneC' : 'stoneT', 0, 0, TZC, {r: 0.07}); m.geometry.translate(0, CRS / 2, 0); courses.push(m); }
   const masCap = box(2 * TX + 0.3, 0.3, TZ1 - TZ0 + 0.3, 'stoneD', 0, 0, TZC, {r: 0.03});
   const shafts = [];
   for (const [x, z, r, kind] of [[-7, -5.5, 0.55, 'air'], [7, -5.5, 0.55, 'air'], [-3, -9, 0.75, 'wat'], [3, -9, 0.75, 'wat']]) {
@@ -219,7 +219,7 @@ export function build(scene, sky) {
     const top = Math.min(yb, BED);
     const seg = (m, a, b) => { const h = b - a; m.visible = h > 0.01; m.position.set(0, a, 0); m.scale.y = Math.max(h, 0.01); };
     seg(fillSilt, Math.max(-8, HB), Math.min(top, BED)); seg(fillSand, Math.max(-12.5, HB), Math.min(top, -8)); seg(fillGrav, HB, Math.min(top, -12.5));
-    const mh = BED - roofTop; mud.visible = mh > 0.02; mud.position.y = roofTop; mud.scale.y = Math.max(mh, 0.01);
+    const mdh = BED - roofTop; mud.visible = mdh > 0.02; mud.position.y = roofTop; mud.scale.y = Math.max(mdh, 0.01);
     // вода внутри камеры: уровень от потолка (воздуха нет) к полу
     const lvl = Math.min(lerp(CH, 0, air), WL - yb); inW.visible = lvl > 0.03; inW.scale.y = Math.max(lvl, 0.01);
     conc.visible = cc > 0.01; conc.scale.y = Math.max(cc * CH, 0.01);
@@ -227,8 +227,8 @@ export function build(scene, sky) {
     // кладка
     const masTop = roofTop + lerp(0, TOP0 - (YB1 + CT), mason) * 1.0, mH = Math.max(masTop - roofTop, 0.01);
     const mTop = mason > 0.999 && (q.d ?? 0) > 0.999 ? TOP0 : masTop;
-    mas.position.y = roofTop; mas.scale.y = Math.max(mTop - roofTop, 0.01); mas.visible = mTop - roofTop > 0.02;
-    masCap.position.y = mTop - 0.12; masCap.visible = mas.visible && dn < 0.02;
+    const mh = mTop - roofTop; courses.forEach((m, k) => { const f = (mh - k * CRS) / CRS; m.visible = f > 0.01; m.position.y = roofTop + k * CRS; m.scale.y = Math.max(0.01, Math.min(1, f)); });
+    masCap.position.y = mTop - 0.12; masCap.visible = mh > 0.3 && dn < 0.02;
     up.visible = dn > 0.003; up.scale.y = Math.max(dn, 0.003);
     shafts.forEach((s) => {
       const y0 = yb + CH - 0.02, y1 = Math.max(mTop, roofTop) + (s.kind === 'air' ? 0.6 : 0.3);
