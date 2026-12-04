@@ -8,29 +8,28 @@
 import * as THREE from 'three';
 import {makeKit, rnd, sm, lerp, vnoise} from '../kit';
 
-const X5 = -60, X4 = -30, X3 = 0, X2 = 30, X1 = 60;
+const X5 = -32, X4 = -16, X3 = 0, X2 = 16, X1 = 32, DZ = -10; // DZ — зал музея отодвинут назад
 const pit = (x, z) => { const d = Math.hypot(x - X3, z); return -1.5 * sm((3.6 - d) / 1.6); };
-const CR = [[-8, -10, 2.4], [6, -14, 3.2], [11, -6, 2.0], [-12, -22, 3.6], [3, -26, 2.6], [15, -20, 2.2]];
+const CR = [[-5, -11, 2.2], [5, -14, 2.8], [-2, -22, 3.2], [6, -25, 2.4], [-6, -30, 2.0]];
 const craters = (x, z) => { let h = 0; for (const [cx, cz, r] of CR) { const d = Math.hypot(x - cx, z - cz) / r; h += d < 1 ? -0.55 * (1 - d * d) : d < 1.4 ? 0.22 * Math.sin((d - 1) / 0.4 * Math.PI) : 0; } return h; };
-const trench = (x, z) => -6.6 * sm((x - 21.2) / 1.2) * sm((38.8 - x) / 1.2) * sm((z - 3.0) / 0.2) * sm((26 - z) / 12);
-export function S(x, z) { return 0.05 * Math.sin(x * 0.27 + z * 0.19) + 0.9 * sm((-z - 14) / 16) * vnoise(x * 0.06, 2, z * 0.06) + pit(x, z) + (Math.abs(x) < 20 ? craters(x, z) : 0) + (x > 20 && x < 40 && z > 2.9 ? trench(x, z) : 0); }
+const trench = (x, z) => -6.6 * sm((x - X2 + 6.8) / 1.2) * sm((X2 + 6.8 - x) / 1.2) * sm((z - DZ + 1) / 0.2) * sm((6 - z) / 8);
+export function S(x, z) { return 0.05 * Math.sin(x * 0.27 + z * 0.19) + 0.9 * sm((-z - 14) / 16) * vnoise(x * 0.06, 2, z * 0.06) + pit(x, z) + (Math.abs(x) < 9.5 ? craters(x, z) : 0) + (x > X2 - 8 && x < X2 + 8 && z > DZ - 1.1 ? trench(x, z) : 0); }
 const HB = {x: X1, z: 0, y: 0.26}; // Гоба: центр плиты
 export const T = {
-  m5: [X5, 1.6, 0], car5: [X5 + 0.5, 1.0, 3.2], m4: [X4, 2.0, 0], slice: [X4 + 2.6, 1.5, 1.8], yurt: [X4 - 9, 2.5, -12], m3: [X3, -0.2, 0], cr3: [6, 0.1, -14],
-  m2: [X2, 3.0, 1.2], pil: [X2 - 1.6, -3.5, 4.1], rock2: [X2 + 4, -5.2, 4.1], m1: [X1, 0.8, 0], gr1: [X1 + 2.2, 0.05, 2.6], plow: [X1 + 2.4, 0.6, 0.4], amph: [X1 - 5, 1.2, -4],
+  m5: [X5, 1.6, 0], car5: [X5 + 0.5, 1.0, 3.2], m4: [X4, 2.0, 0], slice: [X4 + 2.6, 1.5, 1.8], yurt: [X4 - 9, 2.5, -12], m3: [X3, -0.2, 0], cr3: [5, 0.1, -14],
+  m2: [X2, 3.0, 1.2 + DZ], pil: [X2 - 1.6, -3.5, 4.1 + DZ], rock2: [X2 + 4, -5.2, 4.1 + DZ], m1: [X1, 0.8, 0], gr1: [X1 + 2.2, 0.05, 2.6], plow: [X1 + 2.4, 0.6, 0.4], amph: [X1 - 5, 1.2, -4],
 };
 export const CAMS = {
-  hook: {pos: [53, 3.0, 15], look: [61, 7, -3], fov: 42},
-  hook2: {pos: [55.5, 2.6, 7], look: [60.5, 0.6, -0.5], fov: 40},
-  m5: {pos: [-54, 5.5, 11], look: [-60, 1.0, 0.5], fov: 40},
-  m4: {pos: [-25.5, 3.4, 9.5], look: [-29.5, 1.6, 0], fov: 40},
-  m4b: {pos: [-25.2, 2.3, 6.2], look: [-27.8, 1.4, 1.2], fov: 40},
-  m3: {pos: [4.2, 4.6, 10], look: [0, -0.6, 0], fov: 40},
-  m2: {pos: [35.5, -1.0, 19], look: [30, -1.6, 2.5], fov: 40},
-  m1: {pos: [56, 2.6, 6.5], look: [60.3, 0.4, 0], fov: 40},
-  m1b: {pos: [57.5, 2.2, 6], look: [61.5, 0.5, 0.2], fov: 40},
-  wide: {pos: [47, 8, 19], look: [61, 0.8, -2], fov: 40},
-  cover: {pos: [54.5, 3.4, 11], look: [60.5, 2.0, -1], fov: 40},
+  hook: {pos: [25, 2.4, 13], look: [33, 5.5, -2], fov: 40},
+  hook2: {pos: [27.5, 2.6, 9.5], look: [32.3, 0.9, 0], fov: 36},
+  m5: {pos: [-27, 3.2, 11.5], look: [-32, 1.2, 0.5], fov: 36},
+  m4b: {pos: [-11.5, 2.8, 9.5], look: [-14.8, 1.6, 0.8], fov: 36},
+  m3: {pos: [1.5, 3.8, 11.5], look: [-0.5, 0.0, 0], fov: 36},
+  m2: {pos: [21, 6, 12], look: [16, -2.5, -7.5], fov: 40},
+  m1: {pos: [27.5, 2.4, 8.5], look: [32.3, 0.6, 0], fov: 36},
+  m1b: {pos: [29, 2.0, 7], look: [33.5, 0.6, 0.2], fov: 36},
+  wide: {pos: [19, 8, 19], look: [33, 0.8, -2], fov: 40},
+  cover: {pos: [26.5, 3.4, 11], look: [32.5, 2.0, -1], fov: 40},
 };
 
 export function build(scene, sky) {
@@ -42,7 +41,7 @@ export function build(scene, sky) {
   if (scene.fog) { scene.fog.near = 70; scene.fog.far = 300; }
   // ── земля с цветом по зонам (вершинные цвета)
   { const x0 = -115, x1 = 125, z0 = -85, z1 = 30, st = 0.8, nx = Math.round((x1 - x0) / st), nz = Math.round((z1 - z0) / st), P = [], C = [], I = [];
-    const Z = [[-200, '#dcc08a'], [-46, '#dcc08a'], [-40, '#b9bd78'], [-17, '#a9bd72'], [-12, '#97b466'], [15, '#97b466'], [19, '#8dba60'], [43, '#8dba60'], [48, '#d6a062'], [200, '#d6a062']].map(([x, h]) => [x, new THREE.Color(h)]);
+    const Z = [[-200, '#dcc08a'], [-25, '#dcc08a'], [-22, '#b9bd78'], [-10, '#a9bd72'], [-7, '#97b466'], [7, '#97b466'], [9, '#8dba60'], [22, '#8dba60'], [25, '#d6a062'], [200, '#d6a062']].map(([x, h]) => [x, new THREE.Color(h)]);
     const soil = new THREE.Color('#8a6248'), c = new THREE.Color();
     for (let j = 0; j <= nz; j++) for (let i = 0; i <= nx; i++) { const x = lerp(x0, x1, i / nx), z = lerp(z0, z1, j / nz), y = S(x, z); P.push(x, y, z);
       let k = 1; while (k < Z.length - 1 && Z[k][0] < x) k++; c.copy(Z[k - 1][1]).lerp(Z[k][1], Math.min(1, Math.max(0, (x - Z[k - 1][0]) / (Z[k][0] - Z[k - 1][0]))));
@@ -71,8 +70,8 @@ export function build(scene, sky) {
     const cactus = (cx, cz, h) => { const y = S(cx, cz); cyl(0.28, 0.32, h, 'cactus', cx, y + h / 2, cz, {seg: 8}); add(new THREE.SphereGeometry(0.28, 8, 5, 0, Math.PI * 2, 0, Math.PI / 2), 'cactus', cx, y + h, cz);
       for (const [s, hh] of [[-1, 0.45], [1, 0.6]]) { cyl(0.18, 0.18, 0.7, 'cactus', cx + s * 0.55, y + h * hh, cz, {seg: 7, rot: [0, 0, Math.PI / 2]}); cyl(0.18, 0.18, h * 0.35, 'cactus', cx + s * 0.85, y + h * hh + h * 0.17, cz, {seg: 7}); } };
     const agave = (ax, az, s) => { const y = S(ax, az); for (let i = 0; i < 9; i++) { const a = i / 9 * Math.PI * 2; const l = add(new THREE.ConeGeometry(0.12 * s, 1.2 * s, 4), 'agave', ax + Math.cos(a) * 0.25 * s, y + 0.45 * s, az + Math.sin(a) * 0.25 * s); l.rotation.set(Math.sin(a) * 0.7, 0, -Math.cos(a) * 0.7); } };
-    const r = rnd(5); for (let i = 0; i < 14; i++) { const cx = x - 16 + r() * 32, cz = lerp(-30, -6, r()); if (Math.abs(cx - x) < 6 && cz > -8) continue; cactus(cx, cz, 2.6 + r() * 2.2); }
-    for (let i = 0; i < 10; i++) { const ax = x - 12 + r() * 24, az = lerp(-6, 7, r()); if (Math.abs(ax - x) < 5.5 && az > -4 && az < 4) continue; agave(ax, az, 0.8 + r() * 0.5); }
+    const r = rnd(5); for (let i = 0; i < 12; i++) { const cx = x - 12 + r() * 18, cz = lerp(-30, -6, r()); if (Math.abs(cx - x) < 6 && cz > -8) continue; cactus(cx, cz, 2.6 + r() * 2.2); }
+    for (let i = 0; i < 10; i++) { const ax = x - 9 + r() * 15, az = lerp(-6, 7, r()); if (Math.abs(ax - x) < 5.5 && az > -4 && az < 4) continue; agave(ax, az, 0.8 + r() * 0.5); }
     car = new THREE.Group(); scene.add(car); const bd = new THREE.Group(); bd.position.y = 0.04; car.add(bd);
     box(3.9, 0.6, 1.72, 'taxi', 0, 0.62, 0, {parent: bd, r: 0.16}); box(2.1, 0.55, 1.56, 'taxi', -0.25, 1.15, 0, {parent: bd, r: 0.16});
     for (const s of [-1, 1]) box(1.8, 0.4, 0.04, 'glassDark', -0.25, 1.17, s * 0.785, {parent: bd, r: 0.02, cast: false});
@@ -97,40 +96,40 @@ export function build(scene, sky) {
     box(0.9, 1.4, 0.1, 'yurtR', yx + 0.6, yy + 0.7, yz + 2.6, {r: 0.02}); cyl(2.62, 2.62, 0.18, 'yurtR', yx, yy + 1.4, yz, {seg: 16, open: true, mat: {side: THREE.DoubleSide}});
     const smk = Kc.smoke(yx, yy + 3.2, yz, 5, 0.6); scene.userData.smk4 = smk;
     const poplar = (px, pz, h, seed) => { const y = S(px, pz); cyl(0.12, 0.2, h * 0.4, 'trunk', px, y + h * 0.2, pz, {seg: 6}); const b = add(blob(0.9, seed, 0.2, 1.4, 0.75, 2.0, 0.75), seed % 2 ? 'poplar' : 'poplar2', px, y + h * 0.62, pz); b.scale.setScalar(h / 6); };
-    const r = rnd(44); for (let i = 0; i < 12; i++) { const px = x - 14 + r() * 28, pz = lerp(-34, -18, r()); poplar(px, pz, 6 + r() * 3, 400 + i); }
-    for (let i = 0; i < 6; i++) { const mx = x - 40 + i * 16 + r() * 6, mz = -175 - r() * 30, h = 50 + r() * 30, rad = 30 + r() * 12; add(new THREE.ConeGeometry(rad, h, 7), 'mtn', mx, h / 2 - 2, mz, {cast: false, rot: [0, r() * 3, 0]}); add(new THREE.ConeGeometry(rad * 0.38, h * 0.38, 7), 'snow', mx, h - h * 0.19 + 0.6, mz, {cast: false, rot: [0, r() * 3, 0]}); } }
+    const r = rnd(44); for (let i = 0; i < 10; i++) { const px = x - 10 + r() * 16, pz = lerp(-34, -18, r()); poplar(px, pz, 6 + r() * 3, 400 + i); }
+    for (let i = 0; i < 6; i++) { const mx = x - 44 + i * 16 + r() * 6, mz = -175 - r() * 30, h = 50 + r() * 30, rad = 30 + r() * 12; add(new THREE.ConeGeometry(rad, h, 7), 'mtn', mx, h / 2 - 2, mz, {cast: false, rot: [0, r() * 3, 0]}); add(new THREE.ConeGeometry(rad * 0.38, h * 0.38, 7), 'snow', mx, h - h * 0.19 + 0.6, mz, {cast: false, rot: [0, r() * 3, 0]}); } }
   // ── 3. Ганседо: ком в яме, сверху холм земли (выкапывают), лопата, тачка, деревья Чако
   let mound;
   { rock(1.25, 31, 1.2, 0.8, 1.0, X3, -0.75, 0); rust(X3 - 0.3, -0.5, 0.6, 1.0, 4, 32);
     mound = add(blob(2.3, 33, 0.2, 1.4, 1.25, 0.62, 1.2, 1), 'soilH', X3, -0.4, 0, {cast: false});
     for (const [hx, hz, s] of [[5.2, 1.6, 1.0], [-4.8, -2.2, 0.8]]) add(blob(1.1 * s, 34 + hx, 0.22, 1.4, 1.4, 0.45, 1.1, 1), 'soilH', X3 + hx, S(X3 + hx, hz) + 0.05, hz, {cast: false});
     { const sx = X3 + 4.2, sz = 2.9; const sh = new THREE.Group(); sh.position.set(sx, S(sx, sz) + 0.75, sz); sh.rotation.set(0.25, 0.5, 0.35); scene.add(sh); cyl(0.035, 0.035, 1.5, 'wood', 0, 0.2, 0, {parent: sh, seg: 5}); box(0.26, 0.34, 0.03, 'metal', 0, -0.6, 0, {parent: sh, r: 0.01}); }
-    const r = rnd(66); for (let i = 0, n = 0; i < 200 && n < 22; i++) { const tx = lerp(-16, 18, r()), tz = lerp(-34, -4, r()); if (Math.hypot(tx, tz) < 9 || CR.some(([cx, cz, rr]) => Math.hypot(tx - cx, tz - cz) < rr * 1.4)) continue; tree(tx, S(tx, tz) - 0.05, tz, 2.2 + r() * 1.2, 1.0 + r() * 0.4, 600 + i); n++; } }
+    const r = rnd(66); for (let i = 0, n = 0; i < 200 && n < 22; i++) { const tx = lerp(-7, 7, r()), tz = lerp(-36, -6, r()); if (Math.hypot(tx, tz) < 7 || CR.some(([cx, cz, rr]) => Math.hypot(tx - cx, tz - cz) < rr * 1.4)) continue; tree(tx, S(tx, tz) - 0.05, tz, 2.2 + r() * 1.2, 1.0 + r() * 0.4, 600 + i); n++; } }
   // ── 2. Анигито: подиум-зал (задняя и боковые стены с окнами), разрез спереди до скалы, опоры
   const pils = [];
-  { const x = X2, xl = 22, xr = 38, zb = -8, zf = 4, top = 1.2;
+  { const x = X2, xl = X2 - 6, xr = X2 + 6, zb = -8 + DZ, zf = 4 + DZ, top = 1.2;
     box(xr - xl, 0.5, zf - zb, 'marble', x, top - 0.25, (zb + zf) / 2, {r: 0.03});
     box(xr - xl, 3.0, zf - zb, 'basement', x, top - 0.5 - 1.5, (zb + zf) / 2, {r: 0.02, cast: false});
     box(xr - xl, 4.6, zf - zb, 'schist', x, top - 3.5 - 2.3, (zb + zf) / 2, {r: 0.02, cast: false});
-    for (const [vx, vy, rz] of [[24.5, -4.2, 0.5], [27.5, -5.6, 0.35], [34, -4.6, -0.4], [36.5, -6.2, 0.6]]) box(3.2, 0.22, 0.2, 'schistD', vx, vy, zf + 0.08, {r: 0.03, cast: false, rot: [0, 0, rz]});
+    for (const [vx, vy, rz] of [[X2 - 4.5, -4.2, 0.5], [X2 - 1.5, -5.6, 0.35], [X2 + 2.5, -4.6, -0.4], [X2 + 4.5, -6.2, 0.6]]) box(2.2, 0.22, 0.2, 'schistD', vx, vy, zf + 0.08, {r: 0.03, cast: false, rot: [0, 0, rz]});
     box(xr - xl, 0.18, 0.2, 'museumD', x, top - 0.5, zf + 0.08, {r: 0.02, cast: false});
     // стены зала: задняя высокая с окнами-арками, боковые короче
     box(xr - xl, 9, 0.6, 'museum', x, top + 4.5, zb + 0.3, {r: 0.05}); box(xr - xl + 0.6, 0.6, 1.0, 'museumD', x, top + 9.1, zb + 0.4, {r: 0.04});
-    for (let i = 0; i < 4; i++) { const wx = xl + 2.2 + i * 3.85; box(1.7, 4.2, 0.2, 'glass', wx, top + 4.6, zb + 0.66, {r: 0.02, cast: false, mat: {emissive: 1, win: 1, ei: 0.5}}); add(new THREE.CylinderGeometry(0.85, 0.85, 0.2, 12, 1, false, 0, Math.PI), 'glass', wx, top + 6.7, zb + 0.66, {cast: false, rot: [Math.PI / 2, 0, Math.PI / 2], mat: {emissive: 1, win: 1, ei: 0.5}});
-      box(0.5, 9, 0.9, 'museumD', xl + 0.25 + i * 3.85 + (i ? 0 : 0), top + 4.5, zb + 0.45, {r: 0.04}); }
+    for (let i = 0; i < 3; i++) { const wx = xl + 2.0 + i * 4; box(1.7, 4.2, 0.2, 'glass', wx, top + 4.6, zb + 0.66, {r: 0.02, cast: false, mat: {emissive: 1, win: 1, ei: 0.5}}); add(new THREE.CylinderGeometry(0.85, 0.85, 0.2, 12, 1, false, 0, Math.PI), 'glass', wx, top + 6.7, zb + 0.66, {cast: false, rot: [Math.PI / 2, 0, Math.PI / 2], mat: {emissive: 1, win: 1, ei: 0.5}});
+      box(0.5, 9, 0.9, 'museumD', xl + 0.25 + i * 4, top + 4.5, zb + 0.45, {r: 0.04}); }
     box(0.5, 9, 0.9, 'museumD', xr - 0.25, top + 4.5, zb + 0.45, {r: 0.04});
     for (const s of [xl + 0.3, xr - 0.3]) box(0.6, 5, 6, 'museum', s, top + 2.5, zb + 3.6, {r: 0.05});
-    box(3.4, 0.8, 2.6, 'plinth', x, top + 0.4, 1.0, {r: 0.05}); box(3.7, 0.1, 2.9, 'plinthD', x, top + 0.82, 1.0, {r: 0.02, cast: false});
-    rock(1.3, 41, 1.35, 0.85, 1.0, x, top + 1.85, 1.0); rust(x - 0.4, top + 2.1, 1.6, 1.0, 5, 42);
+    box(3.4, 0.8, 2.6, 'plinth', x, top + 0.4, 1.0 + DZ, {r: 0.05}); box(3.7, 0.1, 2.9, 'plinthD', x, top + 0.82, 1.0 + DZ, {r: 0.02, cast: false});
+    rock(1.3, 41, 1.35, 0.85, 1.0, x, top + 1.85, 1.0 + DZ); rust(x - 0.4, top + 2.1, 1.6 + DZ, 1.0, 5, 42);
     // ограждение-стойки со шнуром
-    for (let i = 0; i < 5; i++) cyl(0.04, 0.05, 0.9, 'iron', x - 3 + i * 1.5, top + 0.45, 3.3, {seg: 6}); box(6.0, 0.05, 0.05, 'taxi', x, top + 0.8, 3.3, {r: 0.01, cast: false});
+    for (let i = 0; i < 5; i++) cyl(0.04, 0.05, 0.9, 'iron', x - 3 + i * 1.5, top + 0.45, 3.3 + DZ, {seg: 6}); box(6.0, 0.05, 0.05, 'taxi', x, top + 0.8, 3.3 + DZ, {r: 0.01, cast: false});
     // опоры (растут вниз из-под постамента до скалы)
     for (const px of [x - 1.6, x - 0.55, x + 0.55, x + 1.6]) { const g = new THREE.CylinderGeometry(0.2, 0.2, 1, 8); g.translate(0, -0.5, 0); const m = add(g, 'steelR', px, top - 0.02, zf + 0.05, {mat: {emissive: true, ei: 0.25}}); pils.push(m); }
     // Манхэттен за залом: высотки с полосами окон + шпиль
-    const r = rnd(77); for (let i = 0; i < 22; i++) { const bx = lerp(23, 41, r()), bz = lerp(-55, -110, r()), w = 6 + r() * 6, h = 28 + r() * 55; const role = ['nyA', 'nyB', 'nyC'][i % 3];
+    const r = rnd(77); for (let i = 0; i < 22; i++) { const bx = lerp(9, 24, r()), bz = lerp(-60, -115, r()), w = 6 + r() * 6, h = 28 + r() * 55; const role = ['nyA', 'nyB', 'nyC'][i % 3];
       box(w, h, w, role, bx, h / 2 - 0.3, bz, {r: 0.1, cast: false}); for (let y = 4; y < h - 3; y += 4) box(w + 0.2, 1.2, w + 0.2, 'glassDark', bx, y, bz, {r: 0.05, cast: false}); }
-    box(10, 80, 10, 'nyA', 33, 39.7, -95, {cast: false}); for (let y = 5; y < 78; y += 4) box(10.2, 1.2, 10.2, 'glassDark', 33, y, -95, {r: 0.05, cast: false});
-    box(7, 18, 7, 'nyA', 33, 89, -95, {cast: false}); box(4.5, 8, 4.5, 'nyA', 33, 102, -95, {cast: false}); cyl(0.4, 1.5, 16, 'metal', 33, 114, -95, {cast: false});
+    box(10, 80, 10, 'nyA', 17, 39.7, -95, {cast: false}); for (let y = 5; y < 78; y += 4) box(10.2, 1.2, 10.2, 'glassDark', 17, y, -95, {r: 0.05, cast: false});
+    box(7, 18, 7, 'nyA', 17, 89, -95, {cast: false}); box(4.5, 8, 4.5, 'nyA', 17, 102, -95, {cast: false}); cyl(0.4, 1.5, 16, 'metal', 17, 114, -95, {cast: false});
   }
   // ── 1. Гоба: плита, амфитеатр из камня, акации, термитник, плуг
   let hoba, fireb, trail = [], dust = [], sparks = [], plow, amph;
@@ -151,15 +150,19 @@ export function build(scene, sky) {
     amph.position.set(X1, -1.5, 0);
     const acacia = (ax, az, s, seed) => { const y = S(ax, az); Kc.tube([[ax, y, az], [ax + 0.3 * s, y + 1.6 * s, az], [ax + 0.1 * s, y + 2.6 * s, az + 0.2]], 0.14 * s, 'trunk', {n: 8, rs: 6});
       const c = add(blob(1.4 * s, seed, 0.2, 1.4, 1.9, 0.38, 1.6), 'acacia', ax + 0.1 * s, y + 2.85 * s, az + 0.2); void c; };
-    const r = rnd(88); for (let i = 0, n = 0; i < 200 && n < 16; i++) { const ax = lerp(47, 90, r()), az = lerp(-40, -8, r()); acacia(ax, az, 1.2 + r() * 0.6, 900 + i); n++; }
-    for (const [ax, az] of [[50, 4], [74, -3]]) acacia(ax, az, 1.5, 990 + ax);
+    const r = rnd(88); for (let i = 0, n = 0; i < 200 && n < 16; i++) { const ax = lerp(X1 - 8, X1 + 32, r()), az = lerp(-40, -8, r()); acacia(ax, az, 1.2 + r() * 0.6, 900 + i); n++; }
+    for (const [ax, az] of [[X1 - 7, -6], [X1 + 13, -3]]) acacia(ax, az, 1.5, 990 + ax);
     { const tx = X1 + 9, tz = -5, y = S(tx, tz); add(new THREE.ConeGeometry(0.8, 2.8, 7), 'termite', tx, y + 1.35, tz); add(new THREE.ConeGeometry(0.35, 1.4, 6), 'termite', tx + 0.6, y + 0.65, tz + 0.2); }
-    for (let i = 0; i < 9; i++) { const gx = lerp(50, 72, r()), gz = lerp(-6, 8, r()); if (Math.hypot(gx - X1, gz) < 8) continue; add(blob(0.35 + r() * 0.3, 950 + i, 0.3, 1.5, 1.2, 0.6, 1.1, 0), 'stoneA2', gx, S(gx, gz) + 0.1, gz, {cast: false}); } }
+    for (let i = 0; i < 9; i++) { const gx = lerp(X1 - 7, X1 + 12, r()), gz = lerp(-6, 8, r()); if (Math.hypot(gx - X1, gz) < 8) continue; add(blob(0.35 + r() * 0.3, 950 + i, 0.3, 1.5, 1.2, 0.6, 1.1, 0), 'stoneA2', gx, S(gx, gz) + 0.1, gz, {cast: false}); } }
+  // кусты и камни в промежутках между местами (чтобы перелёты не шли по пустой траве)
+  { const r = rnd(123); for (const gx of [-24, -8, 8, 24]) for (let i = 0; i < 5; i++) { const bx = gx + (r() - 0.5) * 7, bz = lerp(-7, 1.5, r()), y = S(bx, bz);
+      if (gx === 24 || gx === -24) add(blob(0.5 + r() * 0.4, 130 + i + gx, 0.3, 1.5, 1.2, 0.6, 1.1, 0), gx > 0 ? 'stoneA2' : 'plinthD', bx, y + 0.12, bz, {cast: false});
+      add(blob(0.7 + r() * 0.5, 140 + i + gx, 0.2, 1.5, 1.2, 0.75, 1.1, 1), gx > 20 ? 'acacia' : gx < -20 ? 'agave' : 'leaf', bx + 0.9, y + 0.35, bz - 0.6); } }
   const clouds = [cloud(sky, -70, 46, -100, 3.6, 61), cloud(sky, -25, 50, -110, 3.8, 62), cloud(sky, 20, 44, -95, 3.0, 63), cloud(sky, 65, 48, -105, 3.6, 64), cloud(sky, 95, 42, -90, 2.8, 65)];
 
   // q: fall (0–0.75 полёт, 0.75–1 пыль), car5 — машина паркуется, len5 — рулетка, cut4 — пластина разворачивается,
   //    dig — ком земли уходит, pil — опоры растут вниз, tape1 — рулетки Гобы, plow — плуг (подъезд/удар/назад), amph — амфитеатр
-  const A = new THREE.Vector3(95, 58, -80), B = new THREE.Vector3(X1, HB.y, 0);
+  const A = new THREE.Vector3(X1 + 22, 30, -30), B = new THREE.Vector3(X1, HB.y, 0);
   const animate = (q) => {
     const t = q.t ?? 0;
     clouds.forEach((g, i) => { g.userData.x0 ??= g.position.x; g.position.x = g.userData.x0 + t * (0.3 + 0.08 * i); });
