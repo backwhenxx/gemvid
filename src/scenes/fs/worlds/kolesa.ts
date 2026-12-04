@@ -20,7 +20,7 @@ export const WH = [
 const tp = (w) => [w.x, w.H - 0.5, w.z];
 export const T = {k5: tp(WH[0]), k4: tp(WH[1]), k3: tp(WH[2]), k2: tp(WH[3]), k1: tp(WH[4]),
   bridge: [-104, 2.2, 22], ring5: [-104 - 14 * 0.7, 19.55 + 14 * 0.7, 10], cab4: [-60, 20.4 - 19.9, WZ + 1], closed: [-60, 2.2, WZ + 4],
-  term: [-16, 2.6, WZ + 6], sands: [-58, 45, -64], cab3: [-16 + 17.3, 23.15, WZ],
+  term: [-16, 2.6, WZ + 6], sands: [-16, 45, -60], cab3: [-16 + 17.3, 23.15, WZ],
   casino: [42, 9, -26], cab2: [30 + 19.7, 21.4, WZ], hub1: [92, 33.8, WZ + 2], cab1: [92, 33.8 - 28.2, WZ], burj: [118, 100, -190], legs1: [80, 12, WZ]};
 // CAMS: только числа — их читает scripts/camcheck.py
 export const CAMS = {
@@ -123,9 +123,9 @@ export function build(scene, sky) {
   // 3. Сингапур: терминал на 3 этажа, Марина-Бэй-Сэндс, башни, деревья
   { const x = -16; box(30, 4, 12, 'glassT', x, S(x, WZ) + 2, WZ, {r: 0.1}); for (let k = 1; k < 3; k++) box(30.3, 0.25, 12.3, 'cabW', x, S(x, WZ) + k * 1.35, WZ, {r: 0.03, cast: false});
     box(31, 0.4, 13, 'cabW', x, S(x, WZ) + 4.2, WZ, {r: 0.05});
-    const mx = -60, mz = -64, my = S(mx, mz); for (let k = 0; k < 3; k++) { const tw = box(4, 44, 6, 'stone', mx - 10 + k * 10, my + 22, mz, {r: 0.2}); tw.rotation.z = (k - 1) * 0.0; box(3.4, 42, 0.08, 'glassT', mx - 10 + k * 10, my + 22, mz + 3.04, {r: 0.01, cast: false}); }
+    const mx = -18, mz = -60, my = S(mx, mz); for (let k = 0; k < 3; k++) { const tw = box(4, 44, 6, 'stone', mx - 10 + k * 10, my + 22, mz, {r: 0.2}); tw.rotation.z = (k - 1) * 0.0; box(3.4, 42, 0.08, 'glassT', mx - 10 + k * 10, my + 22, mz + 3.04, {r: 0.01, cast: false}); }
     box(34, 1.4, 7, 'cabW', mx + 2, my + 44.8, mz, {r: 0.4});
-    const r = rnd(41); for (let i = 0; i < 7; i++) { const tx = -44 + i * 3 + r() * 2, tz = -78 - r() * 10, h = 20 + r() * 26; box(5, h, 5, i % 2 ? 'glassT' : 'stone', tx, S(tx, tz) + h / 2, tz, {r: 0.1}); }
+    const r = rnd(41); for (let i = 0; i < 7; i++) { const tx = -32 + i * 3.5 + r() * 2, tz = -80 - r() * 8, h = 20 + r() * 26; box(5, h, 5, i % 2 ? 'glassT' : 'stone', tx, S(tx, tz) + h / 2, tz, {r: 0.1}); }
     for (let i = 0; i < 12; i++) { const tx = lerp(-36, 6, r()), tz = lerp(-16, -10, r()); tree(tx, S(tx, tz) - 0.03, tz, 0.6 + r() * 0.3, 0.5 + r() * 0.2, 800 + i); } }
   // 2. Лас-Вегас: казино-башни с золотом, пальмы, рыжие горы, вывеска
   function palm(x, y, z, h, a) { const lean = 0.5, dx = Math.cos(a) * lean, dz = Math.sin(a) * lean * 0.5;
