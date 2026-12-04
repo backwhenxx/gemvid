@@ -126,7 +126,7 @@
     "camDur": 0.55,
     "rank": 5,
     "rankTitle": "Бакубирито, Мексика",
-    "rankAt": 0.02,
+    "rankAt": 0.42,
     "rankOut": true,
     "tags": [
      {
@@ -188,7 +188,7 @@
     "camDur": 0.55,
     "rank": 4,
     "rankTitle": "Армантай, Китай",
-    "rankAt": 0.02,
+    "rankAt": 0.4,
     "rankOut": true,
     "tags": [
      {
@@ -250,7 +250,7 @@
     "camDur": 0.55,
     "rank": 3,
     "rankTitle": "Ганседо, Аргентина",
-    "rankAt": 0.02,
+    "rankAt": 0.4,
     "rankOut": true,
     "tags": [
      {
@@ -313,7 +313,7 @@
     "camDur": 0.42,
     "rank": 2,
     "rankTitle": "Анигито, Нью-Йорк",
-    "rankAt": 0.02,
+    "rankAt": 0.3,
     "rankOut": true,
     "tags": [
      {
@@ -380,7 +380,7 @@
     "camDur": 0.4,
     "rank": 1,
     "rankTitle": "Гоба, Намибия",
-    "rankAt": 0.02,
+    "rankAt": 0.3,
     "rankOut": true,
     "tags": [
      {
