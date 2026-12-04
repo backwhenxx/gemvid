@@ -11,12 +11,6 @@
    "from": 0,
    "to": 61,
    "volume": 0.02
-  },
-  {
-   "q": "snow cannon",
-   "from": 0,
-   "to": 61,
-   "volume": 0.015
   }
  ],
  "cover": {
@@ -70,9 +64,9 @@
     ],
     "sounds": [
      {
-      "q": "snow cannon",
+      "q": "air blower fan",
       "at": 0,
-      "volume": 0.1,
+      "volume": 0.08,
       "len": 3
      }
     ]
@@ -401,13 +395,13 @@
     "lens": [
      0,
      1,
-     0.1,
-     0.45
+     0.45,
+     0.8
     ],
     "mac": [
      0.25,
      1,
-     0.4,
+     0.5,
      1
     ]
    }

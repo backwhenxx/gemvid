@@ -48,7 +48,7 @@ export const CAMS = {
   sect: {pos: [-8, 6, 20], look: [-8, 3.5, -1], fov: 40},
   ring: {pos: [4.59, 4.68, -3.48], look: [0.71, 3.78, -3.49], fov: 40},
   nuc: {pos: [3.09, 4.13, -3.54], look: [0.71, 3.78, -3.49], fov: 40},
-  nuc2: {pos: [3.6, 4.9, -2.2], look: [1.6, 4.0, -4.0], fov: 40},
+  nuc2: {pos: [3.0, 4.6, 0.6], look: [0.9, 3.9, -3.6], fov: 40},
   arc: {pos: [-3.26, 5.72, 2.04], look: [7.32, 3.97, -9.22], fov: 40},
   lens: {pos: [2.3, 5.95, 5.0], look: [2.3, 5.8, -0.4], fov: 40},
   lens2: {pos: [2.3, 5.88, 4.3], look: [2.3, 5.8, -0.4], fov: 40},
@@ -183,7 +183,7 @@ export function build(scene, sky) {
 
   const animate = (q) => {
     const t = q.t ?? 0, cut = q.cut ?? 0, fanS = q.fan ?? 1, spray = q.spray ?? 1, frz = q.frz ?? 1, ring = q.ring ?? 0, nuc = q.nuc ?? 0, flow = q.flow ?? 0;
-    const k = sm(cut); lid.visible = cut < 0.995; lid.position.set(0, 1.3 * k, 1.2 * k); lid.rotation.x = 0.0;
+    const k = sm(cut); const kf = sm((cut - 0.55) / 0.45); lid.visible = cut < 0.995; lid.position.set(0, 1.3 * k + 9 * kf * kf, 1.2 * k); lid.rotation.x = 0.0;
     fan.rotation.x = t * 14 * fanS;
     nucMat.emissiveIntensity = 0.9 * (q.glow ?? 0);
     clouds.forEach((g, i) => { g.userData.x0 ??= g.position.x; g.position.x = g.userData.x0 + t * (0.3 + 0.08 * i); });
@@ -216,8 +216,8 @@ export function build(scene, sky) {
     const mac = q.mac ?? 0, cmp = sm(q.cmp ?? 0), cry = sm(mac * 4);
     cr.scale.setScalar(Math.max(0.01, cry * (1 - sm((mac - 0.75) / 0.2)))); cr.rotation.z = t * 0.3;
     drops.forEach((d, i) => { const a = i / 3 * Math.PI * 2 + 0.5, gather = sm((mac - 0.3) / 0.45), r0 = 0.95; const r = lerp(r0, 0.15, gather);
-      d.position.x = r * Math.cos(a); d.position.y = r * Math.sin(a); d.visible = mac < 0.8 && (q.lens ?? 0) > 0; d.scale.setScalar(1 - 0.3 * gather); });
-    const bk = sm((mac - 0.72) / 0.2); ball.visible = bk > 0.01; ball.scale.setScalar(Math.max(0.01, bk)); ballM.color.copy(cW).lerp(cI, sm((mac - 0.8) / 0.2)); ballM.emissiveIntensity = 0.2 * sm((mac - 0.8) / 0.2);
+      d.position.x = r * Math.cos(a); d.position.y = r * Math.sin(a); const dv = 1 - sm((mac - 0.68) / 0.14); d.visible = dv > 0.01 && (q.lens ?? 0) > 0; d.scale.setScalar(Math.max(0.01, (1 - 0.3 * gather) * dv)); });
+    const bk = sm((mac - 0.62) / 0.2); ball.visible = bk > 0.01; ball.scale.setScalar(Math.max(0.01, bk)); ballM.color.copy(cW).lerp(cI, sm((mac - 0.8) / 0.2)); ballM.emissiveIntensity = 0.2 * sm((mac - 0.8) / 0.2);
     ball.position.x = 0.5 * cmp; ball.rotation.set(t * 0.2, t * 0.3, 0);
     flake.visible = cmp > 0.01; flake.scale.setScalar(Math.max(0.01, cmp)); flake.rotation.z = t * 0.15;
   };
