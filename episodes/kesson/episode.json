@@ -1,0 +1,613 @@
+{
+ "title": "Бруклинский мост стоит на деревянном ящике",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "river water lapping",
+   "from": 0,
+   "to": 11,
+   "volume": 0.02
+  },
+  {
+   "q": "seagulls",
+   "from": 0,
+   "to": 4,
+   "volume": 0.015
+  },
+  {
+   "q": "city traffic distant",
+   "from": 9,
+   "to": 11,
+   "volume": 0.015
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Мост стоит",
+   "на *деревянном ящике*"
+  ],
+  "sub": "и уже 140 лет",
+  "fs": {
+   "world": "kesson",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3,
+   "d": 1,
+   "mason": 1,
+   "conc": 1,
+   "done": 1,
+   "cars": 1,
+   "steam": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Бруклинский мост стоит на деревянном ящике. Буквально.",
+   "props": {
+    "cam": [
+     "hook",
+     "hookB"
+    ],
+    "cont": false,
+    "cars": 1,
+    "d": 1,
+    "mason": 1,
+    "conc": 1,
+    "done": 1,
+    "banner": "Бруклинский мост, Нью-Йорк",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "деревянный ящик",
+      "t": "roofF",
+      "dx": -150,
+      "dy": -200,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "car horn city",
+      "at": 0.15,
+      "volume": 0.06,
+      "len": 1.5
+     }
+    ],
+    "world": "kesson",
+    "tod": "golden",
+    "steam": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это кессон — огромная коробка без дна, перевёрнутая вверх ногами. Крыша из брёвен толщиной в три метра.",
+   "props": {
+    "cam": [
+     "hookB",
+     "float"
+    ],
+    "cars": 1,
+    "done": [
+     1,
+     0,
+     0,
+     0.28
+    ],
+    "conc": [
+     1,
+     0,
+     0,
+     0.2
+    ],
+    "mason": [
+     1,
+     0,
+     0.05,
+     0.3
+    ],
+    "d": [
+     1,
+     0,
+     0.08,
+     0.34
+    ],
+    "lower": [
+     1,
+     0,
+     0.15,
+     0.36
+    ],
+    "air": 0,
+    "banner": "1870 год: строят опору",
+    "bannerAt": 0.04,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "кессон",
+      "t": "box",
+      "dx": -120,
+      "dy": -280,
+      "at": 0.38,
+      "end": 1.0
+     },
+     {
+      "s": "без дна",
+      "t": "edge",
+      "dx": -60,
+      "dy": 260,
+      "at": 0.45,
+      "end": 1.0
+     },
+     {
+      "s": "крыша из брёвен",
+      "t": "roof",
+      "dx": 90,
+      "dy": -300,
+      "at": 0.66,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "rewind tape",
+      "at": 0.02,
+      "volume": 0.05,
+      "len": 1.5
+     }
+    ],
+    "world": "kesson",
+    "cont": true,
+    "tod": "golden",
+    "steam": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Её опускают на дно Ист-Ривер и закачивают внутрь сжатый воздух. Он выдавливает реку — и внутри сухо.",
+   "props": {
+    "cam": [
+     "float",
+     "bed"
+    ],
+    "lower": [
+     0,
+     1,
+     0,
+     0.38
+    ],
+    "air": [
+     0,
+     1,
+     0.55,
+     0.95
+    ],
+    "banner": "дно Ист-Ривер",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "сжатый воздух",
+      "t": "airIn",
+      "dx": -60,
+      "dy": -300,
+      "at": 0.45,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water splash large",
+      "at": 0.1,
+      "volume": 0.07,
+      "len": 2
+     },
+     {
+      "q": "air compressor",
+      "at": 0.5,
+      "volume": 0.06,
+      "len": 3
+     },
+     {
+      "q": "bubbles underwater",
+      "at": 0.6,
+      "volume": 0.06,
+      "len": 2.5
+     }
+    ],
+    "world": "kesson",
+    "cont": true,
+    "tod": "golden",
+    "steam": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Внутри копают песок, а сверху каменщики кладут башню.",
+   "props": {
+    "cam": [
+     "bed",
+     "dig"
+    ],
+    "mason": [
+     0,
+     0.25,
+     0.35,
+     1
+    ],
+    "tags": [
+     {
+      "s": "копают песок",
+      "t": "sandIn",
+      "dx": -60,
+      "dy": 260,
+      "at": 0.1,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "shovel digging sand",
+      "at": 0.1,
+      "volume": 0.07,
+      "len": 2.5
+     }
+    ],
+    "world": "kesson",
+    "cont": true,
+    "tod": "golden",
+    "steam": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Чем выше башня, тем тяжелее ящик — и он сам уходит в дно.",
+   "props": {
+    "cam": [
+     "dig",
+     "side"
+    ],
+    "mason": [
+     0.25,
+     0.7
+    ],
+    "d": [
+     0,
+     0.6,
+     0.1,
+     1
+    ],
+    "banner": "камень давит — ящик тонет",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "кладка башни",
+      "t": "mason",
+      "dx": -100,
+      "dy": -260,
+      "at": 0.3,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "stone block thud",
+      "at": 0.3,
+      "volume": 0.07,
+      "len": 1.5
+     }
+    ],
+    "world": "kesson",
+    "cont": true,
+    "tod": "golden",
+    "steam": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но чем глубже, тем сильнее давление. На двадцати четырёх метрах — втрое выше обычного.",
+   "props": {
+    "cam": [
+     "side",
+     "deep"
+    ],
+    "mason": [
+     0.7,
+     1
+    ],
+    "d": [
+     0.6,
+     1,
+     0,
+     0.7
+    ],
+    "ruler": [
+     0,
+     1,
+     0.3,
+     0.55
+    ],
+    "banner": "давление — втрое выше",
+    "bannerAt": 0.72,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "−24 м",
+      "t": "r24",
+      "dx": -160,
+      "dy": 200,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wood creak",
+      "at": 0.2,
+      "volume": 0.06,
+      "len": 2
+     }
+    ],
+    "world": "kesson",
+    "cont": true,
+    "tod": "golden",
+    "steam": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Рабочих наверху скручивало от боли. Болезнь назвали кессонной.",
+   "props": {
+    "cam": [
+     "deep",
+     "lock"
+    ],
+    "lock": [
+     0,
+     1,
+     0.35,
+     0.6
+    ],
+    "ruler": 1,
+    "banner": "кессонная болезнь",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "шлюз",
+      "t": "lock",
+      "dx": -160,
+      "dy": -240,
+      "at": 0.4,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "air release hiss",
+      "at": 0.4,
+      "volume": 0.07,
+      "len": 2
+     }
+    ],
+    "world": "kesson",
+    "cont": true,
+    "tod": "golden",
+    "steam": 1,
+    "d": 1,
+    "mason": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Слёг даже главный инженер Роблинг.",
+   "props": {
+    "cam": [
+     "lock",
+     "lock2"
+    ],
+    "lock": [
+     1,
+     0
+    ],
+    "ruler": 1,
+    "banner": "инженер Вашингтон Роблинг слёг",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "world": "kesson",
+    "cont": true,
+    "tod": "golden",
+    "steam": 1,
+    "d": 1,
+    "mason": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И он решил остановиться. До скалы оставалось восемь метров, но Роблинг сказал: песок выдержит.",
+   "props": {
+    "cam": [
+     "lock2",
+     "rock"
+    ],
+    "ruler": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "rock": [
+     0,
+     1,
+     0.22,
+     0.45
+    ],
+    "gap": [
+     0,
+     1,
+     0.4,
+     0.6
+    ],
+    "banner": "до скалы ещё 8 метров",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "скала",
+      "t": "rock",
+      "dx": 60,
+      "dy": 220,
+      "at": 0.3,
+      "end": 1.0
+     },
+     {
+      "s": "8 м",
+      "t": "gap",
+      "dx": -150,
+      "dy": 180,
+      "at": 0.55,
+      "end": 1.0
+     },
+     {
+      "s": "песок",
+      "t": "sand",
+      "dx": -40,
+      "dy": -260,
+      "at": 0.8,
+      "end": 1.0
+     }
+    ],
+    "world": "kesson",
+    "cont": true,
+    "tod": "golden",
+    "steam": 1,
+    "d": 1,
+    "mason": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ящик залили бетоном. И вот уже сто сорок лет башня стоит на песке. А дерево до сих пор там, под ней.",
+   "props": {
+    "cam": [
+     "rock",
+     "wide"
+    ],
+    "tod": [
+     "golden",
+     "golden",
+     "dusk"
+    ],
+    "rock": 1,
+    "gap": 1,
+    "conc": [
+     0,
+     1,
+     0,
+     0.22
+    ],
+    "done": [
+     0,
+     1,
+     0.3,
+     0.78
+    ],
+    "cars": 1,
+    "banner": "стоит с 1883 года",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "бетон",
+      "t": "sand",
+      "dx": -40,
+      "dy": -260,
+      "at": 0.05,
+      "end": 0.3
+     },
+     {
+      "s": "дерево — до сих пор тут",
+      "t": "roofF",
+      "dx": -40,
+      "dy": -220,
+      "at": 0.85,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "concrete pouring",
+      "at": 0.03,
+      "volume": 0.06,
+      "len": 2.5
+     }
+    ],
+    "world": "kesson",
+    "cont": true,
+    "steam": 1,
+    "d": 1,
+    "mason": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Что подведёт первым: песок, дерево или стальные тросы? Подпишись.",
+   "props": {
+    "cam": [
+     "wide",
+     "end"
+    ],
+    "tod": "dusk",
+    "rock": 1,
+    "gap": 1,
+    "conc": 1,
+    "done": 1,
+    "cars": 1,
+    "banner": "что подведёт первым?",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "песок",
+      "t": "sand",
+      "dx": -60,
+      "dy": -200,
+      "at": 0.25,
+      "end": 1.0
+     },
+     {
+      "s": "дерево",
+      "t": "roofF",
+      "dx": -90,
+      "dy": -260,
+      "at": 0.4,
+      "end": 1.0
+     },
+     {
+      "s": "тросы",
+      "t": "cable",
+      "dx": -120,
+      "dy": -200,
+      "at": 0.62,
+      "end": 1.0
+     }
+    ],
+    "world": "kesson",
+    "cont": true,
+    "steam": 1,
+    "d": 1,
+    "mason": 1
+   }
+  }
+ ]
+}
