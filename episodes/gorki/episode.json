@@ -256,10 +256,10 @@
     "bannerY": 250,
     "sounds": [
      {
-      "q": "roller coaster",
-      "at": 0.3,
-      "volume": 0.07,
-      "len": 3
+      "q": "wind gust",
+      "at": 0.45,
+      "volume": 0.06,
+      "len": 2.5
      }
     ]
    }
