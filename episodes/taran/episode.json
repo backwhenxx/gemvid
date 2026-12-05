@@ -1,0 +1,513 @@
+{
+ "title": "Этот насос качает воду в гору без мотора",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "countryside birds stream",
+   "from": 0,
+   "to": 54,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Насос",
+   "*без мотора*"
+  ],
+  "sub": "как устроен гидравлический таран",
+  "fs": {
+   "world": "taran",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "morning",
+   "t": 3,
+   "ph": 0.3,
+   "cut": 0,
+   "up": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот насос качает воду в гору двести лет — без мотора и без электричества.",
+   "props": {
+    "world": "taran",
+    "cam": [
+     "hook",
+     "over"
+    ],
+    "cont": false,
+    "tod": "morning",
+    "cut": 0,
+    "ph": [
+     0,
+     5.4
+    ],
+    "up": 1,
+    "balloon": 0,
+    "banner": "200 лет без мотора",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "насос",
+      "t": "ram",
+      "dx": -150,
+      "dy": -230,
+      "at": 0.1,
+      "end": 0.55
+     },
+     {
+      "s": "вода в гору",
+      "t": "thin",
+      "dx": 120,
+      "dy": -220,
+      "at": 0.62,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water splash stream",
+      "at": 0,
+      "volume": 0.07,
+      "len": 3
+     },
+     {
+      "q": "metal clank",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это гидравлический таран. Внутри всего два клапана.",
+   "props": {
+    "world": "taran",
+    "cam": [
+     "over",
+     "ram"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "cut": [
+     0,
+     1,
+     0.45,
+     0.85
+    ],
+    "ph": [
+     5.4,
+     10.05
+    ],
+    "up": 1,
+    "balloon": 0,
+    "tags": [
+     {
+      "s": "ударный клапан",
+      "t": "waste",
+      "dx": 110,
+      "dy": -240,
+      "at": 0.72,
+      "end": 1.0
+     },
+     {
+      "s": "нагнетательный клапан",
+      "t": "deliv",
+      "dx": -150,
+      "dy": -330,
+      "at": 0.82,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal hatch open",
+      "at": 0.45,
+      "volume": 0.06,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода из ручья бежит вниз по трубе и хлещет из первого клапана.",
+   "props": {
+    "world": "taran",
+    "cam": [
+     "ram",
+     "pond"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "cut": 1,
+    "ph": [
+     10.05,
+     10.45
+    ],
+    "up": 1,
+    "balloon": 0,
+    "tags": [
+     {
+      "s": "запруда на ручье",
+      "t": "pond",
+      "dx": 90,
+      "dy": -230,
+      "at": 0.5,
+      "end": 1.0
+     },
+     {
+      "s": "труба под землёй",
+      "t": "drive",
+      "dx": 110,
+      "dy": 200,
+      "at": 0.65,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water flowing pipe",
+      "at": 0.2,
+      "volume": 0.06,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Разогналась — и сама захлопнула его. Бах!",
+   "props": {
+    "world": "taran",
+    "cam": [
+     "pond",
+     "waste"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "cut": 1,
+    "ph": [
+     10.45,
+     10.575
+    ],
+    "up": 1,
+    "balloon": 0,
+    "tags": [
+     {
+      "s": "захлопнулся",
+      "t": "waste",
+      "dx": -150,
+      "dy": -250,
+      "at": 0.85,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal clang hit",
+      "at": 0.86,
+      "volume": 0.12,
+      "len": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода в трубе встаёт мгновенно. Гидроудар: давление прыгает в разы.",
+   "props": {
+    "world": "taran",
+    "cam": [
+     "waste",
+     "hit"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "cut": 1,
+    "ph": [
+     10.575,
+     10.585
+    ],
+    "up": 1,
+    "balloon": 0,
+    "banner": "гидроудар",
+    "bannerAt": 0.4,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "давление",
+      "t": "body",
+      "dx": -120,
+      "dy": 220,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "pipe bang water hammer",
+      "at": 0.05,
+      "volume": 0.08,
+      "len": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Удар открывает второй клапан — вода влетает в колпак с воздухом.",
+   "props": {
+    "world": "taran",
+    "cam": [
+     "hit",
+     "cham"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "cut": 1,
+    "ph": [
+     10.585,
+     10.7
+    ],
+    "up": 1,
+    "balloon": 0,
+    "tags": [
+     {
+      "s": "второй клапан",
+      "t": "deliv",
+      "dx": -150,
+      "dy": 200,
+      "at": 0.2,
+      "end": 0.6
+     },
+     {
+      "s": "колпак с воздухом",
+      "t": "air",
+      "dx": -140,
+      "dy": -260,
+      "at": 0.62,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water gulp",
+      "at": 0.25,
+      "volume": 0.06,
+      "len": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Воздух сжимается, как пружина, и гонит её вверх, к дому на холме.",
+   "props": {
+    "world": "taran",
+    "cam": [
+     "cham",
+     "up"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "cut": 1,
+    "ph": [
+     10.7,
+     10.8
+    ],
+    "up": 1,
+    "balloon": 0,
+    "tags": [
+     {
+      "s": "воздух — пружина",
+      "t": "air",
+      "dx": -140,
+      "dy": -250,
+      "at": 0.05,
+      "end": 0.4
+     },
+     {
+      "s": "дом на холме",
+      "t": "house",
+      "dx": -120,
+      "dy": -230,
+      "at": 0.75,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "air pressure hiss",
+      "at": 0.05,
+      "volume": 0.04,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Клапан падает — и всё сначала. Тук. Тук. Раз в секунду, днём и ночью.",
+   "props": {
+    "world": "taran",
+    "cam": [
+     "up",
+     "cycle"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "cut": 1,
+    "ph": [
+     10.8,
+     17.0
+    ],
+    "up": 1,
+    "balloon": 0,
+    "banner": "тук — раз в секунду",
+    "bannerAt": 0.5,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "metal knock",
+      "at": 0.55,
+      "volume": 0.07,
+      "len": 0.6
+     },
+     {
+      "q": "metal knock",
+      "at": 0.71,
+      "volume": 0.07,
+      "len": 0.6
+     },
+     {
+      "q": "metal knock",
+      "at": 0.87,
+      "volume": 0.07,
+      "len": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Придумал его Монгольфье — тот самый, с воздушным шаром.",
+   "props": {
+    "world": "taran",
+    "cam": [
+     "cycle",
+     "sky"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "cut": 1,
+    "ph": [
+     17.0,
+     20.7
+    ],
+    "up": 1,
+    "balloon": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "banner": "Жозеф Монгольфье, 1796",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "воздушный шар",
+      "t": "balloon",
+      "dx": -130,
+      "dy": 230,
+      "at": 0.75,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "birds morning countryside",
+      "at": 0.2,
+      "volume": 0.04,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но есть подвох: наверх уходит лишь несколько вёдер из сотни. Остальное — мимо.",
+   "props": {
+    "world": "taran",
+    "cam": [
+     "sky",
+     "low"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "cut": 1,
+    "ph": [
+     20.7,
+     26.4
+    ],
+    "up": 1,
+    "balloon": 1,
+    "banner": "наверх — около 5 вёдер из 100",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "мимо — в ручей",
+      "t": "creek",
+      "dx": 120,
+      "dy": -220,
+      "at": 0.7,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "stream water flowing",
+      "at": 0.5,
+      "volume": 0.06,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Почти даром, но почти всё мимо. Поставили бы такой на дачу? Подпишись.",
+   "props": {
+    "world": "taran",
+    "cam": [
+     "low",
+     "end"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "cut": 1,
+    "ph": [
+     26.4,
+     31.7
+    ],
+    "up": 1,
+    "balloon": 1,
+    "banner": "поставили бы на дачу?",
+    "bannerAt": 0.35,
+    "bannerY": 250
+   }
+  }
+ ]
+}
