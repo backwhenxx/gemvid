@@ -1,0 +1,468 @@
+{
+ "title": "Яма, которая спасает фуры без тормозов",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "highway traffic distant",
+   "from": 0,
+   "to": 58,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Яма",
+   "*для фур*"
+  ],
+  "sub": "как устроен аварийный съезд",
+  "fs": {
+   "world": "avsezd",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3,
+   "hot": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Почти сорок тонн, спуск десять километров — и у фуры отказали тормоза.",
+   "props": {
+    "world": "avsezd",
+    "cam": [
+     "hook",
+     "hook"
+    ],
+    "cont": false,
+    "tod": "golden",
+    "hot": 1,
+    "banner": "ТОРМОЗА ОТКАЗАЛИ",
+    "bannerAt": 0.6,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "truck air brake",
+      "at": 0.55,
+      "volume": 0.06,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Колодки раскалились выше двухсот шестидесяти градусов и просто перестали держать.",
+   "props": {
+    "world": "avsezd",
+    "cam": [
+     "hook",
+     "wheel"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "hot": 1,
+    "tags": [
+     {
+      "s": "колодки: 260 °C",
+      "t": "wheel",
+      "dx": -150,
+      "dy": -260,
+      "at": 0.45,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Спасение — вот этот странный тупик сбоку от дороги. Аварийный съезд.",
+   "props": {
+    "world": "avsezd",
+    "cam": [
+     "wheel",
+     "ramp"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "hot": 1,
+    "tags": [
+     {
+      "s": "аварийный съезд",
+      "t": "ramp",
+      "dx": 60,
+      "dy": -200,
+      "at": 0.72,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сверху — обычная полоса гравия.",
+   "props": {
+    "world": "avsezd",
+    "cam": [
+     "ramp",
+     "top"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "hot": 1,
+    "tags": [
+     {
+      "s": "гравий",
+      "t": "ramp",
+      "dx": 60,
+      "dy": -160,
+      "at": 0.3,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "gravel crunch",
+      "at": 0.6,
+      "volume": 0.06,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но в разрезе это яма почти в метр глубиной.",
+   "props": {
+    "world": "avsezd",
+    "cam": [
+     "top",
+     "sect"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "hot": 1,
+    "ruler": [
+     0,
+     1,
+     0.4,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "почти 1 м",
+      "t": "depth",
+      "dx": 170,
+      "dy": 120,
+      "at": 0.65,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И главная хитрость: камни там круглые, как горох.",
+   "props": {
+    "world": "avsezd",
+    "cam": [
+     "sect",
+     "macro"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "hot": 1,
+    "ruler": 1,
+    "tags": [
+     {
+      "s": "круглые, как горох",
+      "t": "peb",
+      "dx": 0,
+      "dy": -330,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Острый щебень сцепился бы в плотную корку.",
+   "props": {
+    "world": "avsezd",
+    "cam": [
+     "macro",
+     "macro2"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "hot": 1,
+    "ruler": [
+     1,
+     0
+    ],
+    "crush": [
+     0,
+     1,
+     0.1,
+     0.55
+    ],
+    "tags": [
+     {
+      "s": "острый щебень",
+      "t": "peb",
+      "dx": 0,
+      "dy": -300,
+      "at": 0.45,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А круглый катается — и колёса тонут по самые оси.",
+   "props": {
+    "world": "avsezd",
+    "cam": [
+     "macro2",
+     "sink"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "hot": 1,
+    "crush": [
+     1,
+     0,
+     0.05,
+     0.45
+    ],
+    "tags": [
+     {
+      "s": "по самые оси",
+      "t": "axle",
+      "dx": -120,
+      "dy": -300,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "gravel crunch",
+      "at": 0.1,
+      "volume": 0.06,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Каждый камушек отнимает у фуры чуть-чуть скорости.",
+   "props": {
+    "world": "avsezd",
+    "cam": [
+     "sink",
+     "slow"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "hot": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пара сотен метров — и сорок тонн стоят.",
+   "props": {
+    "world": "avsezd",
+    "cam": [
+     "slow",
+     "stop"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "hot": [
+     1,
+     0.5
+    ],
+    "banner": "СТОП",
+    "bannerAt": 0.65,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "truck air brake",
+      "at": 0.6,
+      "volume": 0.05,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Инженеры пишут: идеально было бы засыпать яму стеклянными шариками. Но это слишком дорого.",
+   "props": {
+    "world": "avsezd",
+    "cam": [
+     "stop",
+     "glass"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "camDur": 0.45,
+    "hot": [
+     0.5,
+     0.2
+    ],
+    "glass": {
+     "k": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "at": [
+      0.3,
+      0.5,
+      0.8,
+      0.97
+     ]
+    },
+    "tags": [
+     {
+      "s": "стеклянные шарики",
+      "t": "peb",
+      "dx": 0,
+      "dy": -330,
+      "at": 0.5,
+      "end": 0.85
+     }
+    ],
+    "banner": "СЛИШКОМ ДОРОГО",
+    "bannerAt": 0.72,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "glass marbles",
+      "at": 0.45,
+      "volume": 0.06,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сама фура оттуда уже не выедет.",
+   "props": {
+    "world": "avsezd",
+    "cam": [
+     "glass",
+     "out"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "hot": [
+     0.2,
+     0
+    ],
+    "spin": {
+     "k": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "at": [
+      0.2,
+      0.4,
+      0.85,
+      1
+     ]
+    },
+    "beacon": 1,
+    "sounds": [
+     {
+      "q": "truck engine revving",
+      "at": 0.2,
+      "volume": 0.05,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Её вытаскивает тягач, цепляясь тросом за бетонные якоря вдоль обочины.",
+   "props": {
+    "world": "avsezd",
+    "cam": [
+     "out",
+     "tow"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "hot": 0,
+    "beacon": 1,
+    "cable": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "тягач",
+      "t": "wreck",
+      "dx": -120,
+      "dy": -220,
+      "at": 0.3,
+      "end": 1.0
+     },
+     {
+      "s": "бетонный якорь",
+      "t": "anchor",
+      "dx": -60,
+      "dy": -260,
+      "at": 0.68,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "winch",
+      "at": 0.55,
+      "volume": 0.05,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы свернули в гравий на ста километрах в час — или тормозили бы двигателем до конца? Подпишись.",
+   "props": {
+    "world": "avsezd",
+    "cam": [
+     "tow",
+     "end"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "hot": 0,
+    "beacon": 1,
+    "cable": 1,
+    "banner": "ГРАВИЙ\nИЛИ ДВИГАТЕЛЬ?",
+    "bannerAt": 0.12,
+    "bannerY": 250
+   }
+  }
+ ]
+}

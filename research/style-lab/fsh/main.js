@@ -14,7 +14,7 @@ const pipe = new Pipeline(r, W * SS, H * SS, Wm.NEAR ?? 3, 600); const ps = mk()
 const ease = (x) => x * x * (3 - 2 * x);
 // a: {cam:[a,b], p, tod:[a,b], k, q:{...}}
 window.__render = (a) => {
-  const A = Wm.CAMS[a.cam[0]], B = Wm.CAMS[a.cam[1] ?? a.cam[0]], k = ease(a.p ?? 0);
+  const G = (n) => { const c = Wm.CAMS[n]; return typeof c === 'function' ? c(a.t ?? 0) : c; }; const A = G(a.cam[0]), B = G(a.cam[1] ?? a.cam[0]), k = ease(a.p ?? 0);
   const pos = new THREE.Vector3(...A.pos).lerp(new THREE.Vector3(...B.pos), k), look = new THREE.Vector3(...A.look).lerp(new THREE.Vector3(...B.look), k);
   cam.position.copy(pos); cam.lookAt(look); cam.fov = A.fov ?? 40; cam.updateProjectionMatrix(); cam.updateMatrixWorld();
   setTod(a.tod?.[0] ?? 'day', a.tod?.[1] ?? a.tod?.[0] ?? 'day', a.k ?? 0, w.lamps, w.wins);
