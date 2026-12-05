@@ -654,16 +654,10 @@
     ],
     "sounds": [
      {
-      "q": "water splash stream",
-      "at": 0,
-      "volume": 0.07,
-      "len": 3
-     },
-     {
-      "q": "metal clank",
-      "at": 0.1,
-      "volume": 0.05,
-      "len": 1
+      "q": "metal knock",
+      "at": 0.12,
+      "volume": 0.06,
+      "len": 0.6
      }
     ],
     "events": {}
@@ -761,14 +755,6 @@
       "end": 1
      }
     ],
-    "sounds": [
-     {
-      "q": "water flowing pipe",
-      "at": 0.2,
-      "volume": 0.06,
-      "len": 3
-     }
-    ],
     "events": {}
    }
   },
@@ -804,10 +790,10 @@
     ],
     "sounds": [
      {
-      "q": "metal clang hit",
+      "q": "metal knock",
       "at": 0.86,
       "volume": 0.12,
-      "len": 1.2
+      "len": 0.8
      }
     ],
     "events": {}
@@ -893,14 +879,6 @@
       "dy": -260,
       "at": 0.62,
       "end": 1
-     }
-    ],
-    "sounds": [
-     {
-      "q": "water gulp",
-      "at": 0.25,
-      "volume": 0.06,
-      "len": 1
      }
     ],
     "events": {}
@@ -1124,14 +1102,9 @@
  ],
  "sfx": [
   {
-   "file": "snd/sfx_adfbbd40ab.wav",
-   "at": 0,
-   "volume": 0.07
-  },
-  {
-   "file": "snd/sfx_5f59fdb49c.wav",
-   "at": 0.55,
-   "volume": 0.05
+   "file": "snd/sfx_e45e2de6af.wav",
+   "at": 0.6599999999999999,
+   "volume": 0.06
   },
   {
    "file": "snd/sfx_9a035410bc.wav",
@@ -1139,19 +1112,9 @@
    "volume": 0.06
   },
   {
-   "file": "snd/sfx_1133df0378.wav",
-   "at": 10.704,
-   "volume": 0.06
-  },
-  {
-   "file": "snd/sfx_dd79e85485.wav",
+   "file": "snd/sfx_e45e2de6af.wav",
    "at": 17.17,
    "volume": 0.12
-  },
-  {
-   "file": "snd/sfx_b7a1808ce0.wav",
-   "at": 23.94,
-   "volume": 0.06
   },
   {
    "file": "snd/sfx_7c1ccbee83.wav",
