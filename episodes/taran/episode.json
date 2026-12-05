@@ -74,16 +74,10 @@
     ],
     "sounds": [
      {
-      "q": "water splash stream",
-      "at": 0,
-      "volume": 0.07,
-      "len": 3
-     },
-     {
-      "q": "metal clank",
-      "at": 0.1,
-      "volume": 0.05,
-      "len": 1
+      "q": "metal knock",
+      "at": 0.12,
+      "volume": 0.06,
+      "len": 0.6
      }
     ]
    }
@@ -174,14 +168,6 @@
       "at": 0.65,
       "end": 1.0
      }
-    ],
-    "sounds": [
-     {
-      "q": "water flowing pipe",
-      "at": 0.2,
-      "volume": 0.06,
-      "len": 3
-     }
     ]
    }
   },
@@ -215,10 +201,10 @@
     ],
     "sounds": [
      {
-      "q": "metal clang hit",
+      "q": "metal knock",
       "at": 0.86,
       "volume": 0.12,
-      "len": 1.2
+      "len": 0.8
      }
     ]
    }
@@ -298,14 +284,6 @@
       "dy": -260,
       "at": 0.62,
       "end": 1.0
-     }
-    ],
-    "sounds": [
-     {
-      "q": "water gulp",
-      "at": 0.25,
-      "volume": 0.06,
-      "len": 1
      }
     ]
    }
