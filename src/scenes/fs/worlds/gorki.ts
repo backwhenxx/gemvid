@@ -90,7 +90,7 @@ export const CAMS = {
   brake: fol(1, 0, 0.5, 0, [3.5, 1.4, 7.5], [-0.6, -0.4, 0]),
   fin: fol(1, 0, 0.2, 0, [0.3, 0.75, 4.6], [0, 0.05, 0]),
   station: {pos: [246.48, 6.5, 15], look: [235.98, 4.0, 0], fov: 40}, // STN + 9 / STN − 1,5 (числом — для camcheck)
-  final: {pos: [252.48, 9.5, 17], look: [232.48, 4.6, 0], fov: 40},
+  final: {pos: [244.5, 11, 21.5], look: [236.5, 4.6, 0], fov: 40},
   cover: fol(0, 0, 0.6, 0, [6.5, 3.4, 9], [-2.2, -1.2, 0]),
 };
 
@@ -203,7 +203,7 @@ export function build(scene, sky) {
   // ── вагоны
   const hlW = new THREE.MeshStandardMaterial({color: '#3a3f4a', roughness: 0.55, flatShading: true, emissive: new THREE.Color('#ffc21a'), emissiveIntensity: 0});
   const hlP = new THREE.MeshStandardMaterial({color: '#2f3238', roughness: 0.5, metalness: 0.3, flatShading: true, emissive: new THREE.Color('#ff8a1a'), emissiveIntensity: 0});
-  const finM = new THREE.MeshStandardMaterial({color: '#c9773e', roughness: 0.35, metalness: 0.4, flatShading: true, emissive: new THREE.Color('#ff5a1a'), emissiveIntensity: 0});
+  const finMs = []; const finMk = () => { const m = new THREE.MeshStandardMaterial({color: '#c9773e', roughness: 0.35, metalness: 0.4, flatShading: true, emissive: new THREE.Color('#ff5a1a'), emissiveIntensity: 0}); finMs.push(m); return m; };
   const plateM = M('steel').clone();
   const bodyM = [M('carR'), M('carR'), M('carR'), M('carR')].map((m) => m.clone()); const bodyBase = bodyM[0].color.clone();
   const cars = []; const pawls = [];
@@ -225,7 +225,7 @@ export function build(scene, sky) {
       box(0.05, 0.05, 0.36, 'steel', ax, 0.24, sd * 0.8, {...P, r: 0.01, cast: false}); box(0.05, 0.05, 0.3, 'steel', ax, -0.2, sd * 0.8, {...P, r: 0.01, cast: false});
       cyl(0.03, 0.03, 0.2, 'steel', ax, 0.0, sd * 0.87, {...P, seg: 5, cast: false}); }
     // ребро (медное) по оси, крюк-собачка над рейкой, захват цепи
-    add(K.rbox(1.15, 0.38, 0.03, 0.01), 'x', 0, 0.24, 0, {...P, material: finM});
+    add(K.rbox(1.15, 0.38, 0.03, 0.01), 'x', 0, 0.24, 0, {...P, material: finMk()});
     const pw = new THREE.Group(); pw.position.set(PAWL, 0.42, 0.3); g.add(pw); const arm = add(K.rbox(0.05, 0.3, 0.045, 0.01), 'x', 0, -0.15, 0, {parent: pw, material: hlP});
     add(K.rbox(0.07, 0.05, 0.05, 0.01), 'x', -0.02, -0.285, 0, {parent: pw, material: hlP}); cyl(0.04, 0.04, 0.08, 'steel', 0, 0, 0, {parent: pw, rot: [Math.PI / 2, 0, 0], seg: 6});
     pawls.push(pw);
@@ -251,7 +251,7 @@ export function build(scene, sky) {
     rackM.emissive.copy(Yc); rackM.emissiveIntensity = sm(q.hlP ?? 0) * 0.35;
     hlP.emissiveIntensity = sm(q.hlP ?? 0) * 1.1; hlW.emissiveIntensity = sm(q.hlW ?? 0) * 0.9; { const xr = sm(q.hlW ?? 0); plateM.transparent = xr > 0.01; plateM.opacity = 1 - 0.75 * xr; plateM.depthWrite = xr < 0.5; }
     // ребро светится от тока: на тормозном участке ∝ скорости
-    const v = trainV(t), inB = s > S_BRK0 && s - 2 * HALF < S_BRK1 + 1; finM.emissiveIntensity = Math.max(inB ? Math.min(1.4, v / 12) : 0, sm(q.hlF ?? 0) * 0.5);
+    const v = Math.max(0, trainV(t)); finMs.forEach((m, k) => { const sk = s - k * CAR, inB = sm((sk - S_BRK0 + 0.6) / 1.2) * sm((S_BRK1 + 0.6 - sk) / 1.2); m.emissiveIntensity = Math.max(inB * Math.min(1.4, v / 12), sm(q.hlF ?? 0) * 0.5); });
     const he = sm(q.hlE ?? 0); bodyM.forEach((m, k) => { m.color.copy(bodyBase); if (k === 0 || k === NCAR - 1) m.color.lerp(Yc, 0.55 * he); });
     // колодки сжимаются
     const cl = sm((t - T_CLAMP + 0.25) / 0.35); pads.forEach(({m, sd}) => { m.position.z = sd * lerp(0.3, 0.05, cl); });
