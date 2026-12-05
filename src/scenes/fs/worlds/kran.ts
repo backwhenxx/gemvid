@@ -18,7 +18,7 @@ const mt = (n) => B + SH * n;
 export const T = {
   mast: [0.5, 16, 0.5], sec: [0.5, mt(5) + 1.5, 0.5], cage: [0.9, mt(10) - 1.5, 0.9], jack: [0, mt(10) - 2.4, 0.82], head: [0, mt(10) + 3, 0],
   load: [8, mt(10) - 8, 0.5], gap: [0.5, mt(10) + 1.5, 0.5], house: [BX1, 20, BZ1], tie: [-2.2, TIES[1], 1.5], newsec: [3.5, mt(10) + 1.5, 0.5], bolt: [0.55, mt(10), 0.55], roofC: [NX, NHt + 4, NZ],
-  mini2: [NX - 3, NHt + 2.5, NZ + 3], mini3: [NX + 3.5, NHt + 1.2, NZ + 3.5], hoist: [NX - 3, 6, NZ + 6.4], jib: [-14, mt(10) + 1.4, 0],
+  mini2: [NX - 3, NHt + 2.5, NZ + 3], mini3: [NX + 3.5, NHt + 1.2, NZ + 3.5], hoist: [NX - 3, 24, NZ + 6.4], jib: [-14, mt(10) + 1.4, 0],
 };
 const H10 = mt(10);
 export const CAMS = {
@@ -35,8 +35,8 @@ export const CAMS = {
   ties: {pos: [9, 26, 16], look: [-2, 24, 0], fov: 40},
   down: {pos: [30, 34, 54], look: [-4, 30, 0], fov: 40},
   roof: {pos: [NX + 10, NHt + 9, NZ + 22], look: [NX, NHt + 2.5, NZ], fov: 40},
-  hoist: {pos: [NX + 14, NHt - 14, NZ + 34], look: [NX - 2, NHt - 20, NZ], fov: 40},
-  end: {pos: [40, 40, 72], look: [4, 30, -6], fov: 40},
+  hoist: {pos: [NX + 24, NHt - 4, NZ + 52], look: [NX - 4, NHt - 22, NZ + 2], fov: 40},
+  end: {pos: [36, 44, 112], look: [10, 30, -8], fov: 40},
   cover: {pos: [14, H10 - 2, 24], look: [-3, H10 - 1, 0], fov: 40},
 };
 
