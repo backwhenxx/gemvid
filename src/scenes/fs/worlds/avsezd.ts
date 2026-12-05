@@ -35,7 +35,7 @@ export const T = {
   truck: (t) => { const X = truckX(t); const p = tp(X - 2.5, t); return [p[0], p[1] + 3.6, p[2] + 0.4]; },
   wheel: (t) => { const X = truckX(t); const p = tp(X - 17, t); return [p[0], p[1] + 0.55, p[2] + 1.35]; },
   axle: (t) => { const X = truckX(t); const p = tp(X - 4.6, t); return [p[0], p[1] + 0.52, p[2] + 1.35]; },
-  ramp: [30, 0.1, -2.2], sign: [-14, 4.2, -7.6], depth: [24.3, -0.45, 0.15], peb: [27, -0.35, 0.1],
+  ramp: [30, 0.1, -2.2], entry: [6, 0.1, -2.2], sign: [-14, 4.2, -7.6], depth: [24.3, -0.45, 0.15], peb: [27, -0.35, 0.1],
   wreck: (t) => { const X = wreckX(t); return [X - 3, 3.3, zw(X)]; }, anchor: [68, 0.6, -8.1], cable: [53.5, 2.0, -4.2],
 };
 
@@ -156,10 +156,6 @@ export function build(scene, sky) {
     box(w + 0.1, h + 0.1, 0.08, 'metal', 0, h / 2 + post, 0, {parent: grp, r: 0.02});
     for (const s of [-1, 1]) box(0.12, h + post, 0.12, 'metal', s * w * 0.32, (h + post) / 2, -0.1, {parent: grp, r: 0.02}); return grp; };
   sign(['RUNAWAY', 'TRUCK RAMP'], '#1f6b45', '#ffffff', 3.4, 1.7, -14, S0(-14), -7.6, -0.75, 2.4);
-  sign(['RUNAWAY TRUCK', 'RAMP 1 MILE'], '#1f6b45', '#ffffff', 3.6, 1.6, -150, S0(-150), -7.8, -0.75, 2.4);
-  { const g = sign(['7%', 'GRADE'], '#f0c040', '#222222', 1.3, 1.3, -125, S0(-125), -7.9, -0.75, 1.8); g.children[0].rotation.z = Math.PI / 4; g.children[1].rotation.z = Math.PI / 4; }
-  sign(['TRUCKS', 'LOW GEAR'], '#ffffff', '#222222', 1.4, 1.2, -95, S0(-95), -7.9, -0.75, 1.8);
-
   // ── природа: дубы, кусты, облака
   { const r = rnd(9); let n = 0; for (let i = 0; i < 4000 && n < 150; i++) { const x = lerp(-255, 295, r()), z = lerp(-1, -88, r()); if (paved(x, z) < 3) continue; const bg = z < -24; if (!bg && (x > -8 || z > -2.5)) continue;
     if (bg && r() < 0.45) { tree(x, S(x, z) - 0.15, z, 1.6 + r() * 1.2, 1.3 + r() * 0.9, i * 7, {leafA: 'leaf', leafB: 'leaf2'}); }
