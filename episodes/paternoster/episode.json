@@ -1,0 +1,414 @@
+{
+ "title": "Лифт, который никогда не останавливается",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "office building ambience",
+   "from": 0,
+   "to": 65,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Лифт",
+   "*без дверей*"
+  ],
+  "sub": "как устроен патерностер",
+  "fs": {
+   "world": "paternoster",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3,
+   "ph": 9
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот лифт никогда не останавливается. И дверей у него нет.",
+   "props": {
+    "world": "paternoster",
+    "cam": [
+     "hook",
+     "hook2"
+    ],
+    "cont": false,
+    "tod": "golden",
+    "ph": 9,
+    "banner": "НИКОГДА\nНЕ ОСТАНАВЛИВАЕТСЯ",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "нет дверей",
+      "t": "landing",
+      "dx": -60,
+      "dy": -260,
+      "at": 0.65,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "chain rattle",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это патерностер: открытые кабины едут по кругу.",
+   "props": {
+    "world": "paternoster",
+    "cam": [
+     "hook2",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ph": 9,
+    "banner": "ПАТЕРНОСТЕР",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "кабины",
+      "t": "up",
+      "dx": -150,
+      "dy": -200,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В одной шахте — вверх, в соседней — вниз.",
+   "props": {
+    "world": "paternoster",
+    "cam": [
+     "wide",
+     "floor"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ph": 9,
+    "tags": [
+     {
+      "s": "вверх ↑",
+      "t": "up",
+      "dx": -170,
+      "dy": -180,
+      "at": 0.1,
+      "end": 0.95
+     },
+     {
+      "s": "вниз ↓",
+      "t": "dn",
+      "dx": 120,
+      "dy": -120,
+      "at": 0.45,
+      "end": 0.95
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Шагнул внутрь — поехал. Свой этаж — шагнул наружу.",
+   "props": {
+    "world": "paternoster",
+    "cam": [
+     "floor",
+     "mid"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ph": 9,
+    "banner": "НА ХОДУ",
+    "bannerAt": 0.4,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "площадка этажа",
+      "t": "cab",
+      "dx": -60,
+      "dy": -240,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Наверху и внизу — большие колёса, по ним бегут цепи.",
+   "props": {
+    "world": "paternoster",
+    "cam": [
+     "mid",
+     "top"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ph": 9,
+    "hlC": [
+     0,
+     1,
+     0.5,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "колесо",
+      "t": "wheel",
+      "dx": -150,
+      "dy": -150,
+      "at": 0.65,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "chain mechanism",
+      "at": 0.5,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Имя — от чёток: кабины идут, как бусины на молитве «Отче наш».",
+   "props": {
+    "world": "paternoster",
+    "cam": [
+     "top",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ph": 9,
+    "hlC": [
+     1,
+     0,
+     0.3,
+     0.7
+    ],
+    "banner": "PATER NOSTER —\n«ОТЧЕ НАШ»",
+    "bannerAt": 0.35,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но что будет, если не выйти на последнем этаже?",
+   "props": {
+    "world": "paternoster",
+    "cam": [
+     "wide",
+     "mid"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ph": 9,
+    "banner": "А ЕСЛИ НЕ ВЫЙТИ?",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "последний этаж",
+      "t": "last",
+      "dx": -80,
+      "dy": -230,
+      "at": 0.35,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Кабина уходит в темноту над крышей… и не переворачивается.",
+   "props": {
+    "world": "paternoster",
+    "cam": [
+     "mid",
+     "top"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ph": 9,
+    "tags": [
+     {
+      "s": "крыша",
+      "t": "roof",
+      "dx": -160,
+      "dy": 120,
+      "at": 0.1,
+      "end": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Две цепи держат её за разные точки —",
+   "props": {
+    "world": "paternoster",
+    "cam": [
+     "top",
+     "top2"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ph": 9,
+    "hlC": [
+     0,
+     1,
+     0.1,
+     0.5
+    ],
+    "banner": "ДВЕ ЦЕПИ —\nДВЕ ТОЧКИ",
+    "bannerAt": 0.3,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и она просто переезжает вбок, в соседнюю шахту. Цветок внутри даже не качнётся.",
+   "props": {
+    "world": "paternoster",
+    "cam": [
+     "top2",
+     "top3"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ph": 9,
+    "hlC": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "tags": [
+     {
+      "s": "цветок",
+      "t": "plant",
+      "dx": -150,
+      "dy": -170,
+      "at": 0.62,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "gears clanking",
+      "at": 0.1,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Первый такой лифт запустили в Ливерпуле в тысяча восемьсот шестьдесят восьмом.",
+   "props": {
+    "world": "paternoster",
+    "cam": [
+     "top3",
+     "street"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ph": 9,
+    "banner": "1868 · ЛИВЕРПУЛЬ",
+    "bannerAt": 0.35,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В Германии их ещё около двухсот тридцати —",
+   "props": {
+    "world": "paternoster",
+    "cam": [
+     "street",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ph": 9,
+    "banner": "ОКОЛО 230\nВ ГЕРМАНИИ",
+    "bannerAt": 0.25,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "хотя травм в них примерно в тридцать раз больше, чем в обычном лифте.",
+   "props": {
+    "world": "paternoster",
+    "cam": [
+     "wide",
+     "floor"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ph": 9,
+    "banner": "ТРАВМ ×30",
+    "bannerAt": 0.35,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В две тысячи пятнадцатом кататься разрешили только обученным — люди возмутились, и правило смягчили.",
+   "props": {
+    "world": "paternoster",
+    "cam": [
+     "floor",
+     "hook"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ph": 9,
+    "banner": "2015: ТОЛЬКО\nОБУЧЕННЫМ",
+    "bannerAt": 0.2,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы как: запретить или оставить? Подпишись.",
+   "props": {
+    "world": "paternoster",
+    "cam": [
+     "hook",
+     "cover"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "ph": 9,
+    "banner": "ЗАПРЕТИТЬ\nИЛИ ОСТАВИТЬ?",
+    "bannerAt": 0.15,
+    "bannerY": 250
+   }
+  }
+ ]
+}
