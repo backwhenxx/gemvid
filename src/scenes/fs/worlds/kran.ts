@@ -18,7 +18,7 @@ const mt = (n) => B + SH * n;
 export const T = {
   mast: [0.5, 16, 0.5], sec: [0.5, mt(5) + 1.5, 0.5], cage: [0.9, mt(10) - 1.5, 0.9], jack: [0, mt(10) - 2.4, 0.82], head: [0, mt(10) + 3, 0],
   load: [8, mt(10) - 8, 0.5], gap: [0.5, mt(10) + 1.5, 0.5], house: [BX1, 20, BZ1], tie: [-2.2, TIES[1], 1.5], newsec: [3.5, mt(10) + 1.5, 0.5], bolt: [0.55, mt(10), 0.55], roofC: [NX, NHt + 4, NZ],
-  mini2: [NX - 3, NHt + 2.5, NZ + 3], mini3: [NX + 3.5, NHt + 1.2, NZ + 3.5], hoist: [NX - 3, 24, NZ + 6.4], jib: [-14, mt(10) + 1.4, 0],
+  mini2: [NX - 2.5, NHt + 3, NZ + 2.5], mini3: [NX + 3, NHt + 2, NZ + 3.5], hoist: [NX - 3, 24, NZ + 6.4], jib: [-14, mt(10) + 1.4, 0],
 };
 const H10 = mt(10);
 export const CAMS = {
@@ -33,10 +33,10 @@ export const CAMS = {
   bolt: {pos: [4.5, H10 + 1.6, 5.5], look: [0, H10 + 0.6, 0], fov: 40},
   wide: {pos: [34, 30, 60], look: [-4, 24, 0], fov: 40},
   ties: {pos: [9, 26, 16], look: [-2, 24, 0], fov: 40},
-  down: {pos: [30, 34, 54], look: [-4, 30, 0], fov: 40},
-  roof: {pos: [NX + 10, NHt + 9, NZ + 22], look: [NX, NHt + 2.5, NZ], fov: 40},
-  hoist: {pos: [NX + 24, NHt - 4, NZ + 52], look: [NX - 4, NHt - 22, NZ + 2], fov: 40},
-  end: {pos: [36, 44, 112], look: [10, 30, -8], fov: 40},
+  down: {pos: [30, 44, 44], look: [6, 38, -6], fov: 40},
+  roof: {pos: [NX + 8, NHt + 8, NZ + 17], look: [NX, NHt + 3.5, NZ], fov: 40},
+  hoist: {pos: [NX + 26, NHt + 2, NZ + 62], look: [NX - 3, NHt - 24, NZ], fov: 40},
+  end: {pos: [24, 40, 78], look: [2, 30, -2], fov: 40},
   cover: {pos: [14, H10 - 2, 24], look: [-3, H10 - 1, 0], fov: 40},
 };
 
@@ -170,7 +170,7 @@ export function build(scene, sky) {
     for (let xx = 0; xx > -jl + 0.5; xx -= 1.4) G.push(barG([xx, 0.5, -0.4], [xx - 0.7, lerp(1.6, 0.85, (0.7 - xx) / jl), 0], 0.08), barG([xx, 0.5, 0.4], [xx - 0.7, lerp(1.6, 0.85, (0.7 - xx) / jl), 0], 0.08));
     add(mergeGeometries(G.map((q) => q.toNonIndexed())), 'yellow', 0, 0, 0, {parent: jib}); box(jl * 0.3, 0.3, 1.0, 'cw', jl * 0.15 + 0.6, 0.4, 0, {parent: hd, r: 0.02});
     return {g, m, hd, jib, ms}; };
-  const R1 = mini(NX + 1, NZ - 1, 0.75, 14, -0.6), R2 = mini(NX - 3, NZ + 3, 0.38, 9, 0.9), R3 = mini(NX + 3.5, NZ + 3.5, 0.2, 7, 2.2);
+  const R1 = mini(NX + 1.5, NZ - 2, 0.75, 14, -0.6), R2 = mini(NX - 2.5, NZ + 2.5, 0.5, 9, 0.9), R3 = mini(NX + 3, NZ + 3.5, 0.34, 7, 2.2);
   const dis = (C, d, appear = 1) => { const a = sm(appear), u = sm(d * 2), v = sm(d * 2 - 1); C.g.visible = a > 0.01 && v < 0.99;
     C.jib.scale.x = Math.max(0.02, 1 - u); C.m.position.y = -3 * SH * v * a - 3 * SH * (1 - a); C.ms.forEach((s, k) => { s.visible = s.position.y + C.m.position.y > -0.2; }); };
 
