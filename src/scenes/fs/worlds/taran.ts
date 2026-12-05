@@ -33,7 +33,7 @@ const COL = {soil: '#7a5a48', clay: '#c98e62', sand: '#e3c28a', rock: '#8a8fa6',
   basket: '#8a5a32', tank: '#9a6440', grate: '#4a4f58'};
 const LB = [0, 0.5, 1.5, 3.2, 30];
 const LAYERS = ['soil', 'clay', 'sand', 'rock'];
-const BAL0 = [44, 6, -60], BAL1 = [40, 30, -52];
+const BAL0 = [18, 3, -78], BAL1 = [14, 23, -62];
 export const T = {
   ram: [0, RY + 0.25, -0.1], waste: [WX, RY + 0.62, 0], deliv: [DX, CY0 - 0.05, 0], cham: [DX, CY0 + CH * 0.75, 0], air: [DX, CY0 + CH * 0.8, 0.02],
   drive: [-9, yP(-9) + 0.2, 0.05], pond: [PX + 3, PL, PZ + 3], body: [-0.5, RY, 0.02], house: [HXh, HY + 4.5, HZh], tank: [TK[0], TK[1] + 1.2, TK[2]],
@@ -54,7 +54,7 @@ export const CAMS = {
   up: {pos: [18, 15, 5], look: [29, 10.5, -8], fov: 40},
   house: {pos: [22, HY + 4.2, 9], look: [29, HY + 2, -6], fov: 40},
   cycle: {pos: [0.6, 1.9, 5.2], look: [0, 1.3, 0], fov: 40},
-  sky: {pos: [24, HY + 3, 10], look: [36, HY + 9, -30], fov: 40},
+  sky: {pos: [-1.2, 1.5, 6.5], look: [3, 7.5, -30], fov: 40},
   wide: {pos: [2, 5, 24], look: [6, 3, -6], fov: 40},
   end: {pos: [-1.4, 2.0, 5.8], look: [0.1, 1.2, -0.2], fov: 40},
   cover: {pos: [-2.4, 2.1, 5.2], look: [0.2, 1.3, -0.3], fov: 40},
@@ -137,7 +137,7 @@ export function build(scene, sky) {
   cyl(0.16, 0.16, 0.04, 'valve2', 0, 0, 0, {parent: dv, seg: 20}); box(0.04, 0.08, 0.04, 'valve2', 0, 0.05, 0, {parent: dv, r: 0.01});
   // тонкая нагнетательная труба: из колпака назад и по холму к бочке у дома
   const UP = [[DX, CY0 + 0.15, -CR + 0.02], [DX, CY0 + 0.15, -0.8], [0.4, GY + 0.1, -2.3], [2.4, S0(2.4, -3.4) + 0.5, -3.4], [6, S(6, -3.6) + 0.08, -3.6], [14, S(14, -3.8) + 0.08, -3.8], [22, S(22, -4.6) + 0.08, -4.6], [26.6, TK[1] + 1.55, -5.0], [27.3, TK[1] + 1.55, -5.1]];
-  const thin = pipe(UP, 0.06, 'thin', {bend: 0.6, n: 260}); const upCurve = thin.userData.curve;
+  const thin = pipe(UP, 0.08, 'thin', {bend: 0.6, n: 260}); const upCurve = thin.userData.curve;
   // мостик через ручей под трубой: две доски
   for (const dx of [-0.3, 0.3]) box(0.25, 0.06, 2.4, 'wood', 2.4 + dx, S0(1, -3.4) + 0.1, -3.4, {r: 0.02, rot: [0, Math.PI / 2, 0]});
   // ручей
@@ -153,9 +153,9 @@ export function build(scene, sky) {
   fence(K, S, 24, 38, -2.5);
   { const r = rnd(9); let n = 0; for (let i = 0; i < 900 && n < 70; i++) { const x = lerp(-65, 65, r()), z = lerp(-6, -66, r());
       if (Math.abs(x - 2.4) < 3 && z > -40) continue; if (Math.hypot(x - PX, z - PZ) < 10) continue; if (x > 20 && x < 40 && z > -14) continue; if (x > -4 && x < 4 && z > -10) continue;
-      if (Math.abs(z + 3.8) < 2 && x > 0 && x < 28) continue;
+      if (x > -7 && x < 42 && z > -17) continue;
       tree(x, S(x, z) - 0.1, z, 2.2 + r() * 1.6, 1 + r() * 0.5, 300 + i); n++; } }
-  for (const [x, z, h] of [[-8, -3.5, 2.8], [12, -2.2, 2.4], [-30, -2.5, 3.0], [36, -14, 3.2]]) tree(x, S(x, z) - 0.1, z, h, 1.2, 500 + x);
+  for (const [x, z, h] of [[-12, -3.5, 2.8], [-30, -2.5, 3.0], [48, -10, 3.2]]) tree(x, S(x, z) - 0.1, z, h, 1.2, 500 + x);
   // мелочи: ведро у плиты, скамейка, кусты у тарана
   cyl(0.16, 0.12, 0.3, 'metal', -1.7, S(-1.7, -1.2) + 0.15, -1.2, {seg: 10}); add(new THREE.TorusGeometry(0.15, 0.012, 4, 14, Math.PI), 'thin', -1.7, S(-1.7, -1.2) + 0.3, -1.2, {cast: false});
   box(1.4, 0.08, 0.4, 'wood', 25.5, TK[1] + 0.45, -3.2, {r: 0.02}); for (const dx of [-0.55, 0.55]) box(0.08, 0.45, 0.35, 'woodDark', 25.5 + dx, TK[1] + 0.22, -3.2, {r: 0.02});
@@ -175,12 +175,12 @@ export function build(scene, sky) {
   const dm = new THREE.MeshBasicMaterial({color: '#cfe9ff'});
   const drivePath = new THREE.CurvePath(); for (let i = 0; i < DP.length - 1; i++) drivePath.add(new THREE.LineCurve3(new THREE.Vector3(DP[i][0], DP[i][1], -0.09), new THREE.Vector3(DP[i + 1][0], DP[i + 1][1], -0.09)));
   const ND = 46, dDots = []; for (let i = 0; i < ND; i++) { const d = new THREE.Mesh(new THREE.SphereGeometry(0.07, 8, 6), dm); d.renderOrder = 8; scene.add(d); dDots.push(d); }
-  const NU = 70, uDots = []; for (let i = 0; i < NU; i++) { const d = new THREE.Mesh(new THREE.SphereGeometry(0.085, 6, 5), dm); scene.add(d); uDots.push(d); }
+  const NU = 45, uDots = []; for (let i = 0; i < NU; i++) { const d = new THREE.Mesh(new THREE.SphereGeometry(0.12, 8, 6), dm); scene.add(d); uDots.push(d); }
   const cBlue = new THREE.Color(COL.wtr), cPipe = new THREE.Color(COL.pipeIn), cHot = new THREE.Color('#e8742e');
 
   const animate = (q) => {
     const t = q.t ?? 0, cut = sm(q.cut ?? 1);
-    lid.visible = cut < 0.995; lid.position.set(0, 1.2 * cut + 6 * Math.pow(sm((cut - 0.5) / 0.5), 2), 1.4 * cut);
+    lid.visible = cut < 0.995; const fly = Math.min(1, Math.max(0, (cut - 0.35) / 0.65)); lid.position.set(0, 1.2 * cut + 14 * fly * fly, 1.4 * cut + 2 * fly);
     clouds.forEach((g, i) => { g.userData.x0 ??= g.position.x; g.position.x = g.userData.x0 + t * (0.3 + 0.08 * i); });
     // фаза цикла
     const PH = q.ph ?? t * (q.rate ?? 1), ph = (PH % 1 + 1) % 1, ncy = Math.floor(PH);
