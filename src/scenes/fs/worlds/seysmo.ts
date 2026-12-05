@@ -29,8 +29,8 @@ export const CAMS = {
   wide2: {pos: [42, 22, 50], look: [14, 0, -10], fov: 40},
   under: {pos: [26.5, -1.6, 21], look: [26.5, -2.6, -3], fov: 40},
   under2: {pos: [25.5, -2.0, 17], look: [25.5, -2.8, -3], fov: 40},
-  macro: {pos: [27, -2.6, 5.4], look: [27, -3.15, 0], fov: 40},
-  macro2: {pos: [27.2, -2.75, 4.6], look: [27.1, -3.2, 0], fov: 40},
+  macro: {pos: [27, -2.7, 5.6], look: [27, -3.75, 0], fov: 40},
+  macro2: {pos: [27.2, -2.85, 4.8], look: [27.1, -3.8, 0], fov: 40},
   moat: {pos: [33.6, 1.2, 9.5], look: [32.4, -1.4, -1.5], fov: 40},
   end: {pos: [60, 40, 84], look: [6, 3, -16], fov: 40},
   cover: {pos: [33, 3, 34], look: [30, 1.5, -4], fov: 40},
@@ -128,7 +128,7 @@ export function build(scene, sky) {
     earth.position.x = ex;
     home.rotation.z = -0.012 * qk * Math.sin(t * 6.9 - 0.6);
     bld.position.set(bx, lift, 0);
-    sliders.forEach((g) => { g.rotation.z = Math.asin(Math.max(-0.4, Math.min(0.4, -d / RB))); });
+    sliders.forEach((g) => { g.rotation.z = Math.max(-0.1, Math.min(0.1, -0.5 * d / RB)); });
     hlM.color.copy(hlBase).lerp(Y, sm(q.hl ?? 0));
     stM.color.copy(stBase).lerp(Y2, 0.5 * sm(q.hld ?? 0));
   };
