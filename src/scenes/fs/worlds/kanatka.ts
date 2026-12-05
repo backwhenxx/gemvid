@@ -73,7 +73,7 @@ export const T = {
   cab: (t) => { const g = grip(0, t); return [g[0], g[1] - 1.5, g[2] + 0.15]; },
   cable0: (t) => { const x = grip(0, t)[0] + 4; return [x, yg(x), RR]; },
   cable: [-10.5, YC - 0.5, RR], wheel: [XB, YC - 0.4, -1.6], rail: [-16.5, YC + 0.62, RC + 0.16], tires: [-5.25, YC + 0.88, RC],
-  door: (t) => { const g = grip(0, t); return [g[0], g[1] - 2.6, g[2] + 1.05]; },
+  door: (t) => { const g = grip(0, t); return [g[0], g[1] - 2.6, g[2] - 0.78]; },
   aGrip: (t) => { const g = grip(KA, t); return [g[0], g[1] + 0.12, g[2] + 0.35]; },
   sensor: [-16.8, YC + 0.5, -2.0], station: [-3, 9.2, 7], line: [TW[1], yg(TW[1]) - 2, 0], tower: [TW[0], yg(TW[0]) - 4, 0],
 };
@@ -83,11 +83,12 @@ export const CAMS = {
   hook: fol(0, (x, y, z) => ({pos: [x + 5.5, y - 1.2, z + 7.5], look: [x - 0.6, y - 1.7, z], fov: 40})),
   hook2: fol(0, (x, y, z) => ({pos: [x - 11, y + 4, z + 10], look: [x + 20, y - 6.5, z - 1], fov: 40})),
   grip: fol(0, (x, y, z) => ({pos: [x + 1.4, y + 1.15, z - 2.1], look: [x - 0.1, y - 0.05, z - 0.2], fov: 40})),
+  up: fol(0, (x, y, z) => ({pos: [x + 1.4, y + 1.9, z - 1.6], look: [x - 0.1, y - 0.2, z - 0.2], fov: 40})),
   gripW: fol(0, (x, y, z) => ({pos: [x + 2.4, y + 0.9, z - 3.0], look: [x - 0.3, y - 0.5, z - 0.1], fov: 40})),
-  station: {pos: [-1, 8.0, 21], look: [-1, 4.2, 0], fov: 40},
-  tires: {pos: [-5.5, YC + 0.4, 10.2], look: [-5, YC - 0.4, RC], fov: 40},
-  door: {pos: [5.0, 4.2, 10.5], look: [4.6, 3.4, RC], fov: 40},
-  exit: {pos: [-4, 9.0, 12.5], look: [-7, 3.6, -RC], fov: 40},
+  station: {pos: [-7, 8.9, 0.3], look: [1, 3.8, 1.6], fov: 40},
+  tires: {pos: [-7.5, 5.7, 0.5], look: [-4.6, 5.5, RC], fov: 40},
+  door: {pos: [4.6, 4.3, -1.3], look: [4.2, 3.2, 2.2], fov: 40},
+  exit: {pos: [-9, 5.9, -0.3], look: [-3.5, 4.8, -RC], fov: 40},
   att: fol(KA, (x, y, z) => ({pos: [x + 1.7, y + 1.2, z + 2.1], look: [x - 0.1, y - 0.05, z + 0.2], fov: 40})),
   attW: fol(KA, (x, y, z) => ({pos: [x + 4, y + 0.9, z + 3.4], look: [x - 1, y - 1.2, z], fov: 40})),
   away: fol(KA, (x, y, z) => ({pos: [x + 10, y + 3.5, z + 12], look: [x - 4, y - 1.6, z], fov: 40})),
@@ -113,7 +114,7 @@ export function build(scene, sky) {
     add(new THREE.ConeGeometry(w, h, 7, 1), i % 2 ? 'hillFar' : 'snowShade', x, h / 2 - 5, z, {cast: false, recv: false, rot: [0, r() * 3, 0]}); } }
   // ели (вне коридора линии и станции)
   { const r = rnd(11); let n = 0; for (let i = 0; i < 1500 && n < 170; i++) { const x = lerp(-320, 80, r()), z = lerp(-120, 80, r());
-      if (Math.abs(z) < 15 || (x > -40 && x < 30 && Math.abs(z) < 30)) continue; fir(x, S(x, z) - 0.2, z, 1.4 + r() * 1.6, true); n++; } }
+      if ((z > -15 && z < (x < -24 ? 26 : 15)) || (x > -40 && x < 30 && Math.abs(z) < 30)) continue; fir(x, S(x, z) - 0.2, z, 1.4 + r() * 1.6, true); n++; } }
   [cloud(sky, -60, 120, -260, 9, 51), cloud(sky, 30, 110, -240, 7, 52), cloud(sky, -160, 130, -280, 10, 53), cloud(sky, 90, 125, -300, 8, 54)];
 
   // ── нижняя станция
@@ -193,7 +194,7 @@ export function build(scene, sky) {
     box(0.06, 0.34, 0.05, 'lever', -0.12, 0.15, 0, {parent: lever, r: 0.01, rot: [0, 0, 0.7]}); cyl(0.07, 0.07, 0.06, 'hub', -0.24, 0.27, 0, {parent: lever, seg: 10, rot: [Math.PI / 2, 0, 0]});
     cyl(0.04, 0.04, 1.3, 'steelD', 0, -0.65, 0.16, {parent: g, seg: 6});
     // кабина
-    const c = new THREE.Group(); c.position.set(0, -2.3, 0.16); g.add(c);
+    const c = new THREE.Group(); c.position.set(0, -2.3, 0.16); c.rotation.y = Math.PI; g.add(c); // двери внутрь, к центральной платформе
     box(2.0, 0.12, 1.7, hull, 0, -0.98, 0, {parent: c, r: 0.05});
     box(2.1, 0.26, 1.8, hull, 0, 1.0, 0, {parent: c, r: 0.12});
     for (const s of [-1, 1]) { box(0.08, 1.9, 1.7, hull, s * 0.97, 0, 0, {parent: c, r: 0.03}); box(0.12, 0.8, 1.3, 'glassC', s * 0.97, 0.4, 0, {parent: c, cast: false}); }
