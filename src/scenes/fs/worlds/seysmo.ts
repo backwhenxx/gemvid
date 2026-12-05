@@ -11,7 +11,7 @@ export const NEAR = 0.5;
 export function S(x, z) { return 0; }
 const LAYERS = ['soil', 'clay', 'rock', 'deep'];
 const BND = [(x) => 0, (x) => -0.9 - 0.15 * Math.sin(x * 0.17), (x) => -7.5 + 0.6 * Math.sin(x * 0.07), (x) => -14 + 0.8 * Math.sin(x * 0.05), () => -45];
-const HW = 31.6, WI = 32.25, WO = 32.75; // полуширина плиты здания, стена рва внутр./наруж.
+const HW = 31.6, WI = 32.25, WO = 33.05; // полуширина плиты здания, стена рва внутр./наруж.
 const YR = -4.7, YP = -3.6, RD = 1.0, RB = 2.2, H0 = 0.08, HR = 0.32, HG = 0.34, PH = 0.26; // фундамент, верх тумбы, чаша, зазор до плиты
 const YC = YP + HG + 0.22; // низ колонны (верх опорной плиты)
 const XS = [-27, -21, -15, -9, -3, 3, 9, 15, 21, 27], ZS = [0, -6, -12];
@@ -25,19 +25,19 @@ export const T = {
 export const CAMS = {
   hook: {pos: [36, 7, 60], look: [36, 5, -4], fov: 40},
   hook2: {pos: [34, 6, 50], look: [34, 4.5, -4], fov: 40},
-  wide: {pos: [55, 58, 95], look: [2, 2, -18], fov: 40},
-  wide2: {pos: [40, 46, 80], look: [6, 1, -14], fov: 40},
+  wide: {pos: [52, 30, 62], look: [8, 1, -14], fov: 40},
+  wide2: {pos: [42, 22, 50], look: [14, 0, -10], fov: 40},
   under: {pos: [26.5, -1.6, 21], look: [26.5, -2.6, -3], fov: 40},
   under2: {pos: [25.5, -2.0, 17], look: [25.5, -2.8, -3], fov: 40},
   macro: {pos: [27, -2.6, 5.4], look: [27, -3.15, 0], fov: 40},
   macro2: {pos: [27.2, -2.75, 4.6], look: [27.1, -3.2, 0], fov: 40},
   moat: {pos: [33.6, 1.2, 9.5], look: [32.4, -1.4, -1.5], fov: 40},
-  end: {pos: [60, 62, 110], look: [0, 4, -18], fov: 40},
+  end: {pos: [60, 40, 84], look: [6, 3, -16], fov: 40},
   cover: {pos: [33, 3, 34], look: [30, 1.5, -4], fov: 40},
 };
 
 export function build(scene, sky) {
-  const K = makeKit(scene, {soil: '#7a5a40', clay: '#c08a5c', rock: '#8a8f9e', deep: '#6f6878', pave: '#c9c2b4', asphalt: '#5f6168', concreteC: '#bdb7ac', raftC: '#a9a397',
+  const K = makeKit(scene, {soil: '#7a5a40', clay: '#c08a5c', rock: '#8a8f9e', deep: '#6f6878', pave: '#c9c2b4', asphalt: '#5f6168', concreteC: '#b3ab9e', raftC: '#a9a397', wallC: '#8f8a82',
     steel: '#8d97a3', steelCut: '#c8d0d8', slideC: '#d89a3a', plate: '#6f7a86', glassT: '#7fa6bf', mull: '#e9e4da', roofC: '#efe9dd', roofS: '#9fb7c6', capC: '#d6d0c4',
     brickR: '#b06a4c', trim: '#efe6d6', bldA: '#d9c7a8', bldB: '#c4ccd2', bldC: '#e0cfb0', bldD: '#b98a6a', towerC: '#e6e1d6', taxi: '#f2c230', blue: '#4f74a8', red: '#b84a3a', ironC: '#3a3d44', planeC: '#f2f2f0'});
   const {add, box, cyl, blob, tree, cloud} = K;
@@ -50,10 +50,9 @@ export function build(scene, sky) {
   for (const [x0, x1, z0, z1] of [[-95, -WO, 0, -100], [WO, 95, 0, -100], [-WO, WO, -46, -100]]) { const g = new THREE.PlaneGeometry(x1 - x0, z0 - z1); g.rotateX(-Math.PI / 2); g.translate((x0 + x1) / 2, 0, (z0 + z1) / 2); K.add(g, 'pave', 0, 0, 0, {cast: false}); }
   { const r = rnd(5); for (let i = 0; i < 40; i++) { const x = lerp(-90, 90, r()), y = lerp(-13, -1.6, r()), rr = 0.25 + r() * 0.5; if (Math.abs(x) < WO + 1.2) continue; add(blob(rr, i, 0.25, 1.3, 1.3, 0.8, 0.5), 'stone', x, y, 0.02, {cast: false, rot: [0, 0, r() * 3]}); } }
   box(2 * WO, 0.6, 46, 'raftC', 0, YR - 0.3, -23, {r: 0.02});
-  for (const s of [-1, 1]) box(WO - WI, -YR + 0.05, 46, 'concreteC', s * (WI + WO) / 2, YR / 2 + 0.02, -23, {r: 0.02});
+  for (const s of [-1, 1]) box(WO - WI, -YR + 0.05, 46, 'wallC', s * (WI + WO) / 2, YR / 2 + 0.02, -23, {r: 0.02});
   box(2 * WI, -YR, 0.5, 'concreteC', 0, YR / 2, -45.75, {r: 0.02});
   // ров сверху закрыт решёткой с щелью: просто тёмная полоса-отбойник у стены
-  for (const s of [-1, 1]) box(0.5, 0.18, 46, 'ironC', s * (WI + 0.25), 0.1, -23, {r: 0.02, cast: false});
   // подъездная дорога сбоку от терминала (x 34..40) и разметка
   box(6, 0.06, 90, 'asphalt', 37, 0.03, -46, {r: 0.01, cast: false}); for (let z = -3; z > -88; z -= 4) box(0.18, 0.03, 1.8, 'white', 37, 0.075, z, {cast: false});
   // ── тумбы и чаши (вогнутые, радиус кривизны RB)
@@ -101,8 +100,8 @@ export function build(scene, sky) {
     box(1.9, 0.2, half ? 0.95 : 1.9, 'plate', x, YP + HG + 0.1, half ? -0.475 : z, add2({r: 0.02}));
     box(1.0, -0.6 - YC, half ? 0.5 : 1.0, 'concreteC', x, (YC - 0.6) / 2, half ? -0.25 : z, add2({r: 0.02}));
     const sg = new THREE.Group(); sg.position.set(x, YP + HG, z); bld.add(sg);
-    const sl = add(new THREE.CylinderGeometry(0.34, 0.3, PH - 0.02, 16, 1, false, half ? Math.PI / 2 : 0, half ? Math.PI : Math.PI * 2), 'slideC', 0, -PH / 2, 0, {parent: sg});
-    if (half) box(0.66, PH - 0.02, 0.02, 'slideC', 0, -PH / 2, 0.012, {parent: sg, r: 0.005, cast: false});
+    const sl = add(new THREE.CylinderGeometry(0.42, 0.38, PH - 0.02, 16, 1, false, half ? Math.PI / 2 : 0, half ? Math.PI : Math.PI * 2), 'slideC', 0, -PH / 2, 0, {parent: sg});
+    if (half) box(0.82, PH - 0.02, 0.02, 'slideC', 0, -PH / 2, 0.012, {parent: sg, r: 0.005, cast: false});
     sliders.push(sg);
   }
   box(2 * HW, 0.6, 44, 'raftC', 0, -0.3, -22, add2({r: 0.02}));

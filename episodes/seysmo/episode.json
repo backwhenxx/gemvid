@@ -25,7 +25,7 @@
     "cover",
     "cover"
    ],
-   "tod": "morning",
+   "tod": "day",
    "t": 3
   }
  },
@@ -40,7 +40,7 @@
      "hook2"
     ],
     "cont": false,
-    "tod": "morning",
+    "tod": "day",
     "quake": 1,
     "tags": [
      {
@@ -80,7 +80,7 @@
      "wide"
     ],
     "cont": true,
-    "tod": "morning",
+    "tod": "day",
     "quake": [
      1,
      0,
@@ -117,7 +117,7 @@
      "wide2"
     ],
     "cont": true,
-    "tod": "morning",
+    "tod": "day",
     "banner": "200 000 М²",
     "bannerAt": 0.15,
     "bannerY": 250
@@ -133,7 +133,7 @@
      "under"
     ],
     "cont": true,
-    "tod": "morning",
+    "tod": "day",
     "banner": "300 ОПОР",
     "bannerAt": 0.72,
     "bannerY": 250,
@@ -159,7 +159,7 @@
      "macro"
     ],
     "cont": true,
-    "tod": "morning",
+    "tod": "day",
     "tags": [
      {
       "s": "вогнутая чаша",
@@ -190,7 +190,7 @@
      "macro2"
     ],
     "cont": true,
-    "tod": "morning",
+    "tod": "day",
     "tags": [
      {
       "s": "колонна",
@@ -221,7 +221,7 @@
      "macro2"
     ],
     "cont": true,
-    "tod": "morning",
+    "tod": "day",
     "quake": [
      0,
      1,
@@ -258,7 +258,7 @@
      "macro"
     ],
     "cont": true,
-    "tod": "morning",
+    "tod": "day",
     "quake": 1,
     "tags": [
      {
@@ -282,7 +282,7 @@
      "under2"
     ],
     "cont": true,
-    "tod": "morning",
+    "tod": "day",
     "quake": 1,
     "tags": [
      {
@@ -314,7 +314,7 @@
      "moat"
     ],
     "cont": true,
-    "tod": "morning",
+    "tod": "day",
     "quake": 1,
     "tags": [
      {
@@ -338,7 +338,7 @@
      "under"
     ],
     "cont": true,
-    "tod": "morning",
+    "tod": "day",
     "quake": 1,
     "banner": "−80 % СИЛЫ",
     "bannerAt": 0.45,
@@ -355,7 +355,7 @@
      "macro"
     ],
     "cont": true,
-    "tod": "morning",
+    "tod": "day",
     "quake": {
      "k": [
       1,
@@ -404,7 +404,7 @@
      "wide"
     ],
     "cont": true,
-    "tod": "morning"
+    "tod": "day"
    }
   },
   {
@@ -417,7 +417,7 @@
      "end"
     ],
     "cont": true,
-    "tod": "morning",
+    "tod": "day",
     "banner": "БОЛЬНИЦУ, ШКОЛУ\nИЛИ СВОЙ ДОМ?",
     "bannerAt": 0.1,
     "bannerY": 250
