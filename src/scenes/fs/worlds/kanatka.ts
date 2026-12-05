@@ -81,13 +81,13 @@ export const T = {
 const fol = (k, f) => (t) => { const g = grip(k, t); return f(g[0], g[1], g[2]); };
 export const CAMS = {
   hook: fol(0, (x, y, z) => ({pos: [x + 5.5, y - 1.2, z + 7.5], look: [x - 0.6, y - 1.7, z], fov: 40})),
-  hook2: fol(0, (x, y, z) => ({pos: [x - 11, y + 4, z + 10], look: [x + 20, y - 6.5, z - 1], fov: 40})),
+  hook2: fol(0, (x, y, z) => ({pos: [x - 11, y + 4, z + 10], look: [x + 5, y - 3, z - 1], fov: 40})),
   grip: fol(0, (x, y, z) => ({pos: [x + 1.4, y + 1.15, z - 2.1], look: [x - 0.1, y - 0.05, z - 0.2], fov: 40})),
   up: fol(0, (x, y, z) => ({pos: [x + 1.4, y + 1.9, z - 1.6], look: [x - 0.1, y - 0.2, z - 0.2], fov: 40})),
   gripW: fol(0, (x, y, z) => ({pos: [x + 2.4, y + 0.9, z - 3.0], look: [x - 0.3, y - 0.5, z - 0.1], fov: 40})),
-  station: {pos: [-7, 8.9, 0.3], look: [1, 3.8, 1.6], fov: 40},
-  tires: {pos: [-7.5, 5.7, 0.5], look: [-4.6, 5.5, RC], fov: 40},
-  door: {pos: [4.6, 4.3, -1.3], look: [4.2, 3.2, 2.2], fov: 40},
+  station: fol(0, (x, y, z) => ({pos: [x - 5, y + 3.3, z - 3.2], look: [x + 2.5, y - 2, z - 0.3], fov: 40})),
+  tires: fol(0, (x, y, z) => ({pos: [x - 3, y + 0.3, z - 2.6], look: [x + 0.5, y + 0.3, z], fov: 40})),
+  door: fol(0, (x, y, z) => ({pos: [x + 2.0, y - 1.0, z - 4.4], look: [x, y - 2.5, z - 0.9], fov: 52})),
   exit: {pos: [-9, 5.9, -0.3], look: [-3.5, 4.8, -RC], fov: 40},
   att: fol(KA, (x, y, z) => ({pos: [x + 1.7, y + 1.2, z + 2.1], look: [x - 0.1, y - 0.05, z + 0.2], fov: 40})),
   attW: fol(KA, (x, y, z) => ({pos: [x + 4, y + 0.9, z + 3.4], look: [x - 1, y - 1.2, z], fov: 40})),
