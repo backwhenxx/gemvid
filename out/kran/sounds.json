@@ -1,0 +1,65 @@
+[
+ {
+  "file": "snd/amb_0c8b02a445.wav",
+  "q": "construction site ambience",
+  "title": "Building site interior ambience",
+  "creator": "peridactyloptrix",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/peridactyloptrix/sounds/221922"
+ },
+ {
+  "file": "snd/sfx_e0b3c50ee3.wav",
+  "q": "concrete pour",
+  "title": "Liquid Gurgle Pour Splash FF210.aif",
+  "creator": "martinimeniscus",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/martinimeniscus/sounds/199653"
+ },
+ {
+  "file": "snd/sfx_e29fc88e08.wav",
+  "q": "winch motor",
+  "title": "winch and metallic chain.wav",
+  "creator": "vestibule-door",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/vestibule-door/sounds/669695"
+ },
+ {
+  "file": "snd/sfx_5a6cdbe27b.wav",
+  "q": "hydraulic pump",
+  "title": "Foot Pump .wav",
+  "creator": "sophiehall3535",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/sophiehall3535/sounds/248019"
+ },
+ {
+  "file": "snd/sfx_8f231a1328.wav",
+  "q": "wind howling",
+  "title": "Wind Howl 4 inch Pipe.wav",
+  "creator": "Takkyi",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Takkyi/sounds/543809"
+ },
+ {
+  "file": "snd/sfx_ae10e204d5.wav",
+  "q": "metal clang",
+  "title": "RADIATOR - Metallic clanging, water spouting",
+  "creator": "flood-mix",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/flood-mix/sounds/413476"
+ },
+ {
+  "file": "snd/sfx_dc870fc6de.wav",
+  "q": "impact wrench",
+  "title": "Impact wrench - Run on bench",
+  "creator": "ldezem",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/ldezem/sounds/386312"
+ }
+]
