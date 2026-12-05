@@ -1,0 +1,427 @@
+{
+ "title": "Этот аэропорт стоит на 300 тарелках",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "city birds morning",
+   "from": 0,
+   "to": 60,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Здание",
+   "*на тарелках*"
+  ],
+  "sub": "как устроена сейсмоизоляция",
+  "fs": {
+   "world": "seysmo",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "morning",
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Землю под этим зданием трясёт — а оно даже не шелохнётся.",
+   "props": {
+    "world": "seysmo",
+    "cam": [
+     "hook",
+     "hook2"
+    ],
+    "cont": false,
+    "tod": "morning",
+    "quake": 1,
+    "tags": [
+     {
+      "s": "обычный дом: качается",
+      "t": "home",
+      "dx": -60,
+      "dy": -260,
+      "at": 0.25,
+      "end": 1.0
+     },
+     {
+      "s": "терминал: стоит",
+      "t": "bld",
+      "dx": -40,
+      "dy": -300,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "earthquake rumble",
+      "at": 0.0,
+      "volume": 0.08,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это терминал аэропорта Сабиха Гёкчен в Стамбуле.",
+   "props": {
+    "world": "seysmo",
+    "cam": [
+     "hook2",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "quake": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "tags": [
+     {
+      "s": "Сабиха Гёкчен, Стамбул",
+      "t": "bld",
+      "dx": -120,
+      "dy": -330,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "airplane flyby",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Двести тысяч квадратных метров — и ни одного жёсткого крепления к земле.",
+   "props": {
+    "world": "seysmo",
+    "cam": [
+     "wide",
+     "wide2"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "banner": "200 000 М²",
+    "bannerAt": 0.15,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Весь секрет — под полом. Здание стоит на трёхстах стальных опорах-тарелках.",
+   "props": {
+    "world": "seysmo",
+    "cam": [
+     "wide2",
+     "under"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "banner": "300 ОПОР",
+    "bannerAt": 0.72,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "опора",
+      "t": "iso",
+      "dx": -120,
+      "dy": -330,
+      "at": 0.75,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Внизу — вогнутая чаша, она вмурована в фундамент.",
+   "props": {
+    "world": "seysmo",
+    "cam": [
+     "under",
+     "macro"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "tags": [
+     {
+      "s": "вогнутая чаша",
+      "t": "dish",
+      "dx": 80,
+      "dy": 260,
+      "at": 0.55,
+      "end": 1.0
+     },
+     {
+      "s": "фундамент",
+      "t": "found",
+      "dx": -120,
+      "dy": 200,
+      "at": 0.75,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сверху — колонна здания с ползуном.",
+   "props": {
+    "world": "seysmo",
+    "cam": [
+     "macro",
+     "macro2"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "tags": [
+     {
+      "s": "колонна",
+      "t": "col",
+      "dx": -150,
+      "dy": -160,
+      "at": 0.2,
+      "end": 1.0
+     },
+     {
+      "s": "ползун",
+      "t": "slider",
+      "dx": -160,
+      "dy": 250,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Толчок! Чаша едет вместе с землёй…",
+   "props": {
+    "world": "seysmo",
+    "cam": [
+     "macro2",
+     "macro2"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "quake": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "tags": [
+     {
+      "s": "чаша едет",
+      "t": "dish",
+      "dx": 80,
+      "dy": 260,
+      "at": 0.45,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "earthquake rumble",
+      "at": 0.05,
+      "volume": 0.09,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "…а ползун просто катается по ней, как шарик в миске.",
+   "props": {
+    "world": "seysmo",
+    "cam": [
+     "macro2",
+     "macro"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "quake": 1,
+    "tags": [
+     {
+      "s": "ползун скользит",
+      "t": "slider",
+      "dx": -160,
+      "dy": -280,
+      "at": 0.3,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Земля дёргается, а здание почти стоит на месте.",
+   "props": {
+    "world": "seysmo",
+    "cam": [
+     "macro",
+     "under2"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "quake": 1,
+    "tags": [
+     {
+      "s": "земля едет",
+      "t": "ground",
+      "dx": -60,
+      "dy": 260,
+      "at": 0.35,
+      "end": 1.0
+     },
+     {
+      "s": "здание стоит",
+      "t": "col",
+      "dx": -160,
+      "dy": -300,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вокруг него — ров-зазор, чтобы земля не ударила в стену.",
+   "props": {
+    "world": "seysmo",
+    "cam": [
+     "under2",
+     "moat"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "quake": 1,
+    "tags": [
+     {
+      "s": "ров-зазор",
+      "t": "moat",
+      "dx": -170,
+      "dy": -300,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "До этажей доходит на восемьдесят процентов меньше силы.",
+   "props": {
+    "world": "seysmo",
+    "cam": [
+     "moat",
+     "under"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "quake": 1,
+    "banner": "−80 % СИЛЫ",
+    "bannerAt": 0.45,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А когда всё стихнет, вес сам скатит здание обратно в центр чаши.",
+   "props": {
+    "world": "seysmo",
+    "cam": [
+     "under",
+     "macro"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "quake": {
+     "k": [
+      1,
+      0,
+      0
+     ],
+     "at": [
+      0,
+      0.3,
+      1
+     ]
+    },
+    "off": {
+     "k": [
+      0,
+      0.22,
+      0.22,
+      0
+     ],
+     "at": [
+      0,
+      0.3,
+      0.5,
+      1
+     ]
+    },
+    "tags": [
+     {
+      "s": "назад в центр",
+      "t": "slider",
+      "dx": -160,
+      "dy": -280,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дорого, но на таких тарелках уже стоят больницы, мосты и аэропорты.",
+   "props": {
+    "world": "seysmo",
+    "cam": [
+     "macro",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "morning"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы что поставили бы на них первым: больницу, школу или свой дом? Подпишись.",
+   "props": {
+    "world": "seysmo",
+    "cam": [
+     "wide",
+     "end"
+    ],
+    "cont": true,
+    "tod": "morning",
+    "banner": "БОЛЬНИЦУ, ШКОЛУ\nИЛИ СВОЙ ДОМ?",
+    "bannerAt": 0.1,
+    "bannerY": 250
+   }
+  }
+ ]
+}
