@@ -37,8 +37,8 @@ export const CAMS = {
   roofC: {pos: [5.2, 5.6, 8], look: [4.6, 3.1, -1.2], fov: 40},
   seal: {pos: [8.6, 4.6, 5], look: [7.3, 3.2, -0.8], fov: 40},
   rain: {pos: [3.2, 6.6, 14], look: [3, 2.4, -1.5], fov: 40},
-  empty: {pos: [1, 3.6, 15], look: [0.5, 1.2, -1.5], fov: 40},
-  gap: {pos: [-1, 2.0, 9], look: [-1, 0.6, -1.5], fov: 40},
+  empty: {pos: [1, 5.5, 14], look: [0.5, 0.6, -1.5], fov: 40},
+  gap: {pos: [-1, 4.2, 8.5], look: [-1, 0.5, -1.2], fov: 40},
   berm: {pos: [9, 11, 24], look: [6, 0.8, -3], fov: 40},
   final: {pos: [-4, 16, 27], look: [-3, 0.6, -5], fov: 55},
   cover: {pos: [5, 7.4, 13.5], look: [2.6, 3.2, -2], fov: 40},
@@ -229,8 +229,8 @@ export function build(scene, sky) {
     const gy = Math.max(L - 0.12, FLOOR + LEG - 0.05 + 0.02); roof.position.y = gy;
     const gap = gy - (L - 0.12), va = (q.vap ?? 0) * sm(gap / 0.25);
     vapM.opacity = 0.6 * va; const vh = Math.max(0.01, gap + 0.06); vBody.scale.y = vh; vBody.position.y = L + vh / 2; vFront.scale.y = vh; vFront.position.y = L + vh / 2;
-    vBody.visible = vFront.visible = va > 0.01; oTop.visible = gap > 0.02;
-    vapBlobs.forEach((m, i) => { m.position.y = L + Math.min(gap * 0.5, 0.3) + 0.04 * Math.sin(t * 0.8 + i); m.position.x += 0; m.material.opacity = 0.7 * va * sm(gap / 0.4); m.visible = va > 0.01; m.scale.set(1, Math.max(0.2, Math.min(1, gap / 0.5)), 1); });
+    vBody.visible = vFront.visible = va > 0.01; oTop.visible = L < gy + 0.03;
+    vapBlobs.forEach((m, i) => { m.position.y = L + gap * 0.42 + 0.015 * Math.sin(t * 0.8 + i); m.position.x += 0; m.material.opacity = 0.7 * va * sm(gap / 0.4); m.visible = va > 0.01; m.scale.set(1, Math.max(0.05, gap * 0.55), 1); });
     // лестница
     const top = gy + 0.12, ang = Math.asin(Math.min(0.999, Math.max(0, (H + 0.05 - top) / LL))); lad.rotation.x = ang;
     // шланг
