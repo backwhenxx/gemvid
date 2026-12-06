@@ -6,24 +6,83 @@
  "captionStyle": "word",
  "autoOutro": false,
  "stillPairs": false,
- "ambience": [],
+ "ambience": [
+  {
+   "q": "underground ambience low hum",
+   "from": 0.0,
+   "to": 23.95,
+   "volume": 0.03
+  },
+  {
+   "q": "countryside ambience",
+   "from": 23.95,
+   "to": 97.64,
+   "volume": 0.03
+  },
+  {
+   "q": "countryside birds morning",
+   "from": 97.64,
+   "to": 156.46,
+   "volume": 0.03
+  },
+  {
+   "q": "river water lapping",
+   "from": 156.46,
+   "to": 248.32,
+   "volume": 0.03
+  },
+  {
+   "q": "heavy rain",
+   "from": 248.32,
+   "to": 335.86,
+   "volume": 0.03
+  },
+  {
+   "q": "city traffic distant",
+   "from": 335.86,
+   "to": 400.35,
+   "volume": 0.03
+  },
+  {
+   "q": "birds countryside",
+   "from": 400.35,
+   "to": 471.16,
+   "volume": 0.03
+  },
+  {
+   "q": "cave water dripping",
+   "from": 471.16,
+   "to": 542.78,
+   "volume": 0.03
+  },
+  {
+   "q": "underground ambience low hum",
+   "from": 542.78,
+   "to": 612.55,
+   "volume": 0.03
+  }
+ ],
  "scenes": [
   {
    "type": "fs",
    "say": "Под вашими ногами — двенадцать километров, до которых человек всё-таки добрался. Сегодня мы спустимся туда шаг за шагом.",
    "props": {
-    "cont": false,
     "cam": [
-     "hook",
-     "over"
+     "wide",
+     "kola"
     ],
+    "tod": "golden",
     "s1": 1,
-    "heat": [
-     1,
-     0,
-     0.4,
-     0.8
-    ],
+    "s5": 1,
+    "s4": 1,
+    "s3": 1,
+    "s2": 1,
+    "heat": 1,
+    "world": "glub",
+    "cont": false,
+    "camDur": 1,
+    "banner": "12 км вниз",
+    "bannerAt": 0.05,
     "tags": [
      {
       "s": "12 262 м",
@@ -35,20 +94,6 @@
       "size": 54
      }
     ],
-    "banner": "12 км вниз",
-    "bannerAt": 0.55,
-    "bannerEnd": 1,
-    "bannerY": 230,
-    "sounds": [
-     {
-      "q": "drilling machine",
-      "at": 0.02,
-      "volume": 0.25,
-      "len": 2
-     }
-    ],
-    "world": "glub",
-    "tod": "day",
     "meter": "0 м"
    }
   },
@@ -57,7 +102,7 @@
    "say": "По дороге будет холодильник без розетки, мост на деревянном ящике, подземный храм, метро глубиной в сорок этажей, пещера, из которой бежали от воды, и дыра, на дне которой сто восемьдесят градусов. Поехали вниз.",
    "props": {
     "cam": [
-     "wide",
+     "kola",
      "wide"
     ],
     "tod": "golden",
@@ -1798,6 +1843,7 @@
       "end": 1
      }
     ],
+    "fovK": 0.7,
     "meter": "−116 м"
    }
   },
@@ -2505,6 +2551,7 @@
     "bannerAt": 0.02,
     "bannerEnd": 0.6,
     "bannerY": 230,
+    "fovK": 0.72,
     "meter": "−2,2 км"
    }
   },
@@ -2558,6 +2605,7 @@
      }
     ],
     "d1": 0.5,
+    "fovK": 0.72,
     "meter": "−1,7 км"
    }
   },
@@ -2610,6 +2658,7 @@
     ],
     "d1": 0.5,
     "d5": 0.97,
+    "fovK": 0.72,
     "meter": "−1,76 км"
    }
   },
@@ -2675,6 +2724,7 @@
     "d1": 0.5,
     "d5": 0.97,
     "d4": 0.08,
+    "fovK": 0.72,
     "meter": "−1,83 км"
    }
   },
@@ -2765,6 +2815,7 @@
     "d5": 0.97,
     "d4": 0.08,
     "d3": 0.97,
+    "fovK": 0.72,
     "meter": "−2,21 км"
    }
   },
@@ -2826,6 +2877,7 @@
     "d3": 0.97,
     "d2": 0.69,
     "f2": 1,
+    "fovK": 0.72,
     "meter": "−2,22 км"
    }
   },
@@ -2882,6 +2934,7 @@
     "d3": 0.97,
     "d2": 0.69,
     "f2": 1,
+    "fovK": 0.72,
     "meter": "−2,22 км"
    }
   },
