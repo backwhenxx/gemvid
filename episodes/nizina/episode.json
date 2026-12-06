@@ -5,14 +5,7 @@
  "captionStyle": "word",
  "autoOutro": false,
  "stillPairs": false,
- "ambience": [
-  {
-   "q": "desert wind",
-   "from": 0,
-   "to": 70,
-   "volume": 0.04
-  }
- ],
+ "ambience": [],
  "cover": {
   "lines": [
    "Топ-5",
