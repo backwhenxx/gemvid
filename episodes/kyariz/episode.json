@@ -1,0 +1,542 @@
+{
+ "title": "Под этой пустыней течёт река",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "desert wind ambience",
+   "from": 0,
+   "to": 60,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Река",
+   "*под пустыней*"
+  ],
+  "sub": "как устроен персидский кяриз",
+  "fs": {
+   "world": "kyariz",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3,
+   "lid": 1,
+   "flow": 1,
+   "irr": 1,
+   "lift": 0.3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Цепочка кратеров посреди пустыни. Это не бомбы — под ними течёт река.",
+   "props": {
+    "world": "kyariz",
+    "cam": [
+     "hook",
+     "hook2"
+    ],
+    "cont": false,
+    "tod": "day",
+    "lid": [
+     0,
+     1,
+     0.55,
+     1
+    ],
+    "flow": 1,
+    "lift": [
+     0,
+     1.2
+    ],
+    "tags": [
+     {
+      "s": "кратеры",
+      "t": "chain",
+      "dx": -140,
+      "dy": -260,
+      "at": 0.15,
+      "end": 0.6
+     }
+    ],
+    "sounds": [
+     {
+      "q": "sand shovel dig",
+      "at": 0.6,
+      "volume": 0.05,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это кяриз, подземный водопровод. Его копают вручную.",
+   "props": {
+    "world": "kyariz",
+    "cam": [
+     "hook2",
+     "reveal"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lid": 1,
+    "flow": 1,
+    "lift": [
+     1.2,
+     2.2
+    ],
+    "banner": "кяриз — подземный водопровод",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "тоннель с водой",
+      "t": "kyariz",
+      "dx": -120,
+      "dy": 240,
+      "at": 0.35,
+      "end": 1.0
+     },
+     {
+      "s": "колодцы",
+      "t": "shaft",
+      "dx": 120,
+      "dy": -250,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water stream",
+      "at": 0.1,
+      "volume": 0.04,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Под горой, в гравии, прячется вода. Сначала до неё роют пробный колодец.",
+   "props": {
+    "world": "kyariz",
+    "cam": [
+     "reveal",
+     "mother"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lid": 1,
+    "flow": 1,
+    "seep": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "lift": [
+     2.2,
+     3.6
+    ],
+    "tags": [
+     {
+      "s": "вода в гравии",
+      "t": "aq",
+      "dx": -140,
+      "dy": 230,
+      "at": 0.2,
+      "end": 0.6
+     },
+     {
+      "s": "пробный колодец",
+      "t": "mother",
+      "dx": 130,
+      "dy": -260,
+      "at": 0.62,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "rope pulley creak",
+      "at": 0.7,
+      "volume": 0.05,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А тоннель ведут от деревни к горе — чтобы вода сразу стекала из забоя.",
+   "props": {
+    "world": "kyariz",
+    "cam": [
+     "mother",
+     "digM"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lid": 1,
+    "flow": 1,
+    "seep": [
+     1,
+     0,
+     0.5,
+     1
+    ],
+    "lamp": [
+     0,
+     1,
+     0.05,
+     0.97
+    ],
+    "lift": [
+     3.6,
+     4.8
+    ],
+    "banner": "копают от деревни к горе",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "огонёк копателей",
+      "t": "head",
+      "dx": 130,
+      "dy": -240,
+      "at": 0.75,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "pickaxe hitting rock",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Через каждые двадцать — тридцать метров — колодец: вынуть землю и дать воздух.",
+   "props": {
+    "world": "kyariz",
+    "cam": [
+     "digM",
+     "shaft"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lid": 1,
+    "flow": 1,
+    "lift": [
+     4.8,
+     6.6
+    ],
+    "banner": "колодец каждые 20–30 м",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "ворот с ведром",
+      "t": "windlass",
+      "dx": -150,
+      "dy": -250,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "rope pulley creak",
+      "at": 0.6,
+      "volume": 0.05,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Уклон — метр на полтора километра, почти ровно. А земля снаружи опускается круче...",
+   "props": {
+    "world": "kyariz",
+    "cam": [
+     "shaft",
+     "slope"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lid": 1,
+    "flow": 1,
+    "slope": [
+     0,
+     1,
+     0.2,
+     0.7
+    ],
+    "lift": [
+     6.6,
+     8.4
+    ],
+    "banner": "уклон: 1 м на 1,5 км",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "тоннель почти ровный",
+      "t": "tunnel",
+      "dx": -140,
+      "dy": 240,
+      "at": 0.35,
+      "end": 1.0
+     },
+     {
+      "s": "земля круче",
+      "t": "surf",
+      "dx": 120,
+      "dy": -260,
+      "at": 0.7,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "...и тоннель сам выходит наружу.",
+   "props": {
+    "world": "kyariz",
+    "cam": [
+     "slope",
+     "outlet"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lid": 1,
+    "flow": 1,
+    "slope": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "lift": [
+     8.4,
+     9.0
+    ],
+    "tags": [
+     {
+      "s": "выход воды",
+      "t": "outlet",
+      "dx": -140,
+      "dy": -250,
+      "at": 0.45,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water stream",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода без насоса бежит в сады.",
+   "props": {
+    "world": "kyariz",
+    "cam": [
+     "outlet",
+     "oasis"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lid": 1,
+    "flow": 1,
+    "irr": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "lift": [
+     9.0,
+     9.9
+    ],
+    "tags": [
+     {
+      "s": "сады",
+      "t": "garden",
+      "dx": -120,
+      "dy": -260,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В иранском Гонабаде кяриз тянется на тридцать три километра.",
+   "props": {
+    "world": "kyariz",
+    "cam": [
+     "oasis",
+     "aerial"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lid": 1,
+    "flow": 1,
+    "irr": 1,
+    "lift": [
+     9.9,
+     11.2
+    ],
+    "banner": "Гонабад: 33 км, 427 колодцев",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "desert wind",
+      "at": 0.1,
+      "volume": 0.04,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ему около двух с половиной тысяч лет — и он до сих пор даёт воду.",
+   "props": {
+    "world": "kyariz",
+    "cam": [
+     "aerial",
+     "oasis2"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lid": 1,
+    "flow": 1,
+    "irr": 1,
+    "lift": [
+     11.2,
+     12.6
+    ],
+    "banner": "около 2500 лет — и работает",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "пруд",
+      "t": "pond",
+      "dx": -130,
+      "dy": -240,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но сосед бурит скважину с насосом — вода уходит вниз, и древняя река пересыхает.",
+   "props": {
+    "world": "kyariz",
+    "cam": [
+     "oasis2",
+     "pump"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lid": 1,
+    "flow": 1,
+    "irr": 1,
+    "pump": [
+     0,
+     1,
+     0.03,
+     0.4
+    ],
+    "drop": [
+     0,
+     1,
+     0.42,
+     1
+    ],
+    "lift": [
+     12.6,
+     14.4
+    ],
+    "banner": "насос соседа",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "скважина",
+      "t": "well",
+      "dx": -140,
+      "dy": 220,
+      "at": 0.3,
+      "end": 0.7
+     },
+     {
+      "s": "уровень воды падает",
+      "t": "wt",
+      "dx": 120,
+      "dy": 250,
+      "at": 0.62,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "diesel engine idle",
+      "at": 0.25,
+      "volume": 0.04,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Кяриз — навсегда, но мало. Насос — много, но не навсегда. Ты бы что выбрал? Подпишись.",
+   "props": {
+    "world": "kyariz",
+    "cam": [
+     "pump",
+     "end"
+    ],
+    "cont": true,
+    "tod": "day",
+    "lid": 1,
+    "flow": 1,
+    "irr": 1,
+    "pump": 1,
+    "drop": 1,
+    "lift": 14.4,
+    "banner": "кяриз или насос?",
+    "bannerAt": 0.3,
+    "bannerY": 250
+   }
+  }
+ ]
+}
