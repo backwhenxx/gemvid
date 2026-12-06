@@ -45,7 +45,7 @@ export const T = Object.fromEntries([
   ...ST.map((s) => ['tri' + s.key[1], [mid(s) + 2, f(mid(s)) - 1.5, 0.4]]),
   ['seg3', [ST[2].xb + 12, f(ST[2].xb + 12) + 0.3, -4.5]],
   ['castle', [ST[3].xb + ST[3].L + 9, f(ST[3].xb + ST[3].L) + 9, -22]],
-  ['jeep', [ST[4].xb + 7, f(ST[4].xb + 7) + 2, -4.5]],
+  ['jeep', [ST[4].xb + 11, f(ST[4].xb + 11) + 2, -4.5]],
   ['gate', [ST[4].xb - 3, f(ST[4].xb) + 2.6, -4.5]],
 ]);
 const camOf = (s, dx = 0) => { const xc = mid(s) + dx, yc = f(xc); return {pos: [xc + 12, yc + 11, 26], look: [xc - 1, yc + 3.2, -6], fov: 40}; };
@@ -66,19 +66,16 @@ export function build(scene, sky) {
     castle: '#a8a196', castleDark: '#8d877c', slate: '#4c5566', gateR: '#d84a3a', triY: '#ffd23a', tyre: '#2e3038', glassDark: '#33415a'});
   const {add, box, cyl, blob, cloud, tree, fir} = Kt;
   const X0 = -150, X1 = 150, Z0 = -130, DX = 0.5;
-  // тень следует за камерой (мир широкий)
+  // широкий мир: одна неподвижная карта теней на весь мир (камера-следилка давала «прыжки» теней)
   const sun = scene.children.find((o) => o.isDirectionalLight);
-  if (sun) { const c = sun.shadow.camera; c.left = -40; c.right = 40; c.top = 40; c.bottom = -40; c.near = 1; c.far = 220; c.updateProjectionMatrix(); }
-  const fwd = new THREE.Vector3(), base = new THREE.Vector3(0, -2, -2), dir = new THREE.Vector3(), tgt = new THREE.Vector3();
-  scene.onBeforeRender = (r, sc, cam) => {
-    if (!sun || !cam || !cam.isPerspectiveCamera) return;
-    dir.copy(sun.position).sub(sun.userData.set ? sun.userData.tgt : base);
-    if (sun.userData.set && sun.position.equals(sun.userData.set)) dir.copy(sun.userData.dir); else sun.userData.dir = dir.clone().normalize();
-    cam.getWorldDirection(fwd); tgt.copy(cam.position).addScaledVector(fwd, 32);
-    tgt.x = Math.round(tgt.x / 2) * 2; tgt.z = Math.round(Math.min(0, tgt.z) / 2) * 2; tgt.y = Math.round(f(tgt.x) / 2) * 2;
+  if (sun) { const c = sun.shadow.camera; c.left = -165; c.right = 165; c.top = 110; c.bottom = -110; c.near = 1; c.far = 700; c.updateProjectionMatrix(); sun.shadow.mapSize.set(4096, 4096); sun.shadow.normalBias = 0.12; }
+  const base = new THREE.Vector3(0, -2, -2), dir = new THREE.Vector3(), tgt = new THREE.Vector3(0, 18, -40);
+  scene.onBeforeRender = () => {
+    if (!sun) return;
+    if (!(sun.userData.set && sun.position.equals(sun.userData.set))) sun.userData.dir = dir.copy(sun.position).sub(base).normalize().clone();
     sun.target.position.copy(tgt); sun.target.updateMatrixWorld();
-    sun.position.copy(tgt).addScaledVector(sun.userData.dir, 90); sun.updateMatrixWorld();
-    sun.userData.set = sun.position.clone(); sun.userData.tgt = tgt.clone();
+    sun.position.copy(tgt).addScaledVector(sun.userData.dir, 300); sun.updateMatrixWorld();
+    sun.userData.set = sun.position.clone();
   };
 
   // срез: почва вдоль поверхности, ниже горизонтальные пласты
