@@ -132,7 +132,7 @@ const World: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
     const cam = S.camera;
     cam.position.copy(c.pos);
     cam.quaternion.copy(c.q);
-    cam.fov = c.fov * (P.fovK ?? 1);
+    cam.fov = c.fov * range(P.fovK, p, 1);
     cam.updateProjectionMatrix();
     cam.updateMatrixWorld();
     // время суток: строка или список ключевых точек ['night', 'day', 'night'] — равномерно по сцене (todAt — свои доли)
@@ -176,7 +176,7 @@ const Tags: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
   const c = poseOf(Wm, P, p, tt);
   cam.position.copy(c.pos);
   cam.quaternion.copy(c.q);
-  cam.fov = c.fov * (P.fovK ?? 1);
+  cam.fov = c.fov * range(P.fovK, p, 1);
   cam.updateProjectionMatrix();
   cam.updateMatrixWorld();
   const v = new THREE.Vector3();

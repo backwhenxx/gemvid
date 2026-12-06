@@ -56,13 +56,13 @@ export function build(scene, sky) {
   const K = makeKit(scene, {grass: '#8fb862', soil: '#7d5a44', clay: '#c98a5c', sandstone: '#e2c08a', limestone: '#d8d2c0', marl: '#b8a58a', granite: '#9a98a6', basalt: '#6e6878',
     hall: '#e9dcc0', col: '#c9b48e', bA: '#c9c2b6', bB: '#9fa6b2', bC: '#d7b48e', bD: '#b9c4cc', bE: '#c98f6e', glassDark: '#46576a', car: '#4d8fb0', carR: '#c8483a', asphalt: '#8a8c90', quayD: '#8f897e'});
   const {add, box, cyl, blob, tree, cloud} = K;
-  const X0 = -42, X1 = 42, Z0 = -34;
+  const X0 = -95, X1 = 95, Z0 = -34;
   cutFace(K, LAYERS, (k, x) => B[k](x), X0, X1, []);
   ground(K, S, 'grass', X0, X1, Z0);
   hills(K, 'hillMid', -33.5, -64, (x, z) => S(x, -34) - 0.3 + 7 * sm((-z - 34) / 26) * (0.55 + 0.45 * Math.sin(x * 0.07 + 0.8)) + 0.8 * vnoise(x * 0.15, 0, z * 0.15), 3);
   hills(K, 'hillFar', -60, -150, (x, z) => 3 + 14 * sm((-z - 60) / 50) * (0.55 + 0.45 * Math.sin(x * 0.045 + 2.5)) + 1.6 * vnoise(x * 0.08, 3, z * 0.08), 5);
   // улица вдоль среза
-  box(84, 0.06, 2.2, 'asphalt', 0, S(0, -2.6) + 0.06, -2.6, {r: 0.02, cast: false, recv: true});
+  box(190, 0.06, 2.2, 'asphalt', 0, S(0, -2.6) + 0.06, -2.6, {r: 0.02, cast: false, recv: true});
 
   // камни по слоям (в стороне от стволов и залов)
   {
