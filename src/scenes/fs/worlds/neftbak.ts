@@ -14,8 +14,8 @@ export const NEAR = 0.5;
 export function S(x, z) {
   return 1.2 * sm((-z - 30) / 14) * (0.6 + 0.4 * Math.sin(x * 0.09)) + 0.03 * Math.sin(x * 0.7 + z * 0.5) * sm((-z - 14) / 4);
 }
-const BOT = -16;
-const B = [() => 0, () => -0.25, (x) => -1.2 - 0.1 * Math.sin(x * 0.3), (x) => -3 + 0.2 * Math.sin(x * 0.17 + 1), (x) => -4.5 + 0.2 * Math.sin(x * 0.21 + 2), () => BOT];
+const BOT = -30;
+const B = [() => 0, () => -0.25, (x) => -1.2 - 0.1 * Math.sin(x * 0.3), (x) => -3.2 + 0.25 * Math.sin(x * 0.17 + 1), (x) => -8.5 + 0.4 * Math.sin(x * 0.21 + 2), () => BOT];
 const LAYERS = ['grass', 'soil', 'sand', 'clay', 'rock'];
 const R = 7.6, H = 4.5, FLOOR = 0.32;               // большой бак
 const FX = -18, FR = 3.2, FH = 4;                    // обычный бак
@@ -31,7 +31,7 @@ export const T = {
 export const CAMS = {
   hook: {pos: [5.5, 7.2, 12.5], look: [3, 3.3, -2], fov: 40},
   hook2: {pos: [2.5, 7.8, 20], look: [1.5, 3.0, -2.5], fov: 40},
-  wide: {pos: [-1, 15, 30], look: [-1, 1.6, -4], fov: 40},
+  wide: {pos: [-1, 14, 24], look: [-1, 0.8, -3.5], fov: 55},
   fixed: {pos: [-15.5, 6.2, 14], look: [-17.5, 2.8, -1], fov: 40},
   fixed2: {pos: [-16.5, 7.2, 11], look: [-18, 3.6, -1], fov: 40},
   roofC: {pos: [5.2, 5.6, 8], look: [4.6, 3.1, -1.2], fov: 40},
@@ -40,7 +40,7 @@ export const CAMS = {
   empty: {pos: [1, 3.6, 15], look: [0.5, 1.2, -1.5], fov: 40},
   gap: {pos: [-1, 2.0, 9], look: [-1, 0.6, -1.5], fov: 40},
   berm: {pos: [9, 11, 24], look: [6, 0.8, -3], fov: 40},
-  final: {pos: [-5, 17, 36], look: [-4, 1.4, -6], fov: 40},
+  final: {pos: [-4, 16, 27], look: [-3, 0.6, -5], fov: 55},
   cover: {pos: [5, 7.4, 13.5], look: [2.6, 3.2, -2], fov: 40},
 };
 
