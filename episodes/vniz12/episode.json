@@ -9,56 +9,56 @@
  "ambience": [
   {
    "q": "underground ambience low hum",
-   "from": 0.0,
-   "to": 23.95,
+   "from": 0,
+   "to": 1,
    "volume": 0.03
   },
   {
    "q": "countryside ambience",
-   "from": 23.95,
-   "to": 97.64,
+   "from": 2,
+   "to": 8,
    "volume": 0.03
   },
   {
    "q": "countryside birds morning",
-   "from": 97.64,
-   "to": 156.46,
+   "from": 9,
+   "to": 17,
    "volume": 0.03
   },
   {
    "q": "river water lapping",
-   "from": 156.46,
-   "to": 248.32,
+   "from": 18,
+   "to": 27,
    "volume": 0.03
   },
   {
    "q": "heavy rain",
-   "from": 248.32,
-   "to": 335.86,
+   "from": 28,
+   "to": 39,
    "volume": 0.03
   },
   {
    "q": "city traffic distant",
-   "from": 335.86,
-   "to": 400.35,
+   "from": 40,
+   "to": 45,
    "volume": 0.03
   },
   {
    "q": "birds countryside",
-   "from": 400.35,
-   "to": 471.16,
+   "from": 46,
+   "to": 58,
    "volume": 0.03
   },
   {
    "q": "cave water dripping",
-   "from": 471.16,
-   "to": 542.78,
+   "from": 59,
+   "to": 65,
    "volume": 0.03
   },
   {
    "q": "underground ambience low hum",
-   "from": 542.78,
-   "to": 612.55,
+   "from": 66,
+   "to": 72,
    "volume": 0.03
   }
  ],
