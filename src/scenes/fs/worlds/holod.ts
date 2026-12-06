@@ -27,15 +27,15 @@ export const T = {
   vostok: [SX[3] + 1.8, 2.6, -1.8], tractor: [SX[3] + 2.9, 1.2, 0.2], ridge: [SX[4] + 1.6, 1.25, -0.4], hollow: [SX[4] + 1.0, 1.0, 0.4],
   sat: [SX[4] - 1.0, 9.0, -6.0],
 };
-const camAt = (x, d = 13.5, y = 3.6, ly = 3.0) => ({pos: [x + 1.2, y, d], look: [x + 0.4, ly, -1.6], fov: 40});
+const camAt = (x, d = 15.5, y = 4.0, ly = 3.7) => ({pos: [x + 0.7, y, d], look: [x + 0.35, ly, -1.6], fov: 40});
 export const CAMS = {
-  hook0: {pos: [SX[4] + 0.4, 2.6, 8.5], look: [SX[4] - 0.6, 3.2, -1.8], fov: 40},
-  hook: {pos: [SX[4] + 1.0, 3.2, 11.5], look: [SX[4] - 0.2, 3.4, -1.8], fov: 40},
+  hook0: {pos: [SX[4] + 0.4, 3.2, 11], look: [SX[4] - 0.8, 3.9, -1.8], fov: 40},
+  hook: {pos: [SX[4] + 1.0, 3.9, 15], look: [SX[4] - 0.4, 4.1, -1.8], fov: 40},
   wide: {pos: [SX[4] - 3, 7.5, 27], look: [SX[4] - 4.5, 3.2, -4], fov: 40},
   c5: camAt(SX[0]), c4: camAt(SX[1]), c3: camAt(SX[2]), c2: camAt(SX[3]), c1: camAt(SX[4]),
   c1b: {pos: [SX[4] + 0.2, 4.4, 15.5], look: [SX[4] - 0.4, 4.6, -2.5], fov: 40},
   fin: {pos: [SX[4] - 4, 6.5, 24], look: [SX[4] - 5.5, 3.6, -3], fov: 40},
-  cover: {pos: [SX[4] + 0.8, 3.4, 12.5], look: [SX[4] - 0.4, 3.4, -1.8], fov: 40},
+  cover: {pos: [SX[4] + 0.8, 3.9, 14.5], look: [SX[4] - 0.4, 4.0, -1.8], fov: 40},
 };
 
 export function build(scene, sky) {
@@ -160,7 +160,7 @@ export function build(scene, sky) {
     cups.rotation.y = t * 5.5 * (q.wind ?? 1);
     beacon.material.emissiveIntensity = 0.3 + 0.9 * (Math.sin(t * 3) > 0.6 ? 1 : 0.2);
     const sp = q.sat ?? 0; sat.visible = sp > 0.001 && sp < 0.999;
-    sat.position.set(lerp(SX[4] - 14, SX[4] + 12, sp), 10.5 + 1.2 * Math.sin(sp * 3), -7); sat.rotation.set(0.2, 0.3, 0.1 + sp * 0.4);
+    sat.position.set(lerp(SX[4] - 12, SX[4] + 10, sp), 8.6 + 0.8 * Math.sin(sp * 3), -6); sat.rotation.set(0.2, 0.3, 0.1 + sp * 0.4);
     const sc = sm(q.scan ?? 0); beamM.opacity = 0.16 * sc * (sat.visible ? 1 : 0); beam.visible = beamM.opacity > 0.003;
     const by = S(sat.position.x, -3), H = sat.position.y - by - 0.4; beam.scale.set(1, H, 1); beam.position.set(sat.position.x, by + H / 2, -6.3); beam.rotation.set(0.05, 0, 0);
     const au = sm(q.aur ?? 0); aurM.forEach((m, k) => { m.opacity = au * (0.16 + 0.05 * Math.sin(t * 0.5 + k * 2)); }); aur.forEach((m, k) => { m.visible = au > 0.01; m.position.x = 10 + k * 12 + 4 * Math.sin(t * 0.15 + k); });
