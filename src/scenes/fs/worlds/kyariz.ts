@@ -44,6 +44,7 @@ export const CAMS = {
   shaft: {pos: [12, 5.5, 15], look: [8, 2, 0], fov: 40},
   slope: {pos: [50, 10, 38], look: [-16, 1, 0], fov: 40},
   outlet: {pos: [42, 5, 16], look: [36, -0.8, -3], fov: 40},
+  outlet2: {pos: [48, 7, 28], look: [30, -1, -2], fov: 40},
   oasis: {pos: [66, 12, 22], look: [54, -1.5, -12], fov: 40},
   aerial: {pos: [40, 50, 52], look: [-6, 0, -16], fov: 40},
   digM: {pos: [-64, 15, 26], look: [0, -3, 0], fov: 40},
