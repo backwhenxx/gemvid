@@ -1,0 +1,47 @@
+[
+ {
+  "file": "snd/amb_fa7726e333.wav",
+  "q": "industrial wind ambience",
+  "title": "Machine Steampunk Factory",
+  "creator": "szegvari",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/szegvari/sounds/580633"
+ },
+ {
+  "file": "snd/sfx_d2aab7ec51.wav",
+  "q": "liquid pouring pipe",
+  "title": "From pipe 001.wav",
+  "creator": "frenkfurth",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/frenkfurth/sounds/650535"
+ },
+ {
+  "file": "snd/sfx_d13a9ac499.wav",
+  "q": "air valve hiss",
+  "title": "air blowing 4.wav",
+  "creator": "lowdjinn",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/lowdjinn/sounds/533883"
+ },
+ {
+  "file": "snd/sfx_5a46726e5d.wav",
+  "q": "rain on metal roof",
+  "title": "Gentle rain on metal roof",
+  "creator": "wlabarron",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/wlabarron/sounds/509113"
+ },
+ {
+  "file": "snd/sfx_5f59fdb49c.wav",
+  "q": "metal clank",
+  "title": "machete on wood cabinet metal clank clunk.wav",
+  "creator": "rsellick",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/rsellick/sounds/545548"
+ }
+]
