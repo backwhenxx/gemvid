@@ -65,7 +65,7 @@ export function build(scene0, sky) {
     hull: '#f4f1ea', hullB: '#2f6fa8', hullR: '#c9553c', deckW: '#c9a77a', buoy: '#f09a3a', mtn: '#c49a72', coast: '#7fae6a', robot: '#f2c230', houseW: '#f3eee4'});
   const {add, box, cyl, blob, tree, cloud} = Kt;
   const X0 = -76, X1 = 80, Z0 = -60, DX = 0.5;
-  cutFace(Kt, LAYERS, bound, X0, X1, [], 0, DX);
+  cutFace(Kt, LAYERS, bound, X0, X1, [], 0, 0.25);
   // дно и берег: гранёная сетка с цветом по глубине
   {
     const xs = [], zs = []; for (let x = X0; x <= X1 + 1e-6; x += DX) xs.push(x); for (let z = 0; z >= Z0 - 1e-6; z -= z > -8 ? 0.5 : 1.0) zs.push(z);
@@ -125,7 +125,7 @@ export function build(scene0, sky) {
     // накладки
     const Q = [], D = [];
     for (let y = -2.6; y > -20.2 + 1e-6; y -= 0.25) { const y2 = y - 0.25, h1 = deanHW(y), h2 = deanHW(y2);
-      for (const [xa, xb, xc, xd] of [[dean.x - h1, dean.x - 1.2, dean.x - h2, dean.x - 1.2], [dean.x + 1.2, dean.x + h1, dean.x + 1.2, dean.x + h2]]) {
+      for (const [xa, xb, xc, xd] of [[dean.x - h1, dean.x + h1, dean.x - h2, dean.x + h2]]) {
         for (const [xx, yy] of [[xa, y], [xc, y2], [xd, y2], [xa, y], [xd, y2], [xb, y]]) { Q.push(xx, yy, 0); fill(yy); D.push(c.r, c.g, c.b); } } }
     for (let x = -58.6; x < -54.8 - 1e-6; x += 0.2) { const x2 = x + 0.2;
       for (const [xx, yy] of [[x, archBot], [x2, archBot], [x2, archTop(x2)], [x, archBot], [x2, archTop(x2)], [x, archTop(x)]]) { Q.push(xx, yy, 0); fill(yy); D.push(c.r, c.g, c.b); } }
