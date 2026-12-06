@@ -52,5 +52,15 @@ export const RemotionRoot: React.FC = () => (
     defaultProps={{timeline: demo}}
     calculateMetadata={calculateMetadata}
   />
+  <Composition
+    id="Long"
+    component={Short}
+    width={1920}
+    height={1080}
+    fps={30}
+    durationInFrames={demo.durationInFrames}
+    defaultProps={{timeline: demo}}
+    calculateMetadata={calculateMetadata}
+  />
   </>
 );

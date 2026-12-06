@@ -31,6 +31,8 @@ const epDir = path.resolve(epArg);
 const slug = path.basename(epDir);
 const ep = JSON.parse(fs.readFileSync(path.join(epDir, 'episode.json'), 'utf8'));
 const pubBase = `ep/${slug}`;
+// Горизонтальный ролик 1920×1080 (обычное видео YouTube): "wide": true в episode.json
+const COMP = ep.wide ? 'Long' : 'Short';
 const pubDir = path.join(ROOT, 'public', pubBase);
 const outDir = path.join(ROOT, 'out', slug);
 fs.mkdirSync(outDir, {recursive: true});
@@ -42,7 +44,7 @@ if (PART || MERGE) {
   const sh2 = (cmd, a) => execFileSync(cmd, a, {stdio: ['ignore', 'inherit', 'inherit']});
   const serveUrl = await bundle({entryPoint: path.join(ROOT, 'src/index.ts'), publicDir: path.join(ROOT, 'public')});
   const inputProps = {timeline};
-  const composition = await selectComposition({serveUrl, id: 'Short', inputProps, chromiumOptions: {gl: 'swangle'}, timeoutInMilliseconds: 180000});
+  const composition = await selectComposition({serveUrl, id: COMP, inputProps, chromiumOptions: {gl: 'swangle'}, timeoutInMilliseconds: 180000});
   const N = timeline.durationInFrames;
   const partsDir = path.join(outDir, 'parts');
   fs.mkdirSync(partsDir, {recursive: true});
@@ -140,10 +142,10 @@ if (flag('--stills')) {
   const scenesS = ep.scenes.map((s, i) => ({type: s.type, start: i * SD, end: (i + 1) * SD, say: '', props: s.props ?? {}}));
   stampEvents(scenesS);
   const timeline = {fps: 30, durationInFrames: scenesS.length * SD * 30, base: pubBase, voice: null, words: [], scenes: scenesS, sfx: [], music: null,
-    accent: ep.accent ?? '#A9BCCB', palette: ep.palette ?? null, captionStyle: ep.captionStyle ?? 'karaoke'};
+    accent: ep.accent ?? '#A9BCCB', palette: ep.palette ?? null, captionStyle: ep.captionStyle ?? 'karaoke', wide: !!ep.wide};
   const serveUrl = await bundle({entryPoint: path.join(ROOT, 'src/index.ts'), publicDir: path.join(ROOT, 'public')});
   const inputProps = {timeline};
-  const comp = await selectComposition({serveUrl, id: 'Short', inputProps, chromiumOptions: {gl: 'swangle'}, timeoutInMilliseconds: 180000});
+  const comp = await selectComposition({serveUrl, id: COMP, inputProps, chromiumOptions: {gl: 'swangle'}, timeoutInMilliseconds: 180000});
   const dir = path.join(outDir, 'stills');
   fs.mkdirSync(dir, {recursive: true});
   // Проба стиля: episode.json "styleTest": {"scenes": [1, 8], "post": {"paint": 1}} — выбранные сцены в полном размере
@@ -153,7 +155,7 @@ if (flag('--stills')) {
     const scB = scenesS.map((s) => ({...s, props: {...s.props, post: {...(s.props.post ?? {}), ...T.post}}}));
     const propsB = {timeline: {...timeline, scenes: scB}};
     // у композиции свои «разрешённые» пропсы — для второго варианта её надо выбрать заново
-    const compB = await selectComposition({serveUrl, id: 'Short', inputProps: propsB, chromiumOptions: {gl: 'swangle'}, timeoutInMilliseconds: 180000});
+    const compB = await selectComposition({serveUrl, id: COMP, inputProps: propsB, chromiumOptions: {gl: 'swangle'}, timeoutInMilliseconds: 180000});
     for (const n of T.scenes) {
       const f = Math.round(((n - 1) * SD + SD * 0.7) * 30), nn = String(n).padStart(2, '0');
       await renderStill({composition: comp, serveUrl, inputProps, frame: f, output: path.join(dir, `a_${nn}.jpg`), imageFormat: 'jpeg', jpegQuality: 92, chromiumOptions: {gl: 'swangle'}, timeoutInMilliseconds: 180000});
@@ -174,7 +176,7 @@ if (flag('--stills')) {
     }
     log(`кадр сцены ${i + 1}`);
   }
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-pattern_type', 'glob', '-i', path.join(dir, '*.jpg'), '-vf', 'scale=270:-1,tile=8x3', '-frames:v', '1', '-q:v', '4', path.join(outDir, 'stills.jpg')], {stdio: 'inherit'});
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-pattern_type', 'glob', '-i', path.join(dir, '*.jpg'), '-vf', ep.wide ? 'scale=320:-1,tile=6x10' : 'scale=270:-1,tile=8x3', '-frames:v', '1', '-q:v', '4', path.join(outDir, 'stills.jpg')], {stdio: 'inherit'});
   // крупнее — чтобы рассмотреть детали (людей, животных, предметы)
   const rows = Math.ceil(scenesS.length / 4);
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-pattern_type', 'glob', '-i', path.join(dir, '*.jpg'), '-vf', `scale=540:-1,tile=4x${rows}`, '-frames:v', '1', '-q:v', '4', path.join(outDir, 'stills_big.jpg')], {stdio: 'inherit'});
@@ -386,6 +388,7 @@ const timeline = {
   palette: ep.palette ?? null,
   ambience,
   captionStyle: ep.captionStyle ?? 'karaoke',
+  wide: !!ep.wide,
   brand: ep.brand !== false,
 };
 fs.writeFileSync(path.join(outDir, 'timeline.json'), JSON.stringify(timeline, null, 1));
@@ -419,7 +422,7 @@ if (flag('--prep')) {
 log('сборка Remotion…');
 const serveUrl = await bundle({entryPoint: path.join(ROOT, 'src/index.ts'), publicDir: path.join(ROOT, 'public')});
 const inputProps = {timeline};
-const composition = await selectComposition({serveUrl, id: 'Short', inputProps, chromiumOptions: {gl: 'swangle'}, timeoutInMilliseconds: 180000});
+const composition = await selectComposition({serveUrl, id: COMP, inputProps, chromiumOptions: {gl: 'swangle'}, timeoutInMilliseconds: 180000});
 const raw = path.join(ROOT, '.render', `${slug}.mp4`);
 fs.mkdirSync(path.dirname(raw), {recursive: true});
 let lastPct = -10;

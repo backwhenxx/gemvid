@@ -23,6 +23,10 @@ on:
         description: "Только стоп-кадры сцен (проверка картинки)"
         type: boolean
         default: false
+      parts:
+        description: "На сколько кусков резать рендер (длинные ролики — до 20)"
+        required: false
+        default: "6"
   push:
     branches: [main]
     paths:
@@ -38,7 +42,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  PARTS: 6
+  PARTS: ${{ inputs.parts || '6' }}
 
 jobs:
   # 1) подготовка: озвучка → тайминги, звуки, модели → timeline.json (или режимы проверки целиком)
@@ -48,6 +52,7 @@ jobs:
     outputs:
       ep: ${{ steps.eps.outputs.ep }}
       full: ${{ steps.eps.outputs.full }}
+      idx: ${{ steps.eps.outputs.idx }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -67,6 +72,7 @@ jobs:
           FULL=false
           if [ -n "$EP" ] && [ "${{ inputs.cover_only }}" != "true" ] && [ "${{ inputs.stills }}" != "true" ] && [ "${{ inputs.sounds_only }}" != "true" ]; then FULL=true; fi
           echo "full=$FULL" >> "$GITHUB_OUTPUT"
+          echo "idx=$(python3 -c "print(list(range(int('$PARTS'))))")" >> "$GITHUB_OUTPUT"
           echo "Эпизоды: $L; полный рендер кусками: $FULL ($EP)"
 
       - uses: actions/setup-node@v4
@@ -149,7 +155,7 @@ jobs:
     strategy:
       fail-fast: true
       matrix:
-        i: [0, 1, 2, 3, 4, 5]
+        i: ${{ fromJSON(needs.prep.outputs.idx) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
@@ -219,7 +225,7 @@ jobs:
           FILES=""; for f in "out/$EP/$EP.mp4" "out/$EP/preview.jpg" "out/$EP/cover.png"; do [ -f "$f" ] && FILES="$FILES $f"; done
           gh release create "$EP-${{ github.run_number }}" $FILES \
             --title "$EP · сборка ${{ github.run_number }}" \
-            --notes "Готовый шортс 1080×1920. Сценарий: episodes/$EP/episode.json"
+            --notes "Готовый ролик. Сценарий: episodes/$EP/episode.json"
 
       - name: Превью и тайминги обратно в репо
         run: |

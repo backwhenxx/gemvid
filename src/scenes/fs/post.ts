@@ -206,9 +206,9 @@ export class Pipeline {
   }
   mat(p) {
     if (!this.mats.has(p)) {
-      const u = { tDiffuse: { value: null }, tScene: { value: null }, tDepth: { value: null }, tNormal: { value: null }, uRes: { value: new THREE.Vector2(this.w, this.h) }, uTime: { value: 0 }, uNear: { value: this.near }, uFar: { value: this.far }, uS: { value: this.w / 1080 }, uSeed: { value: 0 } };
+      const u = { tDiffuse: { value: null }, tScene: { value: null }, tDepth: { value: null }, tNormal: { value: null }, uRes: { value: new THREE.Vector2(this.w, this.h) }, uTime: { value: 0 }, uNear: { value: this.near }, uFar: { value: this.far }, uS: { value: Math.min(this.w, this.h) / 1080 }, uSeed: { value: 0 } };
       for (const k in p.u) u[k] = { value: p.u[k] };
-      const d = Object.assign({}, p.d || {}); if (d.RADIUS) d.RADIUS = Math.max(2, Math.round(d.RADIUS * this.w / 1080 * (p.half ? 0.5 : 1)));
+      const d = Object.assign({}, p.d || {}); if (d.RADIUS) d.RADIUS = Math.max(2, Math.round(d.RADIUS * Math.min(this.w, this.h) / 1080 * (p.half ? 0.5 : 1)));
       this.mats.set(p, new THREE.ShaderMaterial({ uniforms: u, defines: d, vertexShader: VERT, fragmentShader: COMMON + p.f, depthTest: false, depthWrite: false, toneMapped: false }));
     }
     return this.mats.get(p);

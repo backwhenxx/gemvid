@@ -102,7 +102,7 @@ const BrandUntil: React.FC<{until: number}> = ({until}) => {
 };
 
 export const Short: React.FC<{timeline: Timeline}> = ({timeline}) => {
-  const {fps} = useVideoConfig();
+  const {fps, width: VW, height: VH} = useVideoConfig();
   applyPalette(timeline.palette);
   const {scenes, base, accent} = timeline;
   const outro = scenes.find((s) => s.type === 'outro');
@@ -118,7 +118,7 @@ export const Short: React.FC<{timeline: Timeline}> = ({timeline}) => {
         const grow = i > 0 && !s.props.cont;
         return (
           <Sequence key={i} from={from} durationInFrames={dur} name={`${i + 1}. ${s.type}`}>
-            <Grow on={grow} at={s.props.growAt ?? [540, 860]}>
+            <Grow on={grow} at={s.props.growAt ?? [VW / 2, VH * 0.45]}>
               <C2 scene={s} prev={scenes[i - 1] ?? null} base={base} accent={accent} durationInFrames={dur} life={life} />
             </Grow>
           </Sequence>
@@ -129,7 +129,7 @@ export const Short: React.FC<{timeline: Timeline}> = ({timeline}) => {
       <Grain />
       {/* знак «ШТА?!» убран (Денис 27.11: ферма из 5 каналов) */}
       {timeline.captionStyle === 'word' ? (
-        <WordCaptions words={timeline.words} />
+        <WordCaptions words={timeline.words} y={VW > VH ? 930 : 1120} size={VW > VH ? 58 : 64} />
       ) : (
         <Captions words={timeline.words} keys={timeline.keys} hideFrom={outro ? outro.start : undefined} />
       )}

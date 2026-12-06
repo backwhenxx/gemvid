@@ -6,7 +6,7 @@ import type {Word} from '../types';
 const {fontFamily} = loadFont('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
 
 // Субтитры «по одному слову» по центру кадра — как в 3D-роликах канала
-export const WordCaptions: React.FC<{words: Word[]; y?: number}> = ({words, y = 1120}) => {
+export const WordCaptions: React.FC<{words: Word[]; y?: number; size?: number}> = ({words, y = 1120, size = 64}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = frame / fps;
@@ -35,7 +35,7 @@ export const WordCaptions: React.FC<{words: Word[]; y?: number}> = ({words, y = 
           textAlign: 'center',
           fontFamily,
           fontWeight: 700,
-          fontSize: 64,
+          fontSize: size,
           color: '#ffffff',
           textShadow: '0 3px 10px rgba(0,0,0,0.55), 0 0 2px rgba(0,0,0,0.6)',
         }}

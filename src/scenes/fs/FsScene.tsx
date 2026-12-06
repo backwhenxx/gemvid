@@ -87,15 +87,14 @@ import * as gaes from './worlds/gaes';
 const {fontFamily: ROUND} = loadFont('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: SERIF} = loadSerif('italic', {weights: ['400'], subsets: ['cyrillic', 'latin']});
 const WORLDS: Record<string, any> = {teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, fontany, funikuler, polder, dok, razvod, akveduk, kolokola, kolesa, peshchery, meteority, kesson, snegpushka, gaes, paternoster, avsezd, seysmo, taran, kran, gorki, kanatka, nizina, kruche, skaly};
-const SW = 1080;
-const SH = 1920;
+// размер кадра берётся из композиции: Short 1080×1920, Long 1920×1080
 const SS = 2;
 const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
 const ease = (x: number) => x * x * (3 - 2 * x);
 // число или [от, до] или [от, до, p0, p1] — меняется на участке сцены p0..p1
 const range = (v: any, p: number, d = 0) => (Array.isArray(v) ? v[0] + (v[1] - v[0]) * ease(clamp01(v.length > 2 ? (p - v[2]) / Math.max(1e-6, v[3] - v[2]) : p)) : v ?? d);
 // всё числовое в props (кроме служебного) уходит в мир как параметр кадра
-const RESERVED = new Set(['camDur', 'bannerAt', 'bannerEnd', 'bannerY', 'bannerSize', 'rank', 'rankAt', 'rankKeep', 'rankOut', 'rankY', 'rankSize']);
+const RESERVED = new Set(['fovK', 'camDur', 'bannerAt', 'bannerEnd', 'bannerY', 'bannerSize', 'rank', 'rankAt', 'rankKeep', 'rankOut', 'rankY', 'rankSize']);
 const isNum = (v: any) => typeof v === 'number' || (Array.isArray(v) && v.length > 0 && v.every((x) => typeof x === 'number'));
 
 // камера мира может быть функцией глобального времени t (едет вместе с движущимся предметом)
@@ -108,7 +107,7 @@ const poseOf = (W: any, P: any, p: number, t = 0) => {
 
 const World: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
   const frame = useCurrentFrame();
-  const {fps} = useVideoConfig();
+  const {fps, width: SW, height: SH} = useVideoConfig();
   const {gl} = useThree();
   const Wm = WORLDS[P.world ?? 'teplo'];
   const S = useMemo(() => {
@@ -131,7 +130,7 @@ const World: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
     const cam = S.camera;
     cam.position.copy(c.pos);
     cam.quaternion.copy(c.q);
-    cam.fov = c.fov;
+    cam.fov = c.fov * (P.fovK ?? 1);
     cam.updateProjectionMatrix();
     cam.updateMatrixWorld();
     // время суток: строка или список ключевых точек ['night', 'day', 'night'] — равномерно по сцене (todAt — свои доли)
@@ -165,7 +164,8 @@ const World: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
 // Подписи «как в атласе»: бумажный ярлык, от него линия с точкой к предмету
 const Tags: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
   const frame = useCurrentFrame();
-  const {fps} = useVideoConfig();
+  const {fps, width: SW, height: SH} = useVideoConfig();
+  const wide = SW > SH;
   const tt = typeof P.t === 'number' ? P.t : t0 + frame / fps;
   const Wm = WORLDS[P.world ?? 'teplo'];
   const cam = useMemo(() => new THREE.PerspectiveCamera(40, SW / SH, WORLDS[P.world ?? 'teplo'].NEAR ?? 3, 600), []);
@@ -174,7 +174,7 @@ const Tags: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
   const c = poseOf(Wm, P, p, tt);
   cam.position.copy(c.pos);
   cam.quaternion.copy(c.q);
-  cam.fov = c.fov;
+  cam.fov = c.fov * (P.fovK ?? 1);
   cam.updateProjectionMatrix();
   cam.updateMatrixWorld();
   const v = new THREE.Vector3();
@@ -193,14 +193,16 @@ const Tags: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
         // ярлык целиком внутри кадра и не на строке субтитров (y≈1120)
         const [ax0, ay0] = pr(tg.t);
         const ax = Math.min(SW - 110, Math.max(110, ax0));
-        const ay = Math.min(SH - 260, Math.max(220, ay0));
+        const ay = Math.min(SH - (wide ? 170 : 260), Math.max(wide ? 150 : 220, ay0));
         const line = tg.dx !== undefined || tg.dy !== undefined;
         const fs = tg.size ?? 46;
         const w = Math.min(SW - 120, tg.s.length * fs * 0.56 + 48);
         const h = fs * 1.5;
         const bx = Math.min(SW - 60 - w, Math.max(60, ax + (tg.dx ?? 0) - w / 2));
-        let ly = Math.min(SH - 300, Math.max(240, ay + (tg.dy ?? 0)));
-        if (ly > 1020 && ly < 1230) ly = ly < 1125 ? 1020 : 1230;
+        let ly = Math.min(SH - (wide ? 190 : 300), Math.max(wide ? 170 : 240, ay + (tg.dy ?? 0)));
+        // не на строке субтитров (Short y≈1120, Long y≈930 — ниже неё ярлыков нет)
+        if (wide) ly = Math.min(ly, 840);
+        else if (ly > 1020 && ly < 1230) ly = ly < 1125 ? 1020 : 1230;
         const lx = Math.min(bx + w - 20, Math.max(bx + 20, ax + (tg.dx ?? 0)));
         return (
           <g key={i} opacity={op}>
@@ -219,6 +221,7 @@ const Tags: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
 export const FsScene: React.FC<SceneProps> = ({scene, durationInFrames, life: lifeIn}) => {
   const P = scene.props;
   const frame = useCurrentFrame();
+  const {width: SW, height: SH} = useVideoConfig();
   const life = lifeIn ?? Math.max(1, durationInFrames - 10);
   const bIn = clamp01((frame - (P.bannerAt ?? 0) * life) / 8);
   const bOut = 1 - clamp01((frame - (P.bannerEnd ?? 1) * life + 8) / 8);
@@ -239,6 +242,12 @@ export const FsScene: React.FC<SceneProps> = ({scene, durationInFrames, life: li
               {P.rankTitle}
             </div>
           ) : null}
+        </div>
+      ) : null}
+      {typeof P.meter === 'string' ? (
+        // длинный ролик: глубина в правом верхнем углу (бумажный ярлык)
+        <div style={{position: 'absolute', right: 56, top: 48, background: '#f6ecd2', border: '4px solid #3b2a1c', boxShadow: '6px 7px 0 rgba(59,42,28,0.35)', padding: '8px 22px', fontFamily: ROUND, fontWeight: 700, fontSize: 54, lineHeight: 1.1, color: '#c8483a'}}>
+          {P.meter}
         </div>
       ) : null}
       {P.banner ? (

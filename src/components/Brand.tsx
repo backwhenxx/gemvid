@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, SLAM} from '../lib/theme';
 
 // Маленький белый пузырь «ШТА?!» в левом верхнем углу — единственный фирменный знак
@@ -38,15 +38,16 @@ export const BrandMark: React.FC = () => (
 // Зерно плёнки: лёгкий шум, меняется раз в 2 кадра
 export const Grain: React.FC = () => {
   const frame = useCurrentFrame();
+  const {width: VW, height: VH} = useVideoConfig();
   const seed = Math.floor(frame / 2) % 7;
   return (
     <AbsoluteFill style={{pointerEvents: 'none', opacity: 0.07, mixBlendMode: 'overlay'}}>
-      <svg width="1080" height="1920">
+      <svg width={VW} height={VH}>
         <filter id={`g${seed}`}>
           <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed={seed} stitchTiles="stitch" />
           <feColorMatrix type="saturate" values="0" />
         </filter>
-        <rect width="1080" height="1920" filter={`url(#g${seed})`} />
+        <rect width={VW} height={VH} filter={`url(#g${seed})`} />
       </svg>
     </AbsoluteFill>
   );

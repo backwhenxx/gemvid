@@ -49,6 +49,7 @@ export type Timeline = {
   keys?: string[]; // слова, которые в субтитрах подсвечиваются акцентом
   brand?: boolean; // пузырь «ШТА?!» в углу (по умолчанию да)
   palette?: Record<string, string>; // переопределение цветов темы
+  wide?: boolean; // горизонтальный 1920×1080
   captionStyle?: 'karaoke' | 'word'; // word — по одному слову по центру
   ambience?: {file: string; from: number; to: number; volume: number}[]; // фоновые звуки (Openverse)
 };
