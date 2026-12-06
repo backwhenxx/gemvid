@@ -140,7 +140,7 @@ export function build(scene, sky) {
       NP = pts.length; const st = 0.96 + 0.08 * vnoise(x * 0.25, 1, c.H);
       pts.forEach(([z, y], j) => {
         P.push(x, y, z);
-        if (j <= NWALL) { col.set(c.rock); col2.set(c.rock2); col.lerp(col2, sm(y / c.H)); col.multiplyScalar(st * (1 + (hash3(i, j, 2) - 0.5) * 0.06)); if (j <= 1) col.lerp(col2.set('#6c665e'), 0.4); }
+        if (j <= NWALL) { col.set(c.rock); col2.set(c.rock2); col.lerp(col2, sm(y / c.H)); col.multiplyScalar(st * (1 + (hash3(i, j, 2) - 0.5) * 0.025)); if (j <= 1) col.lerp(col2.set('#6c665e'), 0.4); }
         else if (j <= NWALL + 3) col.set(c.top);
         else { col.set(c.top); col2.set(c.rock); col.lerp(col2, 0.35); }
         Cc.push(col.r, col.g, col.b);
