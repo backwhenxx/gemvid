@@ -171,7 +171,7 @@
     ],
     "sounds": [
      {
-      "q": "servo motor",
+      "q": "electric motor whir",
       "at": 0.4,
       "volume": 0.05,
       "len": 2
@@ -242,15 +242,15 @@
       "s": "холодная 290 °C",
       "t": "coldP",
       "dx": -150,
-      "dy": -230,
+      "dy": 200,
       "at": 0.25,
       "end": 1.0
      },
      {
       "s": "горячая 560 °C",
       "t": "hotP",
-      "dx": 140,
-      "dy": 220,
+      "dx": 150,
+      "dy": 260,
       "at": 0.6,
       "end": 1.0
      }
@@ -470,7 +470,7 @@
     ],
     "sounds": [
      {
-      "q": "fire whoosh",
+      "q": "match strike",
       "at": 0.72,
       "volume": 0.04,
       "len": 1

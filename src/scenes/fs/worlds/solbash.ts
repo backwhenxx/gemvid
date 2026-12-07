@@ -42,7 +42,7 @@ export const CAMS = {
   wide: {pos: [30, 120, 150], look: [0, 6, -18], fov: 46},
   mirror: mc(-9, 1.8, 7, 10, 11, -3),
   mirror2: mc(-6, 1.4, 5, 10, 12, -3),
-  recv: {pos: [14, 39, 24], look: [0, 35.5, 0], fov: 40},
+  recv: {pos: [-15, 40, 21], look: [0, 35.5, 0], fov: 40},
   pipes: {pos: [10, 16, 34], look: [0, 13, 4], fov: 42},
   temps: {pos: [8, 9, 44], look: [1, 6, 8], fov: 44},
   tanks: {pos: [1, 9, 52], look: [1, 3, 12], fov: 46},
