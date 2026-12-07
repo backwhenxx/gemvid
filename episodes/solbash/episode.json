@@ -1,0 +1,507 @@
+{
+ "title": "10 000 зеркал жгут одну точку",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "desert wind ambience",
+   "from": 0,
+   "to": 60,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "10 000 зеркал",
+   "*в одну точку*"
+  ],
+  "sub": "как устроена солнечная башня",
+  "fs": {
+   "world": "solbash",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3,
+   "aim": 1,
+   "glow": 1,
+   "flow": 1,
+   "hot": 0.6,
+   "steam": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Десять тысяч зеркал смотрят в одну точку — и она горит ярче солнца.",
+   "props": {
+    "world": "solbash",
+    "cam": [
+     "hook",
+     "hook2"
+    ],
+    "cont": false,
+    "tod": "day",
+    "aim": [
+     0.45,
+     1,
+     0,
+     0.6
+    ],
+    "glow": [
+     0.15,
+     1,
+     0,
+     0.7
+    ],
+    "flow": 1,
+    "hot": 0.55,
+    "steam": 1,
+    "banner": "10 600 зеркал → одна точка",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "приёмник",
+      "t": "recv",
+      "dx": 140,
+      "dy": -250,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "electric motor whir",
+      "at": 0.05,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это солнечная башня Серро-Доминадор в пустыне Атакама, в Чили. Высота — двести пятьдесят метров.",
+   "props": {
+    "world": "solbash",
+    "cam": [
+     "hook2",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "day",
+    "aim": 1,
+    "glow": 1,
+    "flow": 1,
+    "hot": 0.55,
+    "steam": 1,
+    "banner": "Серро-Доминадор, Чили: 250 м",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "поле зеркал",
+      "t": "field",
+      "dx": -120,
+      "dy": 240,
+      "at": 0.35,
+      "end": 0.8
+     },
+     {
+      "s": "башня",
+      "t": "top",
+      "dx": 130,
+      "dy": -250,
+      "at": 0.65,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "desert wind",
+      "at": 0.2,
+      "volume": 0.04,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Каждое зеркало само поворачивается за солнцем и бросает солнечный зайчик на верх башни.",
+   "props": {
+    "world": "solbash",
+    "cam": [
+     "wide",
+     "mirror"
+    ],
+    "cont": true,
+    "tod": "day",
+    "aim": 1,
+    "glow": 1,
+    "flow": 1,
+    "hot": 0.55,
+    "steam": 1,
+    "sw": [
+     0,
+     1,
+     0.35,
+     0.8
+    ],
+    "ray": [
+     0,
+     1,
+     0.62,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "зеркало-гелиостат",
+      "t": "mir",
+      "dx": -130,
+      "dy": -250,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "servo motor",
+      "at": 0.4,
+      "volume": 0.05,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Там приёмник — стена из труб, по которым течёт расплавленная соль.",
+   "props": {
+    "world": "solbash",
+    "cam": [
+     "mirror",
+     "recv"
+    ],
+    "cont": true,
+    "tod": "day",
+    "aim": 1,
+    "glow": 1,
+    "flow": 1,
+    "hot": 0.55,
+    "steam": 1,
+    "sw": 1,
+    "ray": [
+     1,
+     0,
+     0.5,
+     0.9
+    ],
+    "banner": "приёмник: соль в трубах",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "приёмник",
+      "t": "recv",
+      "dx": -130,
+      "dy": 240,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Внизу соль — около двухсот девяноста градусов. Наверху — пятьсот шестьдесят.",
+   "props": {
+    "world": "solbash",
+    "cam": [
+     "recv",
+     "temps"
+    ],
+    "cont": true,
+    "tod": "day",
+    "aim": 1,
+    "glow": 1,
+    "flow": 1,
+    "hot": 0.55,
+    "steam": 1,
+    "sw": 1,
+    "banner": "соль: 290 → 560 °C",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "холодная 290 °C",
+      "t": "coldP",
+      "dx": -150,
+      "dy": -230,
+      "at": 0.25,
+      "end": 1.0
+     },
+     {
+      "s": "горячая 560 °C",
+      "t": "hotP",
+      "dx": 150,
+      "dy": -120,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "liquid flowing pipe",
+      "at": 0.2,
+      "volume": 0.04,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Горячую соль сливают в огромный бак, как в термос.",
+   "props": {
+    "world": "solbash",
+    "cam": [
+     "temps",
+     "tanks"
+    ],
+    "cont": true,
+    "tod": "day",
+    "aim": 1,
+    "glow": 1,
+    "flow": 1,
+    "hot": [
+     0.55,
+     0.85
+    ],
+    "steam": 1,
+    "sw": 1,
+    "tags": [
+     {
+      "s": "горячий бак",
+      "t": "hotT",
+      "dx": 130,
+      "dy": -260,
+      "at": 0.2,
+      "end": 1.0
+     },
+     {
+      "s": "холодный бак",
+      "t": "coldT",
+      "dx": -130,
+      "dy": -200,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "liquid pouring",
+      "at": 0.15,
+      "volume": 0.05,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А когда нужен ток, соль кипятит воду, и пар крутит турбину.",
+   "props": {
+    "world": "solbash",
+    "cam": [
+     "tanks",
+     "hall"
+    ],
+    "cont": true,
+    "tod": "day",
+    "aim": 1,
+    "glow": 1,
+    "flow": 1,
+    "hot": [
+     0.85,
+     0.8
+    ],
+    "steam": 1,
+    "sw": 1,
+    "tags": [
+     {
+      "s": "парогенератор",
+      "t": "sg",
+      "dx": -140,
+      "dy": -240,
+      "at": 0.2,
+      "end": 1.0
+     },
+     {
+      "s": "турбина",
+      "t": "turb",
+      "dx": 120,
+      "dy": 220,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "steam hiss",
+      "at": 0.2,
+      "volume": 0.05,
+      "len": 2
+     },
+     {
+      "q": "turbine hum",
+      "at": 0.5,
+      "volume": 0.04,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Главный фокус: солнце садится, а станция работает. Запаса хватает до семнадцати часов — на всю ночь.",
+   "props": {
+    "world": "solbash",
+    "cam": [
+     "hall",
+     "night"
+    ],
+    "cont": true,
+    "tod": [
+     "day",
+     "golden",
+     "dusk",
+     "night"
+    ],
+    "aim": [
+     1,
+     0,
+     0.3,
+     0.75
+    ],
+    "glow": [
+     1,
+     0,
+     0.3,
+     0.6
+    ],
+    "flow": 1,
+    "hot": [
+     0.8,
+     0.3
+    ],
+    "steam": 1,
+    "sw": 1,
+    "banner": "запас тепла: до 17,5 часа",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "crickets night",
+      "at": 0.6,
+      "volume": 0.03,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но есть цена. На похожей станции в Калифорнии птицы, пролетая сквозь лучи, вспыхивают на лету.",
+   "props": {
+    "world": "solbash",
+    "cam": [
+     "night",
+     "birds"
+    ],
+    "cont": true,
+    "tod": [
+     "night",
+     "morning",
+     "day"
+    ],
+    "aim": [
+     0,
+     1,
+     0.08,
+     0.4
+    ],
+    "glow": [
+     0,
+     1,
+     0.12,
+     0.42
+    ],
+    "flow": 1,
+    "hot": [
+     0.3,
+     0.5
+    ],
+    "steam": 1,
+    "sw": 0,
+    "birds": [
+     0,
+     1,
+     0.42,
+     1
+    ],
+    "banner": "Айванпа, США: птицы горят в лучах",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "лучи",
+      "t": "birds",
+      "dx": -140,
+      "dy": 240,
+      "at": 0.5,
+      "end": 0.95
+     }
+    ],
+    "sounds": [
+     {
+      "q": "fire whoosh",
+      "at": 0.72,
+      "volume": 0.04,
+      "len": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ток ночью от солнца — или птицы. Стоит оно того? Подпишись.",
+   "props": {
+    "world": "solbash",
+    "cam": [
+     "birds",
+     "end"
+    ],
+    "cont": true,
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "aim": 1,
+    "glow": 1,
+    "flow": 1,
+    "hot": 0.5,
+    "steam": 1,
+    "sw": 0,
+    "banner": "ток ночью или птицы?",
+    "bannerAt": 0.3,
+    "bannerY": 250
+   }
+  }
+ ]
+}
