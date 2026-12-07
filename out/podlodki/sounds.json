@@ -1,0 +1,65 @@
+[
+ {
+  "file": "snd/amb_7301ff14ae.wav",
+  "q": "harbor waves seagulls",
+  "title": "Harbor during the night (Valparaiso, Chile)",
+  "creator": "felix.blume",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/felix.blume/sounds/501340"
+ },
+ {
+  "file": "snd/sfx_da8e3b6162.wav",
+  "q": "sonar ping",
+  "title": "Submarine sonar ping",
+  "creator": "therealdeevee",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/therealdeevee/sounds/653896"
+ },
+ {
+  "file": "snd/sfx_1dac4d0cbb.wav",
+  "q": "water bubbles",
+  "title": "running water bubbles-03.aif",
+  "creator": "kijjaz",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/kijjaz/sounds/16741"
+ },
+ {
+  "file": "snd/sfx_42aa710b84.wav",
+  "q": "metal impact",
+  "title": "Metal Impact",
+  "creator": "Rickplayer",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Rickplayer/sounds/530486"
+ },
+ {
+  "file": "snd/sfx_42c1370a2d.wav",
+  "q": "metal hatch",
+  "title": "Opening and closing a small metal hatch",
+  "creator": "Irolan",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Irolan/sounds/488221"
+ },
+ {
+  "file": "snd/sfx_5b62463506.wav",
+  "q": "ship engine",
+  "title": "space ship engine(inside).wav",
+  "creator": "movieman739",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/movieman739/sounds/188790"
+ },
+ {
+  "file": "snd/sfx_b40af8af99.wav",
+  "q": "ship horn",
+  "title": "Cruise Ship Horn, 3x",
+  "creator": "Kinoton",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Kinoton/sounds/352374"
+ }
+]
