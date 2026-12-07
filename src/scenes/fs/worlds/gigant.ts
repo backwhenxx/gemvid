@@ -11,7 +11,7 @@ const V3 = THREE.Vector3, UP = new V3(0, 1, 0);
 const X5 = -120, Z5 = -4, X4 = -82, Z4 = -14, X3 = -35, Z3 = -16, Z2 = -10, X1 = 170, Z1 = -24;
 // борт: уступы по z (с волной по x)
 const WZ = [[-40, 0], [-41.6, 5], [-47, 5], [-48.6, 10], [-54, 10], [-55.6, 15]];
-const zOff = (x) => 0.7 * Math.sin(0.07 * x) + 0.4 * Math.sin(0.19 * x + 1);
+const zOff = (x) => 0;
 function H(x, z) {
   const zz = z - zOff(x); if (zz >= WZ[0][0]) return 0;
   for (let i = 0; i < WZ.length - 1; i++) { const [za, ya] = WZ[i], [zb, yb] = WZ[i + 1]; if (zz >= zb) return lerp(ya, yb, (za - zz) / (za - zb)); }
@@ -29,11 +29,11 @@ export const T = {
 export const CAMS = {
   hook: {pos: [217, 7, 22], look: [190, 9.5, -22], fov: 45},
   hook2: {pos: [226, 16, 46], look: [181, 11, -22], fov: 45},
-  c5a: {pos: [X5 + 12, 3.4, 12], look: [X5 - 0.5, 1.5, Z5], fov: 40},
-  c5: {pos: [X5 + 1, 5.4, 18], look: [X5 - 0.8, 1.7, Z5], fov: 40},
+  c5a: {pos: [-108, 3.4, 12], look: [-120.5, 1.5, -4], fov: 40},
+  c5: {pos: [-119, 5.4, 18], look: [-120.8, 1.7, -4], fov: 40},
   c4: {pos: [-48, 10, 34], look: [-66, 6.5, -7], fov: 55},
   c3: {pos: [-12, 9, 32], look: [-32, 8.5, -16], fov: 45},
-  c2: {pos: [5, 12, 34], look: [55, 15, -12], fov: 45},
+  c2: {pos: [0, 11, 44], look: [55, 15, -12], fov: 45},
   c1: {pos: [135, 12, 42], look: [180, 12, -22], fov: 45},
   cw: {pos: [211, 8, 10], look: [197, 9, -24], fov: 40},
   cab: {pos: [206, 13, 5], look: [191, 10.4, -24], fov: 40},
@@ -221,7 +221,7 @@ export function build(scene, sky) {
     clouds.forEach((g, i) => { g.userData.x0 ??= g.position.x; g.position.x = g.userData.x0 + t * (0.4 + 0.1 * i); });
     turb.forEach((h, i) => { h.rotation.z = t * 0.5 + i; });
     // 5: подъезд с замедлением, кузов поднимается, груз съезжает в кучу
-    const dr = cl(q.dr5 ?? 1), tip = cl(q.tip5), xs = lerp(X5 - 34, X5, 1 - (1 - dr) ** 2);
+    const dr = cl(q.dr5 ?? 1), tip = cl(q.tip5), xs = lerp(X5 - 14, X5, 1 - (1 - dr) ** 2);
     g5.position.set(xs, 0, Z5); wheels5.forEach((w) => { w.rotation.y = -(xs - X5) / 0.5; });
     bed.rotation.z = 0.75 * sm(tip); const out = sm((tip - 0.35) / 0.65);
     load5.position.set(2.2 - 2.2 * out, 0.95 - 0.3 * out, 0); load5.visible = out < 0.98; load5.scale.setScalar(1 - 0.5 * out);
