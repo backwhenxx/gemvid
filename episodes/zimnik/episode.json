@@ -1,0 +1,384 @@
+{
+ "title": "Фура 40 тонн едет по метру льда",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "cold wind snow ambience",
+   "from": 0,
+   "to": 70,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "40 тонн",
+   "*по льду*"
+  ],
+  "sub": "как устроен зимник",
+  "fs": {
+   "world": "zimnik",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "morning",
+   "t": 2,
+   "th": 0.55
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эта фура весит сорок тонн. А под колёсами всего метр льда.",
+   "props": {
+    "world": "zimnik",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "hook",
+     "hook2"
+    ],
+    "th": 0.55,
+    "tags": [
+     {
+      "s": "40 тонн",
+      "t": "truck",
+      "dx": -120,
+      "dy": -260,
+      "at": 0.05,
+      "end": 0.55
+     },
+     {
+      "s": "лёд ≈ 1 м",
+      "t": "ice",
+      "dx": -150,
+      "dy": 230,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "diesel truck engine",
+      "at": 0.0,
+      "volume": 0.05,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это зимник на севере Канады: четыреста километров, и почти весь путь по замёрзшим озёрам.",
+   "props": {
+    "world": "zimnik",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "hook2",
+     "wide"
+    ],
+    "th": 0.55,
+    "tags": [
+     {
+      "s": "ледовая дорога",
+      "t": "truck",
+      "dx": -80,
+      "dy": -300,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ],
+    "banner": "Канада: 400 км, 85 % — по льду озёр",
+    "bannerAt": 0.25,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Живёт он всего два месяца в году, февраль и март.",
+   "props": {
+    "world": "zimnik",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "wide",
+     "plow"
+    ],
+    "th": 0.55,
+    "banner": "открыт около 2 месяцев в году",
+    "bannerAt": 0.1,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сначала со льда сгребают снег: он греет лёд, как одеяло. Потом лёд поливают водой, и он растёт слой за слоем.",
+   "props": {
+    "world": "zimnik",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "plow",
+     "plow2"
+    ],
+    "th": [
+     0.55,
+     0.85,
+     0.55,
+     1
+    ],
+    "spray": [
+     0,
+     1,
+     0.5,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "снег держит тепло",
+      "t": "snow",
+      "dx": -140,
+      "dy": -250,
+      "at": 0.1,
+      "end": 0.5
+     },
+     {
+      "s": "полив водой",
+      "t": "plow",
+      "dx": -170,
+      "dy": -260,
+      "at": 0.55,
+      "end": 1.0
+     },
+     {
+      "s": "+ слои льда",
+      "t": "layer",
+      "dx": -150,
+      "dy": 240,
+      "at": 0.75,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water spray hose",
+      "at": 0.55,
+      "volume": 0.04,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но главная опасность тут не вес.",
+   "props": {
+    "world": "zimnik",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "plow2",
+     "back"
+    ],
+    "th": 0.85,
+    "spray": [
+     1,
+     0,
+     0,
+     0.4
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Фура прогибает лёд, и подо льдом бежит волна.",
+   "props": {
+    "world": "zimnik",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "back",
+     "sec"
+    ],
+    "th": 0.85,
+    "tags": [
+     {
+      "s": "прогиб",
+      "t": "bowl",
+      "dx": -150,
+      "dy": 230,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Если машина едет со скоростью этой волны, волна растёт. И десятитонный грузовик давит на лёд, как стотонный.",
+   "props": {
+    "world": "zimnik",
+    "tod": [
+     "morning",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "sec",
+     "wave2"
+    ],
+    "th": 0.85,
+    "tags": [
+     {
+      "s": "волна подо льдом",
+      "t": "wave",
+      "dx": -120,
+      "dy": 220,
+      "at": 0.3,
+      "end": 0.8
+     }
+    ],
+    "banner": "10 т давят на лёд, как 100 т",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "ice cracking",
+      "at": 0.55,
+      "volume": 0.05,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому гружёные фуры ползут не быстрее двадцати пяти километров в час.",
+   "props": {
+    "world": "zimnik",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "wave2",
+     "shore"
+    ],
+    "th": 0.85,
+    "banner": "не быстрее 25 км/ч",
+    "bannerAt": 0.35,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "У берега волна отражается и бьёт по льду ещё раз. Там скорость снижают до десяти.",
+   "props": {
+    "world": "zimnik",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "shore",
+     "shore2"
+    ],
+    "th": 0.85,
+    "refl": [
+     0,
+     1,
+     0.1,
+     0.5
+    ],
+    "tags": [
+     {
+      "s": "берег",
+      "t": "shore",
+      "dx": 120,
+      "dy": -250,
+      "at": 0.15,
+      "end": 1.0
+     }
+    ],
+    "banner": "у берега — 10 км/ч",
+    "bannerAt": 0.65,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А колонной не ездят: тяжёлые машины держат дистанцию полкилометра.",
+   "props": {
+    "world": "zimnik",
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": true,
+    "cam": [
+     "shore2",
+     "conv"
+    ],
+    "th": 0.85,
+    "refl": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "tags": [
+     {
+      "s": "следующая фура",
+      "t": "truck2",
+      "dx": 60,
+      "dy": -260,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ],
+    "banner": "дистанция — 500 м",
+    "bannerAt": 0.4,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Весной лёд тает, и дорога исчезает до следующей зимы.",
+   "props": {
+    "world": "zimnik",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "conv",
+     "spring"
+    ],
+    "th": 0.85,
+    "melt": [
+     0,
+     1,
+     0.55,
+     1
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы поехали по такому льду? Подпишись.",
+   "props": {
+    "world": "zimnik",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "spring",
+     "end"
+    ],
+    "th": 0.85,
+    "melt": 1,
+    "banner": "поехали бы?",
+    "bannerAt": 0.1,
+    "bannerY": 250
+   }
+  }
+ ]
+}
