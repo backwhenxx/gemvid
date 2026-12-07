@@ -28,15 +28,17 @@ export const T = Object.assign(
   {esb: [ESB[0] - 2.2, 30, ESB[1]], fr: [SH.p5.x + 2.6, 0.6, ZS + 11], hatch: [SH.p4.x, 0.62, ZS + 8.0], ring: [SH.p3.x, 0.2, ZS - 0.2],
     mini: [SH.p2.x + 2.4, 0.4, ZS + 7.5], hullL: [A.x - 0.55, SLICE_Y + 0.2, AZ + 0.75], hullR: [A.x + 0.55, SLICE_Y + 0.2, AZ + 0.75],
     pool: [A.x - 0.55, SLICE_Y - 0.12, AZ + 0.75], sauna: [A.x + 0.55, SLICE_Y - 0.1, AZ + 0.75], akTop: [A.x, 1.0, ZS + A.L * 0.75], quay: [QX + 2, QY + 0.5, -5]});
-const cam = (s) => ({pos: [s.x - 3.5, 3.4, ZS + s.L + 9], look: [s.x + 0.6, 0.4, ZS + s.L * 0.45], fov: 40});
 export const CAMS = {
-  hook: {pos: [A.x - 3.5, 4.6, AZ + 9.5], look: [A.x + 0.3, 2.2, AZ], fov: 40},
-  hook2: {pos: [A.x - 4.5, 5.0, AZ + 12], look: [A.x + 0.3, 2.0, AZ - 0.5], fov: 40},
-  p5: cam(SH.p5), p4: cam(SH.p4), p3: cam(SH.p3), p2: cam(SH.p2),
-  p1: {pos: [A.x - 4.5, 4.2, ZS + A.L + 10], look: [A.x + 0.6, 0.6, ZS + A.L * 0.45], fov: 40},
-  p1b: {pos: [A.x - 3.5, 4.6, AZ + 9.5], look: [A.x + 0.3, 2.2, AZ], fov: 40},
+  hook: {pos: [-6.5, 4.6, -3.75], look: [-2.7, 2.2, -13.25], fov: 40},
+  hook2: {pos: [-7.5, 5.0, -1.25], look: [-2.7, 2.0, -13.75], fov: 40},
+  p5: {pos: [-41.5, 3.4, 2], look: [-37.4, 0.4, -15.25], fov: 40},
+  p4: {pos: [-33.5, 3.4, 4.1], look: [-29.4, 0.4, -14.3], fov: 40},
+  p3: {pos: [-25.5, 3.4, 4], look: [-21.4, 0.4, -14.35], fov: 40},
+  p2: {pos: [-17.5, 3.4, 5.4], look: [-13.4, 0.4, -13.7], fov: 40},
+  p1: {pos: [-7.5, 4.2, 5.5], look: [-2.4, 0.6, -14.1], fov: 40},
+  p1b: {pos: [1.5, 4.6, -3.75], look: [-3.3, 2.2, -13.25], fov: 40},
   wide: {pos: [4, 9, 22], look: [-20, 1, -12], fov: 40},
-  cover: {pos: [A.x - 4, 4.8, AZ + 11], look: [A.x + 0.3, 2.0, AZ], fov: 40},
+  cover: {pos: [-7, 4.8, -2.25], look: [-2.7, 2.0, -13.25], fov: 40},
 };
 
 export function build(scene, sky) {
