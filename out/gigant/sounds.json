@@ -1,0 +1,56 @@
+[
+ {
+  "file": "snd/sfx_b551a8a922.wav",
+  "q": "heavy impact thud",
+  "title": "ANI Big Pipe Hit",
+  "creator": "ani_music",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/ani_music/sounds/244983"
+ },
+ {
+  "file": "snd/sfx_df431b0394.wav",
+  "q": "diesel truck engine",
+  "title": "bus coach ext diesel truck engine idle throaty.flac",
+  "creator": "kyles",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/kyles/sounds/453415"
+ },
+ {
+  "file": "snd/sfx_e6aa9ffb05.wav",
+  "q": "gravel pouring",
+  "title": "sandfall5.wav",
+  "creator": "Wagna",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Wagna/sounds/326304"
+ },
+ {
+  "file": "snd/sfx_14ece4818c.wav",
+  "q": "fire crackling",
+  "title": "Fire Crackling",
+  "creator": "AntumDeluge",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/AntumDeluge/sounds/188038"
+ },
+ {
+  "file": "snd/sfx_1304f2ff8e.wav",
+  "q": "conveyor belt",
+  "title": "Conveyor belt",
+  "creator": "TiesWijnen",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/TiesWijnen/sounds/478247"
+ },
+ {
+  "file": "snd/sfx_a9cfb45e64.wav",
+  "q": "train wheels on rails",
+  "title": "minecart.wav",
+  "creator": "wmquincy101",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/wmquincy101/sounds/351382"
+ }
+]
