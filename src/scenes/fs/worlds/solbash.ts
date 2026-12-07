@@ -40,7 +40,7 @@ export const CAMS = {
   hook: {pos: [-34, 4.5, 40], look: [0, 30, 0], fov: 46},
   hook2: {pos: [-28, 9, 50], look: [0, 27, 0], fov: 46},
   wide: {pos: [30, 120, 150], look: [0, 6, -18], fov: 46},
-  mirror: mc(-9, 1.8, 7, 10, 11, -3),
+  mirror: mc(-17, 4.5, 15, 12, 10, -6),
   mirror2: mc(-6, 1.4, 5, 10, 12, -3),
   recv: {pos: [-15, 40, 21], look: [0, 35.5, 0], fov: 40},
   pipes: {pos: [10, 16, 34], look: [0, 13, 4], fov: 42},
