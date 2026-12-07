@@ -40,12 +40,12 @@ export const CAMS = {
   hook: {pos: [-34, 4.5, 40], look: [0, 30, 0], fov: 46},
   hook2: {pos: [-28, 9, 50], look: [0, 27, 0], fov: 46},
   wide: {pos: [30, 120, 150], look: [0, 6, -18], fov: 46},
-  mirror: mc(-7, 1.6, 9, 8, 6, -7),
-  mirror2: mc(-4, 1.0, 6, 9, 9, -7),
+  mirror: mc(-9, 1.8, 7, 10, 11, -3),
+  mirror2: mc(-6, 1.4, 5, 10, 12, -3),
   recv: {pos: [14, 39, 24], look: [0, 35.5, 0], fov: 40},
   pipes: {pos: [10, 16, 34], look: [0, 13, 4], fov: 42},
   temps: {pos: [8, 9, 44], look: [1, 6, 8], fov: 44},
-  tanks: {pos: [1, 7, 42], look: [1, 3, 12], fov: 46},
+  tanks: {pos: [1, 9, 52], look: [1, 3, 12], fov: 46},
   hall: {pos: [31, 7, 38], look: [21, 3.5, 11], fov: 44},
   night: {pos: [-46, 26, 86], look: [2, 16, 0], fov: 44},
   night2: {pos: [-40, 20, 70], look: [4, 14, 4], fov: 44},
@@ -115,7 +115,7 @@ export function build(scene, sky) {
   const beamTo = (m, r0, mat, seedy) => { const a = new THREE.Vector3(m[0], m[1] + 0.1, m[2]), b = new THREE.Vector3(0.6 * Math.sin(seedy), RY + 1.6 * Math.cos(seedy * 1.7), 0.6 * Math.cos(seedy)), L = a.distanceTo(b);
     const g = new THREE.CylinderGeometry(0.12, r0, L, 6, 1, true); g.translate(0, L / 2, 0);
     const o = new THREE.Mesh(g, mat); o.position.copy(a); o.quaternion.setFromUnitVectors(up, b.clone().sub(a).normalize()); o.renderOrder = 8; scene.add(o); return o; };
-  { const r = rnd(7); for (let i = 0; i < 42; i++) { const m = MIR[Math.floor(r() * N)]; if (m[2] < -20 && r() < 0.6) continue; beamTo(m, 0.9, bM, i * 1.3); } }
+  { const r = rnd(7); for (let i = 0; i < 30; i++) { const m = MIR[Math.floor(r() * N)]; if (m[2] < -20 && r() < 0.6) continue; beamTo(m, 0.9, bM, i * 1.3); } }
   const rM = new THREE.MeshBasicMaterial({color: '#fff6d8', transparent: true, opacity: 0.45, depthWrite: false});
   const ray = beamTo(MS, 1.1, rM, 0.4);
 
