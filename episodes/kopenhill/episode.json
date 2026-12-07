@@ -227,7 +227,7 @@
     ],
     "sounds": [
      {
-      "q": "fire roaring",
+      "q": "fire crackling",
       "at": 0.3,
       "volume": 0.05,
       "len": 3
@@ -349,7 +349,7 @@
     "facade": 0,
     "dump": 1,
     "grab": 1,
-    "banner": "шлак: 100 000 т в год → дороги",
+    "banner": "шлак: 100 000 т в год на дороги",
     "bannerAt": 0.3,
     "bannerY": 250,
     "tags": [
