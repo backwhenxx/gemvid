@@ -1,0 +1,468 @@
+{
+ "title": "Мусорный завод с лыжным склоном на крыше",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "city ambience distant",
+   "from": 0,
+   "to": 60,
+   "volume": 0.015
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Мусорный завод",
+   "*с лыжами на крыше*"
+  ],
+  "sub": "как устроен CopenHill",
+  "fs": {
+   "world": "kopenhill",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3,
+   "facade": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Это завод, который сжигает мусор. А по его крыше катаются на лыжах.",
+   "props": {
+    "world": "kopenhill",
+    "cam": [
+     "hook",
+     "hook2"
+    ],
+    "cont": false,
+    "tod": "day",
+    "facade": 1,
+    "banner": "мусорный завод + лыжный склон",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "склон на крыше",
+      "t": "slope",
+      "dx": -120,
+      "dy": -260,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "garbage truck",
+      "at": 0.1,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Копенхилл в Копенгагене: восемьдесят пять метров, и склон — прямо по крыше.",
+   "props": {
+    "world": "kopenhill",
+    "cam": [
+     "hook2",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "day",
+    "facade": 1,
+    "banner": "CopenHill, Копенгаген: 85 м",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "труба",
+      "t": "top",
+      "dx": 120,
+      "dy": 200,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wind",
+      "at": 0.2,
+      "volume": 0.03,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Снимаем стену. Мусоровозы ссыпают отходы в огромную яму — бункер.",
+   "props": {
+    "world": "kopenhill",
+    "cam": [
+     "wide",
+     "bunker"
+    ],
+    "cont": true,
+    "tod": "day",
+    "facade": [
+     1,
+     0,
+     0.02,
+     0.35
+    ],
+    "dump": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "tags": [
+     {
+      "s": "бункер",
+      "t": "bunker",
+      "dx": 120,
+      "dy": -240,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "whoosh",
+      "at": 0.05,
+      "volume": 0.04,
+      "len": 1.5
+     },
+     {
+      "q": "trash dumping",
+      "at": 0.6,
+      "volume": 0.05,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Клешня крана хватает за раз несколько тонн и бросает их в воронку.",
+   "props": {
+    "world": "kopenhill",
+    "cam": [
+     "bunker",
+     "claw"
+    ],
+    "cont": true,
+    "tod": "day",
+    "facade": 0,
+    "dump": 1,
+    "grab": [
+     0,
+     1,
+     0.05,
+     1
+    ],
+    "banner": "клешня: несколько тонн за раз",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "воронка",
+      "t": "hopper",
+      "dx": 130,
+      "dy": 220,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "crane motor",
+      "at": 0.1,
+      "volume": 0.04,
+      "len": 2
+     },
+     {
+      "q": "metal clank",
+      "at": 0.42,
+      "volume": 0.04,
+      "len": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Мусор едет по движущейся решётке и горит — около тысячи градусов.",
+   "props": {
+    "world": "kopenhill",
+    "cam": [
+     "claw",
+     "fire"
+    ],
+    "cont": true,
+    "tod": "day",
+    "facade": 0,
+    "dump": 1,
+    "grab": 1,
+    "banner": "печь: около 1000 °C",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "решётка",
+      "t": "fire",
+      "dx": -120,
+      "dy": 240,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "fire roaring",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Жар кипятит воду в котле. Пар раскаляется до четырёхсот сорока градусов.",
+   "props": {
+    "world": "kopenhill",
+    "cam": [
+     "fire",
+     "boiler"
+    ],
+    "cont": true,
+    "tod": "day",
+    "facade": 0,
+    "dump": 1,
+    "grab": 1,
+    "banner": "пар 440 °C, 70 бар",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "котёл",
+      "t": "boiler",
+      "dx": -130,
+      "dy": -220,
+      "at": 0.35,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "steam hiss",
+      "at": 0.5,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пар крутит турбину, а горячая вода уходит по трубам в город.",
+   "props": {
+    "world": "kopenhill",
+    "cam": [
+     "boiler",
+     "turb"
+    ],
+    "cont": true,
+    "tod": "day",
+    "facade": 0,
+    "dump": 1,
+    "grab": 1,
+    "tags": [
+     {
+      "s": "турбина",
+      "t": "turb",
+      "dx": -120,
+      "dy": -240,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "turbine hum",
+      "at": 0.4,
+      "volume": 0.04,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тока и тепла хватает на сто пятьдесят тысяч домов.",
+   "props": {
+    "world": "kopenhill",
+    "cam": [
+     "turb",
+     "heat"
+    ],
+    "cont": true,
+    "tod": "day",
+    "facade": 0,
+    "dump": 1,
+    "grab": 1,
+    "banner": "ток и тепло: 150 000 домов",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "теплосеть",
+      "t": "heat",
+      "dx": -120,
+      "dy": -230,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дым проходит через фильтры, а шлак — сто тысяч тонн в год — идёт на дороги.",
+   "props": {
+    "world": "kopenhill",
+    "cam": [
+     "heat",
+     "ash"
+    ],
+    "cont": true,
+    "tod": "day",
+    "facade": 0,
+    "dump": 1,
+    "grab": 1,
+    "banner": "шлак: 100 000 т в год → дороги",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "фильтры",
+      "t": "filt",
+      "dx": -120,
+      "dy": -260,
+      "at": 0.35,
+      "end": 1.0
+     },
+     {
+      "s": "шлак",
+      "t": "ash",
+      "dx": 120,
+      "dy": 220,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "conveyor belt",
+      "at": 0.55,
+      "volume": 0.03,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вот поворот. Завод построили таким большим, что своего мусора не хватает.",
+   "props": {
+    "world": "kopenhill",
+    "cam": [
+     "ash",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "day",
+    "facade": 0,
+    "dump": 1,
+    "grab": 1,
+    "ship": 0,
+    "banner": "своего мусора не хватает",
+    "bannerAt": 0.3,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Его везут кораблями — в том числе из Британии.",
+   "props": {
+    "world": "kopenhill",
+    "cam": [
+     "wide",
+     "ship"
+    ],
+    "cont": true,
+    "tod": "day",
+    "facade": 0,
+    "dump": 1,
+    "grab": 1,
+    "ship": [
+     0.6,
+     1
+    ],
+    "banner": "мусор плывёт из Британии",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "тюки мусора",
+      "t": "ship",
+      "dx": 130,
+      "dy": -230,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ship horn",
+      "at": 0.5,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Чистая энергия — или повод мусорить больше? Подпишись.",
+   "props": {
+    "world": "kopenhill",
+    "cam": [
+     "ship",
+     "end"
+    ],
+    "cont": true,
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "facade": 0,
+    "dump": 1,
+    "grab": 1,
+    "ship": 1,
+    "banner": "чистая энергия или повод мусорить?",
+    "bannerAt": 0.3,
+    "bannerY": 250
+   }
+  }
+ ]
+}
