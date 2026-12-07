@@ -1,0 +1,541 @@
+{
+ "title": "Топ-5 самых тяжёлых машин на Земле",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "quarry machinery ambience",
+   "from": 0,
+   "to": 9,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Топ-5",
+   "*самых тяжёлых машин*"
+  ],
+  "sub": "14 200 тонн — и оно едет",
+  "fs": {
+   "world": "gigant",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "dr5": 1,
+   "tip5": 1,
+   "bk4": 1,
+   "bus4": 1,
+   "sw4": 1,
+   "d3": 1,
+   "fire3": 0,
+   "mv2": 1,
+   "spin": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эта машина весит почти как две Эйфелевы башни — и она едет. Топ-5 самых тяжёлых машин на Земле!",
+   "props": {
+    "cam": [
+     "hook",
+     "hook2"
+    ],
+    "tod": "day",
+    "world": "gigant",
+    "cont": false,
+    "dr5": 1,
+    "tip5": 1,
+    "bk4": 1,
+    "bus4": 1,
+    "sw4": 1,
+    "d3": 1,
+    "fire3": 0,
+    "mv2": 0,
+    "spin": 1,
+    "banner": "топ-5\nсамых тяжёлых машин",
+    "bannerAt": 0.55,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "почти 2 Эйфелевы башни",
+      "t": "mass1",
+      "dx": -200,
+      "dy": -260,
+      "at": 0.12,
+      "end": 0.5
+     }
+    ],
+    "sounds": [
+     {
+      "q": "heavy machinery rumble",
+      "at": 0.02,
+      "volume": 0.18,
+      "len": 3
+     },
+     {
+      "q": "heavy impact thud",
+      "at": 0.55,
+      "volume": 0.2,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пятое место. Самосвал БелАЗ: в кузов влезает 450 тонн, а с грузом он весит 810.",
+   "props": {
+    "cam": [
+     "c5a",
+     "c5"
+    ],
+    "tod": "morning",
+    "world": "gigant",
+    "cont": false,
+    "dr5": [
+     0,
+     1,
+     0.05,
+     0.45
+    ],
+    "tip5": [
+     0,
+     1,
+     0.62,
+     0.95
+    ],
+    "bk4": 0,
+    "bus4": 0,
+    "sw4": 0,
+    "d3": 0,
+    "fire3": 0,
+    "mv2": 0,
+    "rank": 5,
+    "rankTitle": "БелАЗ-75710, самосвал",
+    "rankAt": 0.02,
+    "tags": [
+     {
+      "s": "450 т в кузове",
+      "t": "kuzov5",
+      "dx": -220,
+      "dy": -250,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "810 т с грузом",
+      "t": "belaz",
+      "dx": 160,
+      "dy": 200,
+      "at": 0.78,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "diesel truck engine",
+      "at": 0.05,
+      "volume": 0.16,
+      "len": 3
+     },
+     {
+      "q": "gravel pouring",
+      "at": 0.72,
+      "volume": 0.18,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Четвёртое. Шагающий экскаватор Биг Маски — 12 200 тонн. В его ковш влезали два автобуса.",
+   "props": {
+    "cam": [
+     "c5",
+     "c4"
+    ],
+    "tod": [
+     "morning",
+     "day"
+    ],
+    "world": "gigant",
+    "cont": true,
+    "dr5": 1,
+    "tip5": 1,
+    "bk4": [
+     0,
+     1,
+     0.35,
+     0.85
+    ],
+    "sw4": [
+     0,
+     1,
+     0.6,
+     0.88
+    ],
+    "bus4": [
+     0,
+     1,
+     0.8,
+     0.88
+    ],
+    "d3": 0,
+    "fire3": 0,
+    "mv2": 0,
+    "camDur": 0.35,
+    "rank": 4,
+    "rankTitle": "Big Muskie, драглайн",
+    "rankAt": 0.02,
+    "tags": [
+     {
+      "s": "12 200 т",
+      "t": "house4",
+      "dx": -160,
+      "dy": -280,
+      "at": 0.4,
+      "end": 1
+     },
+     {
+      "s": "2 автобуса в ковше",
+      "t": "bucket4",
+      "dx": 120,
+      "dy": 230,
+      "at": 0.86,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "steel cable winch",
+      "at": 0.4,
+      "volume": 0.15,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Третье. Лопата «Капитан» — 12 700. В девяносто первом в ней начался пожар, и великана разрезали прямо в карьере.",
+   "props": {
+    "cam": [
+     "c4",
+     "c3"
+    ],
+    "tod": "day",
+    "world": "gigant",
+    "cont": true,
+    "dr5": 1,
+    "tip5": 1,
+    "bk4": 1,
+    "bus4": 1,
+    "sw4": 1,
+    "d3": [
+     0,
+     1,
+     0.12,
+     0.45
+    ],
+    "fire3": [
+     0,
+     1,
+     0.55,
+     0.72
+    ],
+    "mv2": 0,
+    "camDur": 0.35,
+    "rank": 3,
+    "rankTitle": "Marion 6360 «Капитан»",
+    "rankAt": 0.02,
+    "tags": [
+     {
+      "s": "12 700 т",
+      "t": "cap3",
+      "dx": -200,
+      "dy": -280,
+      "at": 0.3,
+      "end": 1
+     },
+     {
+      "s": "пожар 1991",
+      "t": "fire3",
+      "dx": 180,
+      "dy": -300,
+      "at": 0.62,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "fire crackling",
+      "at": 0.56,
+      "volume": 0.18,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Второе. Мост F60 в Германии: 13 600 тонн и 502 метра в длину. И он ездит по рельсам.",
+   "props": {
+    "cam": [
+     "c3",
+     "c2"
+    ],
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "world": "gigant",
+    "cont": true,
+    "dr5": 1,
+    "tip5": 1,
+    "bk4": 1,
+    "bus4": 1,
+    "sw4": 1,
+    "d3": 1,
+    "fire3": 1,
+    "mv2": [
+     0,
+     1,
+     0.72,
+     1
+    ],
+    "belt": 1,
+    "camDur": 0.4,
+    "rank": 2,
+    "rankTitle": "F60, отвальный мост",
+    "rankAt": 0.02,
+    "tags": [
+     {
+      "s": "502 м",
+      "t": "f60mid",
+      "dx": -150,
+      "dy": -260,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "по рельсам",
+      "t": "f60rail",
+      "dx": 160,
+      "dy": 160,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "conveyor belt",
+      "at": 0.3,
+      "volume": 0.14,
+      "len": 3
+     },
+     {
+      "q": "train wheels on rails",
+      "at": 0.75,
+      "volume": 0.14,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И первое — роторный экскаватор Багер 293. 14 200 тонн, высота 96 метров.",
+   "props": {
+    "cam": [
+     "c2",
+     "c1"
+    ],
+    "tod": "golden",
+    "world": "gigant",
+    "cont": true,
+    "dr5": 1,
+    "tip5": 1,
+    "bk4": 1,
+    "bus4": 1,
+    "sw4": 1,
+    "d3": 1,
+    "fire3": 1,
+    "mv2": 1,
+    "belt": 1,
+    "spin": 1,
+    "camDur": 0.55,
+    "rank": 1,
+    "rankTitle": "Bagger 293, роторный",
+    "rankAt": 0.02,
+    "tags": [
+     {
+      "s": "14 200 т",
+      "t": "mass1",
+      "dx": -200,
+      "dy": -300,
+      "at": 0.6,
+      "end": 1
+     },
+     {
+      "s": "96 м",
+      "t": "top1",
+      "dx": 180,
+      "dy": -60,
+      "at": 0.78,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "heavy machinery rumble",
+      "at": 0.5,
+      "volume": 0.18,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Колесо с восемнадцатью ковшами за сутки выгрызает 240 тысяч кубометров земли.",
+   "props": {
+    "cam": [
+     "c1",
+     "cw"
+    ],
+    "tod": "golden",
+    "world": "gigant",
+    "cont": true,
+    "dr5": 1,
+    "tip5": 1,
+    "bk4": 1,
+    "bus4": 1,
+    "sw4": 1,
+    "d3": 1,
+    "fire3": 1,
+    "mv2": 1,
+    "belt": 1,
+    "spin": 1,
+    "camDur": 0.6,
+    "tags": [
+     {
+      "s": "18 ковшей",
+      "t": "wheel1",
+      "dx": -200,
+      "dy": -280,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "banner": "240 000 м³ в сутки",
+    "bannerAt": 0.62,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "gravel pouring",
+      "at": 0.2,
+      "volume": 0.16,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А управляют этой горой железа всего пять человек.",
+   "props": {
+    "cam": [
+     "cw",
+     "cab"
+    ],
+    "tod": "golden",
+    "world": "gigant",
+    "cont": true,
+    "dr5": 1,
+    "tip5": 1,
+    "bk4": 1,
+    "bus4": 1,
+    "sw4": 1,
+    "d3": 1,
+    "fire3": 1,
+    "mv2": 1,
+    "belt": 1,
+    "spin": 1,
+    "camDur": 0.7,
+    "tags": [
+     {
+      "s": "всего 5 человек",
+      "t": "cab1",
+      "dx": -200,
+      "dy": -260,
+      "at": 0.3,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так кто главный гигант: самый тяжёлый, самый длинный или с самым большим ковшом?",
+   "props": {
+    "cam": [
+     "cab",
+     "end"
+    ],
+    "tod": [
+     "golden",
+     "dusk"
+    ],
+    "world": "gigant",
+    "cont": true,
+    "dr5": 1,
+    "tip5": 1,
+    "bk4": 1,
+    "bus4": 1,
+    "sw4": 1,
+    "d3": 1,
+    "fire3": 1,
+    "mv2": 1,
+    "belt": 1,
+    "spin": 1,
+    "camDur": 0.7,
+    "banner": "тяжёлый, длинный\nили с большим ковшом?",
+    "bannerAt": 0.3,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись.",
+   "props": {
+    "cam": [
+     "end",
+     "end"
+    ],
+    "tod": "dusk",
+    "world": "gigant",
+    "cont": true,
+    "dr5": 1,
+    "tip5": 1,
+    "bk4": 1,
+    "bus4": 1,
+    "sw4": 1,
+    "d3": 1,
+    "fire3": 1,
+    "mv2": 1,
+    "belt": 1,
+    "spin": 1
+   }
+  }
+ ]
+}
