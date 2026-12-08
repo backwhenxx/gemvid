@@ -5,14 +5,7 @@
  "captionStyle": "word",
  "autoOutro": false,
  "stillPairs": false,
- "ambience": [
-  {
-   "q": "desert wind",
-   "from": 0,
-   "to": 7,
-   "volume": 0.04
-  }
- ],
+ "ambience": [],
  "cover": {
   "lines": [
    "Топ-5",
@@ -232,9 +225,9 @@
       "len": 2
      },
      {
-      "q": "sand dune booming",
+      "q": "wind gust",
       "at": 0.82,
-      "volume": 0.2,
+      "volume": 0.16,
       "len": 3
      }
     ]
@@ -297,14 +290,6 @@
       "dy": 230,
       "at": 0.75,
       "end": 1
-     }
-    ],
-    "sounds": [
-     {
-      "q": "electric motor servo",
-      "at": 0.64,
-      "volume": 0.1,
-      "len": 2
      }
     ]
    }
