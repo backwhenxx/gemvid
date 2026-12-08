@@ -109,7 +109,7 @@ const ease = (x: number) => x * x * (3 - 2 * x);
 // число или [от, до] или [от, до, p0, p1] — меняется на участке сцены p0..p1
 const range = (v: any, p: number, d = 0) => (Array.isArray(v) ? v[0] + (v[1] - v[0]) * ease(clamp01(v.length > 2 ? (p - v[2]) / Math.max(1e-6, v[3] - v[2]) : p)) : v ?? d);
 // всё числовое в props (кроме служебного) уходит в мир как параметр кадра
-const RESERVED = new Set(['fovK', 'camDur', 'bannerAt', 'bannerEnd', 'bannerY', 'bannerSize', 'rank', 'rankAt', 'rankKeep', 'rankOut', 'rankY', 'rankSize']);
+const RESERVED = new Set(['fovK', 'camDur', 'bannerAt', 'bannerEnd', 'bannerY', 'bannerSize', 'rank', 'rankAt', 'rankKeep', 'rankOut', 'rankY', 'rankSize', 'meterIn', 'meterOut', 'meterY']);
 const isNum = (v: any) => typeof v === 'number' || (Array.isArray(v) && v.length > 0 && v.every((x) => typeof x === 'number'));
 
 // камера мира может быть функцией глобального времени t (едет вместе с движущимся предметом)
@@ -261,7 +261,7 @@ export const FsScene: React.FC<SceneProps> = ({scene, durationInFrames, life: li
       ) : null}
       {typeof P.meter === 'string' ? (
         // длинный ролик: глубина в правом верхнем углу (бумажный ярлык)
-        <div style={{position: 'absolute', right: 56, top: 48, background: '#f6ecd2', border: '4px solid #3b2a1c', boxShadow: '6px 7px 0 rgba(59,42,28,0.35)', padding: '8px 22px', fontFamily: ROUND, fontWeight: 700, fontSize: 54, lineHeight: 1.1, color: '#c8483a'}}>
+        <div style={{position: 'absolute', right: 56, top: P.meterY ?? 48, opacity: (P.meterIn ? clamp01(frame / 8) : 1) * (P.meterOut ? 1 - clamp01((frame - life + 8) / 8) : 1), background: '#f6ecd2', border: '4px solid #3b2a1c', boxShadow: '6px 7px 0 rgba(59,42,28,0.35)', padding: '8px 22px', fontFamily: ROUND, fontWeight: 700, fontSize: 54, lineHeight: 1.1, color: '#c8483a'}}>
           {P.meter}
         </div>
       ) : null}

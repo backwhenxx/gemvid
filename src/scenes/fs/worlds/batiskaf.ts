@@ -36,8 +36,8 @@ export const T = {
 
 export function build(scene, sky) {
   const K = makeKit(scene, {hull: '#d9d6cc', hullB: '#b9b4a8', inner: '#8d949b', gas: '#e8a93a', gasD: '#c9852a', air: '#e6eef2', tankW: '#3f86c4', sphere: '#5e6872',
-    neck: '#7b848c', copper: '#c27a45', shotC: '#4a4d52', glassW: '#9fd3e6', crackC: '#1d2024', silt: '#cfc7b4', bed: '#8e887a', sed: '#7e7766', clayL: '#6c6456', rockL: '#4f4d55',
-    tug: '#c8483a', tugW: '#f3eee4', island: '#7fa06a', mtn: '#8ea0ae', rail: '#3b3f45', yellowL: '#f2c23a', lampC: '#fff1c4'});
+    neck: '#7b848c', copper: '#c27a45', shotC: '#70757c', glassW: '#9fd3e6', crackC: '#1d2024', silt: '#cfc7b4', bed: '#8e887a', sed: '#7e7766', clayL: '#6c6456', rockL: '#4f4d55',
+    tug: '#c8483a', tugW: '#f3eee4', island: '#7fa06a', mtn: '#8ea0ae', rail: '#3b3f45', dotC: '#a9b0b8', yellowL: '#f2c23a', lampC: '#fff1c4'});
   const {add, box, cyl, blob, cloud, M} = K;
 
   // ── колонна мира: всё, что едет с глубиной
@@ -112,7 +112,7 @@ export function build(scene, sky) {
   box(0.6, 2 * R * 0.93, 0.05, 'neck', 0, 0, 0.1, {parent: cutG, cast: false, r: 0.01});
   // точки дроби на срезе бункеров (крупное «зерно»)
   const dots = [];
-  { const r = rnd(5), g = new THREE.SphereGeometry(0.07, 6, 4); for (const x of HOP) for (let i = 0; i < 40; i++) { const m = add(g, 'neck', x + (r() - 0.5) * 0.8, -R * 0.9 + r() * 1.8 * R, 0.13, {parent: cutG, cast: false}); dots.push(m); } }
+  { const r = rnd(5), g = new THREE.SphereGeometry(0.07, 6, 4); for (const x of HOP) for (let i = 0; i < 40; i++) { const m = add(g, 'dotC', x + (r() - 0.5) * 0.8, -R * 0.9 + r() * 1.8 * R, 0.13, {parent: cutG, cast: false}); dots.push(m); } }
   // палуба, перила, рубка над шахтой
   box(13, 0.16, 1.5, 'hullB', 0, R + 0.06, 0, {parent: cr, r: 0.04});
   for (let x = -6; x <= 6; x += 1.5) for (const z of [-0.7, 0.7]) cyl(0.03, 0.03, 0.7, 'rail', x, R + 0.5, z, {parent: cr, seg: 5, cast: false});
@@ -138,6 +138,7 @@ export function build(scene, sky) {
   // лампа под шаром: мягкий конус к дну
   const lampM = new THREE.MeshBasicMaterial({color: '#fff1c4', transparent: true, opacity: 0, depthWrite: false, fog: false});
   { const g = new THREE.ConeGeometry(1.6, 3.2, 20, 1, true); g.translate(0, -1.6, 0); const m = new THREE.Mesh(g, lampM); m.position.set(0.9, SPH.y - CY0 - 0.6, 0.3); m.rotation.z = 0.35; m.renderOrder = 8; cr.add(m); }
+  const lampL = new THREE.PointLight('#ffe7b0', 0, 16, 1.6); lampL.position.set(1.4, SPH.y - CY0 - 1.2, 1.6); cr.add(lampL);
   const lampBulb = add(new THREE.SphereGeometry(0.12, 8, 6), 'lampC', 0.9, SPH.y - CY0 - 0.6, 0.3, {parent: cr, cast: false, mat: {emissive: 1, ei: 1.0}});
   // пузырь воздуха для сравнения
   const airB = add(new THREE.SphereGeometry(1.5, 16, 12), 'air', 5.2, -R - 2.2, 0, {parent: cr, mat: {water: 1, opacity: 0.8, smooth: true}, cast: false, ro: 7});
@@ -156,7 +157,7 @@ export function build(scene, sky) {
     const a = q.air ?? 0, sq = sm(q.squash ?? 0); airB.visible = airRing.visible = a > 0.01; airB.scale.setScalar(Math.max(0.01, a * (1 - 0.88 * sq))); airRing.scale.setScalar(Math.max(0.01, sm(a)));
         const ck = q.crack ?? 0; cracks.visible = ck > 0.02; cracks.scale.setScalar(Math.max(0.01, Math.min(1, ck * 1.6)));
     const sl = q.silt ?? 0; silt.forEach((m, i) => { const u = Math.min(1, Math.max(0, sl * 1.4 - i * 0.03)); m.visible = u > 0.01; m.position.y = BED + 0.2 + u * (0.6 + (i % 4) * 0.5); m.scale.setScalar(Math.max(0.01, u) * (0.7 + 0.1 * (i % 5))); m.rotation.y = i + t * 0.05; });
-    const lp = q.lamp ?? 0; lampM.opacity = 0.1 * lp; lampBulb.visible = lp > 0.01;
+    const lp = q.lamp ?? 0; lampM.opacity = 0.1 * lp; lampBulb.visible = lp > 0.01; lampL.intensity = 9 * lp;
     // дробь: уровень в бункерах и струи
     const sh = Math.max(0, Math.min(1, q.shot ?? 1)); shotLv.forEach((s) => { s.scale.y = Math.max(0.001, 2 * R * 0.9 * sh); s.position.y = -R * 0.9 + R * 0.9 * sh; s.visible = sh > 0.01; });
     dots.forEach((m) => { m.visible = m.position.y < -R * 0.9 + 2 * R * 0.9 * sh; });
