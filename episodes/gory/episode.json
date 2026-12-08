@@ -530,10 +530,7 @@
      "c1b",
      "fin"
     ],
-    "tod": [
-     "golden",
-     "dusk"
-    ],
+    "tod": "golden",
     "camDur": 0.85,
     "eq": 1,
     "r1": 1,

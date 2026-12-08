@@ -34,14 +34,14 @@ export const T = {
   ev: [M.ev.x, 6, M.ev.z + 3], top5: [M.m5.x, 30, M.m5.z + 8], cal5: [M.m5.x, 28, M.m5.z], top4: [M.m4.x + 4, 36, M.m4.z + 6],
   vent4: [100, 22, 40], top3: [RX, 40, -10], eq3: [RX, 46, -40], top2: [M.m2.x, 42, M.m2.z + 3], rim2: [M.m2.x + 30, 2, M.m2.z + 46],
   imp2: [M.m2.x + 22, -3, M.m2.z + 20], top1: [M.m1.x + 10, 60, M.m1.z + 14], cliff1: [M.m1.x + 60, 6, M.m1.z + 145],
-  w1: [M.m1.x, 76, M.m1.z], jup: [118, 110, -200], sat: [-15, 112, -215], es: [M.es.x, 8, M.es.z], slope1: [-300, 46, 70],
+  w1: [M.m1.x, 76, M.m1.z], jup: [118, 110, -200], sat: [-15, 112, -215], es: [M.es.x, 8, M.es.z], slope1: [-440, 37, -20],
 };
 export const CAMS = {
   hook: {pos: [350, 8, 56], look: [330, 5, 10], fov: 40},
   hookB: {pos: [343, 9, 42], look: [330, 6, 10], fov: 40},
   ovR: {pos: [430, 62, 175], look: [170, 28, -10], fov: 40},
   c5: {pos: [268, 30, 118], look: [240, 20, 0], fov: 40},
-  c5b: {pos: [262, 72, 70], look: [240, 30, 0], fov: 40},
+  c5b: {pos: [252, 58, 88], look: [238, 30, 0], fov: 40},
   c4: {pos: [150, 30, 118], look: [118, 24, -5], fov: 40},
   c4b: {pos: [150, 44, 150], look: [115, 44, -20], fov: 40},
   c3: {pos: [-112, 58, 225], look: [0, 26, -40], fov: 40},
@@ -50,8 +50,8 @@ export const CAMS = {
   c2b: {pos: [-96, 34, 100], look: [-138, 16, 0], fov: 40},
   c1: {pos: [-215, 34, 345], look: [-355, 34, 0], fov: 40},
   c1w: {pos: [-225, 48, 360], look: [-360, 50, 0], fov: 40},
-  c1b: {pos: [-352, 72, 26], look: [-300, 48, 140], fov: 40},
-  fin: {pos: [-150, 60, 340], look: [-260, 34, 0], fov: 40},
+  c1b: {pos: [-370, 72, 30], look: [-470, 45, -40], fov: 40},
+  fin: {pos: [-225, 48, 360], look: [-360, 46, 0], fov: 40},
   cover: {pos: [-215, 34, 345], look: [-355, 34, 0], fov: 40},
 };
 
@@ -95,7 +95,7 @@ export function build(scene, sky) {
   };
   // ── земля
   {
-    const xs = []; for (let x = -620; x <= 470 + 1e-6; x += x > -560 && x < 420 ? 2.5 : 10) xs.push(x);
+    const xs = []; for (let x = -940; x <= 470 + 1e-6; x += x > -560 && x < 420 ? 2.5 : 10) xs.push(x);
     const zs = []; for (let z = 360; z >= -170 - 1e-6; z -= z < 220 && z > -100 ? 2.5 : 6) zs.push(z);
     const P = [], Cc = [], I = [];
     for (let j = 0; j < zs.length; j++) for (let i = 0; i < xs.length; i++) {
@@ -107,9 +107,9 @@ export function build(scene, sky) {
   }
   // дальние холмы до горизонта (низ уходит под землю)
   {
-    const nx = 140, nz = 14, P = [], I = [], Cc = [];
+    const nx = 180, nz = 14, P = [], I = [], Cc = [];
     for (let j = 0; j <= nz; j++) for (let i = 0; i <= nx; i++) {
-      const x = lerp(-700, 560, i / nx), z = lerp(-150, -330, j / nz), u = j / nz;
+      const x = lerp(-1000, 560, i / nx), z = lerp(-150, -330, j / nz), u = j / nz;
       const y = 6 + 14 * sm(u * 4) + 22 * sm(u * 1.5) * (0.5 + 0.5 * Math.sin(x * 0.021 + 0.7)) + 8 * vnoise(x * 0.03, 3, z * 0.03) - 14 * (1 - sm(u * 6));
       P.push(x, y, z); landCol(x, 0, y); col.lerp(col2.set('#b9a99a'), 0.25); Cc.push(col.r, col.g, col.b);
     }
@@ -224,11 +224,11 @@ export function build(scene, sky) {
     const g = new THREE.SphereGeometry(r, 32, 16), p = g.attributes.position, Cc = [];
     for (let i = 0; i < p.count; i++) { const v = p.getY(i) / r, k = Math.floor((v + 1) * bands.length / 2.0001); col.set(bands[Math.min(bands.length - 1, k)]); const s = 1 + (vnoise(p.getX(i) * 0.1, seed, p.getZ(i) * 0.1) - 0.5) * 0.08; Cc.push(col.r * s, col.g * s, col.b * s); }
     g.setAttribute('color', new THREE.Float32BufferAttribute(Cc, 3));
-    const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({vertexColors: true, fog: false, transparent: true})); m.position.set(x, y, z); m.rotation.z = 0.12; scene.add(m); return m;
+    const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({vertexColors: true, fog: false, transparent: true, depthWrite: false})); m.position.set(x, y, z); m.rotation.z = 0.12; scene.add(m); return m;
   };
   const jup = planet(130, 118, -230, 44, ['#d8c7a8', '#b98a62', '#efe4cf', '#c79a70', '#e9dcc4', '#a8765a', '#efe4cf', '#c9a27e'], 1); // Юпитер
   const sat = planet(-15, 122, -230, 20, ['#e6d7b4', '#d6bf8e', '#eadcbc', '#cbb183'], 2); // Сатурн
-  const ring = new THREE.Mesh(new THREE.RingGeometry(27, 44, 64), new THREE.MeshBasicMaterial({color: '#d9c9a2', fog: false, side: THREE.DoubleSide, transparent: true, opacity: 0.9}));
+  const ring = new THREE.Mesh(new THREE.RingGeometry(27, 44, 64), new THREE.MeshBasicMaterial({color: '#d9c9a2', fog: false, side: THREE.DoubleSide, transparent: true, opacity: 0.9, depthWrite: false}));
   ring.position.copy(sat.position); ring.rotation.set(-1.25, 0.25, 0); scene.add(ring);
   const pho = planet(250, 100, -220, 6, ['#7d7066', '#8a7c70', '#7d7066'], 3); // Фобос
   const dei = planet(-330, 125, -230, 5, ['#8a7c70', '#968878'], 4); // Деймос
