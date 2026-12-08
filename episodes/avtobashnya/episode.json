@@ -1,0 +1,571 @@
+{
+ "title": "400 машин в стеклянной трубе — и ни одного водителя",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "city park ambience birds",
+   "from": 0,
+   "to": 60,
+   "volume": 0.015
+  }
+ ],
+ "cover": {
+  "lines": [
+   "400 машин",
+   "*0 водителей*"
+  ],
+  "sub": "как устроены автобашни",
+  "fs": {
+   "world": "avtobashnya",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3,
+   "ly": 12,
+   "onLift": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Четыреста новых машин в стеклянной трубе — и ни одного водителя.",
+   "props": {
+    "world": "avtobashnya",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "hook",
+     "hook2"
+    ],
+    "ly": [
+     3,
+     9
+    ],
+    "onLift": 1,
+    "tags": [
+     {
+      "s": "машину везёт лифт",
+      "t": "lift",
+      "dx": -130,
+      "dy": -230,
+      "at": 0.15,
+      "end": 0.9
+     }
+    ],
+    "banner": "400 машин — 0 водителей",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "elevator motor hum",
+      "at": 0.05,
+      "volume": 0.03,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это автобашни Фольксвагена в Вольфсбурге. Две башни по сорок восемь метров.",
+   "props": {
+    "world": "avtobashnya",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "hook2",
+     "wide"
+    ],
+    "ly": [
+     9,
+     14
+    ],
+    "onLift": 1,
+    "tags": [
+     {
+      "s": "вторая башня",
+      "t": "tower2",
+      "dx": -120,
+      "dy": -200,
+      "at": 0.55,
+      "end": 1.0
+     },
+     {
+      "s": "завод",
+      "t": "factory",
+      "dx": 120,
+      "dy": 200,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ],
+    "banner": "Вольфсбург: 2 башни по 48 м",
+    "bannerAt": 0.4,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "wind gust",
+      "at": 0.3,
+      "volume": 0.03,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Внутри двадцать этажей, машины стоят по кругу, как спицы.",
+   "props": {
+    "world": "avtobashnya",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "wide",
+     "cut"
+    ],
+    "ly": [
+     14,
+     16,
+     0,
+     0.3
+    ],
+    "onLift": 1,
+    "tk": 6,
+    "la": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "push": [
+     0,
+     1,
+     0.6,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "носом к центру",
+      "t": "slots",
+      "dx": -130,
+      "dy": -220,
+      "at": 0.45,
+      "end": 1.0
+     }
+    ],
+    "banner": "20 этажей × 20 машин",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "metal clank",
+      "at": 0.62,
+      "volume": 0.03,
+      "len": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сюда они едут прямо с завода — по ленте, под землёй.",
+   "props": {
+    "world": "avtobashnya",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "cut",
+     "belt"
+    ],
+    "ly": [
+     16,
+     -1.2,
+     0.3,
+     1
+    ],
+    "onLift": 0,
+    "pA": 1,
+    "tk": 6,
+    "push": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "la": [
+     1,
+     0,
+     0.3,
+     0.6
+    ],
+    "belt": [
+     0,
+     1
+    ],
+    "tags": [
+     {
+      "s": "лента с завода",
+      "t": "belt",
+      "dx": -120,
+      "dy": -220,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "conveyor belt factory",
+      "at": 0.4,
+      "volume": 0.03,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Внизу машину ставят на лифт в центре башни.",
+   "props": {
+    "world": "avtobashnya",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "belt",
+     "pit"
+    ],
+    "ly": -1.2,
+    "onLift": 0,
+    "pA": 1,
+    "belt": 1,
+    "load": [
+     0,
+     1,
+     0.3,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "лифт",
+      "t": "pit",
+      "dx": 120,
+      "dy": -220,
+      "at": 0.3,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Лифт летит вверх — два метра в секунду.",
+   "props": {
+    "world": "avtobashnya",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "pit",
+     "up1"
+    ],
+    "ly": [
+     -1.2,
+     16,
+     0.05,
+     0.95
+    ],
+    "onLift": 1,
+    "pA": 1,
+    "banner": "2 метра в секунду",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "elevator motor hum",
+      "at": 0.05,
+      "volume": 0.04,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поворачивается к пустой ячейке, и тележка выкатывает машину на место.",
+   "props": {
+    "world": "avtobashnya",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "up1",
+     "slot"
+    ],
+    "ly": 16,
+    "onLift": 1,
+    "pA": 1,
+    "la": [
+     0,
+     1,
+     0.05,
+     0.45
+    ],
+    "push": [
+     0,
+     1,
+     0.5,
+     0.95
+    ],
+    "hlT": [
+     0,
+     1,
+     0.1,
+     0.3
+    ],
+    "tags": [
+     {
+      "s": "пустая ячейка",
+      "t": "target",
+      "dx": -130,
+      "dy": -230,
+      "at": 0.15,
+      "end": 0.55
+     },
+     {
+      "s": "тележка",
+      "t": "cart",
+      "dx": 130,
+      "dy": 210,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal clank",
+      "at": 0.48,
+      "volume": 0.03,
+      "len": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "До самой дальней ячейки — минута сорок четыре секунды. Рекорд Гиннесса.",
+   "props": {
+    "world": "avtobashnya",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "slot",
+     "rec"
+    ],
+    "ly": 16,
+    "onLift": 0,
+    "pA": 1,
+    "pB": 1,
+    "push": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "la": [
+     1,
+     0,
+     0.3,
+     0.7
+    ],
+    "banner": "1 мин 44 с — рекорд Гиннесса",
+    "bannerAt": 0.3,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А стекло здесь не для красоты.",
+   "props": {
+    "world": "avtobashnya",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "rec",
+     "base"
+    ],
+    "ly": [
+     16,
+     19.5
+    ],
+    "onLift": 0,
+    "pA": 1,
+    "pB": 1,
+    "tags": [
+     {
+      "s": "стекло",
+      "t": "glass",
+      "dx": -120,
+      "dy": -220,
+      "at": 0.3,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Покупатель стоит внизу и смотрит, как спускают именно его машину.",
+   "props": {
+    "world": "avtobashnya",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "base",
+     "base"
+    ],
+    "ly": [
+     19.5,
+     0,
+     0,
+     0.95
+    ],
+    "onLift": 1,
+    "pA": 1,
+    "pB": 1,
+    "tags": [
+     {
+      "s": "его машина",
+      "t": "carLow",
+      "dx": 130,
+      "dy": -220,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ],
+    "banner": "покупатель смотрит снизу",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "elevator motor hum",
+      "at": 0.1,
+      "volume": 0.03,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Потом её везут по тоннелю к выдаче — и вешают номера.",
+   "props": {
+    "world": "avtobashnya",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "base",
+     "tunL"
+    ],
+    "ly": [
+     0,
+     -1.2,
+     0,
+     0.3
+    ],
+    "onLift": [
+     1,
+     0,
+     0.34,
+     0.35
+    ],
+    "out": [
+     -0.01,
+     1,
+     0.34,
+     0.95
+    ],
+    "plate": [
+     0,
+     1,
+     0.85,
+     0.86
+    ],
+    "pA": 1,
+    "pB": 1,
+    "tags": [
+     {
+      "s": "номер",
+      "t": "plate",
+      "dx": -110,
+      "dy": -220,
+      "at": 0.86,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так за день выдают около пятисот машин.",
+   "props": {
+    "world": "avtobashnya",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "tunL",
+     "wide"
+    ],
+    "ly": -1.2,
+    "onLift": 0,
+    "out": 1,
+    "plate": 1,
+    "pA": 1,
+    "pB": 1,
+    "tags": [
+     {
+      "s": "центр выдачи",
+      "t": "centre",
+      "dx": -110,
+      "dy": -220,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ],
+    "banner": "около 500 машин в день",
+    "bannerAt": 0.35,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы забрали машину из башни — или пусть привезут к дому? Подпишись.",
+   "props": {
+    "world": "avtobashnya",
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": true,
+    "cam": [
+     "wide",
+     "end"
+    ],
+    "ly": [
+     -1.2,
+     6
+    ],
+    "onLift": 1,
+    "out": 1,
+    "plate": 1,
+    "pA": 1,
+    "pB": 1,
+    "banner": "из башни или к дому?",
+    "bannerAt": 0.15,
+    "bannerY": 250
+   }
+  }
+ ]
+}
