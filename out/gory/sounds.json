@@ -1,0 +1,29 @@
+[
+ {
+  "file": "snd/sfx_c206ed1ded.wav",
+  "q": "wind gust",
+  "title": "Wind Gust",
+  "creator": "crashoverride6",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/crashoverride6/sounds/146932"
+ },
+ {
+  "file": "snd/sfx_64f2a0d6e5.wav",
+  "q": "thunder rumble",
+  "title": "Thunder rumbling, underwater, outdoors_Thunder rumbling.aif",
+  "creator": "carroll27",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/carroll27/sounds/151854"
+ },
+ {
+  "file": "snd/sfx_e6b620d135.wav",
+  "q": "explosion",
+  "title": "Swoosh Explosion",
+  "creator": "Electroviolence",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Electroviolence/sounds/234555"
+ }
+]
