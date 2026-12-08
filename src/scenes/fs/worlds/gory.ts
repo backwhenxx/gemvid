@@ -41,7 +41,7 @@ export const CAMS = {
   hookB: {pos: [343, 9, 42], look: [330, 6, 10], fov: 40},
   ovR: {pos: [430, 62, 175], look: [170, 28, -10], fov: 40},
   c5: {pos: [268, 30, 118], look: [240, 20, 0], fov: 40},
-  c5b: {pos: [252, 58, 88], look: [238, 30, 0], fov: 40},
+  c5b: {pos: [258, 44, 100], look: [236, 29, 0], fov: 40},
   c4: {pos: [150, 30, 118], look: [118, 24, -5], fov: 40},
   c4b: {pos: [150, 44, 150], look: [115, 44, -20], fov: 40},
   c3: {pos: [-112, 58, 225], look: [0, 26, -40], fov: 40},
@@ -83,7 +83,7 @@ export function build(scene, sky) {
     col.set('#7f9a52').lerp(col2.set('#8d8a80'), 0.3 * n);                                        // Земля
     col.lerp(col2.set('#b8643a').lerp(new THREE.Color('#9c4f2e'), n), sm((300 - x) / 14));      // Марс
     const io = sm((182 - x) / 12) * (1 - sm((62 - x) / 12));
-    if (io > 0) col.lerp(col2.set(n > 0.62 ? '#c9762e' : n < 0.3 ? '#efe3a4' : '#dcc35a'), io);  // Ио: сера пятнами
+    if (io > 0) col.lerp(col2.set('#dcc35a').lerp(new THREE.Color('#c9762e'), sm((n - 0.55) / 0.2) * 0.8).lerp(new THREE.Color('#ece0a8'), sm((0.38 - n) / 0.15) * 0.6), io);  // Ио: сера пятнами
     const ia = sm((60 - x) / 12) * (1 - sm((-58 - x) / 12));
     if (ia > 0) col.lerp(col2.set(z > 20 + 30 * Math.sin(x * 0.03) ? '#4a3a30' : '#d8d2c4').lerp(new THREE.Color('#8f8476'), 0.25 * n), ia); // Япет: тёмный/светлый
     const ve = sm((-60 - x) / 12) * (1 - sm((-198 - x) / 12));
@@ -235,7 +235,7 @@ export function build(scene, sky) {
   const moon = planet(345, 92, -220, 8, ['#d9d9d6', '#eeeeea', '#cfcfcb'], 5); // Луна над Землёй
 
   // каждое небесное тело видно только над «своим» миром (плавно по x камеры)
-  const win = (x, a, b) => sm((x - a) / 25) * (1 - sm((x - b) / 25));
+  const win = (x, a, b) => sm((x - a) / 12) * (1 - sm((x - b) / 12));
   const SK = [[[moon], 290, 520], [[pho], 175, 300], [[jup], 62, 182], [[sat, ring], -60, 62], [[dei], -700, -200]];
   const prevOBR = scene.onBeforeRender, vd = new THREE.Vector3(); let vx = 0;
   scene.onBeforeRender = (r_, s_, cam) => { prevOBR(r_, s_, cam); if (cam && cam.isPerspectiveCamera) { cam.getWorldDirection(vd); vx = cam.position.x + vd.x * 160; } if (cam && cam.isPerspectiveCamera) SK.forEach(([L, a, b]) => { const o = win(vx, a, b); L.forEach((m) => { m.visible = o > 0.01; m.material.opacity = o; }); }); };
