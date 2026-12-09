@@ -1,0 +1,533 @@
+{
+ "title": "Эта труба поднимает воду в гору, а вода в ней течёт вниз",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "countryside birds stream",
+   "from": 0,
+   "to": 64,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Вода в гору",
+   "*течёт вниз*"
+  ],
+  "sub": "как устроен архимедов винт",
+  "fs": {
+   "world": "vint",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эта труба поднимает воду в гору.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "hook",
+     "hook2"
+    ],
+    "cont": false,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "вода в гору",
+      "t": "screw",
+      "dx": -120,
+      "dy": -240,
+      "at": 0.15,
+      "end": 1.0
+     }
+    ],
+    "banner": "без мотора внутри",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "water splash",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вода в ней всё время течёт вниз.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "hook2",
+     "pocket"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "течёт вниз",
+      "t": "pocket",
+      "dx": -140,
+      "dy": 210,
+      "at": 0.3,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это архимедов винт: наклонный жёлоб, а в нём спираль, как в мясорубке.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "pocket",
+     "side"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "жёлоб",
+      "t": "trough",
+      "dx": 120,
+      "dy": 220,
+      "at": 0.45,
+      "end": 1.0
+     },
+     {
+      "s": "спираль",
+      "t": "blade",
+      "dx": -120,
+      "dy": -230,
+      "at": 0.7,
+      "end": 1.0
+     }
+    ],
+    "banner": "архимедов винт",
+    "bannerAt": 0.1,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Нижний конец — в реке.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "side",
+     "low"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "река",
+      "t": "river",
+      "dx": -110,
+      "dy": -220,
+      "at": 0.4,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "river stream",
+      "at": 0.2,
+      "volume": 0.04,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Винт повернулся — и между витками зачерпнулся карман воды.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "low",
+     "pocket"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "карман воды",
+      "t": "pocket",
+      "dx": -130,
+      "dy": 220,
+      "at": 0.55,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water splash",
+      "at": 0.5,
+      "volume": 0.05,
+      "len": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Смотрите: вода лежит на дне и скатывается вниз, на виток под собой.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "pocket",
+     "pocket2"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "скатывается вниз",
+      "t": "pocket",
+      "dx": -140,
+      "dy": 230,
+      "at": 0.35,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но виток уезжает вверх быстрее, чем она стекает.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "pocket2",
+     "top"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "виток едет вверх",
+      "t": "blade",
+      "dx": 120,
+      "dy": -240,
+      "at": 0.2,
+      "end": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода падает — и поднимается.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "top",
+     "side"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "сброс наверху",
+      "t": "top",
+      "dx": -130,
+      "dy": -230,
+      "at": 0.0,
+      "end": 0.6
+     }
+    ],
+    "banner": "падает и поднимается",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "water pouring",
+      "at": 0.0,
+      "volume": 0.05,
+      "len": 2.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Наклон — около тридцати градусов.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "side",
+     "angle"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "30°",
+      "t": "angle",
+      "dx": -120,
+      "dy": 220,
+      "at": 0.4,
+      "end": 1.0
+     }
+    ],
+    "banner": "около 30°",
+    "bannerAt": 0.3,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Круче — и вода перельётся через виток.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "angle",
+     "hook2"
+    ],
+    "cont": true,
+    "tod": "day",
+    "tags": [
+     {
+      "s": "перельётся",
+      "t": "pocket",
+      "dx": -130,
+      "dy": 220,
+      "at": 0.4,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Винту двадцать с лишним веков, а он до сих пор качает стоки на очистных —",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "hook2",
+     "junk"
+    ],
+    "cont": true,
+    "tod": "day",
+    "junk": [
+     0,
+     1,
+     0.4,
+     1.0
+    ],
+    "banner": "больше 2000 лет",
+    "bannerAt": 0.1,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "с тряпками и песком, которые забили бы насос.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "junk",
+     "pocket2"
+    ],
+    "cont": true,
+    "tod": "day",
+    "junk": 1,
+    "tags": [
+     {
+      "s": "тряпки и песок",
+      "t": "pocket",
+      "dx": -140,
+      "dy": 230,
+      "at": 0.1,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А теперь поворот. Пустите воду сверху — и винт закрутится сам.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "pocket2",
+     "top"
+    ],
+    "cont": true,
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "junk": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "tags": [
+     {
+      "s": "вода сверху",
+      "t": "top",
+      "dx": -130,
+      "dy": -240,
+      "at": 0.45,
+      "end": 1.0
+     }
+    ],
+    "banner": "поворот!",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "water stream",
+      "at": 0.4,
+      "volume": 0.04,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это уже электростанция.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "top",
+     "gen"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "gen": [
+     0,
+     1,
+     0.4,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "генератор",
+      "t": "motor",
+      "dx": 120,
+      "dy": -230,
+      "at": 0.3,
+      "end": 1.0
+     },
+     {
+      "s": "лампа горит",
+      "t": "pole",
+      "dx": -130,
+      "dy": -220,
+      "at": 0.75,
+      "end": 1.0
+     }
+    ],
+    "banner": "электростанция",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "electric hum",
+      "at": 0.4,
+      "volume": 0.03,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Карманы большие, вращение медленное — и рыба проплывает сквозь неё живой.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "gen",
+     "down"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "gen": 1,
+    "tags": [
+     {
+      "s": "медленно",
+      "t": "blade",
+      "dx": 120,
+      "dy": -240,
+      "at": 0.3,
+      "end": 0.7
+     },
+     {
+      "s": "рыба проходит",
+      "t": "low",
+      "dx": -120,
+      "dy": 220,
+      "at": 0.6,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Даже угри.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "down",
+     "down"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "gen": 1,
+    "banner": "даже угри",
+    "bannerAt": 0.1,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Говорят, его придумал Архимед. Но есть версия, что ассирийцы поливали им сады на четыреста лет раньше.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "down",
+     "end"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "gen": 1,
+    "banner": "Архимед или Ассирия?",
+    "bannerAt": 0.35,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Кто прав? Подписывайтесь.",
+   "props": {
+    "world": "vint",
+    "cam": [
+     "end",
+     "wide"
+    ],
+    "cont": true,
+    "tod": "golden",
+    "gen": 1
+   }
+  }
+ ]
+}
