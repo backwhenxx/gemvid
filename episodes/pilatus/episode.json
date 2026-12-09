@@ -5,14 +5,6 @@
  "captionStyle": "word",
  "autoOutro": false,
  "stillPairs": false,
- "ambience": [
-  {
-   "q": "wind gust",
-   "from": 0,
-   "to": 57,
-   "volume": 0.012
-  }
- ],
  "cover": {
   "lines": [
    "Поезд",
@@ -43,15 +35,7 @@
     "tod": "day",
     "banner": "уклон 48 % — круче нет",
     "bannerAt": 0.3,
-    "bannerY": 250,
-    "sounds": [
-     {
-      "q": "train",
-      "at": 0.0,
-      "volume": 0.06,
-      "len": 3
-     }
-    ]
+    "bannerY": 250
    }
   },
   {
@@ -317,7 +301,7 @@
     "world": "pilatus",
     "cam": [
      "flange",
-     "back"
+     "trav"
     ],
     "cont": true,
     "tod": "day",
@@ -339,17 +323,16 @@
    "props": {
     "world": "pilatus",
     "cam": [
-     "back",
-     "trav"
+     "trav",
+     "trav2"
     ],
     "cont": true,
     "tod": "day",
-    "camDur": 0.6,
     "trav": [
      0,
      1,
-     0.6,
-     0.95
+     0.35,
+     0.85
     ],
     "tags": [
      {
@@ -357,7 +340,7 @@
       "t": "trav",
       "dx": -120,
       "dy": -250,
-      "at": 0.55,
+      "at": 0.3,
       "end": 1.0
      }
     ],
@@ -377,7 +360,7 @@
    "props": {
     "world": "pilatus",
     "cam": [
-     "trav",
+     "trav2",
      "fin"
     ],
     "cont": true,

@@ -13,7 +13,7 @@ const X0 = -110, Y0 = 2, TG = 0.48, TH = Math.atan(TG), CS = Math.cos(TH), SN = 
 const XC0 = 44, V = 2.0;                       // вагон: старт и скорость (м/с)
 const P = 2 * Math.PI * 0.3 / 10;              // шаг рейки = шаг шестерни (r 0.3, 10 зубьев)
 const RP = 0.3, GZ = 0.44, GY = 0.27;          // шестерня: радиус, смещение от оси рейки, высота
-const ZS = 4.6, TX0 = 12, TX1 = 26;            // запасной путь и сдвижной участок (локальный x)
+const ZS = 4.6, TX0 = 182, TX1 = 196;            // запасной путь и сдвижной участок (локальный x)
 const trackY = (x) => Y0 + (x - X0) * TG;
 const loc = (lx, ly = 0, z = 0) => [X0 + lx * CS - ly * SN, Y0 + lx * SN + ly * CS, z];
 export const xcAt = (t) => XC0 + V * t;
@@ -29,7 +29,7 @@ const XT = X0 + LT * CS; // верх пути (≈126)
 const base = (x) => x < X0 ? lerp(1.2, trackY(X0) - 0.6, sm((x - X0 + 22) / 22)) : x < XT ? trackY(x) - 0.6 : trackY(XT) - 0.6 + 2 * sm((x - XT) / 12);
 export function S(x, z) {
   const b = base(x), n = vnoise(x * 0.05, 3, z * 0.05) - 0.5, n2 = vnoise(x * 0.17, 7, z * 0.17) - 0.5;
-  const flat = x < X0 + 40 ? 7.5 : 4.2; // у сдвижного участка полка шире (там запасной путь)
+  const lx0 = (x - X0) / CS, flat = lx0 > TX0 - 16 && lx0 < TX1 + 16 ? 7.5 : 4.2; // у сдвижного участка полка шире (там запасной путь)
   let h;
   if (z < -4.2) { const d = -z - 4.2; h = b + d * 0.75 * (0.6 + 0.4 * sm((x + 60) / 80)) + 6 * n * sm(d / 8) + 2.2 * n2 * sm(d / 4); }
   else if (z > flat) { const d = z - flat; h = b - d * 0.42 + 4 * n * sm(d / 10) + 1.4 * n2 * sm(d / 4); h = Math.max(h, x < -125 ? -3 : 0.9 + 1.5 * n); }
@@ -111,7 +111,7 @@ export function build(scene, sky) {
       add(blob(1, 400 + i, 0.15, 1.3, w * 0.42, h * 0.32, w * 0.34, 1), 'snowP', x + w * 0.02, -10 + h * 0.8, z + w * 0.05, {cast: false, recv: false}); } }
   // скалы-«зубы» Пилатуса и камни
   { const r = rnd(23); for (const [x, z, s] of [[150, -40, 9], [140, -48, 7], [162, -34, 6], [104, -70, 7], [118, -62, 5]]) add(blob(s, 50 + x, 0.3, 1.1, 0.8, 1.6, 0.8, 1), 'rockP', x, S(x, z) + s * 0.6, z, {cast: true});
-    for (let i = 0; i < 70; i++) { const x = lerp(-100, 140, r()), z = r() > 0.5 ? lerp(-60, -6, r()) : lerp(9, 50, r()); const s = 0.5 + r() * 1.8; add(blob(s, 90 + i, 0.3, 1.3, 1.2, 0.7, 1), r() > 0.5 ? 'rockP' : 'rockD', x, S(x, z) - 0.15, z, {rot: [0, r() * 6, 0]}); } }
+    for (let i = 0; i < 70; i++) { const x = lerp(-100, 140, r()), z = r() > 0.5 ? lerp(-60, -6, r()) : lerp(9, 50, r()); if (z > 0 && x > X0 + (TX0 - 30) * CS) continue; const s = 0.5 + r() * 1.8; add(blob(s, 90 + i, 0.3, 1.3, 1.2, 0.7, 1), r() > 0.5 ? 'rockP' : 'rockD', x, S(x, z) - 0.15, z, {rot: [0, r() * 6, 0]}); } }
   // ели ниже границы леса
   { const r = rnd(41); let n = 0; for (let i = 0; i < 3000 && n < 150; i++) { const x = lerp(-150, 60, r()), z = lerp(-90, 60, r()); if (z > -10 && z < 20 && x > X0 - 6) continue; if (z > 0 && x < X0 + 70 && x > X0 - 30) continue; if (x < -118 && z > -40) continue;
       const y = S(x, z); if (y > 55 || y < 1) continue; fir(x, y - 0.1, z, 1.6 + r() * 1.6, y > 40); n++; } }
@@ -131,8 +131,8 @@ export function build(scene, sky) {
     const tg = mergeGeometries(gs); add(tg, 'rackC', 0, 0, 0, o);
   };
   // основной путь (с разрывом на сдвижной участок), запасной путь рядом
-  track(0, -4, TX0 - 0.05); track(0, TX1 + 0.05, LT + 4); track(ZS, -4, TX0 - 0.05); track(ZS, TX1 + 0.05, 36);
-  box(3.0, 1.2, 3.0, 'bed', 37.5, -0.6, ZS, Pa({r: 0.05})); box(0.2, 0.9, 2.2, 'carD', 36.2, 0.45, ZS, Pa({r: 0.03})); // упор в конце запасного
+  track(0, -4, TX0 - 0.05); track(0, TX1 + 0.05, LT + 4); track(ZS, TX0 - 6, TX0 - 0.05); track(ZS, TX1 + 0.05, TX1 + 6);
+  for (const [x, d] of [[TX0 - 7.5, 1], [TX1 + 7.5, -1]]) { box(3.0, 1.2, 3.0, 'bed', x, -0.6, ZS, Pa({r: 0.05})); box(0.2, 0.9, 2.2, 'carD', x + d * 1.3, 0.45, ZS, Pa({r: 0.03})); } // упор в конце запасного
   // яма сдвижного участка
   box(TX1 - TX0 + 0.6, 0.3, ZS + 3.4, 'pit', (TX0 + TX1) / 2, -1.25, ZS / 2, Pa({r: 0.03}));
   for (const s of [-1, 1]) box(TX1 - TX0 + 1.2, 1.0, 0.3, 'bed', (TX0 + TX1) / 2, -0.5, ZS / 2 + s * (ZS / 2 + 1.85), Pa({r: 0.04}));
