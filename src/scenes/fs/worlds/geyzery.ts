@@ -30,7 +30,7 @@ export const CAMS = {
   hook2: {pos: [118, 34, 168], look: [86, 60, 12], fov: 52},
   b5: camJ(JT[0]), b4: camJ(JT[1]), b3: camJ(JT[2]), b2: camJ(JT[3], 2.1, 0.12), b1: {pos: [108, 40, 168], look: [84, 62, 12], fov: 54},
   wide: {pos: [50, 40, 150], look: [-14, 16, 0], fov: 40},
-  fin: {pos: [124, 50, 168], look: [64, 54, 0], fov: 52},
+  fin: {pos: [100, 46, 168], look: [72, 58, 4], fov: 54},
   cover: {pos: [118, 34, 168], look: [86, 60, 12], fov: 52},
 };
 
@@ -74,7 +74,7 @@ export function build(scene, sky) {
     for (let i = 0; i < NC; i++) { const m = add(blob(1, seed + i, 0.14, 1.4), 'spray', 0, 0, 0, {material: j.dark ? colD : colW, cast: false, recv: false}); m.renderOrder = 9; col.push(m); }
     for (let i = 0; i < NM; i++) { const m = add(blob(1, seed + 40 + i, 0.2, 1.5), 'smoke', 0, 0, 0, {material: j.dark && i % 2 ? mistD : mistW, cast: false, recv: false}); m.renderOrder = 10; mist.push(m); }
     for (let i = 0; i < NF; i++) foam.push(add(blob(0.5, seed + 70 + i, 0.18, 1.5), j.dark ? 'mud' : 'spray', 0, 0, 0, {cast: false}));
-    const NR = j.dark ? 16 : 0, rocks = []; for (let i = 0; i < NR; i++) rocks.push(add(blob(0.5 + (i % 4) * 0.25, seed + 90 + i, 0.3, 1.3, 1.2, 0.8, 1), 'stone', 0, 0, 0, {}));
+    const NR = j.dark ? 16 : 0, rocks = []; for (let i = 0; i < NR; i++) rocks.push(add(blob(1.0 + (i % 4) * 0.45, seed + 90 + i, 0.3, 1.3, 1.2, 0.8, 1), 'stone', 0, 0, 0, {}));
     jets[j.key] = (h, t) => {
       const on = h > 0.3, H = h, w0 = j.w0, w1 = 0.7 + 0.03 * j.h + (j.dark ? 1.5 : 0);
       col.forEach((m, i) => { const u = (i + 0.5) / NC, wv = 1 + 0.15 * Math.sin(t * 8 + i * 1.7);
