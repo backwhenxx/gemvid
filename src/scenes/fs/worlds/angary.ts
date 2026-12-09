@@ -23,7 +23,7 @@ export const CAMS = {
   c4: {pos: [-74, 9, 12], look: [-90, 4, -30], fov: 40},
   c3: {pos: [-32, 11, 34], look: [-50, 1.5, -10], fov: 40},
   c2: {pos: [30, 30, 22], look: [-8, 0, -78], fov: 40},
-  c1: {pos: [74, 13, 36], look: [52, 1.5, -22], fov: 40},
+  c1: {pos: [64, 12, 36], look: [47, 1.5, -14], fov: 40},
   c1b: {pos: [80, 34, 52], look: [55, 0, -36], fov: 40},
   cw: {pos: [-10, 70, 95], look: [-25, 0, -50], fov: 40},
   end: {pos: [-14, 82, 118], look: [-28, 0, -55], fov: 40},
@@ -86,10 +86,9 @@ export function build(scene, sky) {
     add(new THREE.CircleGeometry(AR, 32, 0, Math.PI), 'silver', AX, 0, z0, {material: DS('silver')});
     box(2 * AR - 0.6, 0.3, L - 0.6, 'sandB', AX, 0.2, zc, {mat: {emissive: 1, ei: 0.12}, cast: false});
     const lg = new THREE.Mesh(new THREE.CircleGeometry(4.2, 20), M('lagoon', {water: 1, opacity: 0.92, smooth: true, emissive: 1, ei: 0.25})); lg.geometry.rotateX(-Math.PI / 2); lg.scale.set(1.1, 1, 1.7); lg.position.set(AX + 2.5, 0.42, -36); lg.renderOrder = 5; scene.add(lg); }
-  const cap4 = add(new THREE.CircleGeometry(AR, 32, 0, Math.PI), 'silver', AX, 0, FZ, {material: (() => { const m = DS('silver'); m.transparent = true; return m; })()});
+  const cap4 = add(new THREE.CircleGeometry(AR, 32, 0, Math.PI), 'silver', AX, 0, FZ, {material: DS('silver')});
   const capRibs = []; for (let k = 1; k < 6; k++) capRibs.push(box(0.2, Math.sqrt(AR * AR - (k * 3.5 - AR) ** 2) * 0.98, 0.2, 'ribs', AX - AR + k * 3.5, Math.sqrt(AR * AR - (k * 3.5 - AR) ** 2) * 0.49, FZ + 0.2, {cast: false}));
-  capRibs.forEach((m) => { m.material = m.material.clone(); m.material.transparent = true; });
-  function palm(x, y, z, h, a, parent) { const g = new THREE.Group(); g.position.set(x, y, z); scene.add(g);
+    function palm(x, y, z, h, a, parent) { const g = new THREE.Group(); g.position.set(x, y, z); scene.add(g);
     K.tube([[0, 0, 0], [0.15, h * 0.5, 0.05], [0.45, h, 0.1]], 0.12, 'trunk', {n: 8, rs: 6, parent: g});
     for (let i = 0; i < 7; i++) { const b = i / 7 * Math.PI * 2 + a; const lf = box(1.8, 0.06, 0.45, 'palmLeaf', 0.45 + Math.cos(b) * 0.8, h - 0.2, 0.1 + Math.sin(b) * 0.8, {parent: g, r: 0.02, mat: {emissive: 1, ei: 0.12}}); lf.rotation.set(0, -b, -0.45); }
     return g; }
@@ -178,8 +177,8 @@ export function build(scene, sky) {
     tugs.forEach((g, i) => { const s = g.userData.s, tz = zS + 15 + 5 + (i ? 1.5 : 0); g.position.set(MX + s * 2.2, -0.05 * 0 + 0.0 + 0.02 * Math.sin(t * 1.3 + i), tz); g.visible = zS > -32;
       const a = new THREE.Vector3(MX + s * 1.2, 0.6, zS + 15), b = new THREE.Vector3(g.position.x, -0.2, tz - 1.0); const m = ropes[i]; m.position.copy(a).add(b).multiplyScalar(0.5); m.lookAt(b); m.scale.z = a.distanceTo(b); m.visible = g.visible; });
     // 4
-    const c4 = sm(q.c4 ?? 0); cap4.material.opacity = 1 - 0.92 * c4; cap4.material.depthWrite = c4 < 0.5; cap4.visible = c4 < 0.999; cap4.castShadow = c4 < 0.5;
-    capRibs.forEach((m) => { m.material.opacity = 1 - c4; m.visible = c4 < 0.98; });
+    const c4 = sm(q.c4 ?? 0); cap4.position.y = -(AR + 0.3) * c4; cap4.visible = c4 < 0.999;
+    capRibs.forEach((m) => { m.userData.y0 ??= m.position.y; m.position.y = m.userData.y0 - (AR + 0.3) * c4; m.visible = c4 < 0.999; });
     const p4 = q.p4 ?? 0; palms.forEach((g, i) => { const u = sm((p4 * 1.6 - i / palms.length * 0.6)); g.scale.setScalar(Math.max(0.001, u)); g.visible = u > 0.01; g.rotation.y = 0.05 * Math.sin(t * 0.7 + i); });
     umb.forEach((g, i) => { const u = sm(p4 * 1.4 - i * 0.05); g.scale.setScalar(Math.max(0.001, u)); g.visible = u > 0.01; });
     const b4 = sm(q.bal4 ?? 0); bal.position.set(AX + 3, 2.8 + 4.6 * b4 + 0.1 * Math.sin(t), -30); bal.visible = b4 > 0.01; bal.scale.setScalar(Math.max(0.01, Math.min(1, b4 * 4)));
