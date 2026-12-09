@@ -1,0 +1,83 @@
+[
+ {
+  "file": "snd/amb_eee1249c06.wav",
+  "q": "seagulls",
+  "title": "Seagulls / gaviotas clean wildtrack.WAV",
+  "creator": "Soojay",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Soojay/sounds/462462"
+ },
+ {
+  "file": "snd/amb_b3cdad7ef8.wav",
+  "q": "strong wind",
+  "title": "Strong wind blowing in the plain in Anatolia (Turkey)",
+  "creator": "felix.blume",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/felix.blume/sounds/167684"
+ },
+ {
+  "file": "snd/sfx_b40af8af99.wav",
+  "q": "ship horn",
+  "title": "Cruise Ship Horn, 3x",
+  "creator": "Kinoton",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Kinoton/sounds/352374"
+ },
+ {
+  "file": "snd/sfx_5f59fdb49c.wav",
+  "q": "metal clank",
+  "title": "machete on wood cabinet metal clank clunk.wav",
+  "creator": "rsellick",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/rsellick/sounds/545548"
+ },
+ {
+  "file": "snd/sfx_c206ed1ded.wav",
+  "q": "wind gust",
+  "title": "Wind Gust",
+  "creator": "crashoverride6",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/crashoverride6/sounds/146932"
+ },
+ {
+  "file": "snd/sfx_6a6cd3a5f4.wav",
+  "q": "water gushing",
+  "title": "Water gush; full.wav",
+  "creator": "HonorHunter",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/HonorHunter/sounds/271668"
+ },
+ {
+  "file": "snd/sfx_109c638ec6.wav",
+  "q": "metal creak",
+  "title": "Metal Creak 4.wav",
+  "creator": "ingudios",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/ingudios/sounds/119468"
+ },
+ {
+  "file": "snd/sfx_eb84177561.wav",
+  "q": "underwater bubbles",
+  "title": "SFX_UnderWater",
+  "creator": "Perel",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Perel/sounds/173439"
+ },
+ {
+  "file": "snd/sfx_237239b6f1.wav",
+  "q": "waves crashing",
+  "title": "Deep Atmospheric Wave Crash",
+  "creator": "Beast_Toil",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Beast_Toil/sounds/249414"
+ }
+]
