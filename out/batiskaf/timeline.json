@@ -966,6 +966,14 @@
     ],
     "world": "batiskaf",
     "cont": true,
+    "meterY": 150,
+    "lamp": [
+     0,
+     1,
+     0,
+     0.25
+    ],
+    "meterIn": 1,
     "events": {}
    }
   },
@@ -991,12 +999,7 @@
     "gasT": 1,
     "fill": 1,
     "crack": 1,
-    "lamp": [
-     0,
-     1,
-     0.05,
-     0.15
-    ],
+    "lamp": 1,
     "silt": [
      0,
      1,
@@ -1028,6 +1031,7 @@
     ],
     "world": "batiskaf",
     "cont": true,
+    "meterY": 150,
     "events": {}
    }
   },
@@ -1073,6 +1077,8 @@
     ],
     "world": "batiskaf",
     "cont": true,
+    "meterY": 150,
+    "meterOut": 1,
     "events": {}
    }
   },
