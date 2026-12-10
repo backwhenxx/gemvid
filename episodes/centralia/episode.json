@@ -1,0 +1,599 @@
+{
+ "title": "Этот город горит под землёй уже 60 лет",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "wind countryside ambience",
+   "from": 0,
+   "to": 65,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Город",
+   "*горит*",
+   "под землёй"
+  ],
+  "sub": "Сентрейлия, США: с 1962 года",
+  "fs": {
+   "world": "centralia",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "dusk",
+   "t": 3,
+   "ff": 1,
+   "sk": 1,
+   "dm": 1,
+   "sh": 1,
+   "hw": 1,
+   "gt": 0.6,
+   "pf": 0
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот город горит под землёй",
+   "props": {
+    "world": "centralia",
+    "tod": "dusk",
+    "cont": false,
+    "orbit": "hook",
+    "hook": {
+     "lines": [
+      "ГОРОД",
+      "*ГОРИТ*",
+      "ПОД ЗЕМЛЁЙ"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 120
+    },
+    "ff": 1,
+    "sk": 1,
+    "dm": 1,
+    "sh": 1,
+    "hw": 1,
+    "gt": 0.6,
+    "pf": 0,
+    "sounds": [
+     {
+      "q": "fire crackling",
+      "at": 0.05,
+      "volume": 0.06,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "уже шестьдесят лет!",
+   "props": {
+    "world": "centralia",
+    "tod": "dusk",
+    "cont": false,
+    "cam": [
+     "wide",
+     "cut"
+    ],
+    "ff": 1,
+    "sk": 1,
+    "dm": 1,
+    "sh": 1,
+    "hw": 1,
+    "gt": 0.6,
+    "pf": 0,
+    "banner": "горит с 1962 года",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "deep rumble",
+      "at": 0.1,
+      "volume": 0.08,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сентрейлия, Пенсильвания, тысяча девятьсот шестьдесят второй. Полторы тысячи жителей, церковь, заправка.",
+   "props": {
+    "world": "centralia",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "high",
+     "town"
+    ],
+    "car": [
+     -40,
+     34
+    ],
+    "banner": "Сентрейлия, США, 1962",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "украинская церковь",
+      "t": "church",
+      "dx": -160,
+      "dy": -220,
+      "at": 0.6,
+      "end": 1
+     },
+     {
+      "s": "заправка",
+      "t": "station",
+      "dx": 170,
+      "dy": -230,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "old car passing",
+      "at": 0.1,
+      "volume": 0.08,
+      "len": 3
+     },
+     {
+      "q": "church bell",
+      "at": 0.6,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Под домами — пласт угля и старые шахты.",
+   "props": {
+    "world": "centralia",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "town",
+     "cut"
+    ],
+    "car": 34,
+    "tags": [
+     {
+      "s": "пласт угля",
+      "t": "seam",
+      "dx": -150,
+      "dy": -230,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "старые штреки",
+      "t": "gal",
+      "dx": 170,
+      "dy": 200,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "pickaxe mine",
+      "at": 0.5,
+      "volume": 0.06,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В мае на свалке в заброшенном карьере жгут мусор. Огонь уходит в щель — прямо в пласт.",
+   "props": {
+    "world": "centralia",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "cut",
+     "pitIn"
+    ],
+    "pf": [
+     0,
+     1,
+     0.1,
+     0.45
+    ],
+    "ff": [
+     0,
+     0.04,
+     0.62,
+     0.95
+    ],
+    "banner": "май 1962",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "свалка в старом карьере",
+      "t": "pit",
+      "dx": 170,
+      "dy": -240,
+      "at": 0.15,
+      "end": 0.6
+     },
+     {
+      "s": "щель к пласту",
+      "t": "pit",
+      "dx": 180,
+      "dy": 170,
+      "at": 0.65,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "fire crackling",
+      "at": 0.15,
+      "volume": 0.09,
+      "len": 3
+     },
+     {
+      "q": "fire whoosh",
+      "at": 0.65,
+      "volume": 0.07,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И уголь тлеет. Без пламени, как сигарета. Под землёй — сотни градусов.",
+   "props": {
+    "world": "centralia",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "pitIn",
+     "glowR"
+    ],
+    "pf": [
+     1,
+     0.3
+    ],
+    "ff": [
+     0.04,
+     0.5
+    ],
+    "banner": "под землёй до 480 °C",
+    "bannerAt": 0.62,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "тлеет без пламени",
+      "t": "glow",
+      "dx": 170,
+      "dy": -230,
+      "at": 0.15,
+      "end": 0.6
+     }
+    ],
+    "sounds": [
+     {
+      "q": "embers crackling",
+      "at": 0.1,
+      "volume": 0.07,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Из трещин в огородах идёт дым.",
+   "props": {
+    "world": "centralia",
+    "tod": [
+     "morning",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "glowR",
+     "wide"
+    ],
+    "pf": [
+     0.3,
+     0
+    ],
+    "ff": [
+     0.5,
+     0.56
+    ],
+    "sk": [
+     0,
+     1,
+     0.15,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "дым из трещин",
+      "t": "crack",
+      "dx": -170,
+      "dy": -230,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "steam hiss",
+      "at": 0.3,
+      "volume": 0.06,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Бензин в баке заправки нагревается до семидесяти восьми градусов.",
+   "props": {
+    "world": "centralia",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "wide",
+     "tank"
+    ],
+    "ff": [
+     0.56,
+     0.62
+    ],
+    "sk": 1,
+    "gt": [
+     0,
+     1,
+     0.4,
+     1
+    ],
+    "banner": "бензин в баке: 78 °C (1979)",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "подземный бак",
+      "t": "tank",
+      "dx": -180,
+      "dy": -220,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal creak",
+      "at": 0.5,
+      "volume": 0.06,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А потом земля проваливается: яма глубиной с пятнадцатиэтажный дом.",
+   "props": {
+    "world": "centralia",
+    "tod": "day",
+    "cont": false,
+    "orbit": "mid",
+    "ff": 0.66,
+    "sk": 1,
+    "gt": 1,
+    "sh": [
+     0,
+     1,
+     0.2,
+     0.5
+    ],
+    "banner": "провал около 46 м (1981)",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "ground collapse rumble",
+      "at": 0.18,
+      "volume": 0.12,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тушить дороже, чем уехать. Город выкупают за сорок два миллиона долларов, дома сносят.",
+   "props": {
+    "world": "centralia",
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": false,
+    "cam": [
+     "town",
+     "high"
+    ],
+    "ff": [
+     0.66,
+     0.75
+    ],
+    "sk": 1,
+    "gt": 1,
+    "sh": 1,
+    "dm": [
+     0,
+     1,
+     0.42,
+     1
+    ],
+    "banner": "выкуп — 42 млн $ (1984)",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "house demolition",
+      "at": 0.5,
+      "volume": 0.1,
+      "len": 2.5
+     },
+     {
+      "q": "excavator",
+      "at": 0.75,
+      "volume": 0.05,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Шоссе трескается и дымит. Почтовый индекс отменяют.",
+   "props": {
+    "world": "centralia",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "high",
+     "road"
+    ],
+    "ff": [
+     0.75,
+     0.82
+    ],
+    "sk": 1,
+    "gt": 1,
+    "sh": 1,
+    "dm": 1,
+    "hw": [
+     0,
+     1,
+     0.05,
+     0.5
+    ],
+    "banner": "почтовый индекс отменён — 2002",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "шоссе 61",
+      "t": "road",
+      "dx": -180,
+      "dy": -220,
+      "at": 0.15,
+      "end": 0.55
+     }
+    ],
+    "sounds": [
+     {
+      "q": "asphalt cracking",
+      "at": 0.08,
+      "volume": 0.09,
+      "len": 2
+     },
+     {
+      "q": "rubber stamp",
+      "at": 0.62,
+      "volume": 0.08,
+      "len": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В двадцатом году здесь живут пятеро. А пласт может гореть ещё двести пятьдесят лет.",
+   "props": {
+    "world": "centralia",
+    "tod": [
+     "golden",
+     "dusk"
+    ],
+    "cont": true,
+    "cam": [
+     "road",
+     "wide"
+    ],
+    "ff": [
+     0.82,
+     1,
+     0.4,
+     1
+    ],
+    "sk": 1,
+    "gt": 1,
+    "sh": 1,
+    "dm": 1,
+    "hw": 1,
+    "banner": "2020: 5 жителей",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "гореть ещё до 250 лет",
+      "t": "glow",
+      "dx": 170,
+      "dy": 180,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wind empty town",
+      "at": 0.1,
+      "volume": 0.06,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вы бы остались? Дом бесплатно — но земля под ним горит. Подпишись. Ведь этот город...",
+   "props": {
+    "world": "centralia",
+    "tod": "dusk",
+    "cont": false,
+    "orbit": "fin",
+    "ff": 1,
+    "sk": 1,
+    "dm": 1,
+    "sh": 1,
+    "hw": 1,
+    "gt": 0.6,
+    "pf": 0,
+    "sounds": [
+     {
+      "q": "fire crackling",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ]
+   }
+  }
+ ]
+}
