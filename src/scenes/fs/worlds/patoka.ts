@@ -22,7 +22,7 @@ export const CAMS = {
   pipeV: {pos: [-0.5, 5.8, 9.5], look: [-5, 0.8, -6], fov: 44},
   street: {pos: [6, 6.5, 20], look: [0, 2.3, -1], fov: 42},
   tank: {pos: [5, 7, 12], look: [0, 2.3, 0], fov: 42},
-  seam: {pos: [2.3, 2.9, 4.8], look: [0.6, 2.0, 3.0], fov: 40},
+  seam: {pos: [4.6, 4.3, 9.0], look: [0.8, 2.0, 2.4], fov: 40},
   thaw: {pos: [9, 9, 18], look: [1, 2.2, 0], fov: 44},
   burst: {pos: [6, 8, 13], look: [0, 2.0, 0], fov: 44},
   wide2: {pos: [-7, 12, 25], look: [0, 0.6, -1], fov: 50},
@@ -116,7 +116,7 @@ export function build(scene, sky) {
     // подтёки по шву
     const r = rnd(70 + i); for (let k = 0; k < 2; k++) { const sx = new THREE.Group(); const yy = (1 + Math.floor(r() * 4)) * (H - 0.3) / 6, ang = (r() - 0.5) * D * 0.8;
       sx.position.set(-R + (R + 0.035) * Math.cos(ang), yy, -(R + 0.035) * Math.sin(ang)); sx.rotation.y = ang; pv.add(sx);
-      box(0.012, 1, 0.07, 'molas', 0, -0.5, 0, {parent: sx, cast: false, r: 0.004}); sx.userData.L = Math.min(0.6 + r() * 1.2, yy + 0.25); streaks.push(sx); }
+      box(0.012, 1, 0.13, 'molas', 0, -0.5, 0, {parent: sx, cast: false, r: 0.004}); sx.userData.L = Math.min(0.6 + r() * 1.2, yy + 0.25); streaks.push(sx); }
   }
   // лестница по стенке (неподвижная часть — у основания)
   const roof = new THREE.Group(); roof.position.set(0, H, 0); scene.add(roof);
@@ -213,10 +213,10 @@ export function build(scene, sky) {
       m.position.set(Math.cos(u.a) * rr, y, -Math.sin(u.a) * rr); m.visible = rv > 0.005 && rv < 0.995 && y > 0.05; });
     // поток
     const w = q.w ?? 0, th = q.th ?? 0, cl = sm(q.cl ?? 0);
-    flood.visible = w > 0.003 && cl < 0.97;
+    flood.visible = w > 0.003 && cl < 0.995; const rc = (RM + 1) * (1 - cl);
     if (flood.visible) {
       for (let j = 0; j <= NR; j++) { const r = rAt(j); for (let i = 0; i <= NA; i++) { const a = (i / NA) * Math.PI * 2, x = Math.cos(a) * r, z = -Math.sin(a) * r, k = (j * (NA + 1) + i) * 3;
-        const d = thick(r, a, w, t, th) * (1 - cl), gy = gY(x, z); P[k] = x; P[k + 1] = d > 0.03 ? gy + d : gy - 0.3; P[k + 2] = z; } }
+        const d = thick(r, a, w, t, th) * (cl > 0 ? sm((rc - r + 0.6 * (vnoise(Math.cos(a) * 2, Math.sin(a) * 2, 5) - 0.5)) / 0.6) : 1), gy = gY(x, z); P[k] = x; P[k + 1] = d > 0.03 ? gy + d : gy - 0.3; P[k + 2] = z; } }
       fg.attributes.position.needsUpdate = true; fg.computeVertexNormals(); fg.computeBoundingSphere();
     }
     molM.color.copy(cWet).lerp(cThick, th); molM.roughness = lerp(0.28, 0.85, th);
