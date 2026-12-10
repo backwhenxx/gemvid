@@ -31,7 +31,7 @@ export const CAMS = {
   c5: {pos: [SX[0] + 0.2, 1.55, 2.4], look: [SX[0] - 0.25, 0.85, 0], fov: 40},
   c4: {pos: [SX[1] + 1, 2.4, 11], look: [SX[1], 1.0, 0], fov: 40},
   c3: {pos: [SX[2] + 2, 8, 36], look: [SX[2], 6.3, 0], fov: 40},
-  c2: {pos: [25.5, 7, 46], look: [25, 9, 0], fov: 40},
+  c2: {pos: [25.5, 11, 58], look: [25, 8, 0], fov: 40},
   c2b: {pos: [26, 30, 44], look: [25, 4, -18], fov: 40},
   c1: {pos: [67, 15, 62], look: [66, 14, -2], fov: 40},
   c1b: {pos: [61, 9, 38], look: [61, 8, -3], fov: 40},
@@ -76,8 +76,9 @@ export function build(scene, sky) {
     const tops = []; { const r = rnd(Math.round(x * 7 + 99)); for (let i = 0; i < 6; i++) { const t = add(blob(Math.min(w, d) * (0.12 + 0.06 * r()), i + x, 0.25, 1.4, 1.6, 0.35, 1.3, 1), role, x + (r() - 0.5) * w * 0.6, 0, z + (r() - 0.5) * d * 0.6, {cast: false}); t.visible = false; tops.push(t); } }
     return (k, sq = 1) => {
       const h = Hmax * k * sq; m.visible = h > 0.1; m.scale.y = Math.max(h + 0.05, 0.01); m.position.y = (h - 0.05) / 2;
-      L.forEach((b) => { const y = b.userData.f * Hmax * sq; b.position.y = y; b.visible = y < h - 0.25; });
-      tops.forEach((t) => { t.position.y = h - 0.05; t.visible = h > 0.6; });
+      // полосы и комья не появляются скачком: полосы едут вместе с верхом (доля высоты), комья растут с толщиной слоя
+      L.forEach((b) => { b.position.y = b.userData.f * h; b.scale.y = Math.max(0.01, Math.min(1, h / 1.5)); b.visible = m.visible; });
+      const ts = Math.min(1, h / 1.2); tops.forEach((t) => { t.position.y = h - 0.05 * ts; t.scale.setScalar(Math.max(ts, 0.01)); t.visible = m.visible; });
     };
   };
 
