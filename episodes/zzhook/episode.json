@@ -1,0 +1,158 @@
+{
+ "title": "Корабль в 2000 тонн заходит на мост — а вес моста не меняется",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "river water flowing ambience",
+   "from": 0,
+   "to": 65,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "2000 тонн",
+   "*и ноль веса*"
+  ],
+  "sub": "как устроен водный мост",
+  "fs": {
+   "world": "vodmost",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3,
+   "bx": -2,
+   "cut": 0
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "По этому мосту плывёт баржа — прямо над другой рекой.",
+   "props": {
+    "world": "vodmost",
+    "tod": "day",
+    "cont": false,
+    "bx": [
+     -10,
+     -2
+    ],
+    "cut": 0,
+    "tags": [],
+    "sounds": [
+     {
+      "q": "ship horn",
+      "at": 0.1,
+      "volume": 0.04,
+      "len": 2.2
+     }
+    ],
+    "orbit": {
+     "c": [
+      0,
+      6.5,
+      0
+     ],
+     "r": [
+      34,
+      22
+     ],
+     "h": [
+      14,
+      7
+     ],
+     "a": [
+      -70,
+      40
+     ],
+     "fov": 42,
+     "lift": 0.5
+    },
+    "hook": {
+     "lines": [
+      "ЗАЧЕМ",
+      "*КОРАБЛЬ*",
+      "НА МОСТУ?"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 120
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Она весит две тысячи тонн. Но мост не тяжелеет ни на грамм.",
+   "props": {
+    "world": "vodmost",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "hook2",
+     "gauge"
+    ],
+    "bx": [
+     -2,
+     0
+    ],
+    "cut": 0,
+    "banner": "баржа 2000 т — вес моста +0 г",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "нагрузка не растёт",
+      "t": "gauge",
+      "dx": 140,
+      "dy": 220,
+      "at": 0.5,
+      "end": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это Магдебургский водный мост: почти километр длины и сто тридцать тысяч тонн воды.",
+   "props": {
+    "world": "vodmost",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "gauge",
+     "wide"
+    ],
+    "bx": 0,
+    "cut": 0,
+    "banner": "Магдебург: 918 м, 130 000 т воды",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "стальной жёлоб",
+      "t": "bridge",
+      "dx": 120,
+      "dy": -230,
+      "at": 0.45,
+      "end": 1.0
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wind gust",
+      "at": 0.15,
+      "volume": 0.03,
+      "len": 2.5
+     }
+    ]
+   }
+  }
+ ]
+}

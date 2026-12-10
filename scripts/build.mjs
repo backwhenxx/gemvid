@@ -328,6 +328,7 @@ const total = scenes[scenes.length - 1].end;
 await makeSfx();
 const sfx = []; // стартовый «тук/бульк» убран (Денис 27.11)
 scenes.forEach((s, i) => {
+  if (s.props?.orbit) sfx.push({file: 'sfx/whoosh.wav', at: s.start + 0.02, volume: 0.32}); // облёт-хук «вшух»
   if (i === 0) return;
   if (s.type === 'outro') {
     sfx.push({file: 'sfx/riser.wav', at: Math.max(0, s.start - 1.55), volume: 0.18}, {file: 'sfx/tuk.wav', at: s.start, volume: 0.5});

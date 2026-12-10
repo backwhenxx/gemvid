@@ -141,16 +141,16 @@ export const P = {
       gl_FragColor = vec4(col, 1.); }` }),
 
   // акварель + карандаш в альбоме
-  watercolor: (o = {}) => ({ u: { uPaper: C3(o.paper ?? '#fbf6ea'), uPencil: C3(o.pencil ?? '#3c3b46'), uBorder: o.border ?? 1, uWash: o.wash ?? 0.2, uBl: o.bloomy ?? 0.22 }, f: /* glsl */`
-    uniform vec3 uPaper, uPencil; uniform float uBorder, uWash, uBl;
+  watercolor: (o = {}) => ({ u: { uPaper: C3(o.paper ?? '#fbf6ea'), uPencil: C3(o.pencil ?? '#3c3b46'), uBorder: o.border ?? 1, uWash: o.wash ?? 0.2, uBl: o.bloomy ?? 0.22, uSp: o.spots ?? 1 }, f: /* glsl */`
+    uniform vec3 uPaper, uPencil; uniform float uBorder, uWash, uBl, uSp;
     void main(){ vec2 fc = vUv*uRes/uS;
-      vec2 uvb = vUv + (vec2(fbm(fc/55.), fbm(fc/55.+5.))-.5)*7.*uS/uRes;
+      vec2 uvb = vUv + (vec2(fbm(fc/55.), fbm(fc/55.+5.))-.5)*(1.5+5.5*uSp)*uS/uRes;
       vec3 c = texture2D(tDiffuse, uvb).rgb; c = sat(c, 1.18); c = mix(c, vec3(1.), uWash);
-      float pig = fbm(fc/160.+2.); c = mix(c, c*c*1.08, 0.1*pig); // пятна пигмента — едва заметно (Денис 18.11: «потёртость»)
-      float bloomy = fbm(fc/75.+11.); c = mix(c, vec3(1.), uBl*smoothstep(.55,.8,bloomy));
+      float pig = fbm(fc/160.+2.); c = mix(c, c*c*1.08, 0.1*pig*uSp); // пятна пигмента — едва заметно (Денис 18.11: «потёртость»)
+      float bloomy = fbm(fc/75.+11.); c = mix(c, vec3(1.), uBl*uSp*smoothstep(.55,.8,bloomy));
       float e = edgeAt(uvb, 2.2*uS, 0.012, 0.6);
       c *= 1. - 0.2*e;
-      float gran = paperTex(fc); c *= 0.975 + 0.04*gran; // зерно бумаги — мягко
+      float gran = paperTex(fc); c *= mix(1., 0.975 + 0.04*gran, uSp); // зерно бумаги — мягко (spots: 0 — чисто)
       vec2 q = min(vUv, 1.-vUv); float d = min(q.x, q.y*uRes.y/uRes.x) + (fbm(fc/80.+1.)-.5)*0.075 + (fbm(fc/14.)-.5)*0.012;
       float m = mix(1., smoothstep(0.03, 0.062, d), uBorder);
       float rim = smoothstep(0.03,0.062,d)*(1.-smoothstep(0.062,0.11,d))*uBorder; c *= 1.-0.12*rim;
@@ -160,6 +160,14 @@ export const P = {
       float pen = clamp(p1*0.85 + p2*0.45, 0., 1.)*(0.55+0.45*gran)*mix(0.35,1.,m);
       col = mix(col, uPencil, pen*0.8);
       gl_FragColor = vec4(col, 1.); }` }),
+
+  // смаз движения вдоль экрана (облёт-хук): uDir — сдвиг за выдержку в пикселях
+  mblur: () => ({ u: { uDir: new THREE.Vector2(0, 0) }, f: /* glsl */`
+    uniform vec2 uDir;
+    void main(){ vec2 st = uDir/uRes; if (dot(uDir,uDir) < 1.) { gl_FragColor = texture2D(tDiffuse, vUv); return; }
+      vec3 c = vec3(0.); float w = 0.;
+      for (int i = 0; i < 16; i++){ float t = float(i)/15. - .5; float k = 1. - abs(t); c += texture2D(tDiffuse, clamp(vUv + st*t, 0.001, 0.999)).rgb*k; w += k; }
+      gl_FragColor = vec4(c/w, 1.); }` }),
 
   // ризограф: четыре краски внахлёст, растр, несовмещение, зерно
   riso: (o = {}) => ({ u: { uPaper: C3(o.paper ?? '#f3ead8'), uY: C3(o.y ?? '#ffd23c'), uM: C3(o.m ?? '#ff5a52'), uC: C3(o.c ?? '#1f9bb0'), uK: C3(o.k ?? '#23264d'), uDot: o.dot ?? 6.5 }, f: /* glsl */`

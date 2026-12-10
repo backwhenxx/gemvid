@@ -8,9 +8,11 @@ import {ThreeCanvas} from '@remotion/three';
 import {useFrame, useThree} from '@react-three/fiber';
 import {loadFont} from '@remotion/google-fonts/Comfortaa';
 import {loadFont as loadSerif} from '@remotion/google-fonts/PTSerif';
+import {loadFont as loadHook} from '@remotion/google-fonts/RussoOne';
 import type {SceneProps} from '../../Short';
 import {camBetween, Pose} from '../../lib/camPath';
-import {Pipeline} from './post';
+import {Pipeline, P as POST} from './post';
+const MBLUR = () => POST.mblur();
 import {makeRig, passes as makePasses} from './look';
 import * as teplo from './worlds/teplo';
 import * as yama from './worlds/yama';
@@ -109,6 +111,7 @@ import * as vint from './worlds/vint';
 
 const {fontFamily: ROUND} = loadFont('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: SERIF} = loadSerif('italic', {weights: ['400'], subsets: ['cyrillic', 'latin']});
+const {fontFamily: HOOK} = loadHook('normal', {weights: ['400'], subsets: ['cyrillic', 'latin']});
 const WORLDS: Record<string, any> = {teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, fontany, funikuler, polder, dok, razvod, akveduk, kolokola, kolesa, peshchery, meteority, kesson, snegpushka, gaes, paternoster, avsezd, seysmo, taran, kran, gorki, kanatka, nizina, kruche, skaly, holod, dyry, kyariz, neftbak, solbash, zimnik, kopenhill, gigant, podlodki, dyuny, izverzh, gory, vodmost, avtobashnya, batiskaf, kering, pilatus, vint, angary, geyzery, flagi, sneg, drevnie};
 // размер кадра берётся из композиции: Short 1080×1920, Long 1920×1080
 const SS = 2;
@@ -117,11 +120,27 @@ const ease = (x: number) => x * x * (3 - 2 * x);
 // число или [от, до] или [от, до, p0, p1] — меняется на участке сцены p0..p1
 const range = (v: any, p: number, d = 0) => (Array.isArray(v) ? v[0] + (v[1] - v[0]) * ease(clamp01(v.length > 2 ? (p - v[2]) / Math.max(1e-6, v[3] - v[2]) : p)) : v ?? d);
 // всё числовое в props (кроме служебного) уходит в мир как параметр кадра
-const RESERVED = new Set(['fovK', 'camDur', 'bannerAt', 'bannerEnd', 'bannerY', 'bannerSize', 'rank', 'rankAt', 'rankKeep', 'rankOut', 'rankY', 'rankSize', 'meterIn', 'meterOut', 'meterY']);
+const RESERVED = new Set(['orbit', 'hook', 'fovK', 'camDur', 'bannerAt', 'bannerEnd', 'bannerY', 'bannerSize', 'rank', 'rankAt', 'rankKeep', 'rankOut', 'rankY', 'rankSize', 'meterIn', 'meterOut', 'meterY']);
 const isNum = (v: any) => typeof v === 'number' || (Array.isArray(v) && v.length > 0 && v.every((x) => typeof x === 'number'));
 
 // камера мира может быть функцией глобального времени t (едет вместе с движущимся предметом)
+// Облёт-хук (Денис 10.12): камера «вшух» облетает главный предмет, как профессиональная съёмка.
+// orbit: {c:[x,y,z] центр, r:[r0,r1] радиус, h:[h0,h1] высота над центром, a:[deg0,deg1] угол (0 = со стороны +z), fov, at:[p0,p1]}
+// Скорость: быстрый разгон и мягкая посадка (без рывка в конце). Вне участка at — обычная камера cam.
+const whip = (x: number) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+const orbitAt = (o: any, p: number) => {
+  const k = whip(clamp01(o.at ? (p - o.at[0]) / Math.max(1e-6, o.at[1] - o.at[0]) : p));
+  const L = (v: any, d: number) => (Array.isArray(v) ? v[0] + (v[1] - v[0]) * k : v ?? d);
+  const a = (L(o.a, 0) * Math.PI) / 180, r = L(o.r, 20), h = L(o.h, 6);
+  const c = o.c;
+  return {pos: [c[0] + r * Math.sin(a), c[1] + h, c[2] + r * Math.cos(a)], look: [c[0], c[1] + L(o.lift, 0), c[2]], fov: L(o.fov, 40)};
+};
 const poseOf = (W: any, P: any, p: number, t = 0) => {
+  if (P.orbit) {
+    const o = typeof P.orbit === 'string' ? W.ORBITS[P.orbit] : P.orbit;
+    const pz = orbitAt(o, p);
+    return camBetween(pz, pz, 0);
+  }
   const C: Record<string, any> = W.CAMS;
   const g = (n: string) => (typeof C[n] === 'function' ? C[n](t) : C[n]);
   const a = g(P.cam[0]), b = g(P.cam[1] ?? P.cam[0]);
@@ -145,7 +164,10 @@ const World: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
     const near = Wm.NEAR ?? 3;
     const camera = new THREE.PerspectiveCamera(40, SW / SH, near, 600);
     const pipe = new Pipeline(gl, SW, SH, near, 600, SS);
-    return {scene, sky, setTod, w, camera, pipe, passes: makePasses()};
+    const passes = makePasses();
+    const mb = P.orbit ? MBLUR() : null;
+    if (mb) (passes as any[]).splice(1, 0, mb); // смаз движения только в сценах с облётом
+    return {scene, sky, setTod, w, camera, pipe, passes, mb, prevYaw: null as null | number};
   }, []);
   useFrame(() => {
     const p = clamp01(frame / life);
@@ -179,6 +201,19 @@ const World: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
       }
     }
     S.w.animate(q);
+    if (S.mb) {
+      // смаз по горизонтали ∝ скорости поворота камеры (выдержка 180°), не больше 70 px
+      const o = typeof P.orbit === 'string' ? Wm.ORBITS[P.orbit] : P.orbit;
+      const d = 0.5 / life;
+      const a0 = orbitAt(o, clamp01(p - d)), a1 = orbitAt(o, clamp01(p + d));
+      const yaw = (v: number[]) => Math.atan2(v[0] - o.c[0], v[2] - o.c[2]);
+      let dy = yaw(a1.pos) - yaw(a0.pos);
+      if (dy > Math.PI) dy -= 2 * Math.PI;
+      if (dy < -Math.PI) dy += 2 * Math.PI;
+      const fpx = SH / 2 / Math.tan((cam.fov * Math.PI) / 360);
+      const len = Math.max(-70, Math.min(70, dy * fpx * 0.5));
+      S.pipe.mat(S.mb).uniforms.uDir.value.set(len, 0);
+    }
     S.pipe.render(S.scene, cam, S.sky, S.passes, q.t, true);
   }, 1);
   return null;
@@ -241,6 +276,40 @@ const Tags: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
   );
 };
 
+
+// Кинетический заголовок-хук (Денис 10.12): слова вылетают по одному с отскоком, *слово* переливается цветами.
+// hook: {lines: ['ЧТО БУДЕТ,', 'ЕСЛИ *ТУДА*', 'УПАДЁШЬ?'], at: 0, end: 1, y: 330, size: 118, step: 4}
+const HOOK_COLORS = ['#FFD54A', '#FF7A3D', '#FFFFFF', '#7FD8FF'];
+const HookTitle: React.FC<{H: any; life: number}> = ({H, life}) => {
+  const frame = useCurrentFrame();
+  const at = (H.at ?? 0) * life, end = (H.end ?? 1) * life, step = H.step ?? 4, size = H.size ?? 118;
+  const out = 1 - clamp01((frame - end + 6) / 6);
+  if (frame < at || out <= 0) return null;
+  let n = 0;
+  return (
+    <div style={{position: 'absolute', left: 40, right: 40, top: H.y ?? 330, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: size * 0.08, opacity: out}}>
+      {H.lines.map((ln: string, li: number) => (
+        <div key={li} style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: size * 0.28}}>
+          {ln.split(' ').map((w0: string, wi: number) => {
+            const hot = /^\*.*\*[,.?!…]*$/.test(w0);
+            const w = w0.replace(/\*/g, '');
+            const f = frame - at - step * n++;
+            if (f < 0) return <span key={wi} style={{visibility: 'hidden', fontFamily: HOOK, fontSize: size}}>{w}</span>;
+            const k = clamp01(f / 7);
+            const sc = k < 1 ? 0.3 + 0.7 * k + Math.sin(k * Math.PI) * 0.35 : 1 + 0.03 * Math.sin(f * 0.25);
+            const col = hot ? HOOK_COLORS[Math.floor(f / 5) % HOOK_COLORS.length] : wi % 2 ? '#FFFFFF' : '#FFD54A';
+            return (
+              <span key={wi} style={{display: 'inline-block', fontFamily: HOOK, fontSize: size * (hot ? 1.12 : 1), lineHeight: 1.05, color: col, textTransform: 'uppercase',
+                WebkitTextStroke: `${Math.round(size * 0.11)}px #1b1410`, paintOrder: 'stroke fill', textShadow: `0 ${size * 0.07}px 0 rgba(0,0,0,0.45)`,
+                transform: `scale(${sc}) rotate(${(1 - k) * (wi % 2 ? 8 : -8)}deg)`, opacity: clamp01(f / 3)}}>{w}</span>
+            );
+          })}
+        </div>
+      ))}
+    </div>
+  );
+};
+
 export const FsScene: React.FC<SceneProps> = ({scene, durationInFrames, life: lifeIn}) => {
   const P = scene.props;
   const frame = useCurrentFrame();
@@ -273,6 +342,7 @@ export const FsScene: React.FC<SceneProps> = ({scene, durationInFrames, life: li
           {P.meter}
         </div>
       ) : null}
+      {P.hook ? <HookTitle H={P.hook} life={life} /> : null}
       {P.banner ? (
         <div style={{position: 'absolute', left: 50, right: 50, top: P.bannerY ?? 300, display: 'flex', justifyContent: 'center', opacity: bIn * bOut, transform: `scale(${0.85 + 0.15 * bIn})`}}>
           <div style={{textAlign: 'center', fontFamily: ROUND, fontWeight: 700, fontSize: P.bannerSize ?? 62, lineHeight: 1.15, whiteSpace: 'pre-line', color: '#FFD54A', WebkitTextStroke: '8px #2a1f00', paintOrder: 'stroke fill', textTransform: 'uppercase', padding: '14px 30px', borderRadius: 28, background: 'rgba(10,22,34,0.55)'}}>
