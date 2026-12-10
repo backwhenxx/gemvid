@@ -288,7 +288,7 @@ const HookTitle: React.FC<{H: any; life: number}> = ({H, life}) => {
   if (frame < at || out <= 0) return null;
   let n = 0;
   return (
-    <div style={{position: 'absolute', left: 50, right: 50, top: H.y ?? 300, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: size * 0.02, opacity: out}}>
+    <div style={{position: 'absolute', left: 0, right: 0, top: (H.y ?? 300) - size * 0.5, padding: `${size * 0.5}px 50px`, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: size * 0.02, opacity: out, background: 'radial-gradient(ellipse 60% 55% at 50% 50%, rgba(12,16,22,0.42), rgba(12,16,22,0) 100%)'}}>
       {H.lines.map((ln: string, li: number) => (
         <div key={li} style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: size * 0.26}}>
           {ln.split(' ').map((w0: string, wi: number) => {
