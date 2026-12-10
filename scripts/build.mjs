@@ -346,7 +346,7 @@ const snd = await fetchSounds(ep, log);
 scenes.forEach((s) =>
   (s.props.sounds ?? []).forEach((x) => {
     const g = snd[`sfx:${x.q}`];
-    if (g) sfx.push({file: g.file, at: s.start + (x.at ?? 0) * (s.end - s.start), volume: x.volume ?? 0.4});
+    if (g) sfx.push({file: g.file, at: s.start + (x.at ?? 0) * (s.end - s.start), volume: x.volume ?? 0.4, len: x.len ?? 2.5});
   }),
 );
 const ambience = (ep.ambience ?? [])

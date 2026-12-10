@@ -33,7 +33,12 @@ const download = async (item, out, {len, ambient}) => {
   if (!r.ok) throw new Error(`скачивание ${r.status}`);
   fs.writeFileSync(tmp, Buffer.from(await r.arrayBuffer()));
   // в wav 44.1 кГц стерео; разовые звуки — обрезка и мягкий хвост; фон — ровная громкость
-  const af = ambient ? 'loudnorm=I=-23:TP=-3,afade=t=in:d=0.5' : `atrim=0:${len},afade=t=out:st=${Math.max(0, len - 0.3)}:d=0.3,loudnorm=I=-18:TP=-2`;
+  // Денис 10.12: звук не должен резко появляться и обрываться. Сначала громкость, ПОТОМ огибающая
+  // (loudnorm после afade съедал плавность). Тишину в начале срезаем, чтобы звук не «выпрыгивал» с опозданием.
+  const fo = Math.max(0.35, Math.min(1.2, len * 0.4));
+  const af = ambient
+    ? 'loudnorm=I=-23:TP=-3,afade=t=in:d=1.2'
+    : `silenceremove=start_periods=1:start_threshold=-45dB,atrim=0:${len},loudnorm=I=-18:TP=-2,afade=t=in:d=0.08:curve=qsin,afade=t=out:st=${Math.max(0, len - fo).toFixed(2)}:d=${fo.toFixed(2)}:curve=qsin`;
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', tmp, '-ac', '2', '-ar', '44100', '-af', af, ...(ambient ? ['-t', '120'] : []), out]);
   fs.rmSync(tmp);
 };
@@ -48,7 +53,7 @@ export const fetchSounds = async (ep, log = console.log) => {
   for (const w of wants) {
     const key = `${w.ambient ? 'amb' : 'sfx'}:${w.q}`;
     if (got[key]) continue;
-    const file = `snd/${w.ambient ? 'amb' : 'sfx'}_${hash(w.q)}.wav`;
+    const file = `snd/${w.ambient ? 'amb' : 'sfx'}_${hash(`${w.q}|v2|${w.len}`)}.wav`; // v2: плавные края; len в ключе
     const meta = path.join(SND, path.basename(file) + '.json');
     if (fs.existsSync(path.join(ROOT, 'public', file)) && fs.existsSync(meta)) {
       got[key] = JSON.parse(fs.readFileSync(meta, 'utf8'));

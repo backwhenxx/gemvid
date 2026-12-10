@@ -141,13 +141,22 @@ export const Short: React.FC<{timeline: Timeline}> = ({timeline}) => {
         const dur = Math.max(1, Math.round(a.to * fps) - from);
         return (
           <Sequence key={`amb${i}`} from={from} durationInFrames={dur} name="фон" layout="none">
-            <Audio src={staticFile(a.file)} loop volume={(f) => a.volume * Math.min(1, f / 15, (dur - f) / 15)} />
+            <Audio src={staticFile(a.file)} loop volume={(f) => a.volume * Math.min(1, f / 36, (dur - f) / 36)} />
           </Sequence>
         );
       })}
       {timeline.sfx.map((c, i) => (
         <Sequence key={`sfx${i}`} from={Math.max(0, Math.round(c.at * fps))} name="sfx" layout="none">
-          <Audio src={staticFile(c.file)} volume={c.volume} />
+          {/* огибающая: 3 кадра на вход, плавный хвост ~40 % длины — никаких щелчков и обрывов (Денис 10.12) */}
+          <Audio
+            src={staticFile(c.file)}
+            volume={(f) => {
+              const n = Math.round((c.len ?? 0) * fps);
+              const tail = Math.max(10, Math.round(n * 0.4));
+              const out = n > 0 ? Math.max(0, Math.min(1, (n - f) / tail)) : 1;
+              return c.volume * Math.min(1, (f + 1) / 3) * out * out;
+            }}
+          />
         </Sequence>
       ))}
     </AbsoluteFill>

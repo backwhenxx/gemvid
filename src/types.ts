@@ -34,7 +34,7 @@ export type TimedScene = {
   props: Record<string, any>;
 };
 
-export type SfxCue = {file: string; at: number; volume: number};
+export type SfxCue = {file: string; at: number; volume: number; len?: number};
 
 export type Timeline = {
   fps: number;
