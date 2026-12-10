@@ -126,8 +126,8 @@ export function build(scene, sky) {
     cyl(0.03, 0.05, 0.7, 'aspen', 0, 0.35, 0, {parent: g, seg: 5}); add(blob(0.24, 300 + i, 0.2, 1.4), 'sprout', 0.02, 0.78, 0, {parent: g}); add(blob(0.17, 320 + i, 0.2, 1.4), 'sprout', -0.12, 0.6, 0.05, {parent: g}); shoots.push(g); } }
   const proot = new THREE.Group(); proot.position.set(G0 - 1, 0, 0.2); scene.add(proot);
   { const r = rnd(97), L = G1 - G0 + 2, yb = (x) => S(G0 - 1 + x, 0) - 0.95 - 0.12 * Math.sin(x * 0.8);
-    const P = []; for (let i = 0; i <= 24; i++) { const x = i / 24 * L; P.push([x, yb(x), 0]); } tube(P, 0.18, 'root', {parent: proot, n: 120, rs: 6, cast: false});
-    for (let i = 0; i < 16; i++) { const x = 0.6 + i / 15 * (L - 1.2) + (r() - 0.5) * 0.4, yt = S(G0 - 1 + x, 0) - 0.32; tube([[x, yb(x), 0], [x + 0.15, (yb(x) + yt) / 2, 0], [x + 0.05, yt, 0]], 0.06, 'root', {parent: proot, n: 8, rs: 5, cast: false}); }
+    const P = []; for (let i = 0; i <= 24; i++) { const x = i / 24 * L; P.push([x, yb(x), 0]); } tube(P, 0.3, 'root', {parent: proot, n: 120, rs: 6, cast: false});
+    for (let i = 0; i < 16; i++) { const x = 0.6 + i / 15 * (L - 1.2) + (r() - 0.5) * 0.4, yt = S(G0 - 1 + x, 0) - 0.32; tube([[x, yb(x), 0], [x + 0.15, (yb(x) + yt) / 2, 0], [x + 0.05, yt, 0]], 0.1, 'root', {parent: proot, n: 8, rs: 5, cast: false}); }
     for (let i = 0; i < 10; i++) { const x = r() * L, s = r() > 0.5 ? 1 : -1; tube([[x, yb(x), 0], [x + s * 0.5, yb(x) - 0.3, 0], [x + s * 0.9, yb(x) - 0.45, 0]], 0.04, 'root', {parent: proot, n: 6, rs: 5, cast: false}); } }
 
   // фон: ели на заднем склоне, облака
