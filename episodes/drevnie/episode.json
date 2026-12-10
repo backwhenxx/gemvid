@@ -59,7 +59,7 @@
     ],
     "sounds": [
      {
-      "q": "wind rustling leaves",
+      "q": "aspen leaves rustling breeze",
       "at": 0.0,
       "volume": 0.12,
       "len": 3
@@ -343,7 +343,7 @@
     ],
     "sounds": [
      {
-      "q": "wind rustling leaves",
+      "q": "aspen leaves rustling breeze",
       "at": 0.5,
       "volume": 0.1,
       "len": 3
