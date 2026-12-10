@@ -46,9 +46,9 @@ export const CAMS = {
   cover: {pos: [4, 7, 26], look: [-3, 0.5, -8], fov: 44},
 };
 export const ORBITS = {
-  hook: {c: [-2, 0, -10], r: [40, 28], h: [16, 9], a: [-75, 25], fov: 44},
-  mid: {c: [0.4, 0, -11], r: [16, 12], h: [10, 7], a: [40, -40], fov: 46},
-  fin: {c: [-2, 0, -10], r: [26, 38], h: [9, 15], a: [-20, -75], fov: 44},
+  hook: {c: [-2, -2, -6], r: [36, 25], h: [12, 7], a: [-75, 25], fov: 44},
+  mid: {c: [0.4, 0, -11], r: [19, 15], h: [15, 12], a: [40, -40], fov: 46},
+  fin: {c: [-2, -2, -6], r: [24, 36], h: [8, 12], a: [-20, -75], fov: 44},
 };
 
 export function build(scene, sky) {
@@ -82,7 +82,7 @@ export function build(scene, sky) {
     const ya0 = SEAM(ua) - 1.62, ya1 = SEAM(ua) - 0.12, yb0 = SEAM(ub) - 1.62, yb1 = SEAM(ub) - 0.12;
     gp.set([ua, ya0, 0.03, ub, yb0, 0.03, ub, yb1, 0.03, ua, ya0, 0.03, ub, yb1, 0.03, ua, ya1, 0.03], i * 18); }
   const gg = new THREE.BufferGeometry(); gg.setAttribute('position', new THREE.BufferAttribute(gp, 3));
-  const glowM = new THREE.MeshBasicMaterial({color: '#ff6a24', transparent: true, opacity: 0.55, depthWrite: false});
+  const glowM = new THREE.MeshBasicMaterial({color: '#e8642a', transparent: true, opacity: 0.45, depthWrite: false});
   const glow = new THREE.Mesh(gg, glowM); glow.renderOrder = 4; glow.frustumCulled = false; scene.add(glow);
   // угольки по пласту (яркие крапинки), видны за фронтом
   const embers = []; { const r = rnd(31); for (let i = 0; i < 120; i++) { const x = lerp(GX0, GX1, r()); if (GAL.some(([a, b]) => x > a - 0.1 && x < b + 0.1)) continue;
@@ -158,7 +158,7 @@ export function build(scene, sky) {
   const CR = [[-21.5, -10.6], [-15.5, -10.8], [-9, -11.3], [-6.3, -11], [4, -10.6], [10, -11.2], [-1, -23]];
   const cracks = CR.map(([x, z], i) => { const g = new THREE.Group(); g.position.set(x, S(x, z) + 0.07, z); g.rotation.y = hash3(i, 9, 9) * 3; scene.add(g);
     for (let k = 0; k < 3; k++) { const m = box(0.16, 0.03, 1.1, 'crack', (k - 1) * 0.35, 0, (k - 1) * 0.4, {parent: g, r: 0.005, cast: false}); m.rotation.y = (k - 1) * 0.6; } return g; });
-  const crSmoke = CR.map(([x, z]) => smoke(x, S(x, z) + 0.1, z, 6, 0.9));
+  const crSmoke = CR.map(([x, z]) => smoke(x, S(x, z) + 0.1, z, 6, 1.2));
   // провал во дворе: тёмная воронка + край из земли + дым
   const hole = new THREE.Group(); hole.position.set(0.4, S(0.4, -11) + 0.05, -11); scene.add(hole);
   { const m = new THREE.Mesh(new THREE.CircleGeometry(1.4, 18), new THREE.MeshStandardMaterial({color: '#1d1714', flatShading: true, roughness: 1})); m.rotation.x = -Math.PI / 2; m.position.y = 0.02; hole.add(m);
@@ -184,7 +184,7 @@ export function build(scene, sky) {
     pitSmoke.forEach((f) => f(t, pf));
     // фронт тления
     const ff = q.ff ?? 0, xf = fx(ff), n = Math.max(0, Math.min(NQ, Math.floor((xf - GX0) / DXG)));
-    glow.geometry.setDrawRange(0, n * 6); glow.visible = n > 0; glowM.opacity = 0.42 + 0.1 * Math.sin(t * 0.9);
+    glow.geometry.setDrawRange(0, n * 6); glow.visible = n > 0; glowM.opacity = 0.36 + 0.06 * Math.sin(t * 0.9);
     embers.forEach((m) => { const v = m.userData.x < xf; m.visible = v; if (v) m.scale.setScalar(0.85 + 0.2 * Math.sin(t * 1.1 + m.userData.x)); });
     galM.forEach(([cx, m]) => { m.emissiveIntensity = 0.55 * sm((xf - cx) / 3) * (0.85 + 0.15 * Math.sin(t * 0.8 + cx)); });
     const cg = sm(ff * 40); crackGlow.visible = cg > 0.02 || pf > 0.6; crackGlow.scale.y = Math.max(0.001, Math.max(cg, sm((pf - 0.6) / 0.4)));
