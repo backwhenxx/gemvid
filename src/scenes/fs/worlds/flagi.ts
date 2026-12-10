@@ -30,7 +30,7 @@ const cam = (x, y, d, dx = 5, lx = 2) => ({pos: [x + dx, y + 1.5, d], look: [x +
 export const CAMS = {
   hook: {pos: [38, 18.5, 12], look: [31, 18.2, -7], fov: 40},
   hook2: {pos: [40, 15, 26], look: [30, 15, -7], fov: 40},
-  wide: {pos: [24, 13, 54], look: [2, 11, -7], fov: 40},
+  wide: {pos: [36, 14, 52], look: [23, 12, -7], fov: 40},
   b5: cam(-28, 11, 26), b4: cam(-14, 11.5, 26), b3: cam(0, 11.5, 28), b2: cam(14, 12.5, 30, 6, 3), b1: cam(28, 12.5, 30, 6, 2),
   duel: {pos: [21, 15, 50], look: [21, 14.5, -7], fov: 40},
   cover: {pos: [37, 16.5, 18], look: [30.5, 16.5, -7], fov: 40},
