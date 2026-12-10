@@ -47,7 +47,7 @@ export const CAMS = {
 };
 export const ORBITS = {
   hook: {c: [-2, -2, -6], r: [36, 25], h: [12, 7], a: [-75, 25], fov: 44},
-  mid: {c: [0.4, 0, -11], r: [19, 15], h: [15, 12], a: [40, -40], fov: 46},
+  mid: {c: [0.4, 0, -11], r: [11, 8], h: [24, 20], a: [60, -40], fov: 46},
   fin: {c: [-2, -2, -6], r: [24, 36], h: [8, 12], a: [-20, -75], fov: 44},
 };
 
@@ -161,9 +161,9 @@ export function build(scene, sky) {
   const crSmoke = CR.map(([x, z]) => smoke(x, S(x, z) + 0.1, z, 6, 1.2));
   // провал во дворе: тёмная воронка + край из земли + дым
   const hole = new THREE.Group(); hole.position.set(0.4, S(0.4, -11) + 0.05, -11); scene.add(hole);
-  { const m = new THREE.Mesh(new THREE.CircleGeometry(1.4, 18), new THREE.MeshStandardMaterial({color: '#1d1714', flatShading: true, roughness: 1})); m.rotation.x = -Math.PI / 2; m.position.y = 0.02; hole.add(m);
-    const rim = add(new THREE.TorusGeometry(1.45, 0.22, 5, 18), 'topsoil', 0, 0.03, 0, {parent: hole, cast: false}); rim.rotation.x = -Math.PI / 2; rim.scale.z = 0.5;
-    const inner = add(new THREE.CylinderGeometry(1.35, 0.9, 0.5, 18, 1, true), 'clay', 0, -0.2, 0, {parent: hole, cast: false, mat: {side: 2}}); }
+  { const m = new THREE.Mesh(new THREE.CircleGeometry(1.75, 18), new THREE.MeshStandardMaterial({color: '#1d1714', flatShading: true, roughness: 1})); m.rotation.x = -Math.PI / 2; m.position.y = 0.02; hole.add(m);
+    const rim = add(new THREE.TorusGeometry(1.8, 0.24, 5, 18), 'topsoil', 0, 0.03, 0, {parent: hole, cast: false}); rim.rotation.x = -Math.PI / 2; rim.scale.z = 0.5;
+    const inner = add(new THREE.CylinderGeometry(1.7, 1.1, 0.5, 18, 1, true), 'clay', 0, -0.2, 0, {parent: hole, cast: false, mat: {side: 2}}); }
   const holeSmoke = smoke(0.4, 0.3, -11, 7, 1.3);
 
   // ── машина на первой улице
