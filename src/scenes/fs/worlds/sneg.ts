@@ -75,10 +75,11 @@ export function build(scene, sky) {
     const L = lines.map((f) => { const b = box(w + 0.3, 0.16, d + 0.3, lineRole, x, f * Hmax, z, {r: 0.04, cast: false}); b.userData.f = f; b.visible = false; return b; });
     const tops = []; { const r = rnd(Math.round(x * 7 + 99)); for (let i = 0; i < 6; i++) { const t = add(blob(Math.min(w, d) * (0.12 + 0.06 * r()), i + x, 0.25, 1.4, 1.6, 0.35, 1.3, 1), role, x + (r() - 0.5) * w * 0.6, 0, z + (r() - 0.5) * d * 0.6, {cast: false}); t.visible = false; tops.push(t); } }
     return (k, sq = 1) => {
-      const h = Hmax * k * sq; m.visible = h > 0.1; m.scale.y = Math.max(h + 0.05, 0.01); m.position.y = (h - 0.05) / 2;
+      // блок всегда есть: низ на −0.6, верх выходит из-под земли (при k=0 он на 0.2 ниже земли) — без появления скачком
+      const top = -0.2 + (Hmax + 0.2) * k * sq, h = Math.max(top, 0); m.visible = k > 0.001; m.scale.y = top + 0.6; m.position.y = (top - 0.6) / 2;
       // полосы и комья не появляются скачком: полосы едут вместе с верхом (доля высоты), комья растут с толщиной слоя
-      L.forEach((b) => { b.position.y = b.userData.f * h; b.scale.y = Math.max(0.01, Math.min(1, h / 1.5)); b.visible = m.visible; });
-      const ts = Math.min(1, h / 1.2); tops.forEach((t) => { t.position.y = h - 0.05 * ts; t.scale.setScalar(Math.max(ts, 0.01)); t.visible = m.visible; });
+      L.forEach((b) => { b.position.y = b.userData.f * top - 0.4 * (1 - Math.min(1, h / 2)); b.visible = m.visible; });
+      const ts = Math.min(1, h / 1.2); tops.forEach((t) => { t.position.y = top - 0.05 * ts; t.scale.setScalar(Math.max(ts, 0.01)); t.visible = m.visible; });
     };
   };
 
