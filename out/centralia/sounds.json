@@ -1,0 +1,110 @@
+[
+ {
+  "file": "snd/amb_00c9801710.wav",
+  "q": "wind countryside ambience",
+  "title": "Countryside",
+  "creator": "brunoboselli",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/brunoboselli/sounds/458113"
+ },
+ {
+  "file": "snd/sfx_738dc0fdc9.wav",
+  "q": "fire crackling",
+  "title": "Fire Crackling",
+  "creator": "AntumDeluge",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/AntumDeluge/sounds/188038"
+ },
+ {
+  "file": "snd/sfx_6e175ea438.wav",
+  "q": "deep rumble",
+  "title": "Train Passing By 15 Pitch Change Deep Rumble with Horn.mp3",
+  "creator": "FunWithSound",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/FunWithSound/sounds/591883"
+ },
+ {
+  "file": "snd/sfx_e633d963db.wav",
+  "q": "old car passing",
+  "title": "Two cars passing by on a cobblestone road.mp3",
+  "creator": "Prowox010",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Prowox010/sounds/233689"
+ },
+ {
+  "file": "snd/sfx_bd2d3c68c1.wav",
+  "q": "church bell",
+  "title": "Church Bell sound.wav",
+  "creator": "Thejack288",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Thejack288/sounds/153580"
+ },
+ {
+  "file": "snd/sfx_3cb4b1ab08.wav",
+  "q": "pickaxe mine",
+  "title": "Mining with Pick Axe in a group",
+  "creator": "MiraclesHappen",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/MiraclesHappen/sounds/457585"
+ },
+ {
+  "file": "snd/sfx_c1cbc7f30f.wav",
+  "q": "fire whoosh",
+  "title": "Dragon Roar",
+  "creator": "frasbr",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/frasbr/sounds/145729"
+ },
+ {
+  "file": "snd/sfx_9e66513674.wav",
+  "q": "embers crackling",
+  "title": "Bonfire CU with hiss.aif",
+  "creator": "surrey_film",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/surrey_film/sounds/86342"
+ },
+ {
+  "file": "snd/sfx_cc3c2a60ee.wav",
+  "q": "steam hiss",
+  "title": "Steam/hiss",
+  "creator": "wubitog",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/wubitog/sounds/234782"
+ },
+ {
+  "file": "snd/sfx_83c52cd512.wav",
+  "q": "metal creak",
+  "title": "Metal Creak 4.wav",
+  "creator": "ingudios",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/ingudios/sounds/119468"
+ },
+ {
+  "file": "snd/sfx_af9adcecb6.wav",
+  "q": "excavator",
+  "title": "LL-Q150 (fra)-Poslovitch-excavations",
+  "creator": "Speaker: Poslovitch Recorder: Poslovitch",
+  "license": "cc0",
+  "source": "wikimedia_audio",
+  "landing": "https://commons.wikimedia.org/w/index.php?curid=88140596"
+ },
+ {
+  "file": "snd/sfx_3aabc68ce6.wav",
+  "q": "rubber stamp",
+  "title": "LL-Q1860 (eng)-Flame, not lame-rubber stamp",
+  "creator": "Speaker: Flame, not lame Recorder: Flame, not lame",
+  "license": "cc0",
+  "source": "wikimedia_audio",
+  "landing": "https://commons.wikimedia.org/w/index.php?curid=157028816"
+ }
+]
