@@ -8,7 +8,7 @@ import {ThreeCanvas} from '@remotion/three';
 import {useFrame, useThree} from '@react-three/fiber';
 import {loadFont} from '@remotion/google-fonts/Comfortaa';
 import {loadFont as loadSerif} from '@remotion/google-fonts/PTSerif';
-import {loadFont as loadHook} from '@remotion/google-fonts/RussoOne';
+import {loadFont as loadHook} from '@remotion/google-fonts/Oswald';
 import type {SceneProps} from '../../Short';
 import {camBetween, Pose} from '../../lib/camPath';
 import {Pipeline, P as POST} from './post';
@@ -111,7 +111,7 @@ import * as vint from './worlds/vint';
 
 const {fontFamily: ROUND} = loadFont('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: SERIF} = loadSerif('italic', {weights: ['400'], subsets: ['cyrillic', 'latin']});
-const {fontFamily: HOOK} = loadHook('normal', {weights: ['400'], subsets: ['cyrillic', 'latin']});
+const {fontFamily: HOOK} = loadHook('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
 const WORLDS: Record<string, any> = {teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, fontany, funikuler, polder, dok, razvod, akveduk, kolokola, kolesa, peshchery, meteority, kesson, snegpushka, gaes, paternoster, avsezd, seysmo, taran, kran, gorki, kanatka, nizina, kruche, skaly, holod, dyry, kyariz, neftbak, solbash, zimnik, kopenhill, gigant, podlodki, dyuny, izverzh, gory, vodmost, avtobashnya, batiskaf, kering, pilatus, vint, angary, geyzery, flagi, sneg, drevnie};
 // размер кадра берётся из композиции: Short 1080×1920, Long 1920×1080
 const SS = 2;
@@ -277,31 +277,33 @@ const Tags: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
 };
 
 
-// Кинетический заголовок-хук (Денис 10.12): слова вылетают по одному с отскоком, *слово* переливается цветами.
-// hook: {lines: ['ЧТО БУДЕТ,', 'ЕСЛИ *ТУДА*', 'УПАДЁШЬ?'], at: 0, end: 1, y: 330, size: 118, step: 4}
-const HOOK_COLORS = ['#FFD54A', '#FF7A3D', '#FFFFFF', '#7FD8FF'];
+// Заголовок-хук (Денис 10.12: солидно, для взрослых — без мигания и «светофора»).
+// Слова плавно выезжают снизу из-под маски, белые; *слово* — одно акцентное, ровный жёлтый + линия-подчёркивание.
+// hook: {lines: ['ЧТО БУДЕТ,', 'ЕСЛИ *ТУДА*', 'УПАДЁШЬ?'], at: 0, end: 1, y: 300, size: 112, step: 3}
+const easeOut = (x: number) => 1 - Math.pow(1 - clamp01(x), 3);
 const HookTitle: React.FC<{H: any; life: number}> = ({H, life}) => {
   const frame = useCurrentFrame();
-  const at = (H.at ?? 0) * life, end = (H.end ?? 1) * life, step = H.step ?? 4, size = H.size ?? 118;
-  const out = 1 - clamp01((frame - end + 6) / 6);
+  const at = (H.at ?? 0) * life, end = (H.end ?? 1) * life, step = H.step ?? 3, size = H.size ?? 112;
+  const out = 1 - clamp01((frame - end + 8) / 8);
   if (frame < at || out <= 0) return null;
   let n = 0;
   return (
-    <div style={{position: 'absolute', left: 40, right: 40, top: H.y ?? 330, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: size * 0.08, opacity: out}}>
+    <div style={{position: 'absolute', left: 50, right: 50, top: H.y ?? 300, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: size * 0.02, opacity: out}}>
       {H.lines.map((ln: string, li: number) => (
-        <div key={li} style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: size * 0.28}}>
+        <div key={li} style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: size * 0.26}}>
           {ln.split(' ').map((w0: string, wi: number) => {
             const hot = /^\*.*\*[,.?!…]*$/.test(w0);
             const w = w0.replace(/\*/g, '');
             const f = frame - at - step * n++;
-            if (f < 0) return <span key={wi} style={{visibility: 'hidden', fontFamily: HOOK, fontSize: size}}>{w}</span>;
-            const k = clamp01(f / 7);
-            const sc = k < 1 ? 0.3 + 0.7 * k + Math.sin(k * Math.PI) * 0.35 : 1 + 0.03 * Math.sin(f * 0.25);
-            const col = hot ? HOOK_COLORS[Math.floor(f / 5) % HOOK_COLORS.length] : wi % 2 ? '#FFFFFF' : '#FFD54A';
+            const k = easeOut(f / 10);
+            const u = easeOut((f - 8) / 12);
             return (
-              <span key={wi} style={{display: 'inline-block', fontFamily: HOOK, fontSize: size * (hot ? 1.12 : 1), lineHeight: 1.05, color: col, textTransform: 'uppercase',
-                WebkitTextStroke: `${Math.round(size * 0.11)}px #1b1410`, paintOrder: 'stroke fill', textShadow: `0 ${size * 0.07}px 0 rgba(0,0,0,0.45)`,
-                transform: `scale(${sc}) rotate(${(1 - k) * (wi % 2 ? 8 : -8)}deg)`, opacity: clamp01(f / 3)}}>{w}</span>
+              <span key={wi} style={{position: 'relative', display: 'inline-block', overflow: 'hidden', padding: `0 ${size * 0.03}px ${size * 0.08}px`}}>
+                <span style={{display: 'inline-block', fontFamily: HOOK, fontWeight: 700, fontSize: size, lineHeight: 1.08, letterSpacing: size * 0.01, textTransform: 'uppercase',
+                  color: hot ? '#FFD54A' : '#FFFFFF', textShadow: `0 ${size * 0.04}px ${size * 0.12}px rgba(0,0,0,0.55), 0 0 ${size * 0.02}px rgba(0,0,0,0.6)`,
+                  transform: `translateY(${(1 - k) * 105}%)`, opacity: clamp01(f / 4)}}>{w}</span>
+                {hot ? <span style={{position: 'absolute', left: size * 0.03, bottom: size * 0.02, height: size * 0.06, width: `calc((100% - ${size * 0.06}px) * ${u})`, background: '#FFD54A', boxShadow: '0 2px 8px rgba(0,0,0,0.45)'}} /> : null}
+              </span>
             );
           })}
         </div>
