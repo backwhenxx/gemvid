@@ -95,14 +95,7 @@
     "banner": "горит с 1962 года",
     "bannerAt": 0.1,
     "bannerY": 250,
-    "sounds": [
-     {
-      "q": "deep rumble",
-      "at": 0.1,
-      "volume": 0.08,
-      "len": 2
-     }
-    ]
+    "sounds": []
    }
   },
   {
@@ -247,12 +240,6 @@
       "at": 0.15,
       "volume": 0.09,
       "len": 3
-     },
-     {
-      "q": "fire whoosh",
-      "at": 0.65,
-      "volume": 0.07,
-      "len": 1.5
      }
     ]
    }
@@ -458,12 +445,6 @@
       "at": 0.5,
       "volume": 0.1,
       "len": 2.5
-     },
-     {
-      "q": "excavator",
-      "at": 0.75,
-      "volume": 0.05,
-      "len": 2
      }
     ]
    }
@@ -512,12 +493,6 @@
       "at": 0.08,
       "volume": 0.09,
       "len": 2
-     },
-     {
-      "q": "rubber stamp",
-      "at": 0.62,
-      "volume": 0.08,
-      "len": 1
      }
     ]
    }
