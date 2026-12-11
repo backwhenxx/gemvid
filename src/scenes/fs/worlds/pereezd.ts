@@ -83,7 +83,7 @@ export function build(scene, sky) {
       C.push(col.r, col.g, col.b);
     }
     const nx = xs.length;
-    for (let j = 0; j < zs.length - 1; j++) for (let i = 0; i < nx - 1; i++) { const a = j * nx + i, b = a + 1, c = a + nx, d = c + 1; I.push(a, c, b, b, c, d); }
+    for (let j = 0; j < zs.length - 1; j++) for (let i = 0; i < nx - 1; i++) { const a = j * nx + i, b = a + 1, c = a + nx, d = c + 1; I.push(a, b, c, b, d, c); }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(C, 3)); g.setIndex(I);
     const ng = g.toNonIndexed(); ng.computeVertexNormals();
     const m = new THREE.Mesh(ng, new THREE.MeshStandardMaterial({vertexColors: true, flatShading: true, roughness: 1})); m.receiveShadow = true; scene.add(m);
@@ -162,7 +162,7 @@ export function build(scene, sky) {
   const poles = [[X3 + 13, 11], [X3 + 16, 8.5], [X3 + 19, 6]];
   poles.forEach(([x, z]) => { cyl(0.18, 0.22, 11, 'pole', x, 5.5, z, {seg: 6}); box(2.2, 0.18, 0.18, 'pole', x, 10.6, z, {r: 0.03}); });
   const wireEnds = [[10.6, 13.5, 4], [10.6, 14.2, 0], [10.6, 13.5, -4]];
-  const wires = []; for (let i = 0; i < 6; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.09, 0.09, 1), M('wire')); scene.add(m); wires.push(m); }
+  const wires = []; for (let i = 0; i < 6; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.06, 1), M('wire')); scene.add(m); wires.push(m); }
 
   // ── 2. Костёл в Мосте: рельсы по дуге, угольный карьер, старый город
   { const N = 60; for (const off of [-2.6, 2.6]) { const pts = []; for (let i = -6; i <= N + 6; i++) { const u = i / N, p = cpath(u), a = cang(Math.min(1, Math.max(0, u))); pts.push([p[0] + Math.cos(a) * off, 0.12, p[1] - Math.sin(a) * off]); }
