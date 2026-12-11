@@ -1,0 +1,505 @@
+{
+ "title": "Эта война длилась 38 минут",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "tropical harbor ambience waves",
+   "from": 0,
+   "to": 54,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Война",
+   "на *38*",
+   "минут"
+  ],
+  "sub": "Занзибар, 1896",
+  "fs": {
+   "world": "zanzibar",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "morning",
+   "t": 3,
+   "sh": 1,
+   "fire": 1,
+   "bn": 0.6,
+   "fl": 1,
+   "clk": 70
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эта война длилась тридцать восемь минут!",
+   "props": {
+    "world": "zanzibar",
+    "tod": "morning",
+    "cont": false,
+    "orbit": "hook",
+    "sh": 1,
+    "fire": 1,
+    "bn": 0.5,
+    "gun": 1,
+    "clk": 70,
+    "fl": 1,
+    "hook": {
+     "lines": [
+      "ЭТА ВОЙНА",
+      "ДЛИЛАСЬ",
+      "*38 МИНУТ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 120
+    },
+    "sounds": [
+     {
+      "q": "cannon fire distant",
+      "at": 0.1,
+      "volume": 0.1,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Занзибар, август тысяча восемьсот девяносто шестого. Умер султан, и дворец без спроса занял его родственник.",
+   "props": {
+    "world": "zanzibar",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "wide",
+     "palace"
+    ],
+    "sh": 0,
+    "fl": [
+     0,
+     1,
+     0.55,
+     0.9
+    ],
+    "clk": 40,
+    "banner": "Занзибар, 27 августа 1896",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "дворец султана",
+      "t": "palace",
+      "dx": -170,
+      "dy": -240,
+      "at": 0.3,
+      "end": 1
+     },
+     {
+      "s": "новый флаг",
+      "t": "flag",
+      "dx": 170,
+      "dy": -200,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "seagulls harbor",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 3
+     },
+     {
+      "q": "flag flapping wind",
+      "at": 0.6,
+      "volume": 0.07,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В гавань входят пять британских кораблей. Ультиматум: сдаться до девяти утра.",
+   "props": {
+    "world": "zanzibar",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "palace",
+     "harbor"
+    ],
+    "sh": [
+     0,
+     1,
+     0.15,
+     0.95
+    ],
+    "fl": 1,
+    "clk": 48,
+    "banner": "ультиматум: до 9:00",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "5 британских кораблей",
+      "t": "ships",
+      "dx": -150,
+      "dy": -230,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "steam ship horn",
+      "at": 0.2,
+      "volume": 0.08,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А весь флот султана — одна королевская яхта «Глазго».",
+   "props": {
+    "world": "zanzibar",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "harbor",
+     "yacht"
+    ],
+    "sh": 1,
+    "fl": 1,
+    "clk": 55,
+    "tags": [
+     {
+      "s": "весь флот султана: 1 яхта",
+      "t": "glasgow",
+      "dx": 150,
+      "dy": -240,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ship bell",
+      "at": 0.4,
+      "volume": 0.06,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Девять ноль-ноль. Ответа нет. В девять ноль две — первый залп.",
+   "props": {
+    "world": "zanzibar",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "yacht",
+     "clock"
+    ],
+    "camDur": 0.4,
+    "sh": 1,
+    "fl": 1,
+    "clk": [
+     58,
+     62,
+     0.3,
+     0.85
+    ],
+    "fire": [
+     0,
+     1,
+     0.8,
+     0.84
+    ],
+    "banner": "9:02 — первый залп",
+    "bannerAt": 0.78,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "clock ticking",
+      "at": 0.35,
+      "volume": 0.08,
+      "len": 2.5
+     },
+     {
+      "q": "cannon fire",
+      "at": 0.8,
+      "volume": 0.14,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Деревянный дворец вспыхивает за минуты, береговые пушки замолкают.",
+   "props": {
+    "world": "zanzibar",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "fire",
+     "burn"
+    ],
+    "sh": 1,
+    "fl": 1,
+    "clk": 70,
+    "fire": 1,
+    "bn": [
+     0,
+     1,
+     0.05,
+     0.6
+    ],
+    "dm": [
+     0,
+     0.5,
+     0.3,
+     0.9
+    ],
+    "gun": [
+     1,
+     0,
+     0.45,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "дворец из дерева горит",
+      "t": "fire",
+      "dx": -160,
+      "dy": -240,
+      "at": 0.25,
+      "end": 1
+     },
+     {
+      "s": "пушки на берегу молчат",
+      "t": "guns",
+      "dx": 170,
+      "dy": 180,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "cannon fire",
+      "at": 0.02,
+      "volume": 0.12,
+      "len": 1.5
+     },
+     {
+      "q": "fire burning crackling",
+      "at": 0.3,
+      "volume": 0.09,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "«Глазго» отвечает — и сразу идёт ко дну. Над водой остаются только мачты.",
+   "props": {
+    "world": "zanzibar",
+    "tod": "morning",
+    "cont": false,
+    "orbit": "mid",
+    "sh": 1,
+    "fl": 1,
+    "clk": 80,
+    "fire": 1,
+    "bn": 1,
+    "dm": 0.5,
+    "gf": [
+     1,
+     0,
+     0.25,
+     0.35
+    ],
+    "gs": [
+     0,
+     1,
+     0.3,
+     0.85
+    ],
+    "banner": "«Глазго» — на дне",
+    "bannerAt": 0.6,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "только мачты",
+      "t": "masts",
+      "dx": 160,
+      "dy": -220,
+      "at": 0.78,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "cannon shot",
+      "at": 0.05,
+      "volume": 0.1,
+      "len": 1.2
+     },
+     {
+      "q": "ship sinking water bubbles",
+      "at": 0.35,
+      "volume": 0.1,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Около девяти сорока снаряд сбивает флаг над дворцом. Огонь прекращён.",
+   "props": {
+    "world": "zanzibar",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "both",
+     "both"
+    ],
+    "sh": 1,
+    "fl": 1,
+    "clk": [
+     80,
+     100,
+     0.0,
+     0.5
+    ],
+    "fire": [
+     1,
+     0,
+     0.7,
+     0.75
+    ],
+    "bn": 1,
+    "dm": 0.5,
+    "gs": 1,
+    "ff": [
+     0,
+     1,
+     0.45,
+     0.65
+    ],
+    "banner": "9:02 → 9:40 = 38 минут",
+    "bannerAt": 0.72,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "флаг сбит",
+      "t": "flag",
+      "dx": -170,
+      "dy": -200,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "cannon fire",
+      "at": 0.3,
+      "volume": 0.12,
+      "len": 1.5
+     },
+     {
+      "q": "wood crack falling",
+      "at": 0.48,
+      "volume": 0.1,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А дальше самое странное: проигравших заставили заплатить за снаряды, которыми по ним стреляли.",
+   "props": {
+    "world": "zanzibar",
+    "tod": [
+     "morning",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "both",
+     "ruins"
+    ],
+    "sh": 1,
+    "fl": 1,
+    "ff": 1,
+    "clk": 100,
+    "bn": [
+     1,
+     0.35
+    ],
+    "dm": 0.5,
+    "gs": 1,
+    "banner": "счёт за снаряды —\nпроигравшим",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "стреляли эти корабли",
+      "t": "ships",
+      "dx": -160,
+      "dy": -230,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "cash register",
+      "at": 0.35,
+      "volume": 0.08,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Кто прав: победитель, проигравший или никто? Пишите! Подпишись.",
+   "props": {
+    "world": "zanzibar",
+    "tod": "day",
+    "cont": false,
+    "orbit": "fin",
+    "sh": 1,
+    "fl": 1,
+    "ff": 1,
+    "clk": 100,
+    "bn": 0.35,
+    "dm": 0.5,
+    "gs": 1,
+    "banner": "кто прав: победитель,\nпроигравший или никто?",
+    "bannerAt": 0.08,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  }
+ ]
+}
