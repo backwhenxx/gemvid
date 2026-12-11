@@ -214,7 +214,7 @@
      "yacht",
      "clock"
     ],
-    "camDur": 0.4,
+    "camDur": 0.55,
     "sh": 1,
     "fl": 1,
     "clk": [
@@ -254,7 +254,7 @@
    "props": {
     "world": "zanzibar",
     "tod": "morning",
-    "cont": true,
+    "cont": false,
     "cam": [
      "fire",
      "burn"
@@ -312,7 +312,8 @@
       "volume": 0.09,
       "len": 3
      }
-    ]
+    ],
+    "camDur": 0.9
    }
   },
   {
