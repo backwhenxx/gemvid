@@ -221,7 +221,7 @@ export function build(scene, sky) {
   for (let r = 0; r < 4; r++) for (let c = 0; c < 7; c++) box(1.0, 1.5, 0.2, 'archDark', -8.4 + c * 2.8, -5.6 + r * 2.4, 0.5, {parent: pal, r: 0.25});
   for (const x of [-6, 0, 6]) { box(2.4, 0.3, 2.4, 'sandst2', x, 3.55, -1.8, {parent: pal}); add(new THREE.ConeGeometry(1.25, 1.3, 8), 'sandLight', x, 4.35, -1.8, {parent: pal}); for (const [sx, sz] of [[-0.9, -0.9], [0.9, -0.9], [-0.9, 0.9], [0.9, 0.9]]) cyl(0.12, 0.12, 0.9, 'sandst2', x + sx, 3.0, -1.8 + sz, {parent: pal, seg: 6}); }
   const bw = new THREE.Mesh(new THREE.PlaneGeometry(2 * (BS - BL * BW) + 0.3, 2 * (BS - BL * BW) + 0.3), M('water', {water: 1, opacity: 0.85, smooth: true})); bw.geometry.rotateX(-Math.PI / 2); bw.position.set(BX, -6.2, 0); bw.renderOrder = 5; scene.add(bw);
-  for (let i = 0; i < 18; i++) { const r = rnd(900 + i), a = r() * Math.PI * 2, d = 18 + r() * 22, x = BX + Math.cos(a) * d, z = Math.sin(a) * d * 0.9 + 4; tree(x, G(x, z) - 0.05, z, 1.1, 0.9, 920 + i); }
+  { const r = rnd(9001); for (let i = 0; i < 18; i++) { const a = r() * Math.PI * 2, d = 18 + r() * 22, x = BX + Math.cos(a) * d, z = Math.sin(a) * d * 0.9 + 4; tree(x, G(x, z) - 0.05, z, 1.1, 0.9, 920 + i); } }
   for (let i = 0; i < 6; i++) { const r = rnd(960 + i), x = BX - 24 + i * 9 + r() * 2, z = 26 + r() * 8; box(3.2, 2.0, 2.6, 'sandLight', x, 1.0, z); box(3.4, 0.2, 2.8, 'sandst2', x, 2.1, z); }
 
   const clouds = [cloud(sky, -160, 100, -285, 6.0, 61), cloud(sky, -40, 115, -300, 6.5, 62), cloud(sky, 90, 105, -285, 5.5, 63), cloud(sky, 210, 118, -255, 6.5, 64), cloud(sky, -260, 110, -225, 5, 65)];
