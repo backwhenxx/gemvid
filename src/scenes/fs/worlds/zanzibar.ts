@@ -18,11 +18,11 @@ export const T = {
 export const CAMS = {
   wide: {pos: [10, 11, 32], look: [1, 1.8, -3], fov: 46},
   palace: {pos: [4, 4.5, 11], look: [0, 2.6, -3.5], fov: 44},
-  harbor: {pos: [-8, 6.5, -1.5], look: [6, 0.6, 20], fov: 50},
-  yacht: {pos: [3, 3.6, 15], look: [-4, 1.0, 6], fov: 42},
+  harbor: {pos: [-30, 10, 36], look: [2, 1, 12], fov: 46},
+  yacht: {pos: [-0.5, 2.8, 12.5], look: [-4, 1.1, 6], fov: 42},
   clock: {pos: [13.5, 6.8, 5.5], look: [11, 6.2, -3], fov: 36},
   fire: {pos: [16, 7.5, 34], look: [0, 2.2, -3], fov: 40},
-  burn: {pos: [-7.5, 5, 9.5], look: [0, 2.6, -3.5], fov: 44},
+  burn: {pos: [-10, 6, 3.5], look: [0, 2.6, -3.5], fov: 44},
   both: {pos: [5.5, 6.5, 13], look: [5, 5.2, -4], fov: 46},
   ruins: {pos: [12, 9.5, 24], look: [1, 1.6, -2], fov: 46},
   cover: {pos: [9, 8, 22], look: [0, 2.6, -2], fov: 44},
@@ -44,7 +44,7 @@ export function build(scene, sky) {
   box(220, 1.0, 0.6, 'stone', 0, -0.52, -0.3, {r: 0.04, cast: false});
   const wM = K.M('water', {water: 1, opacity: 0.9, smooth: true});
   { const g = new THREE.PlaneGeometry(400, 240); g.rotateX(-Math.PI / 2); const m = new THREE.Mesh(g, wM); m.position.set(0, WY, 120); m.renderOrder = 5; scene.add(m); }
-  { const g = new THREE.PlaneGeometry(400, 240); g.rotateX(-Math.PI / 2); add(g, 'sand', 0, -3.2, 120, {cast: false}); } // дно
+  { const g = new THREE.PlaneGeometry(400, 240); g.rotateX(-Math.PI / 2); add(g, 'sand', 0, -4.6, 120, {cast: false}); } // дно
   const hf = (x, z) => 1 + 6 * sm((-z - 60) / 30) * (0.6 + 0.4 * Math.sin(x * 0.05 + 1)) + 0.8 * vnoise(x * 0.1, 0, z * 0.1);
   hills(K, 'hillMid', -58, -120, hf, 2.4);
   hills(K, 'hillFar', -118, -200, (x, z) => 6 + 10 * sm((-z - 118) / 60) * (0.55 + 0.45 * Math.sin(x * 0.04 + 2.5)) + vnoise(x * 0.08, 3, z * 0.08), 5);
@@ -133,21 +133,22 @@ export function build(scene, sky) {
   const GX = -4, GZ = 6;
   const yacht = mkShip(6, 1.3, 'yachtW', 'yachtW', [0.02], [-0.3, 0.33], {band: 'gold', stack: 'buff', mh: 3.6, guns: 2});
   yacht.position.set(GX, WY, GZ); yacht.rotation.y = 0.25;
+  const cDeep = new THREE.Color('#2c6a92'), yMats = []; yacht.traverse((o) => { if (o.isMesh) { o.material = o.material.clone(); yMats.push([o.material, o.material.color.clone()]); } });
   const yFlash = add(blob(0.3, 81, 0.2, 1.6), 'flash', 0, 0, 0, {cast: false, mat: {emissive: 1, ei: 1.4}});
   const yFire = smoke(GX + 0.2, WY + 2.7, GZ, 5, 0.6);
   // британская эскадра
-  const FIN = [[-17, 17, 0.12, 9], [-7, 21, 0.02, 7], [3.5, 23, -0.02, 7.5], [13.5, 20, -0.08, 6.5], [23, 15, -0.2, 6]];
+  const FIN = [[-18, 16, 0.12, 12], [-6, 19, 0.02, 9], [5, 20, -0.02, 10], [16, 18, -0.08, 9], [26, 14, -0.2, 8]];
   const fleet = FIN.map(([x, z, ry, L], i) => { const s = mkShip(L, 1.5 + L * 0.06, 'hullB', 'upW', i === 0 ? [-0.08, 0.12] : [0.05], [-0.32, 0.3], {band: 'red', guns: 3, mh: 3.0 + L * 0.1});
     s.userData.fin = [x, z, ry]; return s; });
   const fSmoke = FIN.map(([x, z, , L], i) => smoke(x + (i === 0 ? -0.7 : 0.4), WY + 2.8, z, 5, 0.7));
   const flashes = fleet.map((_, i) => add(blob(0.32, 90 + i, 0.2, 1.6), 'flash', 0, 0, 0, {cast: false, mat: {emissive: 1, ei: 1.5}}));
   const puffs = fleet.map((_, i) => add(blob(0.5, 95 + i, 0.2, 1.6), 'smoke', 0, 0, 0, {cast: false}));
-  const shellG = new THREE.IcosahedronGeometry(0.16, 0), shells = [];
+  const shellG = new THREE.IcosahedronGeometry(0.1, 0), shells = [];
   fleet.forEach((_, i) => { for (let k = 0; k < 3; k++) { const m = add(shellG, 'ember', 0, 0, 0, {cast: false, mat: {emissive: 1, ei: 1.3}}); m.userData = {i, k, tx: -4 + hash3(i, k, 1) * 8, tz: -3.5 - hash3(i, k, 2) * 2}; shells.push(m); } });
 
   // ── пожар дворца
   const flames = []; for (let i = 0; i < 11; i++) { const x = -4.6 + i * 0.92 + (hash3(i, 1, 1) - 0.5) * 0.4, y = 2.9 + hash3(i, 3, 3) * 0.5, z = PZ + (hash3(i, 2, 2) - 0.3) * 3;
-    const m = add(new THREE.ConeGeometry(0.38, 1.3, 7), 'hot', x, y, z, {cast: false, mat: {emissive: 1, ei: 1.5}}); m.userData = {y, ph: i * 1.7}; flames.push(m); }
+    const m = add(blob(0.42, 30 + i, 0.25, 1.4, 0.9, 1.7, 0.9), i % 3 ? 'hot' : 'ember', x, y, z, {cast: false, mat: {emissive: 1, ei: 1.3}}); m.userData = {y, ph: i * 1.7}; flames.push(m); }
   const pSmoke = [smoke(-3, 3.6, PZ, 7, 1.6), smoke(1.5, 3.8, PZ - 0.5, 7, 1.9), smoke(4, 3.4, PZ + 0.5, 6, 1.4)];
 
   const clouds = [cloud(sky, -24, 30, -70, 2.6, 51), cloud(sky, 10, 34, -78, 3, 52), cloud(sky, 34, 30, -66, 2.2, 53), cloud(sky, -46, 28, -62, 2.4, 54)];
@@ -188,7 +189,7 @@ export function build(scene, sky) {
     pSmoke.forEach((f, i) => f(t + i, sm(bn * 1.5)));
     // «Глазго»: выстрел и затопление
     const gs = sm(q.gs ?? 0), gf = q.gf ?? 0;
-    yacht.position.y = WY - 2.0 * gs; yacht.rotation.z = 0.22 * gs; yacht.rotation.x = 0.12 * gs;
+    yacht.position.y = WY - 2.9 * gs; yMats.forEach(([m, c]) => m.color.copy(c).lerp(cDeep, sm(gs * 1.4))); yacht.rotation.z = 0.22 * gs; yacht.rotation.x = 0.12 * gs;
     yFire(t, 1 - gs);
     const ug = ((t * 0.8) % 1 + 1) % 1; tmp.set(1.0, 0.95, 0.95).applyAxisAngle(UP, yacht.rotation.y).add(yacht.position);
     yFlash.position.copy(tmp); yFlash.scale.setScalar(Math.max(0.001, (1 - ug / 0.15) * 1.2)); yFlash.visible = gf > 0.05 && gs < 0.3 && ug < 0.15;
