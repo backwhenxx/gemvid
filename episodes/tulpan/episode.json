@@ -234,13 +234,13 @@
     ],
     "sounds": [
      {
-      "q": "wooden barrel drop",
+      "q": "wooden crate drop",
       "at": 0.42,
       "volume": 0.07,
       "len": 1.2
      },
      {
-      "q": "wooden barrel drop",
+      "q": "wooden crate drop",
       "at": 0.5,
       "volume": 0.07,
       "len": 1.2
