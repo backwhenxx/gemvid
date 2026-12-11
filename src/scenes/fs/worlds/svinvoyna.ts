@@ -59,10 +59,11 @@ function flagTex(kind) {
 
 export function build(scene, sky) {
   const K = makeKit(scene, {grass: '#8fbd62', soil: '#7a5236', soilDark: '#4f3524', potato: '#c9a46a', potLeaf: '#5f9e4a', tent: '#f1ece0',
-    barn: '#a8463a', earth: '#9a8158', hullB: '#2f343b', upW: '#f4f1e8', buff: '#d8b47a', iron: '#3f4650', sandB: '#e9d6a8',
+    barn: '#a8463a', earth: '#8c8a58', hullB: '#2f343b', upW: '#f4f1e8', buff: '#d8b47a', iron: '#3f4650', sandB: '#e9d6a8',
     lineW: '#3f6fb8', lineE: '#c0443a', logW: '#9a6a44', blockW: '#f3efe4'});
   const {add, box, cyl, tube, cloud, blob, smoke, fir} = K;
 
+  if (scene.fog) { scene.fog.near = 80; scene.fog.far = 340; } // дальние планы острова целиком — без «молока»
   const inIsland = (x, z, m = 0) => ((x - CX) / (RX - m)) ** 2 + ((z - CZ) / (RZ - m)) ** 2 < 1;
 
   // ── вода, дно, остров, дальние берега
@@ -164,13 +165,13 @@ export function build(scene, sky) {
     cyl(0.24, 0.27, 1.5, 'buff', 0.02 * L, 1.5, 0, {parent: g, seg: 10});
     for (const mx of [-0.33, 0.0, 0.3]) { const mh = 3.4 + L * 0.12; cyl(0.05, 0.07, mh, 'woodDark', mx * L + 0.6, 0.75 + mh / 2, 0, {parent: g, seg: 6});
       for (const yy of [0.5, 0.8]) box(0.05, 0.05, B * 0.9, 'woodDark', mx * L + 0.6, 0.75 + mh * yy, 0, {parent: g, r: 0.01});
-      box(0.04, mh * 0.26, B * 0.75, 'tent', mx * L + 0.68, 0.75 + mh * 0.65, 0, {parent: g, r: 0.01, cast: false}); }
+      box(0.05, mh * 0.34, B * 1.5, 'tent', mx * L + 0.72, 0.75 + mh * 0.64, 0, {parent: g, r: 0.01, cast: false, rot: [0, 0.6, 0]}); }
     for (const s of [-1, 1]) for (let k = 0; k < 5; k++) { const gb = cyl(0.05, 0.06, 0.5, 'iron', -L * 0.38 + k * L * 0.18, 0.5, s * (B / 2 + 0.18), {parent: g, seg: 6}); gb.rotation.x = Math.PI / 2; }
     return g;
   };
   const FIN = [[-16, 16, 0.12, 10], [-2, 20, 0.02, 12], [12, 18, -0.04, 10], [24, 14, -0.18, 9]];
   const fleet = FIN.map(([x, z, ry, L]) => { const s = mkShip(L, 1.4 + L * 0.06); s.userData.fin = [x, z, ry]; return s; });
-  const fSmoke = FIN.map(([x, z]) => smoke(x + 0.2, WY + 2.6, z, 5, 0.6));
+  const fSmoke = FIN.map(([x, z]) => smoke(x + 0.2, WY + 2.5, z, 5, 0.6));
 
   // ── две «границы» на воде: пунктир (запад — синий, восток — красный)
   const lineM = (role) => K.M(role, {smooth: true}).clone();
@@ -205,7 +206,7 @@ export function build(scene, sky) {
     // корабли
     const sh = q.sh ?? 0;
     fleet.forEach((s, i) => { const [x, z, ry] = s.userData.fin, e = sm(sh * 1.25 - i * 0.08);
-      s.position.set(x + 46 * (1 - e), WY + 0.03 * Math.sin(t * 1.1 + i), z + 6 * (1 - e)); s.rotation.y = ry - 0.2 * (1 - e); s.visible = e > 0.001; });
+      s.position.set(x + 46 * (1 - e), WY + 0.2 + 0.03 * Math.sin(t * 1.1 + i), z + 6 * (1 - e)); s.rotation.y = ry - 0.2 * (1 - e); s.visible = e > 0.001; });
     fSmoke.forEach((f, i) => { const [x, z] = FIN[i], e = sm(sh * 1.25 - i * 0.08); f(t + i * 0.7, e > 0.98 ? 1 : 0); });
     // границы
     const bl = sm(q.bl ?? 0), be = sm(q.be ?? 0);
