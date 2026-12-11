@@ -78,7 +78,7 @@ export function build(scene, sky) {
   hills(K, 'hillFar', -150, -230, (x, z) => 8 + 14 * sm((-z - 150) / 60) * (0.55 + 0.45 * Math.sin(x * 0.04 + 2.5)) + vnoise(x * 0.08, 3, z * 0.08), 5);
 
   // ── зоны (где не сажать ели)
-  const ZONES = [[-12, -1, -12, 1.5], [3, 13, -14, -4], [-28, -11, -20, -2], [12, 28, -22, -8]];
+  const ZONES = [[-12, -1, -12, 1.5], [3, 21, -14, 9], [-28, -11, -20, -2], [12, 28, -22, -8]];
   const free = (x, z) => !ZONES.some(([x0, x1, z0, z1]) => x > x0 && x < x1 && z > z0 && z < z1);
   { const r = rnd(7); let n = 0;
     for (let k = 0; k < 900 && n < 120; k++) { const x = CX + (r() * 2 - 1) * RX, z = CZ + (r() * 2 - 1) * RZ;
@@ -139,7 +139,7 @@ export function build(scene, sky) {
   const usFlag = mkFlag(-20.6, -13, flagTex('us'));
   const usT = []; { const r = rnd(41); for (let j = 0; j < 3; j++) for (let i = 0; i < 5; i++) usT.push([-26 + i * 2.6 + (r() - 0.5) * 0.3, -17 + j * 3.2, (r() - 0.5) * 0.2]); }
   const usTents = mkTents(usT);
-  box(11.6, 0.6, 2.4, 'earth', -18.4, 0.3, -5, {r: 0.25});
+  box(11.6, 0.6, 2.4, 'earth', -18.4, 0.3, -5, {r: 0.29});
   const cannons = []; for (let k = 0; k < 14; k++) { const g = new THREE.Group(); g.position.set(-23.6 + k * 0.8, 0.62, -5.1); scene.add(g);
     const b = cyl(0.09, 0.12, 1.0, 'iron', 0, 0.36, 0.18, {parent: g, seg: 8}); b.rotation.x = Math.PI / 2 - 0.12;
     for (const s of [-1, 1]) { const w = cyl(0.2, 0.2, 0.06, 'woodDark', s * 0.18, 0.2, 0, {parent: g, seg: 10}); w.rotation.z = Math.PI / 2; }
