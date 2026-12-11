@@ -11,7 +11,7 @@ const NX = -120, TX = -60, FX = 0, HX = 60, BX = 120;
 const NH = 50, NR = 46, NTOP = 47; // Низен: высота, полуоснова, срез вершины
 const BS = 12, BW = 0.8, BL = 13, BHS = 0.5; // Баори: полуширина, ширина яруса, ярусов, высота яруса
 
-const niesen = (x, z) => Math.min(NTOP, NH * (1 - Math.max(Math.abs(x - NX), Math.abs(z)) / NR));
+const niesen = (x, z) => Math.min(NTOP, NH * (1 - Math.pow(Math.pow(Math.abs(x - NX), 5) + Math.pow(Math.abs(z), 5), 0.2) / NR));
 const tai = (x, z) => { const dx = x - TX; return 40 * Math.exp(-Math.pow(Math.hypot(dx, z * 1.15) / 26, 2)) + 9 * Math.exp(-Math.pow(Math.hypot(dx + 16, z + 10) / 11, 2)) + 7 * Math.exp(-Math.pow(Math.hypot(dx - 15, z + 6) / 10, 2)); };
 const florli = (x, z) => (30 + 2.5 * vnoise(x * 0.25, 5, z * 0.25)) * sm((12 - z) / 30) * (1 - sm((Math.abs(x - FX) - 24) / 8));
 const haikuC = (z) => 30 * sm((24 - z) / 52);
@@ -44,9 +44,9 @@ export const CAMS = {
   ov: {pos: [215, 115, 200], look: [-60, 12, -15], fov: 40},
   ov2: {pos: [190, 95, 170], look: [-15, 8, -12], fov: 40},
   b5: {pos: [BX + 4, 30, 44], look: [BX, -3, -2], fov: 42},
-  b5b: {pos: [BX + 6, 9, 17], look: [BX, -4, -4], fov: 42},
+  b5b: {pos: [BX + 3, 16, 24], look: [BX, -5, -3], fov: 42},
   h4: {pos: [HX + 26, 17, 58], look: [HX, 14, -3], fov: 40},
-  h4b: {pos: [HX + 18, 34, -6], look: [HX, 29, -27], fov: 40},
+  h4b: {pos: [HX + 9, 33, 14], look: [HX, 25, -18], fov: 40},
   f3: {pos: [FX + 22, 13, 66], look: [FX, 12, -2], fov: 40},
   f3b: {pos: [FX + 13, 8, 34], look: [FX, 15, -4], fov: 40},
   t2: {pos: [TX + 20, 24, 84], look: [TX, 19, 5], fov: 40},
@@ -152,7 +152,7 @@ export function build(scene, sky) {
   box(0.82, 0.24, 0.1, 'white', -0.42, 5.7, -0.6 + 0.05, {parent: kulm, r: 0.01}); box(0.24, 0.82, 0.1, 'white', -0.42, 5.7, -0.6 + 0.05, {parent: kulm, r: 0.01});
   for (let i = 0; i < 9; i++) { const r = rnd(300 + i), x = NX - 22 + r() * 44, z = 50 + r() * 30; const g = new THREE.Group(); g.position.set(x, G(x, z) - 0.05, z); g.scale.setScalar(0.55); g.rotation.y = (r() - 0.5) * 0.5; scene.add(g); house(Kt, 0, -2, 2, {parent: g}); }
   for (let i = 0; i < 70; i++) { const r = rnd(400 + i), x = NX - 50 + r() * 100, z = 44 + r() * 60; if (Math.abs(x - NX + 1.5) < 6 && z < 60) continue; fir(x, G(x, z) - 0.05, z, 0.5 + r() * 0.3); }
-  for (let i = 0; i < 160; i++) { const r = rnd(450 + i), x = NX - 46 + r() * 92, z = 4 + r() * 44; if (Math.abs(x - NX + 1) < 4.5 || niesen(x, z) > 30) continue; fir(x, G(x, z) - 0.05, z, 0.45 + r() * 0.25); }
+  { const r = rnd(4507); for (let i = 0; i < 160; i++) { const x = NX - 46 + r() * 92, z = 4 + r() * 44; if (Math.abs(x - NX + 1) < 4.5 || niesen(x, z) > 30) continue; fir(x, G(x, z) - 0.05, z, 0.45 + r() * 0.25); } }
 
   for (let i = 0; i < 26; i++) { const r = rnd(480 + i), x = NX - 30 + r() * 60, z = 6 + r() * 34, y = niesen(x, z); if (Math.abs(x - NX + 0.8) < 4 || y < 12 || y > 44 || Math.abs(z) < Math.abs(x - NX)) continue; add(blob(0.8 + r() * 1.4, 480 + i, 0.3, 1.3, 1.3, 0.45, 1), 'rockB', x, y + 0.1, z); }
   // ── 2 Тайшань: ворота-пайлоу на лестнице, Южные небесные ворота, сосны
