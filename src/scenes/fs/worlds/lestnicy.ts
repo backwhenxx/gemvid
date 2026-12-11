@@ -54,6 +54,7 @@ export const CAMS = {
   n1: {pos: [NX + 22, 26, 112], look: [NX, 25, 8], fov: 40},
   n1b: {pos: [NX + 14, 30, 58], look: [NX - 1, 24, 22], fov: 40},
   n1c: {pos: [NX + 10, 56, 16], look: [NX, 47, -1], fov: 40},
+  t2m: {pos: [-80.395, 32, 66.769], look: [TX, 18, 4], fov: 40},
   cover: {pos: [NX + 34, 30, 96], look: [NX + 4, 26, 6], fov: 40},
 };
 export const ORBITS = {
