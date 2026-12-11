@@ -1,0 +1,521 @@
+{
+ "title": "Луковица по цене дома",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "city park birds ambience",
+   "from": 0,
+   "to": 69,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Луковица",
+   "по цене",
+   "*дома*"
+  ],
+  "sub": "Голландия, 1637",
+  "fs": {
+   "world": "tulpan",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3,
+   "tilt": 0,
+   "hs": 1,
+   "goods": 7,
+   "vir": 1,
+   "gr": 0,
+   "snow": 0,
+   "pap": 0
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Одна луковица — по цене дома!",
+   "props": {
+    "world": "tulpan",
+    "tod": "golden",
+    "cont": false,
+    "orbit": "hook",
+    "tilt": 0,
+    "hs": 1,
+    "goods": 0,
+    "vir": 1,
+    "gr": 0,
+    "snow": 0,
+    "pap": 0,
+    "hook": {
+     "lines": [
+      "ОДНА ЛУКОВИЦА",
+      "ПО ЦЕНЕ",
+      "*ДОМА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 112
+    },
+    "sounds": [
+     {
+      "q": "coins dropping on table",
+      "at": 0.45,
+      "volume": 0.08,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Голландия, тысяча шестьсот тридцать седьмой. За луковицу тюльпана «Семпер Августус» просят десять тысяч гульденов.",
+   "props": {
+    "world": "tulpan",
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "wide",
+     "scale"
+    ],
+    "tilt": [
+     0.05,
+     0.22,
+     0.2,
+     0.8
+    ],
+    "hs": 0,
+    "goods": 0,
+    "vir": 1,
+    "gr": 0,
+    "snow": 0,
+    "pap": 0,
+    "banner": "10 000 гульденов",
+    "bannerAt": 0.8,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "Амстердам, 1637",
+      "t": "house",
+      "dx": -150,
+      "dy": -200,
+      "at": 0.05,
+      "end": 0.5
+     },
+     {
+      "s": "«Семпер Августус»",
+      "t": "bulb",
+      "dx": -120,
+      "dy": -230,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "church bell distant",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это роскошный дом на канале в Амстердаме. Плотник копил бы сорок лет.",
+   "props": {
+    "world": "tulpan",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "scale",
+     "house"
+    ],
+    "tilt": [
+     0.22,
+     0,
+     0.22,
+     0.5
+    ],
+    "hs": [
+     0,
+     1,
+     0.04,
+     0.3
+    ],
+    "goods": 0,
+    "vir": 1,
+    "gr": 0,
+    "snow": 0,
+    "pap": 0,
+    "banner": "плотнику — около 40 лет работы",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "дом на канале",
+      "t": "house",
+      "dx": 150,
+      "dy": -160,
+      "at": 0.1,
+      "end": 0.55
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wooden thud",
+      "at": 0.26,
+      "volume": 0.08,
+      "len": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "За «Вице-короля», по легенде, отдали гору добра: зерно, вино, четыре бочки пива, масло, тысячу фунтов сыра, кровать и серебряный кубок.",
+   "props": {
+    "world": "tulpan",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "house",
+     "goods"
+    ],
+    "tilt": 0,
+    "hs": 1,
+    "goods": [
+     0,
+     7,
+     0.3,
+     0.92
+    ],
+    "vir": 1,
+    "gr": 0,
+    "snow": 0,
+    "pap": 0,
+    "banner": "«Вице-король» — по легенде",
+    "bannerAt": 0.04,
+    "bannerEnd": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "зерно",
+      "t": "grain",
+      "dx": -130,
+      "dy": -170,
+      "at": 0.36,
+      "end": 0.6
+     },
+     {
+      "s": "сыр",
+      "t": "cheese",
+      "dx": 140,
+      "dy": -200,
+      "at": 0.64,
+      "end": 1
+     },
+     {
+      "s": "серебряный кубок",
+      "t": "cup",
+      "dx": -140,
+      "dy": -220,
+      "at": 0.92,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wooden barrel drop",
+      "at": 0.42,
+      "volume": 0.07,
+      "len": 1.2
+     },
+     {
+      "q": "wooden barrel drop",
+      "at": 0.5,
+      "volume": 0.07,
+      "len": 1.2
+     },
+     {
+      "q": "metal cup clink",
+      "at": 0.9,
+      "volume": 0.07,
+      "len": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А теперь парадокс: самые дорогие тюльпаны были больны!",
+   "props": {
+    "world": "tulpan",
+    "tod": "golden",
+    "cont": false,
+    "orbit": "mid",
+    "tilt": 0,
+    "hs": 1,
+    "goods": 7,
+    "vir": 0,
+    "gr": 0,
+    "snow": 0,
+    "pap": 0,
+    "banner": "самые дорогие — больные",
+    "bannerAt": 0.5,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "wind gentle meadow",
+      "at": 0.1,
+      "volume": 0.04,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Огненные полосы на лепестках рисовал вирус, его разносит тля. Больная луковица размножается медленно — поэтому редкая и дорогая.",
+   "props": {
+    "world": "tulpan",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "flower0",
+     "field"
+    ],
+    "tilt": 0,
+    "hs": 1,
+    "goods": 7,
+    "vir": [
+     0,
+     1,
+     0.05,
+     0.4
+    ],
+    "gr": 0,
+    "snow": 0,
+    "pap": 0,
+    "banner": "полосы рисует вирус",
+    "bannerAt": 0.12,
+    "bannerEnd": 0.55,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "пёстрые — редкость",
+      "t": "field",
+      "dx": -150,
+      "dy": -220,
+      "at": 0.72,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Зимой луковицы лежат в земле,",
+   "props": {
+    "world": "tulpan",
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "bed",
+     "bed2"
+    ],
+    "tilt": 0,
+    "hs": 1,
+    "goods": 7,
+    "vir": 1,
+    "gr": 0,
+    "snow": [
+     0,
+     1,
+     0.05,
+     0.7
+    ],
+    "pap": 0,
+    "tags": [
+     {
+      "s": "луковицы в земле",
+      "t": "bulbs",
+      "dx": -140,
+      "dy": -260,
+      "at": 0.15,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "winter wind",
+      "at": 0.05,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "а в тавернах продают бумажки на них. Одну луковицу перепродают снова и снова.",
+   "props": {
+    "world": "tulpan",
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "tavern",
+     "tavern2"
+    ],
+    "tilt": 0,
+    "hs": 1,
+    "goods": 7,
+    "vir": 1,
+    "gr": 0,
+    "snow": 1,
+    "pap": [
+     0,
+     1,
+     0.15,
+     0.35
+    ],
+    "banner": "торговля «ветром»",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "таверна",
+      "t": "sign",
+      "dx": 150,
+      "dy": -200,
+      "at": 0.05,
+      "end": 0.5
+     }
+    ],
+    "sounds": [
+     {
+      "q": "paper rustling",
+      "at": 0.2,
+      "volume": 0.07,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Февраль, Харлем: на торгах никто не покупает. За несколько дней цены падают в разы.",
+   "props": {
+    "world": "tulpan",
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "graph",
+     "graph2"
+    ],
+    "tilt": 0,
+    "hs": 1,
+    "goods": 7,
+    "vir": 1,
+    "gr": [
+     0.55,
+     1,
+     0.05,
+     0.95
+    ],
+    "snow": 1,
+    "pap": 0,
+    "banner": "Харлем, февраль 1637",
+    "bannerAt": 0.04,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "цена луковиц",
+      "t": "graph",
+      "dx": 150,
+      "dy": -170,
+      "at": 0.2,
+      "end": 0.6
+     }
+    ],
+    "sounds": [
+     {
+      "q": "gavel strike",
+      "at": 0.25,
+      "volume": 0.08,
+      "len": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но историки искали разорившихся — и почти никого не нашли.",
+   "props": {
+    "world": "tulpan",
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "scale",
+     "calm"
+    ],
+    "tilt": [
+     0,
+     -0.25,
+     0.2,
+     0.8
+    ],
+    "hs": 1,
+    "goods": 7,
+    "vir": 1,
+    "gr": 1,
+    "snow": 1,
+    "pap": 0,
+    "banner": "разорившихся почти нет",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "wood creak",
+      "at": 0.25,
+      "volume": 0.07,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так был ли пузырь? И какая луковица сегодня — биткоин или кроссовки? Пишите! Подпишись.",
+   "props": {
+    "world": "tulpan",
+    "tod": "golden",
+    "cont": false,
+    "orbit": "fin",
+    "tilt": [
+     -0.25,
+     0,
+     0.3,
+     0.9
+    ],
+    "hs": 1,
+    "goods": 7,
+    "vir": 1,
+    "gr": 1,
+    "snow": 1,
+    "pap": 0,
+    "banner": "биткоин или кроссовки?",
+    "bannerAt": 0.35,
+    "bannerY": 250
+   }
+  }
+ ]
+}
