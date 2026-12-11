@@ -1,12 +1,12 @@
 [
  {
-  "file": "snd/sfx_5643f187e0.wav",
-  "q": "cannon fire distant",
-  "title": "Fire.wav",
-  "creator": "contramundum",
+  "file": "snd/sfx_8175eb837c.wav",
+  "q": "cannon shot",
+  "title": "Cannon shot",
+  "creator": "SamsterBirdies",
   "license": "cc0",
   "source": "freesound",
-  "landing": "https://freesound.org/people/contramundum/sounds/388199"
+  "landing": "https://freesound.org/people/SamsterBirdies/sounds/467883"
  },
  {
   "file": "snd/sfx_8ca6c8bfca.wav",
@@ -36,15 +36,6 @@
   "landing": "https://freesound.org/people/olver/sounds/130388"
  },
  {
-  "file": "snd/sfx_ac5f34d785.wav",
-  "q": "cannon fire",
-  "title": "8-Bit Cannon Fire",
-  "creator": "SomeGuy22",
-  "license": "cc0",
-  "source": "freesound",
-  "landing": "https://freesound.org/people/SomeGuy22/sounds/519005"
- },
- {
   "file": "snd/sfx_04f091eed9.wav",
   "q": "fire burning crackling",
   "title": "Crackle (fire).wav",
@@ -52,15 +43,6 @@
   "license": "cc0",
   "source": "freesound",
   "landing": "https://freesound.org/people/deleted_user_2104797/sounds/164471"
- },
- {
-  "file": "snd/sfx_8f61175486.wav",
-  "q": "cannon shot",
-  "title": "Cannon shot",
-  "creator": "SamsterBirdies",
-  "license": "cc0",
-  "source": "freesound",
-  "landing": "https://freesound.org/people/SamsterBirdies/sounds/467883"
  },
  {
   "file": "snd/sfx_d88f3937d3.wav",
