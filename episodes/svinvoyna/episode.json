@@ -1,0 +1,655 @@
+{
+ "title": "Эту войну начала свинья. Погибла только она",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "ocean waves shore birds",
+   "from": 0,
+   "to": 61,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Войну",
+   "начала",
+   "*свинья*"
+  ],
+  "sub": "Сан-Хуан, 1859",
+  "fs": {
+   "world": "svinvoyna",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "morning",
+   "t": 3,
+   "dg": 1,
+   "fb": 1,
+   "us": 1,
+   "cn": 1,
+   "sh": 1,
+   "uk": 1,
+   "bl": 1,
+   "be": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эту войну начала свинья.",
+   "props": {
+    "world": "svinvoyna",
+    "tod": "morning",
+    "cont": false,
+    "orbit": "hook",
+    "dg": 1,
+    "fb": 1,
+    "us": 1,
+    "cn": 1,
+    "sh": 1,
+    "uk": 1,
+    "bl": 1,
+    "be": 1,
+    "hook": {
+     "lines": [
+      "ЭТУ ВОЙНУ",
+      "НАЧАЛА",
+      "*СВИНЬЯ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 120
+    },
+    "sounds": [
+     {
+      "q": "rifle shot",
+      "at": 0.15,
+      "volume": 0.1,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Остров Сан-Хуан, тысяча восемьсот пятьдесят девятый.",
+   "props": {
+    "world": "svinvoyna",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "island",
+     "map"
+    ],
+    "banner": "остров Сан-Хуан, 1859",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "остров",
+      "t": "island",
+      "dx": -150,
+      "dy": -220,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "seagulls",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Его делят Британия и Штаты, граница не проведена.",
+   "props": {
+    "world": "svinvoyna",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "map",
+     "map2"
+    ],
+    "bl": [
+     0,
+     1,
+     0.15,
+     0.55
+    ],
+    "tags": [
+     {
+      "s": "граница по версии США",
+      "t": "west",
+      "dx": 170,
+      "dy": -260,
+      "at": 0.3,
+      "end": 1
+     },
+     {
+      "s": "граница по версии Британии",
+      "t": "east",
+      "dx": -170,
+      "dy": -200,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "paper map rustle",
+      "at": 0.15,
+      "volume": 0.06,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В огороде американского фермера чужая свинья роет картошку.",
+   "props": {
+    "world": "svinvoyna",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "map2",
+     "farm"
+    ],
+    "bl": 1,
+    "dg": [
+     0,
+     0.8,
+     0.55,
+     1
+    ],
+    "tags": [
+     {
+      "s": "хижина фермера",
+      "t": "cabin",
+      "dx": 160,
+      "dy": -220,
+      "at": 0.6,
+      "end": 1
+     },
+     {
+      "s": "картошка",
+      "t": "garden",
+      "dx": -150,
+      "dy": 180,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "pig grunting",
+      "at": 0.6,
+      "volume": 0.07,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Он стреляет. Свинья принадлежала британской компании.",
+   "props": {
+    "world": "svinvoyna",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "farm",
+     "farmB"
+    ],
+    "bl": 1,
+    "dg": [
+     0.8,
+     1,
+     0,
+     0.4
+    ],
+    "fb": [
+     0,
+     1,
+     0.05,
+     0.3
+    ],
+    "gp": [
+     0,
+     1,
+     0.04,
+     0.45
+    ],
+    "tags": [
+     {
+      "s": "ферма британской компании",
+      "t": "farmB",
+      "dx": -160,
+      "dy": -230,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "musket shot",
+      "at": 0.04,
+      "volume": 0.12,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Фермер предлагает десять долларов. Хозяин требует сто и грозит арестом.",
+   "props": {
+    "world": "svinvoyna",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "farmB",
+     "garden"
+    ],
+    "bl": 1,
+    "dg": 1,
+    "fb": 1,
+    "banner": "фермер: 10 $\nхозяин: 100 $ или арест",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "перерытый огород",
+      "t": "garden",
+      "dx": 150,
+      "dy": -200,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "coins drop",
+      "at": 0.15,
+      "volume": 0.07,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Американцы присылают шестьдесят четыре солдата.",
+   "props": {
+    "world": "svinvoyna",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "garden",
+     "camp"
+    ],
+    "bl": 1,
+    "dg": 1,
+    "fb": 1,
+    "us": [
+     0,
+     0.3,
+     0.3,
+     1
+    ],
+    "banner": "64 солдата США",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "лагерь США",
+      "t": "usCamp",
+      "dx": 160,
+      "dy": -220,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "military snare drum march",
+      "at": 0.2,
+      "volume": 0.07,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Британцы — военные корабли.",
+   "props": {
+    "world": "svinvoyna",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "ships",
+     "ships2"
+    ],
+    "bl": 1,
+    "dg": 1,
+    "fb": 1,
+    "us": 0.3,
+    "sh": [
+     0,
+     1,
+     0,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "британские военные корабли",
+      "t": "ships",
+      "dx": -150,
+      "dy": -230,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "steam ship horn",
+      "at": 0.15,
+      "volume": 0.08,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Через месяц на острове четыреста шестьдесят один солдат и четырнадцать пушек.",
+   "props": {
+    "world": "svinvoyna",
+    "tod": "morning",
+    "cont": false,
+    "orbit": "mid",
+    "bl": 1,
+    "dg": 1,
+    "fb": 1,
+    "sh": 1,
+    "us": [
+     0.3,
+     1,
+     0,
+     0.6
+    ],
+    "cn": [
+     0,
+     1,
+     0.3,
+     0.9
+    ],
+    "banner": "461 солдат и 14 пушек",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "military drum roll",
+      "at": 0.3,
+      "volume": 0.07,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Приказ с обеих сторон: первыми не стрелять. И никто не выстрелил.",
+   "props": {
+    "world": "svinvoyna",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "standoff",
+     "both"
+    ],
+    "bl": 1,
+    "dg": 1,
+    "fb": 1,
+    "sh": 1,
+    "us": 1,
+    "cn": 1,
+    "banner": "приказ: первыми не стрелять",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "14 пушек",
+      "t": "guns",
+      "dx": 160,
+      "dy": -200,
+      "at": 0.2,
+      "end": 0.6
+     },
+     {
+      "s": "корабли",
+      "t": "ships",
+      "dx": -150,
+      "dy": -210,
+      "at": 0.3,
+      "end": 0.6
+     }
+    ],
+    "sounds": [
+     {
+      "q": "clock ticking",
+      "at": 0.5,
+      "volume": 0.07,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Двенадцать лет на острове стоят два лагеря.",
+   "props": {
+    "world": "svinvoyna",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "both",
+     "both2"
+    ],
+    "bl": 1,
+    "dg": 1,
+    "fb": 1,
+    "sh": 1,
+    "us": 1,
+    "cn": 1,
+    "uk": [
+     0,
+     1,
+     0,
+     0.75
+    ],
+    "banner": "12 лет — два лагеря",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "лагерь США",
+      "t": "usCamp",
+      "dx": 140,
+      "dy": -220,
+      "at": 0.35,
+      "end": 1
+     },
+     {
+      "s": "британский лагерь",
+      "t": "ukCamp",
+      "dx": -150,
+      "dy": -230,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "bugle call",
+      "at": 0.2,
+      "volume": 0.06,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В тысяча восемьсот семьдесят втором спор решил германский кайзер: острова отдали Штатам.",
+   "props": {
+    "world": "svinvoyna",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "both2",
+     "map"
+    ],
+    "bl": 1,
+    "be": [
+     0,
+     1,
+     0.62,
+     0.9
+    ],
+    "dg": 1,
+    "fb": 1,
+    "sh": 1,
+    "us": 1,
+    "cn": 1,
+    "uk": 1,
+    "banner": "1872: решение кайзера —\nострова США",
+    "bannerAt": 0.5,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "граница теперь здесь",
+      "t": "west",
+      "dx": 170,
+      "dy": -260,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "gavel",
+      "at": 0.62,
+      "volume": 0.09,
+      "len": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Единственная жертва войны — та самая свинья.",
+   "props": {
+    "world": "svinvoyna",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "garden",
+     "farm"
+    ],
+    "dg": 1,
+    "fb": 1,
+    "us": 1,
+    "cn": 1,
+    "sh": 1,
+    "uk": 1,
+    "bl": 1,
+    "be": 1,
+    "banner": "погибших: 1 свинья",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "pig oink",
+      "at": 0.5,
+      "volume": 0.06,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А британский флаг над их лагерем поднимают до сих пор.",
+   "props": {
+    "world": "svinvoyna",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "ukflag",
+     "uk"
+    ],
+    "dg": 1,
+    "fb": 1,
+    "us": 1,
+    "cn": 1,
+    "sh": 1,
+    "uk": 1,
+    "bl": 1,
+    "be": 1,
+    "tags": [
+     {
+      "s": "британский флаг на земле США",
+      "t": "ukFlag",
+      "dx": -170,
+      "dy": -210,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "flag flapping wind",
+      "at": 0.1,
+      "volume": 0.07,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Кто виноват: фермер, хозяин свиньи или сама свинья? Пишите! Подпишись.",
+   "props": {
+    "world": "svinvoyna",
+    "tod": "morning",
+    "cont": false,
+    "orbit": "fin",
+    "dg": 1,
+    "fb": 1,
+    "us": 1,
+    "cn": 1,
+    "sh": 1,
+    "uk": 1,
+    "bl": 1,
+    "be": 1,
+    "banner": "кто виноват: фермер,\nхозяин или свинья?",
+    "bannerAt": 0.08,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  }
+ ]
+}
