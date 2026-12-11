@@ -63,7 +63,7 @@
     },
     "sounds": [
      {
-      "q": "cannon fire distant",
+      "q": "cannon shot",
       "at": 0.1,
       "volume": 0.1,
       "len": 2
@@ -240,7 +240,7 @@
       "len": 2.5
      },
      {
-      "q": "cannon fire",
+      "q": "cannon shot",
       "at": 0.8,
       "volume": 0.14,
       "len": 1.5
@@ -301,7 +301,7 @@
     ],
     "sounds": [
      {
-      "q": "cannon fire",
+      "q": "cannon shot",
       "at": 0.02,
       "volume": 0.12,
       "len": 1.5
@@ -420,7 +420,7 @@
     ],
     "sounds": [
      {
-      "q": "cannon fire",
+      "q": "cannon shot",
       "at": 0.3,
       "volume": 0.12,
       "len": 1.5
