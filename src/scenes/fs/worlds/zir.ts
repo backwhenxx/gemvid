@@ -54,7 +54,7 @@ export const CAMS = {
   cover: {pos: [15, 11, 25], look: [0, 3.8, 0], fov: 40},
 };
 export const ORBITS = {
-  hook: {c: [0, 3.2, 0], r: [32, 22], h: [16, 5], a: [-80, 40], fov: 42},
+  hook: {c: [0, 3.2, 0], r: [34, 26], h: [16, 6], a: [-80, 40], fov: 42},
   mid: {c: [0, 3.2, 0], r: [24, 20], h: [10, 6], a: [30, -70], fov: 42},
   fin: {c: [0, 3.2, 0], r: [22, 32], h: [6, 16], a: [40, -80], fov: 42},
 };
@@ -143,8 +143,8 @@ export function build(scene, sky) {
   const stream = cyl(0.13, 0.13, 1, 'water', -2.6, 0, -0.62, {seg: 8, cast: false, mat: {water: true, opacity: 0.8, smooth: true}}); stream.renderOrder = 6;
   const sStream = cyl(0.16, 0.16, 1, 'sandD', 2.6, 0, -0.62, {seg: 8, cast: false});
   // пар: полупрозрачные клочья у наружной стенки
-  const wispM = new THREE.MeshStandardMaterial({color: '#ffffff', transparent: true, opacity: 0.3, depthWrite: false, flatShading: true, roughness: 1, emissive: new THREE.Color('#ffffff'), emissiveIntensity: 0.25});
-  const NW = 22, wisps = []; for (let i = 0; i < NW; i++) { const m = new THREE.Mesh(blob(0.38, 700 + i, 0.25, 1.5), wispM); m.renderOrder = 8; scene.add(m); wisps.push(m); }
+  const wispM = new THREE.MeshStandardMaterial({color: '#ffffff', transparent: true, opacity: 0.17, depthWrite: false, flatShading: true, roughness: 1, emissive: new THREE.Color('#ffffff'), emissiveIntensity: 0.15});
+  const NW = 16, wisps = []; for (let i = 0; i < NW; i++) { const m = new THREE.Mesh(blob(0.38, 700 + i, 0.25, 1.5), wispM); m.renderOrder = 8; scene.add(m); wisps.push(m); }
   // капли воды сквозь стенку (на сечении)
   const dropM = new THREE.MeshBasicMaterial({color: '#3f9ae0'});
   const ND = 28, drops = []; for (let i = 0; i < ND; i++) { const d = new THREE.Mesh(new THREE.SphereGeometry(0.1, 8, 6), dropM); d.renderOrder = 7; scene.add(d); drops.push(d); }
@@ -189,7 +189,7 @@ export function build(scene, sky) {
   hut(-20, -120, 52, 40, 26, 0.05); hut(78, -128, 46, 38, 24, -0.2); hut(-200, -120, 50, 40, 26, 0.5);
   { const r = rnd(41); for (let x = -40; x < 70; x += 9.2) { const z = -70 + 3 * Math.sin(x * 0.05); box(9, 15 + r() * 2, 0.6, 'zana', x, S(x, z) + 7.5, z, {r: 0.05, rot: [(r() - 0.5) * 0.06, (r() - 0.5) * 0.1, (r() - 0.5) * 0.03]}); box(0.6, 18, 0.6, 'woodDark', x + 4.6, S(x, z) + 9, z + 0.5, {r: 0.05}); } }
   // деревья: ним у зира, баобаб, пальмы
-  K.tree(-30, 0, -26, 26, 12, 11, {leafA: 'leafDark', leafB: 'leaf'});
+  K.tree(38, 0, -52, 26, 12, 11, {leafA: 'leafDark', leafB: 'leaf'});
   K.tree(60, 0, -95, 24, 11, 13, {leafA: 'leafDark', leafB: 'leaf'});
   { const bx = 120, bz = -170, y = S(bx, bz); cyl(8, 11, 30, 'trunk', bx, y + 15, bz, {seg: 12});
     for (let k = 0; k < 6; k++) { const a = k / 6 * 6.283, L2 = 14; K.tube([[bx, y + 27, bz], [bx + L2 * 0.5 * Math.cos(a), y + 34, bz + L2 * 0.5 * Math.sin(a)], [bx + L2 * Math.cos(a), y + 38, bz + L2 * Math.sin(a)]], 1.6, 'trunk', {n: 8, rs: 6});
@@ -225,7 +225,7 @@ export function build(scene, sky) {
     const vap = cl(q.vap ?? 1) * (1 - hum);
     wisps.forEach((m, i) => { const th = (i / NW) * 6.283 + hash3(i, 1, 2), y0 = 1.3 + 3.8 * hash3(i, 2, 3), u = ((t * 0.22 + hash3(i, 3, 4)) % 1 + 1) % 1;
       const r = Ro(y0) + 0.35 + u * 1.3, y = y0 + u * 2.6; m.position.set(r * Math.sin(th), y, r * Math.cos(th));
-      const v = sm(vap * 1.5) * Math.sin(Math.PI * u); m.scale.setScalar(Math.max(0.01, (0.55 + u * 1.3) * v)); m.rotation.set(u * 2 + i, i, u);
+      const v = sm(vap * 1.5) * Math.sin(Math.PI * u); const sc = Math.max(0.01, (0.6 + u * 1.5) * v); m.scale.set(sc * 1.5, sc * 0.55, sc * 1.5); m.rotation.set(u * 2 + i, i, u);
       m.visible = v > 0.02 && !(cu > 0.3 && Math.cos(th) > -0.1); });
     const sp = cl(q.seep ?? 0) * (1 - hum);
     drops.forEach((d, i) => { const s = i % 2 ? 1 : -1, y = 1.4 + (Math.floor(i / 2) % 7) * 0.62, u = ((t * 0.32 + hash3(i, 5, 6)) % 1 + 1) % 1;
