@@ -31,7 +31,7 @@ export const T = {
   ...Object.fromEntries(['m1', 'm2', 'm3', 'm4', 'm5'].map((k) => [k, [THX[k], G(THX[k], THZ) + 2.6 + TEMPS[k] * KT, THZ + 1.2]])),
   dPool: [DX - 6, 0.4, -2], dChim: [DX + 2, 2.5, -10], kPump: [KX - 8, 5, -10], kBox: [KX - 2, 3.4, 6],
   vSalt: [VX - 8, 0.4, 2], vTop: [VX + 14, 31, THZ + 0.5], vRoad: [VX - 12, 0.4, 16], vMount: [VX - 10, 18, -50],
-  fRidge: [FX - 8, 18, -30], fSat: [FX, 40, -12], lKalut: [LX - 12, 7, -22], lLava: [LX + 4, 0.8, 6], lEgg: [EGG[0], 1.2, EGG[1]],
+  fRidge: [FX - 8, 18, -30], fSat: [FX, 34, -12], lKalut: [LX - 12, 7, -22], lLava: [LX + 4, 0.8, 6], lEgg: [EGG[0], 1.2, EGG[1]],
 };
 const cam = (X, d = 60, h = 15) => ({pos: [X + 16, h, d], look: [X + 6, 10, -2], fov: 40});
 export const CAMS = {
@@ -151,7 +151,7 @@ export function build(scene, sky) {
   const satG = new THREE.Group(); scene.add(satG);
   box(2.2, 2.2, 3.0, 'sat', 0, 0, 0, {parent: satG, r: 0.15}); box(6, 0.12, 2.2, 'panel', -4.4, 0, 0, {parent: satG, r: 0.04}); box(6, 0.12, 2.2, 'panel', 4.4, 0, 0, {parent: satG, r: 0.04});
   cyl(0.5, 0.8, 0.9, 'steel', 0, -1.5, 0, {parent: satG, seg: 10});
-  const beam = new THREE.Mesh(new THREE.ConeGeometry(9, 36, 20, 1, true), new THREE.MeshBasicMaterial({color: '#ffcf6a', transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide}));
+  const beam = new THREE.Mesh(new THREE.ConeGeometry(9, 30, 20, 1, true), new THREE.MeshBasicMaterial({color: '#ffcf6a', transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide}));
   beam.renderOrder = 9; scene.add(beam);
 
   // ── 1 Лут: калуты, чёрные камни, яйцо
@@ -181,8 +181,8 @@ export function build(scene, sky) {
     beams.forEach((b, i) => { b.rotation.z = 0.22 * Math.sin(t * 1.5 + i * 1.9); });
     anem.rotation.y = t * 3.2;
     { const s = q.sat ?? 0, on = s > 0.001 && s < 0.999; satG.visible = on; beam.visible = on;
-      const x = lerp(FX - 45, FX + 45, s); satG.position.set(x, 40, -12); satG.rotation.y = 0.2;
-      beam.position.set(x, 40 - 18, -12); beam.material.opacity = on ? 0.2 * sm(Math.min(s, 1 - s) * 6) * (Math.abs(x - FX) < 26 ? 1 : 0.5) : 0; }
+      const x = lerp(FX - 45, FX + 45, s); satG.position.set(x, 34, -12); satG.rotation.y = 0.2;
+      beam.position.set(x, 34 - 15, -12); beam.material.opacity = on ? 0.2 * sm(Math.min(s, 1 - s) * 6) * (Math.abs(x - FX) < 26 ? 1 : 0.5) : 0; }
     { const e = q.egg ?? 0, drop = sm(e / 0.3);
       shell.visible = e > 0.001 && e < 0.38; shell.position.y = lerp(5, 0.8, drop * drop);
       const f = sm((e - 0.36) / 0.4); white.visible = yolk.visible = f > 0.01; white.scale.setScalar(Math.max(0.01, f)); yolk.scale.setScalar(Math.max(0.01, sm((e - 0.36) / 0.25))); }
