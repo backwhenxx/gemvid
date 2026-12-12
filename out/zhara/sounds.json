@@ -1,0 +1,38 @@
+[
+ {
+  "file": "snd/amb_7f3f14e1ab.wav",
+  "q": "desert wind ambience",
+  "title": "Semi desert insects ravens birds quiet with bad mic noise BADLANDS AB 190818.flac",
+  "creator": "TRP",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/TRP/sounds/574397"
+ },
+ {
+  "file": "snd/sfx_fbdceb34e1.wav",
+  "q": "bubbling mud pool",
+  "title": "Hot Bubbling Mud",
+  "creator": "Breviceps",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Breviceps/sounds/456806"
+ },
+ {
+  "file": "snd/sfx_a1c0743817.wav",
+  "q": "desert wind gust",
+  "title": "desertwind1FINAL.wav",
+  "creator": "slugzilla",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/slugzilla/sounds/112296"
+ },
+ {
+  "file": "snd/sfx_fd98a29a6e.wav",
+  "q": "frying egg sizzle",
+  "title": "Skillet sizzle.wav",
+  "creator": "beansqueso31",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/beansqueso31/sounds/234469"
+ }
+]
