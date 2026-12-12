@@ -50,8 +50,8 @@ export const ORBITS = {
 export function build(scene, sky) {
   if (scene.fog) { scene.fog.near = 120; scene.fog.far = 520; }
   scene.traverse((o) => { if (o.isDirectionalLight && o.castShadow) { const c = o.shadow.camera; c.left = -45; c.right = 45; c.top = 45; c.bottom = -45; c.far = 160; c.updateProjectionMatrix(); } });
-  const K = makeKit(scene, {panel: '#e9dcc6', panelD: '#d2c2a8', band: '#c4805e', plinth: '#8f8a86', slab: '#a39d94', roofTop: '#7d7a78', tileA: '#bfdbe6', tileB: '#cde6cf',
-    tileC: '#ecdcb8', tileD: '#d4d6ec', tileE: '#e6cfc0', floorT: '#8f8b86', porc: '#f7f7f4', mirror: '#bcd6e6', towelA: '#d9503e', towelB: '#3e7fc0', towelC: '#e0a33a',
+  const K = makeKit(scene, {panel: '#e9dcc6', panelD: '#d2c2a8', band: '#c4805e', plinth: '#8f8a86', slab: '#a39d94', roofTop: '#7d7a78', tileA: '#d2ebf3', tileB: '#dcf0dc',
+    tileC: '#f4e8cc', tileD: '#e2e4f6', tileE: '#f2dfd2', floorT: '#8f8b86', porc: '#f7f7f4', mirror: '#bcd6e6', towelA: '#d9503e', towelB: '#3e7fc0', towelC: '#e0a33a',
     iron: '#4a4f5a', pipeG: '#8f969e', pipeIn: '#5d636b', gas: '#9db45e', air: '#7cc4ee', bubble: '#ffffff', snowB: '#eef2f8', bark: '#efe9df'});
   const {add, box, cyl, blob, cloud, M} = K;
 
@@ -132,6 +132,7 @@ export function build(scene, sky) {
     cyl(0.03, 0.03, 0.2, 'metal', BX, y0 + 1.0, TZ - 0.32, {seg: 8, mat: {smooth: true}}); box(0.04, 0.04, 0.16, 'metal', BX, y0 + 1.09, TZ - 0.25, {r: 0.01});
     box(0.62, 0.78, 0.08, 'mirror', BX, y0 + 1.6, -2.44, {r: 0.02, mat: {smooth: true}});
     box(0.06, 0.55, 0.36, towels[k], -1.72, y0 + 1.3, -1.4, {r: 0.02}); cyl(0.015, 0.015, 0.4, 'metal', -1.76, y0 + 1.58, -1.4, {seg: 6, rot: [Math.PI / 2, 0, 0]});
+    { const pl = new THREE.PointLight('#fff1dc', 3, 5, 1.5); pl.position.set(0, y0 + 2.3, -1.1); scene.add(pl); }
     cyl(0.18, 0.18, 0.05, 'lamp', 0, y0 + 2.645, -1.4, {seg: 14, cast: false, mat: {emissive: 1, ei: 0.8}});
     cyl(0.05, 0.05, 0.14, 'jarA', BX - 0.2, y0 + 0.99, TZ - 0.12, {seg: 8}); cyl(0.04, 0.04, 0.18, 'jarB', BX + 0.22, y0 + 1.01, TZ - 0.1, {seg: 8});
     // сифон: прозрачная труба + вода
@@ -157,7 +158,11 @@ export function build(scene, sky) {
   const ventPipe = cyl(0.135, 0.135, 1.2, 'pipeG', 0, 0.6, 0, {parent: ventG, seg: 16, mat: {smooth: true}});
   const ventRim = cyl(0.15, 0.15, 0.06, 'iron', 0, 1.2, 0, {parent: ventG, seg: 16});
   const ventHole = cyl(0.115, 0.115, 0.02, 'dark', 0, 1.235, 0, {parent: ventG, seg: 16, cast: false});
-  const steamF = K.smoke(STX, 17.75, STZ, 9, 1.5);
+  const steamM = new THREE.MeshStandardMaterial({color: '#ffffff', transparent: true, opacity: 0.3, depthWrite: false, flatShading: true, roughness: 1, emissive: new THREE.Color('#ffffff'), emissiveIntensity: 0.2});
+  const NST = 16, steamW = []; for (let i = 0; i < NST; i++) { const m = new THREE.Mesh(blob(0.22, 820 + i, 0.25, 1.5), steamM); m.renderOrder = 8; scene.add(m); steamW.push(m); }
+  const steamF = (t, on) => steamW.forEach((m, i) => { const u = ((t * 0.28 + i / NST) % 1 + 1) % 1, a = hash3(i, 4, 1) * 6.28;
+    m.position.set(STX + u * u * 1.6 + 0.15 * Math.sin(a + t * 0.8), 17.7 + u * 3.0, STZ + 0.2 * Math.cos(a));
+    const s = Math.max(0.01, sm(on * 1.5) * (0.6 + u * 2.6) * Math.min(1, Math.sin(Math.PI * u) * 1.6)); m.scale.setScalar(s); m.rotation.set(u * 2 + i, i, u); m.visible = on > 0.02 && s > 0.03; });
 
   // порция воды в стояке
   const slug = new THREE.Mesh(new THREE.CylinderGeometry(SR * 0.85, SR * 0.85, 0.9, 12), waterM); scene.add(slug);
