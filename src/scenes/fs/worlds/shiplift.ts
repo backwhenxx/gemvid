@@ -44,7 +44,7 @@ export function G(x, z) {
 
 const camV = (k, d, h, ly, dx = 22) => ({pos: [LX[k] + dx, h, d], look: [LX[k], ly, -4], fov: 40});
 export const T = {
-  c5a: [180, 36, 5], c5b: [194, 2.5, 5], cw3: [LX[3] + 8.3, 24, 1.1], rack2: [LX[2] - 3.85, 30, -1.9],
+  c5a: [180, 36, 5], c5b: [194, 2.5, 5], cw3: [LX[3] + 8.4, 22, 1.1], rack2: [LX[2] - 3.85, 30, -1.9],
   rail4: [LX[4] + 3, rampY(30) + 0.6, 30], dam4: [XS[4] - 14, RH + 2, -10], wheel4: [LX[4] + 4, 20, 40],
   bld1: [BLD[0], 64, BLD[1] + 4.5], top1: [LX[1], 64, 4.8], tun1: [LX[1], HS[1] + 2, -LAKE[1] - 2], ship1: [LX[1], HS[1] + 1, -30],
 };
@@ -52,8 +52,8 @@ export const CAMS = {
   ov: {pos: [235, 170, 215], look: [10, 22, -20], fov: 40},
   ov2: {pos: [215, 95, 175], look: [120, 26, -10], fov: 40},
   p5: camV(5, 105, 34, 18, 24), p5t: camV(5, 70, 52, 30, 24),
-  p4: {pos: [LX[4] + 70, 40, 95], look: [LX[4], 18, 22], fov: 40}, p4t: {pos: [LX[4] + 62, 78, 40], look: [LX[4], 44, -10], fov: 40},
-  p3: camV(3, 60, 14, 8, 20), p3c: {pos: [LX[3] + 34, 44, 100], look: [LX[3] + 2, 30, -4], fov: 40},
+  p4: {pos: [LX[4] + 26, 26, 160], look: [LX[4], 30, 10], fov: 40}, p4t: {pos: [LX[4] + 26, 44, 115], look: [LX[4], 46, -12], fov: 40},
+  p3: camV(3, 60, 14, 8, 20), p3c: {pos: [LX[3] + 34, 42, 124], look: [LX[3] + 3, 32, -4], fov: 40},
   p2c: {pos: [LX[2] - 30, 48, 80], look: [LX[2], 40, -4], fov: 40},
   p1: camV(1, 150, 44, 34, -20), p1t: {pos: [LX[1] + 22, 90, 50], look: [LX[1], 62, -30], fov: 40},
   cover: camV(1, 140, 42, 34, -24),
@@ -69,7 +69,7 @@ export function build(scene, sky) {
   if (scene.fog) { scene.fog.near = 280; scene.fog.far = 640; }
   const Kt = makeKit(scene, {grass: '#93b768', grass2: '#7ea55a', rock: '#a39684', rock2: '#8c8273', conc: '#eceae4', conc2: '#c9c6be', steel: '#8f99a5',
     tub: '#5d7a99', hull: '#2f557f', hullR: '#b8483a', deck: '#e9e3d6', cabin: '#f6f3ec', glassD: '#33404f', cont1: '#d9643f', cont2: '#3f8f6a', cont3: '#e0b13a',
-    cw: '#4a4f58', rail: '#3a3f4c', roofR: '#c85a44', bldW: '#e8dcc6', tunnel: '#2a2a30', funnel: '#c94a3a'});
+    cw: '#4a4f58', cwO: '#d0743a', rail: '#3a3f4c', roofR: '#c85a44', bldW: '#e8dcc6', tunnel: '#2a2a30', funnel: '#c94a3a'});
   const {add, box, cyl, fir, cloud, M} = Kt;
   const VF = new THREE.MeshStandardMaterial({vertexColors: true, flatShading: true, roughness: 1});
   const WM = M('water', {water: 1, opacity: 0.9, smooth: true});
@@ -182,7 +182,7 @@ export function build(scene, sky) {
       const lg = box(CW - 0.6, 3.2, 0.5, 'steel', cx, -2.2, 5.65, {r: 0.04}); lg.geometry.translate(0, 1.6, 0); lg.position.y = -2.2;
       lowGate[cx] = lg;
       const T = tub(), cws = [];
-      for (const s of [-1, 1]) cws.push(box(1.3, 6, 3.2, 'cw', cx + s * 7.6, 0, CZ + 3.5, {r: 0.08}));
+      for (const s of [-1, 1]) cws.push(box(1.5, 8, 3.4, 'cwO', cx + s * 7.7, 0, CZ + 3.5, {r: 0.08}));
       let pin = null;
       if (k === 2 || k === 3) { pin = []; for (const s of [-1, 1]) { const p = cyl(1.2, 1.2, 0.5, 'cw', s * 3.65, 2.2, 0, {parent: T.g, rot: [0, 0, Math.PI / 2], seg: 12}); for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; box(0.45, 0.42, 0.42, 'cw', 0, Math.cos(a) * 1.3, Math.sin(a) * 1.3, {parent: p, rot: [a, 0, 0]}); } pin.push(p); } }
       lifts.push({k, j, cx, H, TH, T, cws, pin, ship: j === 0 ? ship(30 + k) : null});
@@ -253,7 +253,7 @@ export function build(scene, sky) {
       L.T.g.position.set(L.cx, yb, CZ);
       const inn = L.j === 0 ? 1 - sm((s - 0.2) / 0.06) : 0, out = L.j === 0 ? sm((s - 0.74) / 0.05) : 0;
       gate(L.T.gf, inn); gate(lowGate[L.cx], inn); gate(L.T.gb, out); gate(gatesUp[L.cx], out);
-      const cwY = L.TH - 5 - (L.TH - 9) * lift;
+      const cwY = L.TH - 6 - (L.TH - 11) * lift;
       L.cws.forEach((c) => { c.position.y = cwY; });
       if (L.pin) L.pin.forEach((p) => { p.rotation.x = -yb * 0.8; });
       if (L.ship) {
