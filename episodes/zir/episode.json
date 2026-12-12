@@ -1,0 +1,640 @@
+{
+ "title": "Холодильник из двух горшков работает без розетки",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "hot desert wind ambience",
+   "from": 0,
+   "to": 60,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Холодильник",
+   "*без*",
+   "розетки"
+  ],
+  "sub": "два горшка, песок и вода",
+  "fs": {
+   "world": "zir",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3,
+   "inner": 1,
+   "sand": 1,
+   "wet": 1,
+   "cloth": 1,
+   "cut": 0,
+   "vap": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Холодильник без розетки!",
+   "props": {
+    "world": "zir",
+    "tod": "golden",
+    "cont": false,
+    "orbit": "hook",
+    "inner": 1,
+    "sand": 1,
+    "wet": 1,
+    "cloth": 1,
+    "cut": 0,
+    "vap": 1,
+    "hook": {
+     "lines": [
+      "ХОЛОДИЛЬНИК",
+      "*БЕЗ*",
+      "РОЗЕТКИ"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 120
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Север Нигерии. Плюс сорок в тени, а электричества в деревне нет.",
+   "props": {
+    "world": "zir",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "village",
+     "stall"
+    ],
+    "inner": 0,
+    "sand": 0,
+    "wet": 0,
+    "cloth": 0,
+    "vap": 0,
+    "tout": [
+     28,
+     40
+    ],
+    "banner": "Север Нигерии: +40 °C в тени",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "деревня без электричества",
+      "t": "village",
+      "dx": -170,
+      "dy": -230,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "african village ambience",
+      "at": 0.05,
+      "volume": 0.06,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Баклажаны на рынке вянут за три дня.",
+   "props": {
+    "world": "zir",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "stall",
+     "stallC"
+    ],
+    "inner": 0,
+    "sand": 0,
+    "wet": 0,
+    "cloth": 0,
+    "vap": 0,
+    "rot": [
+     0,
+     1,
+     0.2,
+     1
+    ],
+    "tags": [
+     {
+      "s": "3 дня — и в мусор",
+      "t": "egg",
+      "dx": 170,
+      "dy": -240,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "flies buzzing",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Решение стоит копейки: два глиняных горшка. Маленький ставят в большой.",
+   "props": {
+    "world": "zir",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "stallC",
+     "pot"
+    ],
+    "camDur": 0.5,
+    "inner": [
+     0,
+     1,
+     0.55,
+     0.95
+    ],
+    "sand": 0,
+    "wet": 0,
+    "cloth": 0,
+    "vap": 0,
+    "rot": 1,
+    "tags": [
+     {
+      "s": "большой горшок",
+      "t": "pot",
+      "dx": -190,
+      "dy": 230,
+      "at": 0.5,
+      "end": 1
+     },
+     {
+      "s": "маленький",
+      "t": "inner",
+      "dx": 170,
+      "dy": -250,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "clay pot clink",
+      "at": 0.93,
+      "volume": 0.1,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Щель засыпают песком и заливают водой.",
+   "props": {
+    "world": "zir",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "pot",
+     "potTop"
+    ],
+    "inner": 1,
+    "sand": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "wet": [
+     0,
+     1,
+     0.65,
+     1
+    ],
+    "pour": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "cloth": 0,
+    "vap": 0,
+    "rot": 1,
+    "tags": [
+     {
+      "s": "песок",
+      "t": "sand",
+      "dx": 180,
+      "dy": -230,
+      "at": 0.25,
+      "end": 1
+     },
+     {
+      "s": "вода",
+      "t": "jug",
+      "dx": -190,
+      "dy": -240,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "pouring sand",
+      "at": 0.05,
+      "volume": 0.08,
+      "len": 2
+     },
+     {
+      "q": "pouring water bucket",
+      "at": 0.6,
+      "volume": 0.09,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сверху — мокрая тряпка. И всё!",
+   "props": {
+    "world": "zir",
+    "tod": "day",
+    "cont": false,
+    "orbit": "mid",
+    "inner": 1,
+    "sand": 1,
+    "wet": 1,
+    "cloth": [
+     0,
+     1,
+     0.05,
+     0.45
+    ],
+    "cut": 0,
+    "vap": [
+     0,
+     1,
+     0.4,
+     0.9
+    ],
+    "rot": 1,
+    "tags": [
+     {
+      "s": "мокрая ткань",
+      "t": "cloth",
+      "dx": 170,
+      "dy": -250,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wet cloth",
+      "at": 0.1,
+      "volume": 0.08,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Глина вся в порах, как губка. Вода просачивается к наружной стенке и испаряется.",
+   "props": {
+    "world": "zir",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "pot2",
+     "cut"
+    ],
+    "camDur": 0.6,
+    "inner": 1,
+    "sand": 1,
+    "wet": 1,
+    "cloth": [
+     1,
+     0,
+     0,
+     0.2
+    ],
+    "cut": [
+     0,
+     1,
+     0.15,
+     0.5
+    ],
+    "vap": 1,
+    "seep": [
+     0,
+     1,
+     0.5,
+     0.7
+    ],
+    "rot": 1,
+    "banner": "РАЗРЕЗ",
+    "bannerAt": 0.3,
+    "bannerEnd": 0.6,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "глина — как губка",
+      "t": "wall",
+      "dx": 180,
+      "dy": -250,
+      "at": 0.55,
+      "end": 1
+     },
+     {
+      "s": "вода испаряется",
+      "t": "tout",
+      "dx": -60,
+      "dy": -300,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "whoosh",
+      "at": 0.2,
+      "volume": 0.06,
+      "len": 1.2
+     },
+     {
+      "q": "water dripping",
+      "at": 0.55,
+      "volume": 0.06,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А на испарение нужно тепло. Его вода забирает изнутри — у овощей.",
+   "props": {
+    "world": "zir",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "cut",
+     "cutC"
+    ],
+    "inner": 1,
+    "sand": 1,
+    "wet": 1,
+    "cloth": 0,
+    "cut": 1,
+    "vap": 1,
+    "seep": 1,
+    "heat": [
+     0,
+     1,
+     0.25,
+     0.85
+    ],
+    "rot": 1,
+    "tags": [
+     {
+      "s": "тепло уходит наружу",
+      "t": "heat",
+      "dx": 120,
+      "dy": -280,
+      "at": 0.5,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В полдень внутри на семь-десять градусов холоднее, чем снаружи.",
+   "props": {
+    "world": "zir",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "cutC",
+     "therm"
+    ],
+    "inner": 1,
+    "sand": 1,
+    "wet": 1,
+    "cloth": 0,
+    "cut": 1,
+    "vap": 1,
+    "seep": 1,
+    "heat": 1,
+    "tin": [
+     40,
+     31,
+     0.2,
+     0.85
+    ],
+    "rot": 1,
+    "banner": "в полдень на 7–10 °C холоднее",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "снаружи +40 °C",
+      "t": "tout",
+      "dx": -60,
+      "dy": -280,
+      "at": 0.1,
+      "end": 1
+     },
+     {
+      "s": "внутри около +31 °C",
+      "t": "tin",
+      "dx": -120,
+      "dy": 260,
+      "at": 0.6,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И баклажаны лежат больше двух недель, а не три дня.",
+   "props": {
+    "world": "zir",
+    "tod": [
+     "day",
+     "dusk",
+     "night",
+     "morning",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "therm",
+     "days"
+    ],
+    "inner": 1,
+    "sand": 1,
+    "wet": 1,
+    "cloth": 0,
+    "cut": 1,
+    "vap": 1,
+    "seep": 1,
+    "heat": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "rot": 1,
+    "banner": "баклажаны: 3 дня → больше 2 недель",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "на рынке — сгнили",
+      "t": "stall",
+      "dx": -150,
+      "dy": -240,
+      "at": 0.6,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Воду подливают пару раз в день. Но есть подвох: нужна сухая жара.",
+   "props": {
+    "world": "zir",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "days",
+     "side"
+    ],
+    "inner": 1,
+    "sand": 1,
+    "wet": 1,
+    "cloth": 0,
+    "cut": 1,
+    "vap": 1,
+    "seep": 1,
+    "pour": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "rot": 1,
+    "tags": [
+     {
+      "s": "1–3 раза в день",
+      "t": "jug",
+      "dx": -180,
+      "dy": -240,
+      "at": 0.15,
+      "end": 0.6
+     }
+    ],
+    "sounds": [
+     {
+      "q": "pouring water bucket",
+      "at": 0.15,
+      "volume": 0.08,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Во влажный день вода почти не испаряется — и холода нет.",
+   "props": {
+    "world": "zir",
+    "tod": [
+     "day",
+     "morning"
+    ],
+    "cont": true,
+    "cam": [
+     "side",
+     "side"
+    ],
+    "inner": 1,
+    "sand": 1,
+    "wet": 1,
+    "cloth": 0,
+    "cut": 1,
+    "vap": 1,
+    "seep": 1,
+    "hum": [
+     0,
+     1,
+     0,
+     0.6
+    ],
+    "tin": [
+     31,
+     38,
+     0.3,
+     1
+    ],
+    "rot": 1,
+    "banner": "влажно → почти не охлаждает",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "distant thunder",
+      "at": 0.2,
+      "volume": 0.06,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А у вас на даче что лучше: такой горшок или старый погреб? Пишите! Подпишись.",
+   "props": {
+    "world": "zir",
+    "tod": "golden",
+    "cont": false,
+    "orbit": "fin",
+    "inner": 1,
+    "sand": 1,
+    "wet": 1,
+    "cloth": 1,
+    "cut": 0,
+    "vap": 1,
+    "rot": 1,
+    "tags": [
+     {
+      "s": "горшок или погреб?",
+      "t": "cloth",
+      "dx": 150,
+      "dy": -270,
+      "at": 0.2,
+      "end": 0.9
+     }
+    ]
+   }
+  }
+ ]
+}
