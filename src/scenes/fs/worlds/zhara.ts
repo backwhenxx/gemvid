@@ -8,10 +8,10 @@ import {makeKit, rnd, sm, lerp, hash3, vnoise} from '../kit';
 
 export const NEAR = 0.5;
 const LX = -120, FX = -60, VX = 0, KX = 60, DX = 120;
-const KT = 0.4; // ед. на градус
+const KT = 0.25; // ед. на градус
 const TEMPS = {m1: 80.8, m2: 66.8, m3: 56.7, m4: 53.9, m5: 34.6};
-const THX = {m1: LX + 10, m2: FX + 12, m3: VX + 11, m4: KX + 11, m5: DX + 11}, THZ = 8;
-const THH = {m1: 36, m2: 36, m3: 41, m4: 36, m5: 36};
+const THX = {m1: LX + 14, m2: FX + 15, m3: VX + 14, m4: KX + 14, m5: DX + 15}, THZ = 8;
+const THH = {m1: 24, m2: 24, m3: 30, m4: 24, m5: 24};
 const EGG = [LX - 1, 11];
 
 const flaming = (x, z) => 21 * Math.exp(-Math.pow((z + 30) / 9, 2)) * (1 - sm((Math.abs(x - FX) - 24) / 8)) * (0.72 + 0.28 * Math.abs(Math.sin(x * 0.55)));
@@ -30,29 +30,30 @@ export function G(x, z) {
 export const T = {
   ...Object.fromEntries(['m1', 'm2', 'm3', 'm4', 'm5'].map((k) => [k, [THX[k], G(THX[k], THZ) + 2.6 + TEMPS[k] * KT, THZ + 1.2]])),
   dPool: [DX - 6, 0.4, -2], dChim: [DX + 2, 2.5, -10], kPump: [KX - 8, 5, -10], kBox: [KX - 2, 3.4, 6],
-  vSalt: [VX - 8, 0.4, 2], vTop: [VX + 11, 43, THZ], vRoad: [VX - 12, 0.4, 16], vMount: [VX - 10, 18, -50],
-  fRidge: [FX - 8, 18, -30], fSat: [FX, 52, -8], lKalut: [LX - 12, 7, -22], lLava: [LX + 4, 0.8, 6], lEgg: [EGG[0], 1.2, EGG[1]],
+  vSalt: [VX - 8, 0.4, 2], vTop: [VX + 14, 31, THZ + 0.5], vRoad: [VX - 12, 0.4, 16], vMount: [VX - 10, 18, -50],
+  fRidge: [FX - 8, 18, -30], fSat: [FX, 40, -12], lKalut: [LX - 12, 7, -22], lLava: [LX + 4, 0.8, 6], lEgg: [EGG[0], 1.2, EGG[1]],
 };
-const cam = (X, d = 62, h = 18) => ({pos: [X + 16, h, d], look: [X + 4, 13, -2], fov: 40});
+const cam = (X, d = 60, h = 15) => ({pos: [X + 16, h, d], look: [X + 6, 10, -2], fov: 40});
 export const CAMS = {
-  ov: {pos: [205, 105, 190], look: [-50, 10, -15], fov: 40},
+  ov: {pos: [165, 78, 165], look: [-30, 8, -15], fov: 40},
   ov2: {pos: [185, 88, 160], look: [10, 8, -12], fov: 40},
-  d5: cam(DX), d5b: {pos: [DX + 6, 14, 40], look: [DX + 2, 8, -3], fov: 40},
-  k4: cam(KX), k4b: {pos: [KX + 5, 14, 42], look: [KX + 2, 9, -4], fov: 40},
-  v3: cam(VX, 66, 20), v3b: {pos: [VX + 24, 34, 50], look: [VX + 6, 24, -4], fov: 40},
-  f2: {pos: [FX + 14, 22, 70], look: [FX + 2, 14, -8], fov: 40}, f2b: {pos: [FX + 22, 26, 64], look: [FX + 4, 22, -6], fov: 40},
-  l1: cam(LX, 64, 18), l1b: {pos: [LX + 14, 20, 52], look: [LX + 6, 18, 0], fov: 40},
-  egg: {pos: [LX + 3, 4.2, EGG[1] + 11], look: [EGG[0], 0.8, EGG[1]], fov: 40},
-  cover: {pos: [LX + 24, 20, 66], look: [LX + 3, 15, 0], fov: 40},
+  d5: cam(DX), d5b: {pos: [DX + 8, 12, 42], look: [DX + 4, 7, -3], fov: 40},
+  k4: cam(KX), k4b: {pos: [KX + 6, 12, 44], look: [KX + 2, 8, -4], fov: 40},
+  v3: cam(VX, 66, 20), v3b: {pos: [VX + 28, 24, 54], look: [VX + 10, 17, -2], fov: 40},
+  f2: {pos: [FX + 14, 22, 70], look: [FX + 2, 14, -8], fov: 40}, f2b: {pos: [FX + 22, 20, 64], look: [FX + 6, 17, -6], fov: 40},
+  l1: cam(LX, 64, 18), l1b: {pos: [LX + 16, 14, 48], look: [LX + 8, 11, 0], fov: 40},
+  f2m: {pos: [-73.641, 21, 53.521], look: [FX + 4, 11, -8], fov: 40},
+  egg: {pos: [LX + 4, 5.5, EGG[1] + 15], look: [EGG[0], 0.8, EGG[1]], fov: 40},
+  cover: {pos: [LX + 22, 14, 60], look: [LX + 5, 10, 0], fov: 40},
 };
 export const ORBITS = {
-  hook: {c: [LX + 2, 13, 0], r: [72, 56], h: [14, 6], a: [-55, 18], fov: 40},
-  mid: {c: [FX + 4, 13, -8], r: [80, 64], h: [18, 10], a: [32, -16], fov: 40},
-  fin: {c: [LX + 2, 13, 0], r: [56, 72], h: [6, 14], a: [18, -55], fov: 40},
+  hook: {c: [LX + 4, 10, 0], r: [72, 56], h: [14, 6], a: [-55, 18], fov: 40},
+  mid: {c: [FX + 4, 11, -8], r: [80, 64], h: [18, 10], a: [32, -16], fov: 40},
+  fin: {c: [LX + 4, 10, 0], r: [56, 72], h: [6, 14], a: [18, -55], fov: 40},
 };
 
 export function build(scene, sky) {
-  if (scene.fog) { scene.fog.near = 230; scene.fog.far = 640; }
+  if (scene.fog) { scene.fog.near = 320; scene.fog.far = 900; }
   const Kt = makeKit(scene, {sand: '#e3bf86', sand2: '#d4a96e', kalut: '#c99b62', lavaB: '#3b3537', redR: '#c4553a', board: '#f7f3ea', tick: '#3a3f4c',
     merc: '#d8322a', glass: '#dfe9ee', pool1: '#d9c23a', pool2: '#86b85a', pool3: '#d08a3a', crust: '#efe3b8', chim: '#e6cf6a', jack: '#4a6a96', head: '#e0a43a',
     road: '#4c4c52', dash: '#f2d04a', boxW: '#f7f4ee', sat: '#dfe3ea', panel: '#3f6fb8', eggW: '#fbf7ee', yolk: '#f2a91c', steel: '#9aa3ad'});
@@ -150,7 +151,7 @@ export function build(scene, sky) {
   const satG = new THREE.Group(); scene.add(satG);
   box(2.2, 2.2, 3.0, 'sat', 0, 0, 0, {parent: satG, r: 0.15}); box(6, 0.12, 2.2, 'panel', -4.4, 0, 0, {parent: satG, r: 0.04}); box(6, 0.12, 2.2, 'panel', 4.4, 0, 0, {parent: satG, r: 0.04});
   cyl(0.5, 0.8, 0.9, 'steel', 0, -1.5, 0, {parent: satG, seg: 10});
-  const beam = new THREE.Mesh(new THREE.ConeGeometry(9, 50, 20, 1, true), new THREE.MeshBasicMaterial({color: '#ffcf6a', transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide}));
+  const beam = new THREE.Mesh(new THREE.ConeGeometry(9, 36, 20, 1, true), new THREE.MeshBasicMaterial({color: '#ffcf6a', transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide}));
   beam.renderOrder = 9; scene.add(beam);
 
   // ── 1 Лут: калуты, чёрные камни, яйцо
@@ -180,8 +181,8 @@ export function build(scene, sky) {
     beams.forEach((b, i) => { b.rotation.z = 0.22 * Math.sin(t * 1.5 + i * 1.9); });
     anem.rotation.y = t * 3.2;
     { const s = q.sat ?? 0, on = s > 0.001 && s < 0.999; satG.visible = on; beam.visible = on;
-      const x = lerp(FX - 45, FX + 45, s); satG.position.set(x, 58, -12); satG.rotation.y = 0.2;
-      beam.position.set(x, 58 - 25, -12); beam.material.opacity = on ? 0.2 * sm(Math.min(s, 1 - s) * 6) * (Math.abs(x - FX) < 26 ? 1 : 0.5) : 0; }
+      const x = lerp(FX - 45, FX + 45, s); satG.position.set(x, 40, -12); satG.rotation.y = 0.2;
+      beam.position.set(x, 40 - 18, -12); beam.material.opacity = on ? 0.2 * sm(Math.min(s, 1 - s) * 6) * (Math.abs(x - FX) < 26 ? 1 : 0.5) : 0; }
     { const e = q.egg ?? 0, drop = sm(e / 0.3);
       shell.visible = e > 0.001 && e < 0.38; shell.position.y = lerp(5, 0.8, drop * drop);
       const f = sm((e - 0.36) / 0.4); white.visible = yolk.visible = f > 0.01; white.scale.setScalar(Math.max(0.01, f)); yolk.scale.setScalar(Math.max(0.01, sm((e - 0.36) / 0.25))); }
