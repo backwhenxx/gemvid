@@ -28,8 +28,8 @@ export const T = {
 };
 export const CAMS = {
   wide: {pos: [62, 40, 104], look: [0, 14, -10], fov: 42},
-  ext: {pos: [30, 24, 66], look: [0, 15, 0], fov: 42},
-  in: {pos: [0, 17, 54], look: [0, 14, -4], fov: 42},
+  ext: {pos: [34, 26, 84], look: [0, 16, 0], fov: 42},
+  in: {pos: [2, 18, 68], look: [1, 14, -4], fov: 42},
   top: {pos: [-3, 22, 30], look: [-4, 20, -10], fov: 40},
   dials: {pos: [-3, 13, 30], look: [-4, 11.5, -11], fov: 40},
   bucket: {pos: [3, 12, 22], look: [-4, 6, 2], fov: 40},
@@ -40,9 +40,9 @@ export const CAMS = {
   cover: {pos: [6, 17, 46], look: [-3, 14, -4], fov: 40},
 };
 export const ORBITS = {
-  hook: {c: [0, 16, 0], r: [100, 62], h: [32, 10], a: [-80, 15], fov: 42},
+  hook: {c: [0, 17, 0], r: [135, 88], h: [34, 10], a: [-80, 15], fov: 42},
   mid: {c: [0, 15, -3], r: [52, 46], h: [8, 4], a: [32, -28], fov: 42},
-  fin: {c: [0, 16, 0], r: [62, 100], h: [10, 32], a: [15, -80], fov: 42},
+  fin: {c: [0, 17, 0], r: [88, 135], h: [10, 34], a: [15, -80], fov: 42},
 };
 const arrowGeo = (len, w) => { const s = new THREE.Shape(), hw = w / 2, hl = w * 1.1; s.moveTo(0, -hw * 0.45); s.lineTo(len - hl, -hw * 0.45); s.lineTo(len - hl, -hw); s.lineTo(len, 0); s.lineTo(len - hl, hw); s.lineTo(len - hl, hw * 0.45); s.lineTo(0, hw * 0.45); s.closePath(); return new THREE.ShapeGeometry(s); };
 const orientArrow = (m, a, b, face = [0, 0.1, 1]) => { const d = new THREE.Vector3(...b).sub(new THREE.Vector3(...a)); const L = d.length(); d.normalize();
@@ -52,7 +52,7 @@ const orientArrow = (m, a, b, face = [0, 0.1, 1]) => { const d = new THREE.Vecto
 export function build(scene, sky) {
   if (scene.fog) { scene.fog.near = 240; scene.fog.far = 720; }
   scene.traverse((o) => { if (o.isDirectionalLight && o.castShadow) { const c = o.shadow.camera; c.left = -90; c.right = 90; c.top = 90; c.bottom = -90; c.far = 260; c.updateProjectionMatrix(); } });
-  const K = makeKit(scene, {log: '#b07a46', logD: '#94622f', logL: '#c99a62', plankL: '#d8b07a', iron: '#35363b', ironD: '#26272b', stoneA: '#8d8780', stoneB: '#6a655f',
+  const K = makeKit(scene, {log: '#a87a52', logD: '#8a6244', logL: '#c4a27e', plankL: '#d2b48e', iron: '#35363b', ironD: '#26272b', stoneA: '#8d8780', stoneB: '#6a655f',
     fire: '#ff9a3c', roofD: '#5b4636', hoop: '#4a4d55', waterB: '#5f9fd0', red: '#c8402e', ice: '#d4e6f0', hole: '#24405a', dialW: '#fbf6ec', towel: '#d8503e'});
   const {add, box, cyl, blob, cloud, M} = K;
 
@@ -187,8 +187,8 @@ export function build(scene, sky) {
   for (let i = 0; i < 3; i++) box(8, 1.0, 2.2, 'logD', 11, FL - 0.6 - i * 1.0, HD + 2.2 + i * 2.2, {r: 0.1});
   for (const [x, z, rr] of [[-22, 14, 3.5], [24, -14, 4], [-24, -16, 3.2], [16, 20, 2.8], [-6, 22, 3]]) add(blob(rr, x * 3, 0.15, 1.2, 1.6, 0.45, 1.0), 'snow', x, 0.2, z, {cast: false});
   // ели и берёзы вокруг
-  for (const [x, z, s] of [[-60, -30, 11], [-78, 10, 9], [-50, 40, 8], [70, -40, 10], [86, 0, 12], [-100, -50, 12], [110, -60, 11], [-35, -55, 9]]) K.fir(x, S(x, z) - 0.2, z, s, true);
-  for (const [x, z, h, sd] of [[-36, 18, 30, 71], [55, 18, 34, 72], [-70, -60, 36, 73], [80, -72, 30, 74]]) K.tree(x, S(x, z), z, h, 10, sd, {bare: true, snow: true});
+  for (const [x, z, s] of [[-60, -30, 11], [-120, -25, 9], [60, -45, 8], [70, -40, 10], [86, 0, 12], [-100, -50, 12], [110, -60, 11], [-35, -55, 9]]) K.fir(x, S(x, z) - 0.2, z, s, true);
+  for (const [x, z, h, sd] of [[-45, -40, 30, 71], [62, -22, 34, 72], [-70, -60, 36, 73], [80, -72, 30, 74]]) K.tree(x, S(x, z), z, h, 10, sd, {bare: true, snow: true});
   const clouds = [cloud(sky, -170, 150, -330, 16, 61), cloud(sky, 80, 175, -350, 19, 62), cloud(sky, 240, 140, -300, 14, 63)];
 
   const v3 = new THREE.Vector3(), L0 = new THREE.Vector3(BK[0] + 0.6, FL + 3.4, BK[1] - 1.2), L1 = new THREE.Vector3(ST[0] + 1.5, STONE_Y + 4.5, ST[1] + 3.5);
