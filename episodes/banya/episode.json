@@ -1,0 +1,504 @@
+{
+ "title": "В бане +100 °C — и не обжигает. Почему?",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "winter wind ambience",
+   "from": 0,
+   "to": 70,
+   "volume": 0.025
+  },
+  {
+   "q": "wood stove fire crackling",
+   "from": 3,
+   "to": 62,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "+100 °C",
+   "*и не*",
+   "обжигает"
+  ],
+  "sub": "почему в сауне не жжёт",
+  "fs": {
+   "world": "banya",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3,
+   "cut": 1,
+   "tTop": 100,
+   "pour": 1,
+   "steam": 0.7,
+   "air": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "В бане плюс сто — и не обжигает. Почему?",
+   "props": {
+    "cont": false,
+    "orbit": "hook",
+    "cut": 0,
+    "tTop": 100,
+    "hook": {
+     "lines": [
+      "В БАНЕ +100 °C",
+      "И *НЕ* ОБЖИГАЕТ.",
+      "ПОЧЕМУ?"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 104
+    },
+    "sounds": [
+     {
+      "q": "wood fire crackling",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ],
+    "tod": "golden",
+    "world": "banya"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Финская сауна у замёрзшего озера. Внутри — печь-каменка и деревянные полки.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "wide",
+     "in"
+    ],
+    "cut": [
+     0,
+     1,
+     0.3,
+     0.7
+    ],
+    "tTop": 100,
+    "tags": [
+     {
+      "s": "сауна",
+      "t": "sauna",
+      "dx": -160,
+      "dy": 220,
+      "at": 0.05,
+      "end": 0.35
+     },
+     {
+      "s": "печь-каменка",
+      "t": "stove",
+      "dx": -150,
+      "dy": 230,
+      "at": 0.62,
+      "end": 1
+     },
+     {
+      "s": "полки",
+      "t": "shelf",
+      "dx": 150,
+      "dy": -240,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wooden door creak",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 1.5
+     }
+    ],
+    "tod": "golden",
+    "world": "banya"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Градусник под потолком — сто.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "in",
+     "top"
+    ],
+    "tTop": [
+     20,
+     100,
+     0.2,
+     0.9
+    ],
+    "banner": "под потолком +100 °C",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "градусник",
+      "t": "dialTop",
+      "dx": 150,
+      "dy": -230,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "tod": "golden",
+    "world": "banya"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вода в шестьдесят обжигает кожу за пять секунд.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "top",
+     "bucket"
+    ],
+    "tTop": 100,
+    "banner": "вода +60 °C — ожог за 5 секунд",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "вода +60 °C",
+      "t": "bucket",
+      "dx": 150,
+      "dy": -220,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water splash bucket",
+      "at": 0.5,
+      "volume": 0.05,
+      "len": 1.5
+     }
+    ],
+    "tod": "golden",
+    "world": "banya"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Секрет — в воздухе. Он проводит тепло в двадцать раз хуже воды.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "bucket",
+     "in"
+    ],
+    "tTop": 100,
+    "dots": [
+     0,
+     1,
+     0.1,
+     0.45
+    ],
+    "banner": "воздух проводит тепло в 20 раз хуже воды",
+    "bannerAt": 0.4,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "воздух",
+      "t": "ceil",
+      "dx": -150,
+      "dy": 230,
+      "at": 0.2,
+      "end": 0.7
+     }
+    ],
+    "tod": "golden",
+    "world": "banya"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Жар доходит до кожи медленно, а пот испаряется и остужает её.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "in",
+     "shelf"
+    ],
+    "tTop": 100,
+    "dots": [
+     1,
+     0.25,
+     0.2,
+     0.9
+    ],
+    "banner": "пот испаряется — кожа остывает",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "banya"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Горячий воздух всплывает под потолок. Там сто, а у пола — около сорока.",
+   "props": {
+    "cont": false,
+    "orbit": "mid",
+    "cut": 1,
+    "tTop": 100,
+    "tBot": [
+     20,
+     40,
+     0.5,
+     0.9
+    ],
+    "air": [
+     0,
+     1,
+     0.05,
+     0.5
+    ],
+    "strat": [
+     0,
+     1,
+     0.35,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "+100 °C",
+      "t": "dialTop",
+      "dx": -170,
+      "dy": -120,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "+40 °C",
+      "t": "dialBot",
+      "dx": -170,
+      "dy": 200,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "tod": "golden",
+    "world": "banya"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Полки — из дерева: оно тоже почти не проводит тепло. А железная дверца печки обожжёт сразу.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "shelf",
+     "stove"
+    ],
+    "tTop": 100,
+    "tBot": 40,
+    "air": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "strat": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "tags": [
+     {
+      "s": "дерево — не жжёт",
+      "t": "shelfLow",
+      "dx": 150,
+      "dy": -230,
+      "at": 0.12,
+      "end": 0.5
+     },
+     {
+      "s": "железо — обожжёт",
+      "t": "door",
+      "dx": 150,
+      "dy": -230,
+      "at": 0.65,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wood stove door metal",
+      "at": 0.7,
+      "volume": 0.05,
+      "len": 1.2
+     }
+    ],
+    "tod": "golden",
+    "world": "banya"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А теперь плеснём на камни!",
+   "props": {
+    "cont": true,
+    "cam": [
+     "stove",
+     "steam"
+    ],
+    "tTop": 100,
+    "tBot": 40,
+    "pour": [
+     0,
+     0.6,
+     0.05,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "камни",
+      "t": "stones",
+      "dx": -150,
+      "dy": -230,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "tod": "golden",
+    "world": "banya"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода вспыхивает паром — и вдруг жарче, хотя градусник почти не сдвинулся.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "steam",
+     "top"
+    ],
+    "tTop": [
+     100,
+     97,
+     0.3,
+     0.8
+    ],
+    "tBot": 40,
+    "pour": [
+     0.6,
+     1,
+     0,
+     0.35
+    ],
+    "steam": [
+     0,
+     1,
+     0.12,
+     0.5
+    ],
+    "banner": "градусник почти не сдвинулся",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "water on hot stones sizzle",
+      "at": 0.08,
+      "volume": 0.08,
+      "len": 2.5
+     }
+    ],
+    "tod": "golden",
+    "world": "banya"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пар оседает на прохладной коже и отдаёт ей весь жар, что забрал у камней. Финны зовут это «лёйлю».",
+   "props": {
+    "cont": true,
+    "cam": [
+     "top",
+     "in"
+    ],
+    "tTop": 97,
+    "tBot": 40,
+    "pour": 1,
+    "steam": 1,
+    "banner": "«лёйлю» — пар бани по-фински",
+    "bannerAt": 0.6,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "пар",
+      "t": "steam",
+      "dx": 150,
+      "dy": -200,
+      "at": 0.1,
+      "end": 0.55
+     }
+    ],
+    "tod": "golden",
+    "world": "banya"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Русская баня — около семидесяти, но с паром, и жарит не меньше.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "in",
+     "ext"
+    ],
+    "tTop": 97,
+    "tBot": 40,
+    "pour": 1,
+    "steam": [
+     1,
+     0.3
+    ],
+    "cut": [
+     1,
+     0,
+     0.3,
+     0.85
+    ],
+    "banner": "русская баня: около +70 °C и пар",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "banya"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так где выдержите дольше: в сухой сауне на сто или в русской бане с паром? Пишите! Подпишись.",
+   "props": {
+    "cont": false,
+    "orbit": "fin",
+    "cut": 0,
+    "tTop": 100,
+    "pour": 1,
+    "banner": "сауна +100 или баня +70 с паром?",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "banya"
+   }
+  }
+ ]
+}
