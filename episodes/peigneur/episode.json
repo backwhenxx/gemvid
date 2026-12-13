@@ -1,0 +1,733 @@
+{
+ "title": "Озеро ушло под землю вместе с буровой и 11 баржами",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "lake water ambience birds",
+   "from": 0,
+   "to": 70,
+   "volume": 0.02
+  },
+  {
+   "q": "wind light outdoor",
+   "from": 0,
+   "to": 70,
+   "volume": 0.015
+  }
+ ],
+ "cover": {
+  "lines": [
+   "ОЗЕРО",
+   "*УШЛО*",
+   "ПОД ЗЕМЛЮ"
+  ],
+  "sub": "бур пробил соляную шахту",
+  "fs": {
+   "world": "peigneur",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3,
+   "vort": 1,
+   "L": -1,
+   "c": 0.15,
+   "leak": 1,
+   "hole": 0.6,
+   "drill": 1,
+   "mine": 0.4,
+   "rig": 0.35,
+   "bg": 0.35
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Озеро ушло под землю —",
+   "props": {
+    "cont": false,
+    "orbit": "hook",
+    "vort": 1,
+    "L": -1,
+    "c": 0.15,
+    "leak": 1,
+    "hole": 0.6,
+    "drill": 1,
+    "mine": 0.4,
+    "rig": [
+     0.2,
+     0.45
+    ],
+    "bg": [
+     0.2,
+     0.35
+    ],
+    "hook": {
+     "lines": [
+      "ОЗЕРО УШЛО",
+      "*ПОД ЗЕМЛЮ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 104
+    },
+    "sounds": [
+     {
+      "q": "whirlpool water drain",
+      "at": 0.05,
+      "volume": 0.06,
+      "len": 2.5
+     }
+    ],
+    "world": "peigneur",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "вместе с буровой.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "sink",
+     "sink"
+    ],
+    "vort": 1,
+    "L": [
+     -1,
+     -1.4
+    ],
+    "c": [
+     0.15,
+     0.2
+    ],
+    "leak": 1,
+    "hole": 0.6,
+    "drill": 1,
+    "mine": 0.4,
+    "rig": [
+     0.45,
+     0.97
+    ],
+    "bg": [
+     0.35,
+     0.45
+    ],
+    "sounds": [
+     {
+      "q": "metal creaking groan",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "peigneur",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Озеро Пенёр в Луизиане. Мелкое — всего три метра.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "calm",
+     "depth"
+    ],
+    "banner": "Луизиана, 1980 · глубина 3 м",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "озеро Пенёр",
+      "t": "lake",
+      "dx": -150,
+      "dy": 220,
+      "at": 0.05,
+      "end": 0.5
+     }
+    ],
+    "sounds": [
+     {
+      "q": "lake water lapping",
+      "at": 0.05,
+      "volume": 0.04,
+      "len": 3
+     }
+    ],
+    "world": "peigneur",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Посередине стоит буровая: ищут нефть.",
+   "props": {
+    "cam": [
+     "depth",
+     "rig"
+    ],
+    "drill": [
+     0,
+     0.15
+    ],
+    "tags": [
+     {
+      "s": "буровая",
+      "t": "rig",
+      "dx": 150,
+      "dy": -230,
+      "at": 0.25,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "oil drilling rig machinery",
+      "at": 0.15,
+      "volume": 0.05,
+      "len": 3
+     }
+    ],
+    "world": "peigneur",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А под дном — соляная шахта.",
+   "props": {
+    "cam": [
+     "rig",
+     "deep"
+    ],
+    "drill": [
+     0.15,
+     0.3
+    ],
+    "tags": [
+     {
+      "s": "соляной купол",
+      "t": "salt",
+      "dx": 150,
+      "dy": -200,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "world": "peigneur",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Залы высотой с восьмиэтажный дом, на глубине четырёхсот метров.",
+   "props": {
+    "cam": [
+     "deep",
+     "mine"
+    ],
+    "drill": [
+     0.3,
+     0.55
+    ],
+    "banner": "залы по 24 м · глубина 400 м",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "шахта",
+      "t": "mine",
+      "dx": -150,
+      "dy": 230,
+      "at": 0.15,
+      "end": 0.6
+     }
+    ],
+    "sounds": [
+     {
+      "q": "mine dripping cave ambience",
+      "at": 0.3,
+      "volume": 0.04,
+      "len": 3
+     }
+    ],
+    "world": "peigneur",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Из-за ошибки в расчётах бур пробил потолок шахты.",
+   "props": {
+    "cam": [
+     "mine",
+     "bore"
+    ],
+    "drill": [
+     0.55,
+     1,
+     0,
+     0.85
+    ],
+    "banner": "20 ноября 1980",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "бур",
+      "t": "hole",
+      "dx": 150,
+      "dy": -220,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "rock crack break",
+      "at": 0.82,
+      "volume": 0.06,
+      "len": 1.5
+     }
+    ],
+    "world": "peigneur",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода хлынула вниз. Соль растворяется — и дыра растёт с каждой минутой.",
+   "props": {
+    "cam": [
+     "bore",
+     "bore2"
+    ],
+    "drill": 1,
+    "leak": [
+     0,
+     1,
+     0,
+     0.25
+    ],
+    "hole": [
+     0,
+     1
+    ],
+    "mine": [
+     0,
+     0.6
+    ],
+    "c": [
+     0,
+     0.15
+    ],
+    "L": [
+     0,
+     -0.6
+    ],
+    "vort": [
+     0,
+     0.4
+    ],
+    "tags": [
+     {
+      "s": "соль растворяется",
+      "t": "hole",
+      "dx": -160,
+      "dy": -220,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water rushing torrent",
+      "at": 0.05,
+      "volume": 0.06,
+      "len": 3
+     }
+    ],
+    "world": "peigneur",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "На озере закрутилась воронка. Буровую затянуло целиком.",
+   "props": {
+    "cont": false,
+    "orbit": "mid",
+    "drill": 1,
+    "leak": 1,
+    "hole": 1,
+    "mine": [
+     0.6,
+     0.75
+    ],
+    "c": [
+     0.15,
+     0.3
+    ],
+    "L": [
+     -0.6,
+     -1.5
+    ],
+    "vort": [
+     0.4,
+     1,
+     0,
+     0.3
+    ],
+    "rig": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "bg": [
+     0,
+     0.12
+    ],
+    "sounds": [
+     {
+      "q": "whirlpool water swirl",
+      "at": 0.05,
+      "volume": 0.06,
+      "len": 3
+     }
+    ],
+    "world": "peigneur",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Следом ушли одиннадцать барж.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "barges",
+     "barges2"
+    ],
+    "drill": 1,
+    "leak": 1,
+    "hole": 1,
+    "mine": 0.8,
+    "vort": 1,
+    "rig": 1,
+    "c": [
+     0.3,
+     0.4
+    ],
+    "L": [
+     -1.5,
+     -3
+    ],
+    "bg": [
+     0.12,
+     1
+    ],
+    "banner": "11 барж",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "ship metal creak",
+      "at": 0.2,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "peigneur",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "За несколько часов озеро опустело.",
+   "props": {
+    "cam": [
+     "barges2",
+     "empty"
+    ],
+    "leak": 1,
+    "hole": 1,
+    "mine": [
+     0.8,
+     1
+    ],
+    "vort": [
+     1,
+     0
+    ],
+    "rig": 1,
+    "bg": 1,
+    "c": [
+     0.4,
+     1
+    ],
+    "L": [
+     -3,
+     -20
+    ],
+    "banner": "за несколько часов",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "water draining gurgle",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ],
+    "world": "peigneur",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А канал из залива потёк назад — водопадом высотой пятьдесят метров.",
+   "props": {
+    "cam": [
+     "empty",
+     "fall"
+    ],
+    "leak": 1,
+    "hole": 1,
+    "mine": 1,
+    "rig": 1,
+    "bg": 1,
+    "c": 1,
+    "L": -20,
+    "fall": [
+     0,
+     1,
+     0.1,
+     0.45
+    ],
+    "banner": "водопад 50 м",
+    "bannerAt": 0.5,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "канал",
+      "t": "canal",
+      "dx": -150,
+      "dy": 220,
+      "at": 0.1,
+      "end": 0.5
+     }
+    ],
+    "sounds": [
+     {
+      "q": "waterfall",
+      "at": 0.15,
+      "volume": 0.06,
+      "len": 3
+     }
+    ],
+    "world": "peigneur",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Через два дня девять барж всплыли, как пробки.",
+   "props": {
+    "cam": [
+     "fall",
+     "pop"
+    ],
+    "leak": 0,
+    "hole": 1,
+    "mine": 1,
+    "rig": 1,
+    "bg": 1,
+    "c": 1,
+    "fall": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "L": [
+     -20,
+     0,
+     0,
+     0.6
+    ],
+    "pop": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "salty": [
+     0,
+     1,
+     0,
+     0.7
+    ],
+    "banner": "через 2 дня — 9 барж",
+    "bannerAt": 0.5,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "water bubbles splash",
+      "at": 0.5,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "peigneur",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пресное озеро в три метра стало солёным и местами глубже шестидесяти.",
+   "props": {
+    "cam": [
+     "pop",
+     "calm2"
+    ],
+    "hole": 1,
+    "mine": 1,
+    "rig": 1,
+    "bg": 1,
+    "c": 1,
+    "L": 0,
+    "pop": 1,
+    "salty": 1,
+    "banner": "было 3 м — стало глубже 60 м",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "world": "peigneur",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И никто не погиб: все пятьдесят пять шахтёров успели выбраться.",
+   "props": {
+    "cam": [
+     "calm2",
+     "shaft"
+    ],
+    "hole": 1,
+    "mine": 1,
+    "rig": 1,
+    "bg": 1,
+    "c": 1,
+    "L": 0,
+    "pop": 1,
+    "salty": 1,
+    "esc": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "banner": "55 шахтёров — живы",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "клеть",
+      "t": "cage",
+      "dx": 150,
+      "dy": -200,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "elevator mechanism hum",
+      "at": 0.3,
+      "volume": 0.04,
+      "len": 2.5
+     }
+    ],
+    "world": "peigneur",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Кто, по-вашему, виноват: буровики, шахта или те, кто разрешил бурить над шахтой?",
+   "props": {
+    "cam": [
+     "shaft",
+     "calm2"
+    ],
+    "hole": 1,
+    "mine": 1,
+    "rig": 1,
+    "bg": 1,
+    "c": 1,
+    "L": 0,
+    "pop": 1,
+    "salty": 1,
+    "esc": 1,
+    "banner": "буровики · шахта · кто разрешил?",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "world": "peigneur",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись — и смотри, как озеро снова уходит под землю.",
+   "props": {
+    "cont": false,
+    "orbit": "fin",
+    "vort": 1,
+    "L": -1,
+    "c": 0.15,
+    "leak": 1,
+    "hole": 0.6,
+    "drill": 1,
+    "mine": 0.4,
+    "rig": [
+     0.05,
+     0.2
+    ],
+    "bg": [
+     0.1,
+     0.2
+    ],
+    "sounds": [
+     {
+      "q": "whirlpool water drain",
+      "at": 0.5,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ],
+    "world": "peigneur",
+    "tod": "day"
+   }
+  }
+ ]
+}
