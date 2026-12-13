@@ -1,0 +1,669 @@
+{
+ "title": "Душ, который греется сам — без насоса и розетки",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "summer garden birds ambience",
+   "from": 0,
+   "to": 70,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Горячий душ",
+   "*без*",
+   "насоса"
+  ],
+  "sub": "вода бежит по кругу сама",
+  "fs": {
+   "world": "solnduh",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3,
+   "door": 1,
+   "glass": 1,
+   "flow": 1,
+   "heat": 1,
+   "shower": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Горячий душ без насоса и розетки!",
+   "props": {
+    "tod": "day",
+    "cont": false,
+    "orbit": "hook",
+    "door": 1,
+    "glass": 1,
+    "flow": 1,
+    "heat": 1,
+    "shower": 1,
+    "cut": 0,
+    "hook": {
+     "lines": [
+      "ГОРЯЧИЙ ДУШ",
+      "*БЕЗ* НАСОСА",
+      "И РОЗЕТКИ"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 112
+    },
+    "sounds": [
+     {
+      "q": "shower water running",
+      "at": 0.05,
+      "volume": 0.06,
+      "len": 2.5
+     }
+    ],
+    "world": "solnduh"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Летний душ на даче. На крыше — тёмная панель и бак.",
+   "props": {
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "wide",
+     "roof"
+    ],
+    "door": 1,
+    "glass": 0,
+    "flow": 0,
+    "tags": [
+     {
+      "s": "летний душ",
+      "t": "booth",
+      "dx": -170,
+      "dy": 200,
+      "at": 0.1,
+      "end": 0.55
+     },
+     {
+      "s": "панель",
+      "t": "panel",
+      "dx": -160,
+      "dy": 230,
+      "at": 0.6,
+      "end": 1
+     },
+     {
+      "s": "бак",
+      "t": "tank",
+      "dx": 150,
+      "dy": -260,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "birds summer garden",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 3
+     }
+    ],
+    "world": "solnduh"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ни мотора, ни проводов. Только две трубы.",
+   "props": {
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "roof",
+     "loop"
+    ],
+    "door": 1,
+    "glass": 0,
+    "flow": 0,
+    "beads": [
+     0,
+     1,
+     0.45,
+     0.8
+    ],
+    "banner": "ни насоса, ни проводов",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "труба 1",
+      "t": "cold",
+      "dx": -120,
+      "dy": 230,
+      "at": 0.55,
+      "end": 1
+     },
+     {
+      "s": "труба 2",
+      "t": "hot",
+      "dx": 130,
+      "dy": -250,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "world": "solnduh"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Солнце греет панель, а под стеклом — медные трубки с водой.",
+   "props": {
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "loop",
+     "panel"
+    ],
+    "door": 1,
+    "glass": [
+     0,
+     1,
+     0.45,
+     0.8
+    ],
+    "rays": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "beads": 1,
+    "flow": 0,
+    "tags": [
+     {
+      "s": "стекло",
+      "t": "glass",
+      "dx": 150,
+      "dy": -250,
+      "at": 0.25,
+      "end": 0.5
+     },
+     {
+      "s": "медные трубки",
+      "t": "tube",
+      "dx": -150,
+      "dy": 240,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "glass slide",
+      "at": 0.45,
+      "volume": 0.05,
+      "len": 1.5
+     }
+    ],
+    "world": "solnduh"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода в них нагревается — и сама ползёт вверх.",
+   "props": {
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "panel",
+     "panelC"
+    ],
+    "door": 1,
+    "glass": 1,
+    "rays": 1,
+    "beads": 1,
+    "flow": [
+     0,
+     1,
+     0.15,
+     0.6
+    ],
+    "heat": [
+     0,
+     0.85,
+     0.1,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "сама ползёт вверх",
+      "t": "tube",
+      "dx": 150,
+      "dy": -260,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water bubbling pipe",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ],
+    "world": "solnduh"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Горячая вода легче холодной — всего на полтора процента. Но этого хватает!",
+   "props": {
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "panelC",
+     "side"
+    ],
+    "door": 1,
+    "glass": 1,
+    "rays": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "flow": 1,
+    "heat": 1,
+    "banner": "+60 °C легче +20 °C на 1,5 %",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "горячая — вверх",
+      "t": "hot",
+      "dx": -170,
+      "dy": -250,
+      "at": 0.6,
+      "end": 1
+     },
+     {
+      "s": "холодная — вниз",
+      "t": "cold",
+      "dx": 150,
+      "dy": 230,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "world": "solnduh"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Она всплывает в бак, а холодная со дна стекает в панель. Круг замкнулся.",
+   "props": {
+    "tod": "day",
+    "cont": false,
+    "orbit": "mid",
+    "door": 1,
+    "glass": 1,
+    "flow": 1,
+    "heat": 1,
+    "cut": [
+     0,
+     1,
+     0.05,
+     0.35
+    ],
+    "lev": [
+     0.08,
+     0.25
+    ],
+    "loop": [
+     0,
+     1,
+     0.4,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "горячая",
+      "t": "hotL",
+      "dx": -150,
+      "dy": -250,
+      "at": 0.35,
+      "end": 1
+     },
+     {
+      "s": "холодная",
+      "t": "coldL",
+      "dx": 150,
+      "dy": 240,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "whoosh",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 1.2
+     }
+    ],
+    "world": "solnduh"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Бак прогревается сверху вниз — к вечеру до шестидесяти градусов.",
+   "props": {
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": false,
+    "cam": [
+     "tank",
+     "tank"
+    ],
+    "door": 1,
+    "glass": 1,
+    "flow": 1,
+    "heat": 1,
+    "cut": 1,
+    "loop": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "lev": [
+     0.25,
+     0.95,
+     0.05,
+     0.9
+    ],
+    "temp": [
+     28,
+     60,
+     0.1,
+     0.95
+    ],
+    "banner": "к вечеру до +60 °C",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "термометр",
+      "t": "dial",
+      "dx": -170,
+      "dy": -240,
+      "at": 0.15,
+      "end": 0.6
+     }
+    ],
+    "world": "solnduh"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Открыл кран — и горячая вода сама льётся в душ.",
+   "props": {
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "tank",
+     "shower"
+    ],
+    "door": 1,
+    "glass": 1,
+    "flow": 1,
+    "heat": 1,
+    "cut": 1,
+    "lev": 0.95,
+    "temp": 60,
+    "shower": [
+     0,
+     1,
+     0.5,
+     0.85
+    ],
+    "tags": [
+     {
+      "s": "горячая вода",
+      "t": "head",
+      "dx": -160,
+      "dy": -240,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "shower water running",
+      "at": 0.5,
+      "volume": 0.08,
+      "len": 2.5
+     }
+    ],
+    "world": "solnduh"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ночью панель остывает. Но холодная вода тяжёлая и стоит внизу — круг встаёт сам, тепло ночует в баке.",
+   "props": {
+    "tod": [
+     "golden",
+     "dusk",
+     "night"
+    ],
+    "todAt": [
+     0,
+     0.25,
+     0.5
+    ],
+    "cont": true,
+    "cam": [
+     "shower",
+     "night"
+    ],
+    "camDur": 0.45,
+    "door": 1,
+    "glass": 1,
+    "beads": 1,
+    "flow": [
+     1,
+     0,
+     0.3,
+     0.6
+    ],
+    "heat": 1,
+    "cold": [
+     0,
+     1,
+     0.35,
+     0.65
+    ],
+    "cut": 1,
+    "lev": 0.95,
+    "temp": [
+     60,
+     55
+    ],
+    "shower": [
+     1,
+     0,
+     0,
+     0.2
+    ],
+    "tags": [
+     {
+      "s": "панель остыла",
+      "t": "panel",
+      "dx": -160,
+      "dy": 230,
+      "at": 0.55,
+      "end": 1
+     },
+     {
+      "s": "тепло в баке",
+      "t": "hotL",
+      "dx": 150,
+      "dy": -260,
+      "at": 0.78,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "crickets night",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 3
+     }
+    ],
+    "world": "solnduh"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому бак всегда выше панели. Поставь ниже — и ночью круг пойдёт наоборот, остужая бак.",
+   "props": {
+    "tod": [
+     "night",
+     "morning"
+    ],
+    "todAt": [
+     0.3,
+     1
+    ],
+    "cont": true,
+    "cam": [
+     "night",
+     "side"
+    ],
+    "door": 1,
+    "glass": 1,
+    "beads": 1,
+    "flow": 0,
+    "heat": 1,
+    "cold": [
+     1,
+     0,
+     0.4,
+     1
+    ],
+    "cut": 1,
+    "lev": 0.95,
+    "temp": 55,
+    "banner": "бак ниже панели → ночью остынет",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "бак выше",
+      "t": "tank",
+      "dx": -150,
+      "dy": -240,
+      "at": 0.15,
+      "end": 1
+     },
+     {
+      "s": "панель ниже",
+      "t": "panel",
+      "dx": 150,
+      "dy": 230,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "world": "solnduh"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В Израиле их ставят по закону с восьмидесятого года — сейчас у восьмидесяти пяти процентов семей.",
+   "props": {
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "side",
+     "town"
+    ],
+    "door": 1,
+    "glass": 1,
+    "flow": 1,
+    "heat": 1,
+    "cut": [
+     1,
+     0,
+     0,
+     0.2
+    ],
+    "lev": 0.95,
+    "temp": 55,
+    "banner": "Израиль: с 1980 по закону, у 85 % семей",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "бак на каждой крыше",
+      "t": "town",
+      "dx": 120,
+      "dy": -260,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "whoosh",
+      "at": 0.05,
+      "volume": 0.04,
+      "len": 1.2
+     }
+    ],
+    "world": "solnduh"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы поставили такой на дачу — или бойлер в розетку? Пишите! Подпишись.",
+   "props": {
+    "tod": "day",
+    "cont": false,
+    "orbit": "fin",
+    "door": 1,
+    "glass": 1,
+    "flow": 1,
+    "heat": 1,
+    "shower": 1,
+    "cut": 0,
+    "tags": [
+     {
+      "s": "панель или бойлер?",
+      "t": "panel",
+      "dx": 150,
+      "dy": -260,
+      "at": 0.2,
+      "end": 0.9
+     }
+    ],
+    "world": "solnduh"
+   }
+  }
+ ]
+}
