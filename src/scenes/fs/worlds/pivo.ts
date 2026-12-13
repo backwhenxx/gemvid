@@ -25,7 +25,7 @@ export const CAMS = {
   hoop: {pos: [3.4, 1.7, 6.4], look: [0.3, 0.6, 1.0], fov: 40},
   neigh: {pos: [9.5, 3, 9], look: [5.2, 0.8, 0.8], fov: 44},
   burst: {pos: [4, 6, 11], look: [-0.5, 1.0, 0.5], fov: 44},
-  wave: {pos: [3, 6, 14], look: [-5, 0.8, 1], fov: 46},
+  wave: {pos: [-10.383, 5.8, 10.83], look: [-3.5, 0.8, 1], fov: 44}, // = конец ORBITS.mid
   houses: {pos: [-1.5, 5, 12], look: [-8.5, 1.4, 0.5], fov: 44},
   wide: {pos: [6, 11, 24], look: [-2, 0.6, 0], fov: 50},
   dome: {pos: [5, 7, 22], look: [10, 3, -40], fov: 46},
@@ -142,7 +142,7 @@ export function build(scene, sky) {
   { const cx = -22, cz = 8; box(3.2, 3.4, 3.2, 'stone', cx, 1.7, cz, {r: 0.03}); box(1.6, 5.2, 1.6, 'stone', cx, 2.6, cz - 0.4, {r: 0.02});
     box(1.3, 1.2, 1.3, 'steeple', cx, 5.8, cz - 0.4, {r: 0.02}); box(1.0, 1.0, 1.0, 'steeple', cx, 6.9, cz - 0.4, {r: 0.02}); box(0.75, 0.8, 0.75, 'steeple', cx, 7.8, cz - 0.4, {r: 0.02});
     add(new THREE.ConeGeometry(0.42, 2.6, 8), 'steeple', cx, 9.5, cz - 0.4); cyl(0.03, 0.03, 0.6, 'metal', cx, 11.1, cz - 0.4, {seg: 6}); }
-  for (const [x, z, s] of [[-2.2, 14, 41], [12.5, 8, 42], [11.5, -2, 43]]) tree(x, 0, z, 2.0, 0.9, s, {});
+  for (const [x, z, s] of [[12.5, 8, 42], [11.5, -2, 43]]) tree(x, 0, z, 2.0, 0.9, s, {});
   const lampM = K.M('lamp', {emissive: 1, win: 1, ei: 0.8});
   for (let z = -30; z <= 30; z += 7.5) { cyl(0.05, 0.07, 1.5, 'iron', SX - 1.75, 0.75, z + 1.5, {seg: 6}); add(new THREE.SphereGeometry(0.14, 10, 8), 'lamp', SX - 1.75, 1.6, z + 1.5, {material: lampM, cast: false}); }
   // бетонный чан «после» (растёт снизу)
