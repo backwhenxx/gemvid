@@ -242,7 +242,7 @@ export function build(scene, sky) {
     const t = q.t ?? 0;
     clouds.forEach((g, i) => { g.userData.x0 ??= g.position.x; g.position.x = g.userData.x0 + t * (0.5 + 0.2 * i); });
     const dr = sm(q.door ?? 1); door.rotation.y = lerp(0, 1.75, dr);
-    const gl = sm(q.glass ?? 0); glass.visible = gl < 0.995; glass.position.set(0, 14 * gl, 6 * gl);
+    const gl = sm(q.glass ?? 0); glass.visible = gl < 0.995; glass.position.set(18 * gl, 1.5 * gl, 0); glass.children.forEach((m, i) => { m.material.opacity = (i ? 0.22 : 0.28) * (1 - sm((gl - 0.3) / 0.65)); });
     const ry = cl(q.rays ?? 0); rays.forEach((m, i) => { const v = sm(ry * 2.2 - i * 0.4); m.visible = v > 0.01; m.scale.set(Math.max(0.01, v), Math.max(0.01, v), 1); });
     const fl = q.flow ?? 0, heat = cl(q.heat ?? 0), cold = sm(q.cold ?? 0);
     const on = sm(Math.min(1, Math.abs(fl) * 4 + (q.beads ?? 0)));
