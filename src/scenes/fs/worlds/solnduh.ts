@@ -42,7 +42,7 @@ export const CAMS = {
   panel: {pos: [8, 47, 29], look: [0, 29, 0.5], fov: 40},
   panelC: {pos: [4, 37.5, 17], look: [0, 28, 1], fov: 40},
   loop: {pos: [5, 35, 44], look: [0, 31, -3], fov: 42},
-  tank: {pos: [13, 44, 26], look: [0, 35.5, -7], fov: 40},
+  tank: {pos: [16, 47, 38], look: [0, 33, -6], fov: 40},
   side: {pos: [54, 33, 8], look: [0, 30, -2], fov: 42},
   shower: {pos: [17, 15, 44], look: [1, 12, 0], fov: 40},
   night: {pos: [8, 36, 48], look: [0, 31, -3], fov: 42},
@@ -260,7 +260,7 @@ export function build(scene, sky) {
     const sh = cl(q.shower ?? 0); jets.forEach(({m, x, z, dx, dz}) => { const L = 17.4 * sm(sh * 3); m.visible = L > 0.1; m.scale.y = Math.max(0.01, L);
       m.position.set(x + dx * L * 0.5, 18.5 - L / 2, z + dz * L * 0.5); m.rotation.set(dz * 0.6, 0, -dx * 0.6); });
     wisps.forEach((m, i) => { const u = ((t * 0.18 + hash3(i, 3, 4)) % 1 + 1) % 1; m.position.set(1.5 + (hash3(i, 1, 2) - 0.5) * 8 + u * 2, 4 + u * 15, -1 + (hash3(i, 4, 2) - 0.5) * 6 + u * 4);
-      const v = sm(sh * 2) * Math.sin(Math.PI * u), sc = Math.max(0.01, (0.8 + u * 1.6) * v); m.scale.set(sc * 1.5, sc * 0.6, sc * 1.5); m.rotation.set(u * 2 + i, i, u); m.visible = v > 0.02; });
+      const v = sm(sh * 2) * Math.sin(Math.PI * u), sc = Math.max(0.01, (0.8 + u * 1.6) * v); m.scale.set(sc * 1.5, sc * 0.6, sc * 1.5); m.rotation.set(u * 2 + i, i, u); m.visible = false; });
   };
   animate({t: 0});
   return {animate, T, wins: K.wins, lamps: K.lamps};
