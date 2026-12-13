@@ -224,7 +224,7 @@ export function build(scene, sky) {
     clouds.forEach((g, i) => { g.userData.x0 ??= g.position.x; g.position.x = g.userData.x0 + t * (0.5 + 0.2 * i); });
     chim(t, 1);
     const fill = q.fill ?? NL, rot = sm(q.rot ?? 0), wet = sm(q.wet ?? 0), mix = sm(q.mix ?? 0);
-    layers.forEach((L, k) => { const f = cl(fill - k), v = f > 0.002; L.gb.visible = L.gf.visible = v; const sc = Math.max(0.01, sm(f)), base = Y0 + k * LH; L.gb.scale.y = L.gf.scale.y = sc; L.gb.position.y = L.gf.position.y = base * (1 - sc);
+    layers.forEach((L, k) => { const f = cl(fill - k), v = sm(f) > 0.06; L.gb.visible = L.gf.visible = v; const sc = Math.max(0.01, sm(f)), base = Y0 + k * LH; L.gb.scale.y = L.gf.scale.y = sc; L.gb.position.y = L.gf.position.y = base * (1 - sc);
       L.m.color.copy(L.green ? cFresh : cDry).lerp(cRot, rot * (L.green ? 0.55 : 0.35)).lerp(cMix, mix * 0.8).lerp(cWet, wet * 0.22); });
     // лейка
     const pr = cl(q.pour ?? 0), pin = sm(pr / 0.2), pout = sm((pr - 0.85) / 0.15), tilt = sm((pr - 0.15) / 0.2) * (1 - sm((pr - 0.75) / 0.12));

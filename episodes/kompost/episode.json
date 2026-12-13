@@ -648,7 +648,26 @@
     ],
     "world": "kompost",
     "tod": "morning",
-    "cont": true
+    "cont": true,
+    "bact": [
+     1,
+     0,
+     0,
+     0.15
+    ],
+    "heat": [
+     1,
+     0,
+     0,
+     0.15
+    ],
+    "air": [
+     1,
+     0,
+     0,
+     0.15
+    ],
+    "seed": 2
    }
   },
   {
