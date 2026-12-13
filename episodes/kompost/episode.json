@@ -1,0 +1,767 @@
+{
+ "title": "Куча травы греется до 70 °C. Без огня",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "countryside morning birds winter",
+   "from": 0,
+   "to": 64,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Куча травы",
+   "*+70 °C*",
+   "без огня"
+  ],
+  "sub": "бактерии вместо печки",
+  "fs": {
+   "world": "kompost",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "morning",
+   "t": 3,
+   "fill": 7,
+   "rot": 0.3,
+   "vap": 1,
+   "temp": 65
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эта куча травы греется",
+   "props": {
+    "cont": false,
+    "orbit": "hook",
+    "fill": 7,
+    "rot": 0.3,
+    "vap": 1,
+    "temp": 65,
+    "hook": {
+     "lines": [
+      "КУЧА ТРАВЫ",
+      "*+70 °C*",
+      "БЕЗ ОГНЯ"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 120
+    },
+    "world": "kompost",
+    "tod": "morning"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "до семидесяти градусов!",
+   "props": {
+    "cont": false,
+    "cam": [
+     "therm",
+     "therm"
+    ],
+    "fill": 7,
+    "rot": 0.3,
+    "vap": 1,
+    "temp": [
+     20,
+     70,
+     0.1,
+     0.85
+    ],
+    "banner": "+70 °C внутри",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "термометр",
+      "t": "dial",
+      "dx": -180,
+      "dy": 220,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "mechanical gauge needle",
+      "at": 0.1,
+      "volume": 0.06,
+      "len": 1.5
+     }
+    ],
+    "world": "kompost",
+    "tod": "morning"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Мороз, а над компостом на даче поднимается пар.",
+   "props": {
+    "cam": [
+     "therm",
+     "garden"
+    ],
+    "fill": 7,
+    "rot": 0.3,
+    "vap": 1,
+    "temp": 70,
+    "tags": [
+     {
+      "s": "иней на грядках",
+      "t": "bed",
+      "dx": -170,
+      "dy": -230,
+      "at": 0.4,
+      "end": 1
+     },
+     {
+      "s": "пар",
+      "t": "steam",
+      "dx": 160,
+      "dy": -220,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "cold winter wind",
+      "at": 0.05,
+      "volume": 0.06,
+      "len": 3
+     }
+    ],
+    "world": "kompost",
+    "tod": "morning",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Огня внутри нет. Греют бактерии.",
+   "props": {
+    "cam": [
+     "garden",
+     "cut"
+    ],
+    "camDur": 0.7,
+    "fill": 7,
+    "rot": 0.3,
+    "vap": 1,
+    "temp": 65,
+    "cut": [
+     0,
+     1,
+     0.45,
+     0.8
+    ],
+    "bact": [
+     0,
+     1,
+     0.7,
+     1
+    ],
+    "banner": "ОГНЯ НЕТ",
+    "bannerAt": 0.1,
+    "bannerEnd": 0.6,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "бактерии",
+      "t": "center",
+      "dx": 170,
+      "dy": -260,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wooden boards slide",
+      "at": 0.45,
+      "volume": 0.07,
+      "len": 1.5
+     }
+    ],
+    "world": "kompost",
+    "tod": "morning",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Слой свежей травы — это азот, их еда.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "binTop",
+     "binTop2"
+    ],
+    "fill": [
+     0,
+     1,
+     0.05,
+     0.5
+    ],
+    "rot": 0,
+    "vap": 0,
+    "temp": 12,
+    "cut": 0,
+    "tags": [
+     {
+      "s": "трава = азот",
+      "t": "layer1",
+      "dx": 170,
+      "dy": -250,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "grass rustle",
+      "at": 0.1,
+      "volume": 0.08,
+      "len": 1.5
+     }
+    ],
+    "world": "kompost",
+    "tod": "morning"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Слой сухих листьев — углерод и воздух между стеблями.",
+   "props": {
+    "cam": [
+     "binTop2",
+     "binTop"
+    ],
+    "fill": [
+     1,
+     4,
+     0.05,
+     0.85
+    ],
+    "rot": 0,
+    "vap": 0,
+    "temp": 12,
+    "cut": 0,
+    "tags": [
+     {
+      "s": "листья = углерод",
+      "t": "layer2",
+      "dx": -180,
+      "dy": -240,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "dry leaves rustle",
+      "at": 0.1,
+      "volume": 0.08,
+      "len": 2
+     }
+    ],
+    "world": "kompost",
+    "tod": "morning",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сверху поливают: влажно, как выжатая губка.",
+   "props": {
+    "cam": [
+     "binTop",
+     "top"
+    ],
+    "fill": [
+     4,
+     7,
+     0,
+     0.45
+    ],
+    "rot": 0,
+    "vap": 0,
+    "temp": 12,
+    "cut": 0,
+    "pour": [
+     0,
+     1,
+     0.35,
+     1
+    ],
+    "wet": [
+     0,
+     1,
+     0.55,
+     1
+    ],
+    "tags": [
+     {
+      "s": "как выжатая губка",
+      "t": "top",
+      "dx": -170,
+      "dy": -260,
+      "at": 0.65,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "watering can pouring water",
+      "at": 0.5,
+      "volume": 0.08,
+      "len": 2
+     }
+    ],
+    "world": "kompost",
+    "tod": "morning",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Через пару дней термометр в центре показывает шестьдесят!",
+   "props": {
+    "cam": [
+     "top",
+     "therm"
+    ],
+    "fill": 7,
+    "wet": 1,
+    "rot": [
+     0,
+     0.3
+    ],
+    "vap": [
+     0,
+     1,
+     0.3,
+     0.8
+    ],
+    "temp": [
+     12,
+     60,
+     0.3,
+     0.9
+    ],
+    "banner": "2 дня → +60 °C",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "пар",
+      "t": "steam",
+      "dx": -160,
+      "dy": -200,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "world": "kompost",
+    "tod": "morning",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В разрезе видно: бактерии едят траву и дышат.",
+   "props": {
+    "cont": false,
+    "orbit": "mid",
+    "fill": 7,
+    "wet": 1,
+    "rot": 0.3,
+    "vap": 1,
+    "temp": 60,
+    "cut": [
+     0,
+     1,
+     0,
+     0.35
+    ],
+    "bact": [
+     0,
+     1,
+     0.3,
+     0.8
+    ],
+    "air": [
+     0,
+     1,
+     0.6,
+     1
+    ],
+    "banner": "РАЗРЕЗ",
+    "bannerAt": 0.1,
+    "bannerEnd": 0.55,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "воздух",
+      "t": "air",
+      "dx": 170,
+      "dy": -230,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "world": "kompost",
+    "tod": "morning"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А тепло не уходит — куча сама себе шуба.",
+   "props": {
+    "cam": [
+     "midEnd",
+     "cut"
+    ],
+    "fill": 7,
+    "wet": 1,
+    "rot": 0.3,
+    "vap": 1,
+    "temp": 60,
+    "cut": 1,
+    "bact": 1,
+    "air": 1,
+    "heat": [
+     0,
+     1,
+     0.1,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "тепло держится внутри",
+      "t": "center",
+      "dx": -180,
+      "dy": -280,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "world": "kompost",
+    "tod": "morning",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "При шестидесяти гибнут семена сорняков и микробы болезней.",
+   "props": {
+    "cam": [
+     "cut",
+     "cutC"
+    ],
+    "fill": 7,
+    "wet": 1,
+    "rot": 0.3,
+    "vap": 1,
+    "temp": 60,
+    "cut": 1,
+    "bact": 1,
+    "air": 0,
+    "heat": 1,
+    "seed": [
+     1,
+     2,
+     0.45,
+     1
+    ],
+    "tags": [
+     {
+      "s": "семена сорняков",
+      "t": "seeds",
+      "dx": 170,
+      "dy": -240,
+      "at": 0.1,
+      "end": 0.75
+     }
+    ],
+    "banner": "+60 °C",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "world": "kompost",
+    "tod": "morning",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но выше семидесяти погибнут и сами бактерии.",
+   "props": {
+    "cam": [
+     "cutC",
+     "cutR"
+    ],
+    "fill": 7,
+    "wet": 1,
+    "rot": 0.3,
+    "vap": 1,
+    "temp": [
+     60,
+     74,
+     0,
+     0.6
+    ],
+    "cut": 1,
+    "bact": [
+     1,
+     0.25,
+     0.3,
+     0.9
+    ],
+    "heat": 1,
+    "seed": 2,
+    "banner": "выше 70 °C — стоп",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "world": "kompost",
+    "tod": "morning",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому кучу ворошат — и она снова дышит.",
+   "props": {
+    "cam": [
+     "cutR",
+     "cut"
+    ],
+    "fill": 7,
+    "wet": 1,
+    "rot": 0.3,
+    "vap": 1,
+    "temp": [
+     74,
+     62,
+     0.4,
+     1
+    ],
+    "cut": 1,
+    "bact": [
+     0.25,
+     1,
+     0.45,
+     1
+    ],
+    "heat": 1,
+    "seed": 2,
+    "mix": [
+     0,
+     1,
+     0.05,
+     0.5
+    ],
+    "air": [
+     0,
+     1,
+     0.4,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "перемешали",
+      "t": "layer2",
+      "dx": 170,
+      "dy": -250,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "pitchfork hay",
+      "at": 0.05,
+      "volume": 0.08,
+      "len": 2
+     }
+    ],
+    "world": "kompost",
+    "tod": "morning",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Француз Жан Пен сложил кучу из пятидесяти тонн веток и пропустил сквозь неё трубу.",
+   "props": {
+    "cam": [
+     "cut",
+     "painCut"
+    ],
+    "camDur": 0.75,
+    "fill": 7,
+    "rot": 0.3,
+    "vap": 1,
+    "temp": 62,
+    "cut": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "mix": 1,
+    "pcut": [
+     0,
+     1,
+     0.72,
+     0.95
+    ],
+    "banner": "Франция, Жан Пен",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "50 т веток",
+      "t": "pain",
+      "dx": -170,
+      "dy": -240,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "труба спиралью",
+      "t": "coil",
+      "dx": 170,
+      "dy": -260,
+      "at": 0.85,
+      "end": 1
+     }
+    ],
+    "world": "kompost",
+    "tod": "morning",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Полтора года из крана текла горячая вода: плюс шестьдесят, четыре литра в минуту.",
+   "props": {
+    "cam": [
+     "painCut",
+     "tap"
+    ],
+    "fill": 7,
+    "mix": 1,
+    "pcut": 1,
+    "pflow": [
+     0,
+     1,
+     0.35,
+     0.6
+    ],
+    "banner": "18 месяцев: +60 °C",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "4 л в минуту",
+      "t": "basin",
+      "dx": -180,
+      "dy": -260,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water tap running",
+      "at": 0.4,
+      "volume": 0.08,
+      "len": 3
+     }
+    ],
+    "world": "kompost",
+    "tod": "morning",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Что греет кучу сильнее: трава, навоз или опилки? Пишите версию.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "choice",
+     "bin"
+    ],
+    "fill": 7,
+    "rot": 0.3,
+    "vap": 1,
+    "temp": 65,
+    "pflow": 1,
+    "tags": [
+     {
+      "s": "трава?",
+      "t": "barrow",
+      "dx": -150,
+      "dy": -250,
+      "at": 0.2,
+      "end": 1
+     },
+     {
+      "s": "навоз?",
+      "t": "manure",
+      "dx": 150,
+      "dy": -280,
+      "at": 0.38,
+      "end": 1
+     },
+     {
+      "s": "опилки?",
+      "t": "saw",
+      "dx": -120,
+      "dy": 230,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "world": "kompost",
+    "tod": "morning"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. А эта куча травы всё греется.",
+   "props": {
+    "cont": false,
+    "orbit": "fin",
+    "fill": 7,
+    "rot": 0.3,
+    "vap": 1,
+    "temp": 65,
+    "pflow": 1,
+    "tags": [
+     {
+      "s": "+65 °C",
+      "t": "dial",
+      "dx": -170,
+      "dy": 220,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "world": "kompost",
+    "tod": "morning"
+   }
+  }
+ ]
+}
