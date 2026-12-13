@@ -1,0 +1,569 @@
+{
+ "title": "Лондон затопило пивом. Пивоварне вернули налог",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "city street ambience horses",
+   "from": 0,
+   "to": 20,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Лондон",
+   "*затопило*",
+   "пивом"
+  ],
+  "sub": "1814: волна портера 4,6 м",
+  "fs": {
+   "world": "pivo",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3,
+   "b": 1,
+   "hp": 1,
+   "w": 0.45,
+   "wl": 0.6,
+   "tap": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Лондон затопило пивом!",
+   "props": {
+    "cont": false,
+    "orbit": "hook",
+    "b": [
+     0.15,
+     1
+    ],
+    "w": [
+     0.02,
+     0.3
+    ],
+    "wl": [
+     0,
+     0.25
+    ],
+    "hp": 1,
+    "hook": {
+     "lines": [
+      "ЛОНДОН",
+      "ЗАТОПИЛО",
+      "*ПИВОМ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 120
+    },
+    "sounds": [
+     {
+      "q": "wood cracking breaking",
+      "at": 0.05,
+      "volume": 0.14,
+      "len": 1.5
+     },
+     {
+      "q": "water flood rushing",
+      "at": 0.3,
+      "volume": 0.1,
+      "len": 2
+     }
+    ],
+    "world": "pivo",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тысяча восемьсот четырнадцатый год. Пивоварня в самом центре города.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "street",
+     "yard"
+    ],
+    "banner": "Лондон, 17 октября 1814",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "horse carriage cobblestone",
+      "at": 0.05,
+      "volume": 0.08,
+      "len": 3
+     }
+    ],
+    "world": "pivo",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Во дворе — деревянный чан высотой почти семь метров.",
+   "props": {
+    "cam": [
+     "yard",
+     "vat"
+    ],
+    "tags": [
+     {
+      "s": "чан портера: 6,7 м",
+      "t": "vat",
+      "dx": -190,
+      "dy": -260,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "world": "pivo",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Внутри почти шестьсот тысяч литров тёмного портера.",
+   "props": {
+    "cam": [
+     "vat",
+     "cut"
+    ],
+    "cut": [
+     0,
+     1,
+     0.1,
+     0.7
+    ],
+    "banner": "около 580 000 литров",
+    "bannerAt": 0.5,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "liquid sloshing barrel",
+      "at": 0.4,
+      "volume": 0.07,
+      "len": 2
+     }
+    ],
+    "world": "pivo",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пиво давит на доски изнутри. Держат их только железные обручи.",
+   "props": {
+    "cam": [
+     "cut",
+     "cut"
+    ],
+    "cut": 1,
+    "pr": [
+     0,
+     1,
+     0.05,
+     0.5
+    ],
+    "tags": [
+     {
+      "s": "давление",
+      "t": "beer",
+      "dx": -170,
+      "dy": -280,
+      "at": 0.15,
+      "end": 1
+     },
+     {
+      "s": "железный обруч",
+      "t": "hoop",
+      "dx": 170,
+      "dy": 230,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wood creaking",
+      "at": 0.2,
+      "volume": 0.1,
+      "len": 2
+     }
+    ],
+    "world": "pivo",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И днём один обруч, на триста двадцать килограммов, соскальзывает. Рабочим говорят: ничего страшного.",
+   "props": {
+    "cam": [
+     "cut",
+     "hoop"
+    ],
+    "cut": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "pr": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "hp": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "banner": "обруч 320 кг слетел —\n«ничего страшного»",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "обруч",
+      "t": "hoop",
+      "dx": -160,
+      "dy": 220,
+      "at": 0.3,
+      "end": 0.6
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal clang heavy",
+      "at": 0.45,
+      "volume": 0.12,
+      "len": 1.2
+     }
+    ],
+    "world": "pivo",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Через час чан лопается!",
+   "props": {
+    "cam": [
+     "hoop",
+     "burst"
+    ],
+    "hp": 1,
+    "b": [
+     0,
+     1,
+     0.25,
+     1
+    ],
+    "w": [
+     0,
+     0.12,
+     0.4,
+     1
+    ],
+    "banner": "16:30",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "wood cracking breaking",
+      "at": 0.2,
+      "volume": 0.16,
+      "len": 1.5
+     },
+     {
+      "q": "water splash big",
+      "at": 0.5,
+      "volume": 0.12,
+      "len": 1.5
+     }
+    ],
+    "world": "pivo",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Удар выбивает кран у соседнего чана — пиво хлещет и оттуда.",
+   "props": {
+    "cam": [
+     "burst",
+     "neigh"
+    ],
+    "hp": 1,
+    "b": 1,
+    "w": [
+     0.12,
+     0.3
+    ],
+    "tap": [
+     0,
+     1,
+     0.15,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "кран вылетел",
+      "t": "tap",
+      "dx": -150,
+      "dy": 230,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water gushing pipe",
+      "at": 0.3,
+      "volume": 0.1,
+      "len": 2
+     }
+    ],
+    "world": "pivo",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "До полутора миллионов литров пива! Волна выше четырёх метров сносит кирпичную стену.",
+   "props": {
+    "cont": false,
+    "orbit": "mid",
+    "hp": 1,
+    "b": 1,
+    "tap": 1,
+    "w": [
+     0.3,
+     0.7
+    ],
+    "wl": [
+     0,
+     1,
+     0.35,
+     0.85
+    ],
+    "banner": "до 1,5 млн литров\nволна 4,6 м",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "flood water rushing",
+      "at": 0.05,
+      "volume": 0.12,
+      "len": 3
+     },
+     {
+      "q": "brick wall collapse",
+      "at": 0.45,
+      "volume": 0.14,
+      "len": 2
+     }
+    ],
+    "world": "pivo",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И два дома на соседней улице. Пиво заливает подвалы. Погибли восемь человек.",
+   "props": {
+    "cam": [
+     "wave",
+     "houses"
+    ],
+    "hp": 1,
+    "b": 1,
+    "tap": 1,
+    "wl": 1,
+    "w": [
+     0.7,
+     1
+    ],
+    "hs": [
+     0,
+     1,
+     0.05,
+     0.45
+    ],
+    "banner": "8 погибших",
+    "bannerAt": 0.7,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "building collapse rubble",
+      "at": 0.1,
+      "volume": 0.12,
+      "len": 2
+     }
+    ],
+    "world": "pivo",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Суд решил: воля Божья. Платить никому не пришлось.",
+   "props": {
+    "cam": [
+     "houses",
+     "wide"
+    ],
+    "b": 1,
+    "hp": 1,
+    "tap": 1,
+    "wl": 1,
+    "hs": 1,
+    "w": 1,
+    "cl": [
+     0,
+     0.4
+    ],
+    "banner": "суд: «воля Божья»",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "gavel",
+      "at": 0.35,
+      "volume": 0.12,
+      "len": 1
+     }
+    ],
+    "world": "pivo",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А пивоварня ещё и вернула через парламент налог за разлитое пиво.",
+   "props": {
+    "cam": [
+     "wide",
+     "dome"
+    ],
+    "b": 1,
+    "hp": 1,
+    "tap": 1,
+    "wl": 1,
+    "hs": 1,
+    "w": 1,
+    "cl": [
+     0.4,
+     0.8
+    ],
+    "banner": "налог вернули:\nоколо 7 250 фунтов",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "собор Святого Павла",
+      "t": "dome",
+      "dx": -150,
+      "dy": 230,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "coins dropping",
+      "at": 0.6,
+      "volume": 0.1,
+      "len": 1.5
+     }
+    ],
+    "world": "pivo",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "После этого деревянные чаны стали менять на бетонные.",
+   "props": {
+    "cam": [
+     "dome",
+     "site"
+    ],
+    "b": 1,
+    "hp": 1,
+    "tap": 1,
+    "wl": 1,
+    "hs": 1,
+    "w": 1,
+    "cl": [
+     0.8,
+     1
+    ],
+    "cv": [
+     0,
+     1,
+     0.4,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "бетонный чан",
+      "t": "site",
+      "dx": -170,
+      "dy": -260,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "world": "pivo",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Кто виноват: рабочий, хозяин или обруч? Подпишись — ведь однажды Лондон затопило пивом.",
+   "props": {
+    "cont": false,
+    "orbit": "fin",
+    "hp": 1,
+    "b": 1,
+    "tap": 1,
+    "wl": [
+     0,
+     0.25
+    ],
+    "w": [
+     0.02,
+     0.3
+    ],
+    "banner": "рабочий, хозяин\nили обруч?",
+    "bannerAt": 0.1,
+    "bannerEnd": 0.6,
+    "bannerY": 230,
+    "world": "pivo",
+    "tod": "day"
+   }
+  }
+ ]
+}
