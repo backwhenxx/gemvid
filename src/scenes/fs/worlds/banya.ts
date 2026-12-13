@@ -35,7 +35,7 @@ export const CAMS = {
   bucket: {pos: [3, 12, 22], look: [-4, 6, 2], fov: 40},
   stove: {pos: [-4, 15, 26], look: [-12, 12, -5], fov: 40},
   shelf: {pos: [18, 16, 30], look: [8, 11, -7], fov: 40},
-  steam: {pos: [-2, 20, 32], look: [-10, 19, -5], fov: 40},
+  steam: {pos: [-3, 21, 31], look: [-12, 18, -5], fov: 40},
   lake: {pos: [58, 34, 70], look: [10, 6, -90], fov: 42},
   cover: {pos: [6, 17, 46], look: [-3, 14, -4], fov: 40},
 };
@@ -138,7 +138,7 @@ export function build(scene, sky) {
     box(0.8, 0.8, 7, 'logD', x, FL + 11.3, -9, {r: 0.05}); }
   box(19, 1.4, 0.5, 'logL', 9.5, FL + 15.5, -11.3, {r: 0.1});
   // полотенце и шапка на полке
-  box(5, 0.35, 3, 'towel', 13, FL + 12.5, -9, {r: 0.1}); add(new THREE.ConeGeometry(1.5, 2.2, 10), 'snowShade', 4, FL + 13.4, -9.5, {mat: {smooth: true}});
+  box(5, 0.35, 3, 'towel', 13, FL + 12.5, -9, {r: 0.1});
 
   // ── термометры (доска + два циферблата)
   box(5, 21, 0.4, 'logL', -4, FL + 11.5, -11.5, {r: 0.1});
@@ -168,13 +168,13 @@ export function build(scene, sky) {
   box(0.35, 0.35, 6, 'logL', 0, 0.9, 3.2, {parent: ladle, r: 0.08});
   const drops = []; { const dm = new THREE.MeshBasicMaterial({color: '#7fb8e8'}); for (let i = 0; i < 9; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.22, 8, 6), dm); m.renderOrder = 9; scene.add(m); drops.push(m); } }
   // пар: полупрозрачные клубы от камней к потолку и вправо
-  const wispM = new THREE.MeshStandardMaterial({color: '#ffffff', transparent: true, opacity: 0.3, depthWrite: false, roughness: 1, emissive: new THREE.Color('#ffffff'), emissiveIntensity: 0.5});
+  const wispM = new THREE.MeshStandardMaterial({color: '#ffffff', transparent: true, opacity: 0.17, depthWrite: false, roughness: 1, emissive: new THREE.Color('#ffffff'), emissiveIntensity: 0.4});
   const wisps = []; for (let i = 0; i < 16; i++) { const m = new THREE.Mesh(blob(1.4, 700 + i, 0.25, 1.5), wispM); m.renderOrder = 8; scene.add(m); wisps.push(m); }
   // частицы воздуха (редкие)
   const dotM = new THREE.MeshBasicMaterial({color: '#f0a050', transparent: true, opacity: 0.85, depthWrite: false}); const dots = [];
   { const r = rnd(77); for (let i = 0; i < 34; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.3, 8, 6), dotM); m.renderOrder = 9; scene.add(m); dots.push({m, x: -8 + r() * 26, y: FL + 2 + r() * 20, z: -1 + r() * 9, ph: r() * 6.28}); } }
   // стрелки круговорота воздуха
-  const airA = []; for (const [a, b, col] of [[[-8, FL + 9, 3], [-8, FL + 20, 3], '#e8743c'], [[-5, FL + 21.3, 3], [15, FL + 21.3, 3], '#e8743c'], [[18, FL + 18, 3], [18, FL + 6, 3], '#e6a03c'], [[15, FL + 1.8, 4], [-4, FL + 1.8, 4], '#4f8fe8']]) {
+  const airA = []; for (const [a, b, col] of [[[-8, FL + 9, 3], [-8, FL + 20, 3], '#e8743c'], [[-5, FL + 21.3, 3], [15, FL + 21.3, 3], '#e8743c'], [[18, FL + 18, 3], [18, FL + 6, 3], '#e6a03c'], [[15, FL + 1.6, 7], [1, FL + 1.6, 7], '#4f8fe8']]) {
     const m = new THREE.Mesh(arrowGeo(1, 1), new THREE.MeshBasicMaterial({color: col, transparent: true, opacity: 0.9, depthWrite: false, side: DS})); m.renderOrder = 10; scene.add(m);
     const L = orientArrow(m, a, b); m.geometry.dispose(); m.geometry = arrowGeo(L, 2.2); airA.push(m); }
 
@@ -213,7 +213,7 @@ export function build(scene, sky) {
     wisps.forEach((m, i) => { const u = ((t * 0.16 + hash3(i, 3, 4)) % 1 + 1) % 1, k = hash3(i, 5, 6);
       const yy = STONE_Y + 1 + u * 7, side = sm((u - 0.45) / 0.5) * 22 * (0.3 + k);
       m.position.set(ST[0] + (hash3(i, 1, 2) - 0.5) * 5 + side, Math.min(yy, CEIL - 2.2), ST[1] + (hash3(i, 4, 2) - 0.5) * 5 + u * 3);
-      const v = stm * Math.sin(Math.PI * u), s = Math.max(0.01, (0.8 + u * 1.8) * v); m.scale.set(s * 1.4, s * 0.7, s * 1.3); m.rotation.set(u * 2 + i, i, u); m.visible = v > 0.02; });
+      const v = stm * Math.sin(Math.PI * u), s = Math.max(0.01, (0.5 + u * 1.2) * v); m.scale.set(s * 1.4, s * 0.7, s * 1.3); m.rotation.set(u * 2 + i, i, u); m.visible = v > 0.02; });
   };
   animate({t: 0});
   return {animate, T, wins: K.wins, lamps: K.lamps};
