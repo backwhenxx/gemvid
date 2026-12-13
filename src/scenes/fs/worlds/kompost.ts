@@ -32,7 +32,7 @@ export const T = {
 export const CAMS = {
   garden: {pos: [48, 26, 78], look: [-2, 7, -6], fov: 42},
   bin: {pos: [20, 15, 34], look: [0, 7, 0], fov: 40},
-  binTop: {pos: [12, 30, 24], look: [0, 8, 0], fov: 40},
+  binTop: {pos: [7, 36, 17], look: [0, 3, 0], fov: 40},
   top: {pos: [6, 21, 20], look: [0, 13, 0], fov: 40},
   therm: {pos: [9, 19, 18], look: [2, 15, -1], fov: 40},
   cut: {pos: [0, 9, 40], look: [0, 6.5, 0], fov: 40},
@@ -42,7 +42,8 @@ export const CAMS = {
   painCut: {pos: [PX + 4, 40, PZ + 70], look: [PX + 2, 10, PZ], fov: 42},
   tap: {pos: [PX + 34, 14, PZ + 52], look: [PX + 50, 6, PZ + 22], fov: 40},
   cover: {pos: [22, 15, 32], look: [0, 8, 0], fov: 40},
-  binTop2: {pos: [14, 28, 26], look: [0, 5, 0], fov: 40},
+  binTop2: {pos: [-6, 36, 18], look: [0, 4, 0], fov: 40}
+  , choice2: {pos: [-2, 23, 56], look: [-2, 4, 7], fov: 42},
   midEnd: {pos: [-11.833, 15, 25.377], look: [0, 8, 0], fov: 42},
   choice: {pos: [-2, 26, 64], look: [-2, 4, 6], fov: 42},
 };
@@ -71,13 +72,13 @@ const arrowGeo = (len, w) => { const s = new THREE.Shape(), hw = w / 2, hl = w *
 export function build(scene, sky) {
   if (scene.fog) { scene.fog.near = 220; scene.fog.far = 700; }
   scene.traverse((o) => { if (o.isDirectionalLight && o.castShadow) { const c = o.shadow.camera; c.left = -95; c.right = 95; c.top = 95; c.bottom = -95; c.far = 260; c.updateProjectionMatrix(); } });
-  const K = makeKit(scene, {grassF: '#9fb08c', fresh: '#6f9a3e', dry: '#9a6c3e', chip: '#a07a52', chipCut: '#7d5a3c', soilD: '#5a4434', can: '#4f8a6a',
+  const K = makeKit(scene, {grassF: '#9fb08c', fresh: '#6f9a3e', dry: '#c08a3e', chip: '#a07a52', chipCut: '#7d5a3c', soilD: '#5a4434', can: '#4f8a6a',
     hose: '#2c2f36', bark: '#6a5040', frost: '#e9eef2', glassT: '#dfeef6', manure: '#4a3020', basin: '#8a96a4', red: '#c8483a'});
   const {add, box, cyl, blob, cloud, M} = K;
 
   // ── земля: инеистая трава, у кучи и на дорожке — тёмная земля
   { const X0 = -400, X1 = 400, Z0 = 170, Z1 = -400, st = 4, nx = (X1 - X0) / st, nz = (Z0 - Z1) / st, P = [], C = [], I = [], c = new THREE.Color();
-    const cA = new THREE.Color('#a7b597'), cB = new THREE.Color('#cdd6c6'), cC = new THREE.Color('#8f9f7c'), cS = new THREE.Color('#6a5444');
+    const cA = new THREE.Color('#a7b597'), cB = new THREE.Color('#cdd6c6'), cC = new THREE.Color('#8f9f7c'), cS = new THREE.Color('#7d6654');
     for (let j = 0; j <= nz; j++) for (let i = 0; i <= nx; i++) { let x = X0 + i * st, z = Z0 - j * st; const far = Math.hypot(x, z) > 24;
       if (far && i > 0 && j > 0 && i < nx && j < nz) { x += (hash3(i, j, 1) - 0.5) * 1.6; z += (hash3(i, j, 2) - 0.5) * 1.6; }
       P.push(x, S(x, z) + (far ? (hash3(i, j, 3) - 0.5) * 0.3 : 0) - 0.05, z);
@@ -105,8 +106,8 @@ export function build(scene, sky) {
     for (const s of [-1, 1]) { box(0.45, 1.3, 6.15, 'wood', s * 7.45, y, -3.15, {r: 0.06, parent: backG}); box(0.45, 1.3, 6.15, 'wood', s * 7.45, y, 3.15, {r: 0.06, parent: frontG}); } }
 
   // ── слои кучи: задние и передние половины
-  const layers = []; const cFresh = new THREE.Color('#6f9a3e'), cDry = new THREE.Color('#9a6c3e'), cRot = new THREE.Color('#5e4630'), cMix = new THREE.Color('#5a4232'), cWet = new THREE.Color('#3e2e22');
-  for (let k = 0; k < NL; k++) { const green = k % 2 === 0, m = new THREE.MeshStandardMaterial({color: green ? '#6f9a3e' : '#9a6c3e', flatShading: true, roughness: 1});
+  const layers = []; const cFresh = new THREE.Color('#6f9a3e'), cDry = new THREE.Color('#c08a3e'), cRot = new THREE.Color('#5e4630'), cMix = new THREE.Color('#5a4232'), cWet = new THREE.Color('#3e2e22');
+  for (let k = 0; k < NL; k++) { const green = k % 2 === 0, m = new THREE.MeshStandardMaterial({color: green ? '#6f9a3e' : '#c08a3e', flatShading: true, roughness: 1});
     const gb = new THREE.Group(), gf = new THREE.Group(); backG.add(gb); frontG.add(gf);
     for (const [g, z0, z1] of [[gb, -HZ0, 0], [gf, 0, HZ0]]) { const o = new THREE.Mesh(slabGeo(k, z0, z1), m); o.castShadow = o.receiveShadow = true; g.add(o); }
     // крошки на верхней поверхности: стебли/листья
@@ -247,7 +248,7 @@ export function build(scene, sky) {
     // куча Пена
     const pv = cl(q.pvap ?? 1); pw.forEach((m, i) => { const a = hash3(i, 5, 5) * 6.283, d = hash3(i, 6, 6) * 14, u = ((t * 0.15 + hash3(i, 8, 8)) % 1 + 1) % 1;
       m.position.set(PX + d * Math.cos(a) + u * 4, PH - 3 + u * 14, PZ + d * Math.sin(a) * 0.6 - 4); const v = pv * Math.sin(Math.PI * u), sc = Math.max(0.01, (1.4 + u * 2.4) * v); m.scale.set(sc * 1.5, sc * 0.6, sc * 1.5); m.visible = v > 0.02; });
-    const pc = sm(q.pcut ?? 0); pF.visible = pc < 0.995; pF.position.set(PX, 0.02 + 40 * pc, PZ + 30 * pc);
+    const pc = sm(q.pcut ?? 0); pF.visible = pc < 0.995; pF.position.set(PX - 80 * pc, 0.02 + 30 * pc, PZ - 10 * pc);
     const fl = cl(q.pflow ?? 0); tapS.visible = fl > 0.05; tapS.scale.y = Math.max(0.01, 8.8 * sm(fl * 3)); tapS.position.y = 9.6 - tapS.scale.y / 2;
     basinW.position.y = 0.4 + 1.6 * sm(fl);
     tw.forEach((m, i) => { const u = ((t * 0.25 + hash3(i, 7, 1)) % 1 + 1) % 1, v = sm(fl * 2) * Math.sin(Math.PI * u), sc = Math.max(0.01, (0.6 + u * 1.4) * v);
