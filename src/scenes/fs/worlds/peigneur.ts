@@ -296,7 +296,7 @@ export function build(scene, sky) {
     });
     // водопад из канала
     const fl = q.fall ?? 0;
-    fall.visible = fl > 0.01; fallFoam.forEach((m) => (m.visible = fl > 0.2));
+    fall.visible = fl > 0.01; fallFoam.forEach((m) => (m.visible = false));
     if (fall.visible) {
       const xL = 15.4, yL = -0.25, xB = 11.4;
       for (let i = 0; i <= NF; i++) for (let j = 0; j <= NW; j++) {
