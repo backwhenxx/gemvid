@@ -216,7 +216,7 @@ export function build(scene, sky) {
     pud.forEach((p) => { const u = ((t * 0.9 + p.ph) % 1); p.ring.position.set(p.x, 0.14, p.z); p.ring.scale.setScalar(0.05 + p.r * u); p.ring.material.opacity = 0.5 * (1 - u) * rain; p.ring.visible = rain > 0.05; });
     set5(sm(q.w5 ?? 0)); set4(sm(q.w4 ?? 0)); set3(sm(q.w3 ?? 0)); set2(sm(q.w2 ?? 0)); set1(sm(q.w1 ?? 0));
     { const s = sm(((q.w4 ?? 0) - 0.97) / 0.03); spill.visible = s > 0.01; spill.scale.set(0.16 + 0.35 * s, 0.16 + 0.28 * s, 1); }
-    { const m = q.mech ?? 0; arrowG.visible = m > 0.005; const u = Math.max(0.02, Math.min(1, m)); arrowTube.geometry.setDrawRange(0, Math.floor(tubeIdx * u / 6) * 6);
+    { const m = q.mech ?? 0, ma = q.ma ?? 1; arrowG.visible = m > 0.005 && ma > 0.01; arrowTube.material.transparent = arrowHead.material.transparent = true; arrowTube.material.opacity = arrowHead.material.opacity = ma; const u = Math.max(0.02, Math.min(1, m)); arrowTube.geometry.setDrawRange(0, Math.floor(tubeIdx * u / 6) * 6);
       const p = wcurve.getPointAt(u), d = wcurve.getTangentAt(u); arrowHead.position.copy(p).addScaledVector(d, 8); arrowHead.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d); }
     { const c = sm(q.cl ?? 1); cloudG.position.set(-170 * (1 - c), 10 * (1 - c), 0); }
     { const cu = sm(q.curtain ?? 0); curtains.forEach((m, i) => { m.material.opacity = 0.75 * sm(cu * 1.6 - i * 0.3); m.visible = m.material.opacity > 0.01; }); }

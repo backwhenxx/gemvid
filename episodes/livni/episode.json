@@ -504,9 +504,14 @@
      0.3,
      0.92
     ],
-    "mech": 0,
+    "mech": 1,
     "cl": 1,
-    "curtain": 0,
+    "curtain": [
+     1,
+     0,
+     0,
+     0.35
+    ],
     "rain": 1,
     "cam": [
      "mtn2",
@@ -537,7 +542,13 @@
     ],
     "world": "livni",
     "tod": "storm",
-    "cont": true
+    "cont": true,
+    "ma": [
+     1,
+     0,
+     0,
+     0.35
+    ]
    }
   },
   {
