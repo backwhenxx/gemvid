@@ -20,6 +20,7 @@ export const TOD = {
   day: {sun: '#fff0dc', sunI: 2.6, sunPos: [-11, 17, 13], sky: '#dfe9ff', gnd: '#e2c4ac', hemiI: 1.3, top: '#5ea6e6', mid: '#f3e4cf', low: '#f6ead8', fog: '#e9eef2', lamp: 0.4, win: 0.9},
   golden: {sun: '#ffc58a', sunI: 2.7, sunPos: [-15, 9, 12], sky: '#9aa8d6', gnd: '#b89a80', hemiI: 1.3, top: '#4f86c6', mid: '#f0d3ad', low: '#ffe2b8', fog: '#e9d6be', lamp: 0.8, win: 1.4},
   dusk: {sun: '#ffa774', sunI: 1.5, sunPos: [-18, 4, 10], sky: '#7686bd', gnd: '#6e5f6a', hemiI: 1.05, top: '#34558f', mid: '#c4a990', low: '#f0bd8e', fog: '#a9a3ad', lamp: 1.3, win: 2.2},
+  storm: {sun: '#ffe2b4', sunI: 2.3, sunPos: [-15, 8, 13], sky: '#a3adb4', gnd: '#76805e', hemiI: 1.05, top: '#3b4858', mid: '#7d8a8c', low: '#d6cba6', fog: '#949c9c', lamp: 1.2, win: 2.0},
   night: {sun: '#a8bcff', sunI: 0.95, sunPos: [10, 16, 9], sky: '#5a6c9e', gnd: '#3a3644', hemiI: 0.95, top: '#101b38', mid: '#2e4064', low: '#45577a', fog: '#2d3954', lamp: 1.9, win: 3.0},
 };
 
