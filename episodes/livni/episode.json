@@ -1,0 +1,615 @@
+{
+ "title": "26 метров дождя за год — выше 9-этажки. Топ-5",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "heavy rain",
+   "from": 0,
+   "to": 66,
+   "volume": 0.04
+  }
+ ],
+ "cover": {
+  "lines": [
+   "26 метров",
+   "*дождя за год*"
+  ],
+  "sub": "Топ-5 рекордов дождя",
+  "fs": {
+   "w5": 1,
+   "w4": 1,
+   "w3": 1,
+   "w2": 1,
+   "w1": 1,
+   "mech": 0,
+   "cl": 1,
+   "curtain": 0,
+   "rain": 1,
+   "world": "livni",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "storm"
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Двадцать шесть метров дождя за один год.",
+   "props": {
+    "w5": 0,
+    "w4": 0,
+    "w3": 0,
+    "w2": 0,
+    "w1": [
+     0.55,
+     1,
+     0,
+     0.75
+    ],
+    "mech": 0,
+    "cl": 1,
+    "curtain": 0,
+    "rain": 1,
+    "cont": false,
+    "orbit": "hook",
+    "hook": {
+     "lines": [
+      "26 МЕТРОВ",
+      "*ДОЖДЯ*",
+      "ЗА ОДИН ГОД"
+     ],
+     "y": 300
+    },
+    "sounds": [
+     {
+      "q": "heavy rain downpour",
+      "at": 0.0,
+      "volume": 0.1,
+      "len": 3.0
+     }
+    ],
+    "world": "livni",
+    "tod": "storm"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это выше девятиэтажки.",
+   "props": {
+    "w5": 0,
+    "w4": 0,
+    "w3": 0,
+    "w2": 0,
+    "w1": 0,
+    "mech": 0,
+    "cl": 1,
+    "curtain": 0,
+    "rain": 1,
+    "cont": false,
+    "cam": [
+     "st1",
+     "st1b"
+    ],
+    "tags": [
+     {
+      "s": "9 этажей — 27 м",
+      "t": "roof1",
+      "dx": -150,
+      "dy": -200,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "distant thunder",
+      "at": 0.1,
+      "volume": 0.12,
+      "len": 2.5
+     }
+    ],
+    "world": "livni",
+    "tod": "storm"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Топ-пять рекордов дождя — от минуты до года.",
+   "props": {
+    "w5": 0,
+    "w4": 0,
+    "w3": 0,
+    "w2": 0,
+    "w1": 0,
+    "mech": 0,
+    "cl": 1,
+    "curtain": 0,
+    "rain": 1,
+    "cam": [
+     "st1b",
+     "wide"
+    ],
+    "banner": "топ-5\nрекордов дождя",
+    "bannerAt": 0.1,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "world": "livni",
+    "tod": "storm",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пятое — минута. Мэриленд: тридцать один миллиметр. Треть стакана.",
+   "props": {
+    "w5": [
+     0,
+     1,
+     0.45,
+     0.85
+    ],
+    "w4": 0,
+    "w3": 0,
+    "w2": 0,
+    "w1": 0,
+    "mech": 0,
+    "cl": 1,
+    "curtain": 0,
+    "rain": 1,
+    "cam": [
+     "wide",
+     "st5"
+    ],
+    "camDur": 0.5,
+    "rank": 5,
+    "rankTitle": "Юнионвилл, США, 1956",
+    "rankAt": 0.08,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "31 мм за 1 минуту",
+      "t": "glW",
+      "dx": -170,
+      "dy": -300,
+      "at": 0.62,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water pouring into glass",
+      "at": 0.5,
+      "volume": 0.08,
+      "len": 2.0
+     }
+    ],
+    "world": "livni",
+    "tod": "storm",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Четвёртое. Миссури: тридцать сантиметров за сорок две минуты. Ведро до краёв.",
+   "props": {
+    "w5": 1,
+    "w4": [
+     0,
+     1,
+     0.3,
+     0.9
+    ],
+    "w3": 0,
+    "w2": 0,
+    "w1": 0,
+    "mech": 0,
+    "cl": 1,
+    "curtain": 0,
+    "rain": 1,
+    "cam": [
+     "st5",
+     "st4"
+    ],
+    "camDur": 0.4,
+    "rank": 4,
+    "rankTitle": "Холт, США, 1947",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "305 мм за 42 минуты",
+      "t": "bkW",
+      "dx": -160,
+      "dy": -330,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water filling bucket",
+      "at": 0.35,
+      "volume": 0.08,
+      "len": 3.0
+     }
+    ],
+    "world": "livni",
+    "tod": "storm",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Третье — сутки. Остров Реюньон: метр восемьдесят два. Выше человека.",
+   "props": {
+    "w5": 1,
+    "w4": 1,
+    "w3": [
+     0,
+     1,
+     0.35,
+     0.92
+    ],
+    "w2": 0,
+    "w1": 0,
+    "mech": 0,
+    "cl": 1,
+    "curtain": 0,
+    "rain": 1,
+    "cam": [
+     "st4",
+     "st3"
+    ],
+    "camDur": 0.55,
+    "rank": 3,
+    "rankTitle": "Фок-Фок, Реюньон, 1966",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "1,82 м за сутки",
+      "t": "t3",
+      "dx": -120,
+      "dy": -260,
+      "at": 0.68,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water filling tank",
+      "at": 0.4,
+      "volume": 0.08,
+      "len": 3.0
+     }
+    ],
+    "world": "livni",
+    "tod": "storm",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И это один день.",
+   "props": {
+    "w5": 1,
+    "w4": 1,
+    "w3": 1,
+    "w2": 0,
+    "w1": 0,
+    "mech": 0,
+    "cl": 1,
+    "curtain": 0,
+    "rain": 1,
+    "cont": false,
+    "orbit": "mid",
+    "tags": [
+     {
+      "s": "всего 1 день",
+      "t": "door",
+      "dx": -150,
+      "dy": -280,
+      "at": 0.25,
+      "end": 1
+     }
+    ],
+    "world": "livni",
+    "tod": "storm"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Второе — месяц. Индия, Черрапунджи, тысяча восемьсот шестьдесят первый: девять метров. По крышу трёхэтажки.",
+   "props": {
+    "w5": 1,
+    "w4": 1,
+    "w3": 1,
+    "w2": [
+     0,
+     1,
+     0.4,
+     0.93
+    ],
+    "w1": 0,
+    "mech": 0,
+    "cl": 1,
+    "curtain": 0,
+    "rain": 1,
+    "cam": [
+     "midEnd",
+     "st2"
+    ],
+    "camDur": 0.5,
+    "rank": 2,
+    "rankTitle": "Черрапунджи, Индия, июль 1861",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "9,3 м за месяц",
+      "t": "t2",
+      "dx": -130,
+      "dy": -240,
+      "at": 0.7,
+      "end": 1
+     },
+     {
+      "s": "3 этажа",
+      "t": "roof2",
+      "dx": 140,
+      "dy": -160,
+      "at": 0.85,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "heavy rain on roof",
+      "at": 0.3,
+      "volume": 0.08,
+      "len": 3.0
+     }
+    ],
+    "world": "livni",
+    "tod": "storm",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Почему там? Ветер с океана упирается в горы,",
+   "props": {
+    "w5": 1,
+    "w4": 1,
+    "w3": 1,
+    "w2": 1,
+    "w1": 0,
+    "mech": [
+     0,
+     0.65,
+     0.3,
+     1
+    ],
+    "cl": 0.25,
+    "curtain": 0,
+    "rain": 1,
+    "cam": [
+     "st2",
+     "mtn"
+    ],
+    "camDur": 0.6,
+    "tags": [
+     {
+      "s": "влажный ветер с океана",
+      "t": "wind",
+      "dx": 60,
+      "dy": -220,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "strong wind gust",
+      "at": 0.3,
+      "volume": 0.1,
+      "len": 2.5
+     }
+    ],
+    "world": "livni",
+    "tod": "storm",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "поднимается, остывает — и вся вода падает на один склон.",
+   "props": {
+    "w5": 1,
+    "w4": 1,
+    "w3": 1,
+    "w2": 1,
+    "w1": 0,
+    "mech": [
+     0.65,
+     1,
+     0,
+     0.4
+    ],
+    "cl": [
+     0.25,
+     1,
+     0,
+     0.6
+    ],
+    "curtain": [
+     0,
+     1,
+     0.45,
+     0.9
+    ],
+    "rain": 1,
+    "cam": [
+     "mtn",
+     "mtn2"
+    ],
+    "tags": [
+     {
+      "s": "остывает → туча",
+      "t": "cloud",
+      "dx": 80,
+      "dy": 120,
+      "at": 0.3,
+      "end": 1
+     },
+     {
+      "s": "ливень на склоне",
+      "t": "slope",
+      "dx": -60,
+      "dy": 200,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "distant thunder",
+      "at": 0.5,
+      "volume": 0.12,
+      "len": 2.5
+     }
+    ],
+    "world": "livni",
+    "tod": "storm",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Первое — год. Тот же Черрапунджи: двадцать шесть с половиной метров. Девятиэтажка — с головой.",
+   "props": {
+    "w5": 1,
+    "w4": 1,
+    "w3": 1,
+    "w2": 1,
+    "w1": [
+     0,
+     1,
+     0.3,
+     0.92
+    ],
+    "mech": 0,
+    "cl": 1,
+    "curtain": 0,
+    "rain": 1,
+    "cam": [
+     "mtn2",
+     "st1"
+    ],
+    "camDur": 0.45,
+    "rank": 1,
+    "rankTitle": "Черрапунджи, Индия, 1860–1861",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "26,47 м за год",
+      "t": "t1",
+      "dx": -120,
+      "dy": -200,
+      "at": 0.78,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water filling tank",
+      "at": 0.35,
+      "volume": 0.08,
+      "len": 3.0
+     }
+    ],
+    "world": "livni",
+    "tod": "storm",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но в среднем мокрее соседний Маусинрам — почти двенадцать метров в год. Кто чемпион: рекорд или среднее? Пишите.",
+   "props": {
+    "w5": 1,
+    "w4": 1,
+    "w3": 1,
+    "w2": 1,
+    "w1": 1,
+    "mech": 0,
+    "cl": 1,
+    "curtain": 0,
+    "rain": 1,
+    "cam": [
+     "st1",
+     "st1b"
+    ],
+    "banner": "рекорд или среднее?",
+    "bannerAt": 0.6,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "Маусинрам: около 11,9 м в год",
+      "t": "t1",
+      "dx": -60,
+      "dy": -420,
+      "at": 0.15,
+      "end": 0.6
+     },
+     {
+      "s": "рекорд 1 года",
+      "t": "roof1",
+      "dx": -150,
+      "dy": -200,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "world": "livni",
+    "tod": "storm",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. А там опять льёт — двадцать шесть метров за год.",
+   "props": {
+    "w5": 1,
+    "w4": 1,
+    "w3": 1,
+    "w2": 1,
+    "w1": 1,
+    "mech": 0,
+    "cl": 1,
+    "curtain": 0,
+    "rain": 1,
+    "cont": false,
+    "orbit": "fin",
+    "sounds": [
+     {
+      "q": "distant thunder",
+      "at": 0.3,
+      "volume": 0.1,
+      "len": 2.5
+     }
+    ],
+    "world": "livni",
+    "tod": "storm"
+   }
+  }
+ ]
+}
