@@ -147,16 +147,7 @@
     "bannerAt": 0.1,
     "bannerEnd": 1,
     "bannerY": 230,
-    "tags": [
-     {
-      "s": "№1 — спорный",
-      "t": "s1",
-      "dx": -180,
-      "dy": -300,
-      "at": 0.55,
-      "end": 1
-     }
-    ],
+    "tags": [],
     "world": "grad",
     "tod": "storm",
     "sounds": [
