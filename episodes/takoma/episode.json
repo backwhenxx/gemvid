@@ -1,0 +1,569 @@
+{
+ "title": "Ветер 64 км/ч скрутил мост, как ленту",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "wind strong outdoor",
+   "from": 0,
+   "to": 70,
+   "volume": 0.02
+  },
+  {
+   "q": "sea waves gentle",
+   "from": 0,
+   "to": 70,
+   "volume": 0.012
+  }
+ ],
+ "cover": {
+  "lines": [
+   "ВЕТЕР",
+   "*СКРУТИЛ*",
+   "МОСТ"
+  ],
+  "sub": "64 км/ч — и пролёт рухнул",
+  "fs": {
+   "world": "takoma",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 1.2,
+   "tw": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Ветер скрутил мост, как ленту.",
+   "props": {
+    "cont": false,
+    "orbit": "hook",
+    "tw": 1,
+    "hook": {
+     "lines": [
+      "ВЕТЕР СКРУТИЛ",
+      "МОСТ, КАК *ЛЕНТУ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "sounds": [
+     {
+      "q": "strong wind gust",
+      "at": 0.0,
+      "volume": 0.06,
+      "len": 2.5
+     }
+    ],
+    "world": "takoma",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И это был даже не ураган.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "twist2",
+     "twist"
+    ],
+    "tw": 1,
+    "sounds": [
+     {
+      "q": "metal creaking groan",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "takoma",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Новый висячий мост, пролёт — восемьсот пятьдесят метров.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "est",
+     "est2"
+    ],
+    "cars": 1,
+    "banner": "Такома, США · 1940",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "пролёт 853 м",
+      "t": "span",
+      "dx": -150,
+      "dy": -220,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "seagulls harbor ambience",
+      "at": 0.05,
+      "volume": 0.03,
+      "len": 3
+     }
+    ],
+    "world": "takoma",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Его прозвали «Галопирующая Герти»: в ветер дорога ходила волнами.",
+   "props": {
+    "cam": [
+     "est2",
+     "gal"
+    ],
+    "cars": 1,
+    "gal": [
+     0,
+     1
+    ],
+    "tags": [
+     {
+      "s": "«Галопирующая Герти»",
+      "t": "deck",
+      "dx": 150,
+      "dy": -240,
+      "at": 0.1,
+      "end": 0.7
+     }
+    ],
+    "world": "takoma",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Водители приезжали специально — покататься.",
+   "props": {
+    "cam": [
+     "gal",
+     "gal2"
+    ],
+    "cars": 1,
+    "gal": 1,
+    "sounds": [
+     {
+      "q": "old car horn honk",
+      "at": 0.3,
+      "volume": 0.04,
+      "len": 1.2
+     }
+    ],
+    "world": "takoma",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Седьмое ноября. Ветер — всего шестьдесят четыре километра в час.",
+   "props": {
+    "cam": [
+     "gal2",
+     "wind"
+    ],
+    "tod": "morning",
+    "gal": [
+     1,
+     0.5
+    ],
+    "cars": 1,
+    "carsOut": [
+     0,
+     0.5
+    ],
+    "car1": [
+     0,
+     1
+    ],
+    "wind": [
+     0,
+     1
+    ],
+    "banner": "7 ноября 1940 · ветер 64 км/ч",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "wind howling",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 3
+     }
+    ],
+    "world": "takoma",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И вдруг волны сменились скручиванием.",
+   "props": {
+    "cam": [
+     "wind",
+     "twist"
+    ],
+    "tod": "morning",
+    "gal": [
+     0.5,
+     0
+    ],
+    "tw": [
+     0,
+     0.8
+    ],
+    "cars": 1,
+    "carsOut": [
+     0.5,
+     1
+    ],
+    "car1": 1,
+    "wind": 1,
+    "sounds": [
+     {
+      "q": "steel bridge creak",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "takoma",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дорогу кренило на сорок пять градусов: то влево, то вправо.",
+   "props": {
+    "cam": [
+     "twist",
+     "twist3"
+    ],
+    "tod": "morning",
+    "tw": [
+     0.8,
+     1
+    ],
+    "car1": 1,
+    "banner": "крен до 45° · раз в 5 секунд",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "world": "takoma",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Почему? Заглянем в разрез.",
+   "props": {
+    "cont": false,
+    "orbit": "mid",
+    "tod": "morning",
+    "tw": 1,
+    "car1": 1,
+    "world": "takoma"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Балка — сплошная стена: ветру некуда деться.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "sec",
+     "sec2"
+    ],
+    "tod": "morning",
+    "tw": 0.5,
+    "cut": 1,
+    "wind": 1,
+    "tags": [
+     {
+      "s": "сплошная балка",
+      "t": "girder",
+      "dx": -160,
+      "dy": 230,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wind blowing strong",
+      "at": 0.05,
+      "volume": 0.04,
+      "len": 3
+     }
+    ],
+    "world": "takoma"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "За ней срываются вихри: сверху, снизу, сверху.",
+   "props": {
+    "cam": [
+     "sec2",
+     "sec3"
+    ],
+    "tod": "morning",
+    "tw": 0.5,
+    "cut": 1,
+    "wind": 1,
+    "vort": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "tags": [
+     {
+      "s": "вихри",
+      "t": "vort",
+      "dx": 150,
+      "dy": -220,
+      "at": 0.25,
+      "end": 1
+     }
+    ],
+    "world": "takoma",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Мост наклонился — ветер давит сильнее — наклон растёт.",
+   "props": {
+    "cam": [
+     "sec3",
+     "sec4"
+    ],
+    "tod": "morning",
+    "tw": [
+     0.5,
+     1
+    ],
+    "cut": 1,
+    "wind": 1,
+    "vort": 1,
+    "tags": [
+     {
+      "s": "наклон растёт",
+      "t": "girder",
+      "dx": -160,
+      "dy": 240,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "world": "takoma",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Он раскачивал сам себя. Это флаттер.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "twist2",
+     "twist2b"
+    ],
+    "tod": "morning",
+    "tw": 1,
+    "car1": 1,
+    "banner": "флаттер",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "metal creaking groan",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "takoma"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Через час лопнули подвески — и сто восемьдесят метров дороги рухнули в пролив.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "fall",
+     "fall2"
+    ],
+    "tod": "morning",
+    "tw": 1,
+    "car1": 1,
+    "fallA": [
+     0,
+     1,
+     0.25,
+     0.95
+    ],
+    "banner": "11:02 · 180 м — в пролив",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "metal cable snap",
+      "at": 0.22,
+      "volume": 0.05,
+      "len": 1.2
+     },
+     {
+      "q": "bridge collapse crash",
+      "at": 0.35,
+      "volume": 0.06,
+      "len": 2.5
+     },
+     {
+      "q": "big water splash",
+      "at": 0.68,
+      "volume": 0.06,
+      "len": 2
+     }
+    ],
+    "world": "takoma"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Люди успели уйти.",
+   "props": {
+    "cam": [
+     "fall2",
+     "after"
+    ],
+    "tod": "morning",
+    "tw": [
+     1,
+     0.4
+    ],
+    "fallA": 1,
+    "fallB": [
+     0,
+     1
+    ],
+    "sounds": [
+     {
+      "q": "big water splash",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 1.5
+     }
+    ],
+    "world": "takoma",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Новый мост сделали с решётчатой фермой: ветер проходит насквозь.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "truss",
+     "truss2"
+    ],
+    "fallA": 1,
+    "fallB": 1,
+    "truss": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "wind": [
+     0,
+     1,
+     0.5,
+     0.7
+    ],
+    "wx": -14,
+    "banner": "1950 · ферма высотой 10 м",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "решётчатая ферма",
+      "t": "truss",
+      "dx": 150,
+      "dy": -230,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "construction steel clank",
+      "at": 0.1,
+      "volume": 0.04,
+      "len": 2
+     }
+    ],
+    "world": "takoma",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А первый сделали тонким ради экономии.",
+   "props": {
+    "cam": [
+     "truss2",
+     "truss3"
+    ],
+    "fallA": 1,
+    "fallB": 1,
+    "truss": 1,
+    "banner": "балка 2,4 м вместо фермы 7,6 м",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "world": "takoma",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Кто виноват: инженер, заказчик или ветер? Подпишись.",
+   "props": {
+    "orbit": "fin",
+    "tod": "golden",
+    "fallA": 1,
+    "fallB": 1,
+    "truss": 1,
+    "banner": "инженер · заказчик · ветер?",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "world": "takoma",
+    "cont": true
+   }
+  }
+ ]
+}
