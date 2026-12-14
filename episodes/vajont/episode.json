@@ -1,0 +1,741 @@
+{
+ "title": "Плотина выдержала. А долину смыло волной 250 м",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "mountain wind",
+   "from": 0,
+   "to": 70,
+   "volume": 0.02
+  },
+  {
+   "q": "lake water lapping",
+   "from": 0,
+   "to": 70,
+   "volume": 0.012
+  }
+ ],
+ "cover": {
+  "lines": [
+   "ПЛОТИНА",
+   "*ВЫДЕРЖАЛА*"
+  ],
+  "sub": "а долину смыло волной 250 м",
+  "fs": {
+   "d": 3.5,
+   "L": 0,
+   "surge": 0.6,
+   "ov": 0.6,
+   "ovOut": 0,
+   "fl": 0,
+   "wash": 0,
+   "clay": 0,
+   "wet": 1,
+   "tape": 0,
+   "tw": 0,
+   "world": "vajont",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "dusk",
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Гора съехала в озеро —",
+   "props": {
+    "d": [
+     2.5,
+     4.5
+    ],
+    "L": 0,
+    "surge": [
+     0.4,
+     0.6
+    ],
+    "ov": [
+     0.35,
+     0.6
+    ],
+    "ovOut": 0,
+    "fl": 0,
+    "wash": 0,
+    "clay": 0,
+    "wet": 1,
+    "tape": 0,
+    "tw": 0,
+    "cont": false,
+    "orbit": "hook",
+    "tod": "dusk",
+    "hook": {
+     "lines": [
+      "ГОРА — В ОЗЕРО,",
+      "ПЛОТИНА *ЦЕЛА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "sounds": [
+     {
+      "q": "landslide rumble",
+      "at": 0.02,
+      "volume": 0.07,
+      "len": 2.5
+     }
+    ],
+    "world": "vajont"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "а плотина выдержала.",
+   "props": {
+    "d": 6.5,
+    "L": 0,
+    "surge": 0.8,
+    "ov": [
+     0.6,
+     1
+    ],
+    "ovOut": 0,
+    "fl": [
+     0,
+     0.15
+    ],
+    "wash": 0,
+    "clay": 0,
+    "wet": 1,
+    "tape": 0,
+    "tw": 0,
+    "cont": false,
+    "cam": [
+     "over",
+     "over2"
+    ],
+    "tod": "dusk",
+    "sounds": [
+     {
+      "q": "huge wave crash",
+      "at": 0.05,
+      "volume": 0.06,
+      "len": 2
+     }
+    ],
+    "world": "vajont"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вайонт, Италия. Арочная плотина — двести шестьдесят два метра.",
+   "props": {
+    "d": 0,
+    "L": -4,
+    "surge": 0,
+    "ov": 0,
+    "ovOut": 0,
+    "fl": 0,
+    "wash": 0,
+    "clay": 0,
+    "wet": 0,
+    "tape": [
+     0,
+     1,
+     0.35,
+     0.9
+    ],
+    "tw": 0,
+    "cont": false,
+    "cam": [
+     "wide",
+     "dam"
+    ],
+    "banner": "Италия · высота 262 м",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "плотина Вайонт",
+      "t": "dam",
+      "dx": 120,
+      "dy": -200,
+      "at": 0.1,
+      "end": 0.6
+     }
+    ],
+    "world": "vajont",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Над водохранилищем — гора Ток. Местные звали её гнилой горой.",
+   "props": {
+    "d": 0,
+    "L": -4,
+    "surge": 0,
+    "ov": 0,
+    "ovOut": 0,
+    "fl": 0,
+    "wash": 0,
+    "clay": 0,
+    "wet": 0,
+    "tape": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "tw": 0,
+    "cont": true,
+    "cam": [
+     "dam",
+     "toc"
+    ],
+    "tags": [
+     {
+      "s": "гора Ток",
+      "t": "toc",
+      "dx": 120,
+      "dy": -180,
+      "at": 0.15,
+      "end": 0.95
+     }
+    ],
+    "world": "vajont",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В разрезе видно почему: слои камня лежат наклонно — прямо к воде.",
+   "props": {
+    "d": 0,
+    "L": -4,
+    "surge": 0,
+    "ov": 0,
+    "ovOut": 0,
+    "fl": 0,
+    "wash": 0,
+    "clay": 0,
+    "wet": 0,
+    "tape": 0,
+    "tw": 0,
+    "cont": true,
+    "cam": [
+     "toc",
+     "cut"
+    ],
+    "tags": [
+     {
+      "s": "слои известняка",
+      "t": "cut",
+      "dx": 160,
+      "dy": 180,
+      "at": 0.45,
+      "end": 0.98
+     }
+    ],
+    "world": "vajont",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А между ними — тонкая глина.",
+   "props": {
+    "d": 0,
+    "L": -4,
+    "surge": 0,
+    "ov": 0,
+    "ovOut": 0,
+    "fl": 0,
+    "wash": 0,
+    "clay": [
+     0,
+     1,
+     0.1,
+     0.6
+    ],
+    "wet": 0,
+    "tape": 0,
+    "tw": 0,
+    "cont": true,
+    "cam": [
+     "cut",
+     "cut2"
+    ],
+    "tags": [
+     {
+      "s": "глина",
+      "t": "clay",
+      "dx": 150,
+      "dy": 160,
+      "at": 0.35,
+      "end": 0.98
+     }
+    ],
+    "world": "vajont",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Озеро наполнили — глина намокла и стала скользкой, как мыло.",
+   "props": {
+    "d": 0,
+    "L": [
+     -4,
+     0,
+     0,
+     0.6
+    ],
+    "surge": 0,
+    "ov": 0,
+    "ovOut": 0,
+    "fl": 0,
+    "wash": 0,
+    "clay": [
+     1,
+     0.5
+    ],
+    "wet": [
+     0,
+     1,
+     0.35,
+     1
+    ],
+    "tape": 0,
+    "tw": 0,
+    "cont": true,
+    "cam": [
+     "cut2",
+     "fill"
+    ],
+    "banner": "вода пропитала глину",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "water filling flowing",
+      "at": 0.05,
+      "volume": 0.04,
+      "len": 3
+     }
+    ],
+    "world": "vajont",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Склон пополз: по сантиметру в сутки, а затем по двадцать.",
+   "props": {
+    "d": [
+     0,
+     0.35,
+     0.2,
+     1
+    ],
+    "L": 0,
+    "surge": 0,
+    "ov": 0,
+    "ovOut": 0,
+    "fl": 0,
+    "wash": 0,
+    "clay": 0,
+    "wet": 1,
+    "tape": 0,
+    "tw": 0,
+    "cont": true,
+    "cam": [
+     "fill",
+     "crack"
+    ],
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "banner": "1 см → 20 см в сутки",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "rock cracking",
+      "at": 0.4,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "vajont"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Девятое октября, поздний вечер.",
+   "props": {
+    "d": 0.35,
+    "L": 0,
+    "surge": 0,
+    "ov": 0,
+    "ovOut": 0,
+    "fl": 0,
+    "wash": 0,
+    "clay": 0,
+    "wet": 1,
+    "tape": 0,
+    "tw": 0,
+    "cont": true,
+    "cam": [
+     "crack",
+     "night"
+    ],
+    "tod": [
+     "golden",
+     "dusk"
+    ],
+    "banner": "9 октября 1963, 22:39",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "world": "vajont"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Двести семьдесят миллионов кубометров скалы съехали в озеро за сорок пять секунд.",
+   "props": {
+    "d": [
+     0.35,
+     6.5,
+     0.1,
+     0.9
+    ],
+    "L": 0,
+    "surge": [
+     0,
+     0.6,
+     0.45,
+     1
+    ],
+    "ov": 0,
+    "ovOut": 0,
+    "fl": 0,
+    "wash": 0,
+    "clay": 0,
+    "wet": 1,
+    "tape": 0,
+    "tw": 0,
+    "cont": false,
+    "orbit": "mid",
+    "tod": "dusk",
+    "banner": "270 млн м³ · 45 секунд",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "rock avalanche rumble",
+      "at": 0.08,
+      "volume": 0.08,
+      "len": 3
+     }
+    ],
+    "world": "vajont"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Воде некуда деться — только вверх.",
+   "props": {
+    "d": 6.5,
+    "L": 0,
+    "surge": [
+     0.6,
+     1
+    ],
+    "ov": [
+     0,
+     0.35
+    ],
+    "ovOut": 0,
+    "fl": 0,
+    "wash": 0,
+    "clay": 0,
+    "wet": 1,
+    "tape": 0,
+    "tw": 0,
+    "cont": true,
+    "cam": [
+     "midEnd",
+     "surge"
+    ],
+    "tod": "dusk",
+    "sounds": [
+     {
+      "q": "water surge whoosh",
+      "at": 0.2,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "vajont"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Волна взлетела над плотиной на двести пятьдесят метров",
+   "props": {
+    "d": 6.5,
+    "L": 0,
+    "surge": 1,
+    "ov": [
+     0.35,
+     1,
+     0,
+     0.7
+    ],
+    "ovOut": 0,
+    "fl": [
+     0,
+     0.1
+    ],
+    "wash": 0,
+    "clay": 0,
+    "wet": 1,
+    "tape": 0,
+    "tw": [
+     0,
+     1,
+     0.25,
+     0.85
+    ],
+    "cont": false,
+    "cam": [
+     "over",
+     "over"
+    ],
+    "tod": "dusk",
+    "banner": "на 250 м выше плотины",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "huge wave crash",
+      "at": 0.1,
+      "volume": 0.07,
+      "len": 2.5
+     }
+    ],
+    "world": "vajont"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и рухнула на городок Лонгароне. Погибли почти две тысячи человек.",
+   "props": {
+    "d": 6.5,
+    "L": 0,
+    "surge": [
+     1,
+     0.5
+    ],
+    "ov": 1,
+    "ovOut": 0,
+    "fl": [
+     0.1,
+     1,
+     0,
+     0.7
+    ],
+    "wash": [
+     0,
+     1,
+     0.1,
+     0.8
+    ],
+    "clay": 0,
+    "wet": 1,
+    "tape": 0,
+    "tw": [
+     1,
+     0,
+     0,
+     0.2
+    ],
+    "cont": true,
+    "cam": [
+     "over",
+     "vil"
+    ],
+    "tod": "dusk",
+    "banner": "Лонгароне · почти 2000 погибших",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "Лонгароне",
+      "t": "vil",
+      "dx": -140,
+      "dy": -200,
+      "at": 0.05,
+      "end": 0.45
+     }
+    ],
+    "sounds": [
+     {
+      "q": "flood water rushing",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 3
+     }
+    ],
+    "world": "vajont"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А плотина устояла.",
+   "props": {
+    "d": 6.5,
+    "L": [
+     0,
+     -4
+    ],
+    "surge": [
+     0.5,
+     0
+    ],
+    "ov": 1,
+    "ovOut": [
+     0,
+     1
+    ],
+    "fl": 1,
+    "wash": 1,
+    "clay": 0,
+    "wet": 1,
+    "tape": 0,
+    "tw": 0,
+    "cont": true,
+    "cam": [
+     "vil",
+     "damN"
+    ],
+    "tod": "dusk",
+    "banner": "плотина цела",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "world": "vajont"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Она стоит до сих пор. Только за ней — не озеро, а гора.",
+   "props": {
+    "d": 6.5,
+    "L": -4,
+    "surge": 0,
+    "ov": 1,
+    "ovOut": 1,
+    "fl": 1,
+    "wash": 1,
+    "clay": 0,
+    "wet": 1,
+    "tape": 0,
+    "tw": 0,
+    "cont": false,
+    "cam": [
+     "toc2",
+     "end"
+    ],
+    "tod": "dusk",
+    "banner": "стоит до сих пор",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "оползень",
+      "t": "debris",
+      "dx": 140,
+      "dy": -200,
+      "at": 0.45,
+      "end": 0.98
+     }
+    ],
+    "world": "vajont"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Кто, по-вашему, виноват: инженеры, геологи — или сама гора?",
+   "props": {
+    "d": 6.5,
+    "L": -4,
+    "surge": 0,
+    "ov": 1,
+    "ovOut": 1,
+    "fl": 1,
+    "wash": 1,
+    "clay": 0,
+    "wet": 1,
+    "tape": 0,
+    "tw": 0,
+    "cont": true,
+    "cam": [
+     "end",
+     "wide"
+    ],
+    "tod": "dusk",
+    "banner": "инженеры · геологи · гора?",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "world": "vajont"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись — и смотри, как гора снова съезжает в озеро.",
+   "props": {
+    "d": [
+     1.5,
+     2.5
+    ],
+    "L": 0,
+    "surge": [
+     0.2,
+     0.4
+    ],
+    "ov": [
+     0.15,
+     0.35
+    ],
+    "ovOut": 0,
+    "fl": 0,
+    "wash": 0,
+    "clay": 0,
+    "wet": 1,
+    "tape": 0,
+    "tw": 0,
+    "cont": false,
+    "orbit": "fin",
+    "tod": "dusk",
+    "sounds": [
+     {
+      "q": "landslide rumble",
+      "at": 0.5,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ],
+    "world": "vajont"
+   }
+  }
+ ]
+}
