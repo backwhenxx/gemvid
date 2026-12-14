@@ -13,7 +13,7 @@ const W = 6, D = 8, NF = 7, FH = 1.0, TW = 0.3, BANK = 7;
 const SPK = [-1.8, 0.6, 1.2];
 
 export const T = {
-  mill: [1.5, 6.6, 4.1], top: [0, 7.6, 0], stones: [-1.8, 0.62, 1.6], spark: [-1.8, 0.6, 1.6], hopper: [-1.8, 1.0, 1.2],
+  mill: [1.5, 4.6, 4.1], top: [0, 7.6, 0], stones: [-1.8, 0.62, 1.6], spark: [-1.8, 0.6, 1.6], hopper: [-1.8, 1.0, 1.2],
   pile: [5.2, 0.3, 5.4], sack: [6.0, 0.4, 4.9], dust: [0.6, 0.55, 2.0], dust3: [0.8, 3.5, 2.0], beams: [1.0, 2.96, 2.2],
   fire0: [0.5, 0.5, 2], roof: [0, 8.2, 0], ruin: [0, 0.6, 3], neigh: [10, 4.6, 1.8], humb: [17, 5.6, 1.8], city: [0, 6, -40],
   col: [1, 8.0, 1.2], newm: [1.5, 6, 4.1], pFlour: [-2, 0.5, 5.4], pSugar: [0, 0.5, 5.4], pCoal: [2, 0.5, 5.4],
@@ -45,7 +45,7 @@ export const ORBITS = {
 
 export function build(scene, sky) {
   const K = makeKit(scene, {stoneM: '#cbbd9f', stoneM2: '#bfb092', stoneN: '#d6cbb3', millstone: '#a49d93', flour: '#f6efe0', grain: '#d9aa52',
-    sack: '#d8c7a2', fire: '#ff8a34', fireY: '#ffd25a', spark: '#ffe39a', slate: '#5d6478', iron: '#3c4048', brick2: '#a5553f', brick3: '#86493a',
+    sack: '#d8c7a2', fire: '#ff8a34', fireY: '#ffd25a', spark: '#ffb030', slate: '#5d6478', iron: '#3c4048', brick2: '#a5553f', brick3: '#86493a',
     brickY: '#c49b6c', coal: '#2f2e33', sugar: '#fbfaf6', cyc: '#9aa3ad', river: '#4f7f9c', bankS: '#9a8f80'});
   const {add, box, cyl, tree, cloud} = K;
 
@@ -136,6 +136,9 @@ export function build(scene, sky) {
   { const r = rnd(77); for (let i = 0; i < ND; i++) { const j = i < 360 ? 0 : 1 + (i % 6); dP.push([lerp(-W / 2 + 0.5, W / 2 - 0.5, r()), j * FH + 0.3 + r() * 0.6, lerp(-D / 2 + 0.5, D / 2 - 0.4, r()), j, r() * 6.28, 0.6 + r() * 0.8]); } }
   dust.frustumCulled = false; scene.add(dust); const m4 = new THREE.Matrix4(), qd = new THREE.Quaternion(), vd = new THREE.Vector3(), sd = new THREE.Vector3();
 
+  // свет фонарей на первом этаже (сила — по времени суток)
+  for (const x of [-1.2, 1.4]) { const L = new THREE.PointLight('#ffcf8a', 3, 5, 1.5); L.position.set(x, 0.85, 2.0); L.userData.base = 3; scene.add(L); K.lamps.push(L);
+    add(new THREE.SphereGeometry(0.06, 8, 6), 'lamp', x, 0.9, 2.0, {material: K.M('lamp', {emissive: 1, win: 1, ei: 0.8}), cast: false}); cyl(0.01, 0.01, 0.12, 'iron', x, 0.99, 2.0, {seg: 4}); }
   // ── искры у пары №2
   const sparks = []; for (let i = 0; i < 16; i++) sparks.push(add(new THREE.IcosahedronGeometry(0.04, 0), 'spark', 0, 0, 0, {cast: false, mat: {emissive: 1, ei: 2.2}}));
 
@@ -236,7 +239,7 @@ export function build(scene, sky) {
     for (let i = 0; i < ND; i++) { const p = dP[i], j = p[3];
       const a = j === 0 ? Math.max(du * (1 - sm((ff - Math.hypot(p[0] - SPK[0], p[2] - SPK[2]) / 6.5) * 6)), du2 * (1 - sm(f2 * 2))) : du2 * (1 - sm(f2 * 1.6 - (j - 1) * 0.1));
       vd.set(p[0] + 0.12 * Math.sin(t * 0.25 + p[4]), p[1] + 0.08 * Math.sin(t * 0.2 + p[4] * 1.3) + 0.25 * (1 - du2) * (j > 0 ? -1 : 0) * 0, p[2] + 0.1 * Math.cos(t * 0.22 + p[4]));
-      const s = Math.max(0.0001, a * p[5] * (1 - exK)); sd.set(s, s, s); m4.compose(vd, qd, sd); dust.setMatrixAt(i, m4); }
+      const s = Math.max(0.0001, a * p[5] * (1 - exK) * (q.dp ?? 1)); sd.set(s, s, s); m4.compose(vd, qd, sd); dust.setMatrixAt(i, m4); }
     dust.instanceMatrix.needsUpdate = true;
     // огонь внутри
     flames.forEach((m, i) => { const u = m.userData; let on;
