@@ -57,9 +57,9 @@ export const CAMS = {
   cover: {pos: [-14, 30, 46], look: [-2, 7, -8], fov: 40},
 };
 export const ORBITS = {
-  hook: {c: [-2, 7, -8], r: [56, 46], h: [28, 22], a: [-50, 55], fov: 42},
+  hook: {c: [-3, 6, -9], r: [50, 44], h: [40, 33], a: [-50, 55], fov: 42},
   mid: {c: [-5, 6, -5], r: [48, 40], h: [24, 18], a: [60, -40], fov: 42},
-  fin: {c: [-2, 7, -8], r: [46, 56], h: [22, 28], a: [55, -50], fov: 42},
+  fin: {c: [-3, 6, -9], r: [44, 50], h: [33, 40], a: [55, -50], fov: 42},
 };
 
 const C3 = (h) => new THREE.Color(h);
@@ -261,7 +261,9 @@ export function build(scene, sky) {
     { const c = sm(q.clay ?? 0), w = sm(q.wet ?? 0); clayM.emissiveIntensity = 0.55 * c * (0.75 + 0.25 * Math.sin(t * 4)); clayM.color.set('#7f8a5c').lerp(tmp.set('#3f5f66'), w); }
     // вода
     const WL = WL0 + (q.L ?? 0), sg = q.surge ?? 0;
-    const yw = (x, z) => WL + sg * 4 * bump(x, z) + 0.04 * Math.sin(t * 0.9 + x * 0.4 + z * 0.3);
+    const xd = XS1 + d - 0.6;   // всё левее носа оползня — под завалом
+    const yw0 = (x, z) => WL + sg * 4 * bump(x, z) + 0.04 * Math.sin(t * 0.9 + x * 0.4 + z * 0.3);
+    const yw = (x, z) => (d > 0.5 && x < xd && z > ZS0 - 0.4 ? Math.min(yw0(x, z), Math.min(ys(Math.max(XS0, x)), ys(Math.max(XS0, x - d)) - 0.04 * d) - 0.3) : yw0(x, z));
     for (let j = 0; j <= WNZ; j++) for (let i = 0; i <= WNX; i++) { const x = lerp(WX0, WX1, i / WNX), z = lerp(0, wz0(x), j / WNZ); wp.setXYZ(j * (WNX + 1) + i, x, yw(x, z), z); }
     wp.needsUpdate = true; wG.computeVertexNormals(); water.visible = WL > 0.3;
     for (let i = 0; i < WNX; i++) {
