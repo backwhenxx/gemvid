@@ -1,0 +1,577 @@
+{
+ "title": "Мука взорвала мельницу — грохот слышали за 16 км",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "river water flowing",
+   "from": 0,
+   "to": 34,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Мука",
+   "*взорвала*",
+   "мельницу"
+  ],
+  "sub": "1878: грохот слышали за 16 км",
+  "fs": {
+   "world": "muka",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3,
+   "ff": 1,
+   "f2": 1,
+   "du": 1,
+   "ex": 0.2
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эту мельницу взорвала мука!",
+   "props": {
+    "cont": false,
+    "orbit": "hook",
+    "tod": "golden",
+    "ff": 1,
+    "f2": 1,
+    "du": 1,
+    "ex": [
+     0.0,
+     0.35
+    ],
+    "hook": {
+     "lines": [
+      "ЭТУ МЕЛЬНИЦУ",
+      "ВЗОРВАЛА",
+      "*МУКА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 120
+    },
+    "sounds": [
+     {
+      "q": "explosion large blast",
+      "at": 0.05,
+      "volume": 0.16,
+      "len": 2
+     },
+     {
+      "q": "debris falling rubble",
+      "at": 0.45,
+      "volume": 0.08,
+      "len": 1.5
+     }
+    ],
+    "world": "muka"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Семь этажей камня, жернова мелют днём и ночью.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "wide",
+     "mill"
+    ],
+    "tod": "golden",
+    "banner": "Миннеаполис, 2 мая 1878",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "7 этажей известняка",
+      "t": "mill",
+      "dx": -200,
+      "dy": -240,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water mill machinery",
+      "at": 0.1,
+      "volume": 0.07,
+      "len": 3
+     }
+    ],
+    "world": "muka"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Мука в куче почти не горит: мешок от спички только тлеет.",
+   "props": {
+    "cam": [
+     "mill",
+     "pile"
+    ],
+    "tod": "golden",
+    "ml": [
+     0,
+     1,
+     0.4,
+     1
+    ],
+    "cont": true,
+    "tags": [
+     {
+      "s": "мука в куче — только тлеет",
+      "t": "pile",
+      "dx": -210,
+      "dy": -250,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "match strike",
+      "at": 0.42,
+      "volume": 0.1,
+      "len": 1.2
+     }
+    ],
+    "world": "muka"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но в мельнице мука висит в воздухе облаком.",
+   "props": {
+    "cam": [
+     "pile",
+     "cut"
+    ],
+    "tod": "golden",
+    "ml": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "cut": [
+     0,
+     1,
+     0.15,
+     0.8
+    ],
+    "du": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "cont": true,
+    "tags": [
+     {
+      "s": "облако муки",
+      "t": "dust",
+      "dx": 180,
+      "dy": -300,
+      "at": 0.65,
+      "end": 1
+     }
+    ],
+    "world": "muka"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Каждая пылинка окружена кислородом.",
+   "props": {
+    "cam": [
+     "cut",
+     "grain"
+    ],
+    "tod": "golden",
+    "cut": 1,
+    "du": 1,
+    "cont": true,
+    "tags": [
+     {
+      "s": "пылинка + воздух вокруг",
+      "t": "dust",
+      "dx": -190,
+      "dy": -280,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "world": "muka"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вечером зерно между двумя жерновами кончилось. Камень пошёл по камню всухую.",
+   "props": {
+    "cam": [
+     "grain",
+     "stones"
+    ],
+    "tod": [
+     "golden",
+     "dusk"
+    ],
+    "cut": 1,
+    "du": 1,
+    "gr": [
+     1,
+     0,
+     0.15,
+     0.55
+    ],
+    "cont": true,
+    "tags": [
+     {
+      "s": "зерно кончилось",
+      "t": "hopper",
+      "dx": 200,
+      "dy": -260,
+      "at": 0.3,
+      "end": 0.65
+     },
+     {
+      "s": "камень по камню",
+      "t": "stones",
+      "dx": 190,
+      "dy": 260,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "stone grinding",
+      "at": 0.65,
+      "volume": 0.1,
+      "len": 2
+     }
+    ],
+    "world": "muka"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Искра!",
+   "props": {
+    "cam": [
+     "stones",
+     "spark"
+    ],
+    "tod": "dusk",
+    "cut": 1,
+    "du": 1,
+    "gr": 0,
+    "sp": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "cont": true,
+    "sounds": [
+     {
+      "q": "electric spark crackle",
+      "at": 0.05,
+      "volume": 0.12,
+      "len": 1
+     }
+    ],
+    "world": "muka"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Огонь прыгает с пылинки на пылинку за доли секунды. Воздух раздувается — первый хлопок.",
+   "props": {
+    "cam": [
+     "spark",
+     "floor0"
+    ],
+    "tod": "dusk",
+    "cut": 1,
+    "du": 1,
+    "gr": 0,
+    "sp": [
+     1,
+     0,
+     0,
+     0.2
+    ],
+    "ff": [
+     0,
+     1,
+     0.08,
+     0.9
+    ],
+    "cont": true,
+    "tags": [
+     {
+      "s": "огонь бежит по пыли",
+      "t": "fire0",
+      "dx": -200,
+      "dy": -300,
+      "at": 0.3,
+      "end": 0.8
+     }
+    ],
+    "banner": "первый хлопок",
+    "bannerAt": 0.85,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "fire whoosh ignite",
+      "at": 0.1,
+      "volume": 0.12,
+      "len": 2
+     },
+     {
+      "q": "explosion muffled thump",
+      "at": 0.86,
+      "volume": 0.14,
+      "len": 1.2
+     }
+    ],
+    "world": "muka"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Он стряхивает пыль со всех балок и полок, и она взрывается снова — на всех семи этажах.",
+   "props": {
+    "cam": [
+     "floor0",
+     "floors"
+    ],
+    "tod": "dusk",
+    "cut": 1,
+    "du": 1,
+    "gr": 0,
+    "ff": 1,
+    "du2": [
+     0,
+     1,
+     0,
+     0.45
+    ],
+    "f2": [
+     0,
+     1,
+     0.55,
+     1
+    ],
+    "cont": true,
+    "tags": [
+     {
+      "s": "пыль с балок",
+      "t": "beams",
+      "dx": 200,
+      "dy": -280,
+      "at": 0.1,
+      "end": 0.5
+     }
+    ],
+    "banner": "второй взрыв — на 7 этажах",
+    "bannerAt": 0.6,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "fire roaring",
+      "at": 0.55,
+      "volume": 0.12,
+      "len": 2.5
+     }
+    ],
+    "world": "muka"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Крышу подбросило в небо, гранит падал за восемь кварталов. Грохот слышали за шестнадцать километров.",
+   "props": {
+    "cont": false,
+    "orbit": "mid",
+    "tod": "dusk",
+    "cut": 1,
+    "du": 1,
+    "gr": 0,
+    "ff": 1,
+    "du2": 1,
+    "f2": 1,
+    "ex": [
+     0,
+     1,
+     0,
+     0.7
+    ],
+    "banner": "гранит — за 8 кварталов\nгрохот — за 16 км",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "explosion large blast",
+      "at": 0.02,
+      "volume": 0.18,
+      "len": 2.5
+     },
+     {
+      "q": "debris falling rubble",
+      "at": 0.3,
+      "volume": 0.1,
+      "len": 2
+     }
+    ],
+    "world": "muka"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Огонь перекинулся на соседей: сгорели шесть мельниц, погибли восемнадцать человек.",
+   "props": {
+    "cam": [
+     "neigh",
+     "neigh2"
+    ],
+    "tod": "dusk",
+    "cut": 1,
+    "ff": 1,
+    "f2": 1,
+    "du2": 1,
+    "ex": 1,
+    "nf": [
+     0,
+     1,
+     0.05,
+     0.7
+    ],
+    "cont": true,
+    "banner": "6 мельниц · 18 погибших",
+    "bannerAt": 0.5,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "соседние мельницы",
+      "t": "neigh",
+      "dx": -150,
+      "dy": -300,
+      "at": 0.15,
+      "end": 0.5
+     }
+    ],
+    "sounds": [
+     {
+      "q": "fire burning crackling large",
+      "at": 0.05,
+      "volume": 0.1,
+      "len": 3
+     }
+    ],
+    "world": "muka"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Через два года мельницу отстроили — с пылеуловителями и вытяжкой.",
+   "props": {
+    "cam": [
+     "neigh2",
+     "newm"
+    ],
+    "tod": [
+     "dusk",
+     "day"
+    ],
+    "cut": 1,
+    "ff": 1,
+    "f2": 1,
+    "du2": 1,
+    "ex": 1,
+    "nf": 1,
+    "rb": [
+     0,
+     1,
+     0.05,
+     0.8
+    ],
+    "cont": true,
+    "banner": "1880: новая мельница",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "пылеуловители",
+      "t": "col",
+      "dx": -180,
+      "dy": -240,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "world": "muka"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А что рванёт сильнее: мука, сахар или угольная пыль? Пишите версию. Подпишись!",
+   "props": {
+    "cont": false,
+    "orbit": "fin",
+    "tod": "day",
+    "cut": 1,
+    "ff": 1,
+    "f2": 1,
+    "du2": 1,
+    "ex": 1,
+    "nf": 1,
+    "rb": 1,
+    "pl": [
+     0,
+     1,
+     0,
+     0.35
+    ],
+    "tags": [
+     {
+      "s": "мука",
+      "t": "pFlour",
+      "dx": -120,
+      "dy": -200,
+      "at": 0.25,
+      "end": 0.75
+     },
+     {
+      "s": "сахар",
+      "t": "pSugar",
+      "dx": 0,
+      "dy": -260,
+      "at": 0.3,
+      "end": 0.75
+     },
+     {
+      "s": "уголь",
+      "t": "pCoal",
+      "dx": 120,
+      "dy": -200,
+      "at": 0.35,
+      "end": 0.75
+     }
+    ],
+    "world": "muka"
+   }
+  }
+ ]
+}
