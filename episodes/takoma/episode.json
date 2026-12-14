@@ -183,7 +183,10 @@
      "gal2",
      "wind"
     ],
-    "tod": "morning",
+    "tod": [
+     "day",
+     "morning"
+    ],
     "gal": [
      1,
      0.5
@@ -554,7 +557,10 @@
    "say": "Кто виноват: инженер, заказчик или ветер? Подпишись.",
    "props": {
     "orbit": "fin",
-    "tod": "golden",
+    "tod": [
+     "day",
+     "golden"
+    ],
     "fallA": 1,
     "fallB": 1,
     "truss": 1,
