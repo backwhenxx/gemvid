@@ -1,0 +1,1351 @@
+{
+ "fps": 30,
+ "durationInFrames": 2052,
+ "base": "ep/takoma",
+ "voice": "voice.mp3",
+ "words": [
+  {
+   "text": "Ветер",
+   "start": 0,
+   "end": 0.62
+  },
+  {
+   "text": "скрутил",
+   "start": 0.62,
+   "end": 1.18
+  },
+  {
+   "text": "мост,",
+   "start": 1.18,
+   "end": 1.56
+  },
+  {
+   "text": "как",
+   "start": 1.56,
+   "end": 1.92
+  },
+  {
+   "text": "ленту.",
+   "start": 1.92,
+   "end": 2.5
+  },
+  {
+   "text": "И",
+   "start": 2.62,
+   "end": 2.84
+  },
+  {
+   "text": "это",
+   "start": 2.84,
+   "end": 3.1
+  },
+  {
+   "text": "был",
+   "start": 3.1,
+   "end": 3.32
+  },
+  {
+   "text": "даже",
+   "start": 3.32,
+   "end": 3.66
+  },
+  {
+   "text": "не",
+   "start": 3.66,
+   "end": 3.84
+  },
+  {
+   "text": "ураган.",
+   "start": 3.84,
+   "end": 4.6
+  },
+  {
+   "text": "Новый",
+   "start": 4.86,
+   "end": 5.18
+  },
+  {
+   "text": "висячий",
+   "start": 5.18,
+   "end": 5.78
+  },
+  {
+   "text": "мост,",
+   "start": 5.78,
+   "end": 6.28
+  },
+  {
+   "text": "пролёт",
+   "start": 6.28,
+   "end": 6.74
+  },
+  {
+   "text": "—",
+   "start": 6.74,
+   "end": 7.180000000000001
+  },
+  {
+   "text": "восемьсот",
+   "start": 7.180000000000001,
+   "end": 7.62
+  },
+  {
+   "text": "пятьдесят",
+   "start": 7.62,
+   "end": 8.06
+  },
+  {
+   "text": "метров.",
+   "start": 8.06,
+   "end": 8.82
+  },
+  {
+   "text": "Его",
+   "start": 9,
+   "end": 9.28
+  },
+  {
+   "text": "прозвали",
+   "start": 9.28,
+   "end": 9.92
+  },
+  {
+   "text": "«Галопирующая",
+   "start": 9.92,
+   "end": 10.98
+  },
+  {
+   "text": "Герти»:",
+   "start": 10.98,
+   "end": 11.46
+  },
+  {
+   "text": "в",
+   "start": 11.94,
+   "end": 12.08
+  },
+  {
+   "text": "ветер",
+   "start": 12.08,
+   "end": 12.42
+  },
+  {
+   "text": "дорога",
+   "start": 12.42,
+   "end": 12.92
+  },
+  {
+   "text": "ходила",
+   "start": 12.92,
+   "end": 13.38
+  },
+  {
+   "text": "волнами.",
+   "start": 13.38,
+   "end": 14.06
+  },
+  {
+   "text": "Водители",
+   "start": 14.36,
+   "end": 14.86
+  },
+  {
+   "text": "приезжали",
+   "start": 14.86,
+   "end": 15.5
+  },
+  {
+   "text": "специально",
+   "start": 15.5,
+   "end": 16.34
+  },
+  {
+   "text": "—",
+   "start": 16.34,
+   "end": 16.34
+  },
+  {
+   "text": "покататься.",
+   "start": 16.34,
+   "end": 17.2
+  },
+  {
+   "text": "Седьмое",
+   "start": 17.2,
+   "end": 17.96
+  },
+  {
+   "text": "ноября.",
+   "start": 17.96,
+   "end": 18.82
+  },
+  {
+   "text": "Ветер",
+   "start": 18.9,
+   "end": 19.6
+  },
+  {
+   "text": "—",
+   "start": 19.6,
+   "end": 19.6
+  },
+  {
+   "text": "всего",
+   "start": 19.6,
+   "end": 19.92
+  },
+  {
+   "text": "шестьдесят",
+   "start": 19.92,
+   "end": 20.39
+  },
+  {
+   "text": "четыре",
+   "start": 20.39,
+   "end": 20.86
+  },
+  {
+   "text": "километра",
+   "start": 20.86,
+   "end": 21.52
+  },
+  {
+   "text": "в",
+   "start": 21.52,
+   "end": 21.7
+  },
+  {
+   "text": "час.",
+   "start": 21.7,
+   "end": 21.9
+  },
+  {
+   "text": "И",
+   "start": 22.24,
+   "end": 22.48
+  },
+  {
+   "text": "вдруг",
+   "start": 22.48,
+   "end": 22.86
+  },
+  {
+   "text": "волны",
+   "start": 22.86,
+   "end": 23.42
+  },
+  {
+   "text": "сменились",
+   "start": 23.42,
+   "end": 23.98
+  },
+  {
+   "text": "скручиванием.",
+   "start": 23.98,
+   "end": 24.86
+  },
+  {
+   "text": "Дорогу",
+   "start": 25.14,
+   "end": 25.62
+  },
+  {
+   "text": "кренило",
+   "start": 25.62,
+   "end": 26.06
+  },
+  {
+   "text": "на",
+   "start": 26.06,
+   "end": 26.32
+  },
+  {
+   "text": "сорок",
+   "start": 26.32,
+   "end": 26.55
+  },
+  {
+   "text": "пять",
+   "start": 26.55,
+   "end": 26.78
+  },
+  {
+   "text": "градусов:",
+   "start": 26.78,
+   "end": 27.6
+  },
+  {
+   "text": "то",
+   "start": 27.66,
+   "end": 27.92
+  },
+  {
+   "text": "влево,",
+   "start": 27.92,
+   "end": 28.46
+  },
+  {
+   "text": "то",
+   "start": 28.48,
+   "end": 28.64
+  },
+  {
+   "text": "вправо.",
+   "start": 28.64,
+   "end": 29.38
+  },
+  {
+   "text": "Почему?",
+   "start": 29.38,
+   "end": 30
+  },
+  {
+   "text": "Заглянем",
+   "start": 30.42,
+   "end": 30.86
+  },
+  {
+   "text": "в",
+   "start": 30.86,
+   "end": 31.02
+  },
+  {
+   "text": "разрез.",
+   "start": 31.02,
+   "end": 31.64
+  },
+  {
+   "text": "Балка",
+   "start": 31.88,
+   "end": 32.36
+  },
+  {
+   "text": "—",
+   "start": 32.36,
+   "end": 32.58
+  },
+  {
+   "text": "сплошная",
+   "start": 32.58,
+   "end": 33.12
+  },
+  {
+   "text": "стена:",
+   "start": 33.12,
+   "end": 33.64
+  },
+  {
+   "text": "ветру",
+   "start": 33.96,
+   "end": 34.34
+  },
+  {
+   "text": "некуда",
+   "start": 34.34,
+   "end": 34.78
+  },
+  {
+   "text": "деться.",
+   "start": 34.78,
+   "end": 35.32
+  },
+  {
+   "text": "За",
+   "start": 35.52,
+   "end": 35.74
+  },
+  {
+   "text": "ней",
+   "start": 35.74,
+   "end": 35.92
+  },
+  {
+   "text": "срываются",
+   "start": 35.92,
+   "end": 36.64
+  },
+  {
+   "text": "вихри:",
+   "start": 36.64,
+   "end": 37.14
+  },
+  {
+   "text": "сверху,",
+   "start": 37.38,
+   "end": 38.02
+  },
+  {
+   "text": "снизу,",
+   "start": 38.12,
+   "end": 38.66
+  },
+  {
+   "text": "сверху.",
+   "start": 38.78,
+   "end": 39.52
+  },
+  {
+   "text": "Мост",
+   "start": 39.7,
+   "end": 40
+  },
+  {
+   "text": "наклонился",
+   "start": 40,
+   "end": 40.84
+  },
+  {
+   "text": "—",
+   "start": 40.84,
+   "end": 41.24
+  },
+  {
+   "text": "ветер",
+   "start": 41.24,
+   "end": 41.62
+  },
+  {
+   "text": "давит",
+   "start": 41.62,
+   "end": 41.96
+  },
+  {
+   "text": "сильнее",
+   "start": 41.96,
+   "end": 42.52
+  },
+  {
+   "text": "—",
+   "start": 42.52,
+   "end": 42.8
+  },
+  {
+   "text": "наклон",
+   "start": 42.8,
+   "end": 43.28
+  },
+  {
+   "text": "растёт.",
+   "start": 43.28,
+   "end": 43.86
+  },
+  {
+   "text": "Он",
+   "start": 44.08,
+   "end": 44.36
+  },
+  {
+   "text": "раскачивал",
+   "start": 44.36,
+   "end": 45.16
+  },
+  {
+   "text": "сам",
+   "start": 45.16,
+   "end": 45.46
+  },
+  {
+   "text": "себя.",
+   "start": 45.46,
+   "end": 45.84
+  },
+  {
+   "text": "Это",
+   "start": 46.2,
+   "end": 46.7
+  },
+  {
+   "text": "флаттер.",
+   "start": 46.7,
+   "end": 47.32
+  },
+  {
+   "text": "Через",
+   "start": 47.62,
+   "end": 48.08
+  },
+  {
+   "text": "час",
+   "start": 48.08,
+   "end": 48.3
+  },
+  {
+   "text": "лопнули",
+   "start": 48.3,
+   "end": 48.88
+  },
+  {
+   "text": "подвески",
+   "start": 48.88,
+   "end": 49.54
+  },
+  {
+   "text": "—",
+   "start": 49.54,
+   "end": 49.64
+  },
+  {
+   "text": "и",
+   "start": 49.64,
+   "end": 50.02
+  },
+  {
+   "text": "сто",
+   "start": 50.02,
+   "end": 50.22
+  },
+  {
+   "text": "восемьдесят",
+   "start": 50.22,
+   "end": 50.88
+  },
+  {
+   "text": "метров",
+   "start": 50.88,
+   "end": 51.24
+  },
+  {
+   "text": "дороги",
+   "start": 51.24,
+   "end": 51.8
+  },
+  {
+   "text": "рухнули",
+   "start": 51.8,
+   "end": 52.34
+  },
+  {
+   "text": "в",
+   "start": 52.34,
+   "end": 52.54
+  },
+  {
+   "text": "пролив.",
+   "start": 52.54,
+   "end": 52.94
+  },
+  {
+   "text": "Люди",
+   "start": 53.24,
+   "end": 53.74
+  },
+  {
+   "text": "успели",
+   "start": 53.74,
+   "end": 54.24
+  },
+  {
+   "text": "уйти.",
+   "start": 54.24,
+   "end": 54.84
+  },
+  {
+   "text": "Новый",
+   "start": 55.08,
+   "end": 55.4
+  },
+  {
+   "text": "мост",
+   "start": 55.4,
+   "end": 55.76
+  },
+  {
+   "text": "сделали",
+   "start": 55.76,
+   "end": 56.18
+  },
+  {
+   "text": "с",
+   "start": 56.18,
+   "end": 56.36
+  },
+  {
+   "text": "решётчатой",
+   "start": 56.36,
+   "end": 57.02
+  },
+  {
+   "text": "фермой:",
+   "start": 57.02,
+   "end": 57.48
+  },
+  {
+   "text": "ветер",
+   "start": 57.48,
+   "end": 58.18
+  },
+  {
+   "text": "проходит",
+   "start": 58.18,
+   "end": 58.66
+  },
+  {
+   "text": "насквозь.",
+   "start": 58.66,
+   "end": 59.44
+  },
+  {
+   "text": "А",
+   "start": 59.54,
+   "end": 59.78
+  },
+  {
+   "text": "первый",
+   "start": 59.78,
+   "end": 60.14
+  },
+  {
+   "text": "сделали",
+   "start": 60.14,
+   "end": 60.62
+  },
+  {
+   "text": "тонким",
+   "start": 60.62,
+   "end": 61.28
+  },
+  {
+   "text": "ради",
+   "start": 61.54,
+   "end": 61.68
+  },
+  {
+   "text": "экономии.",
+   "start": 61.68,
+   "end": 62.36
+  },
+  {
+   "text": "Кто",
+   "start": 62.72,
+   "end": 62.88
+  },
+  {
+   "text": "виноват:",
+   "start": 62.88,
+   "end": 63.48
+  },
+  {
+   "text": "инженер,",
+   "start": 63.74,
+   "end": 64.36
+  },
+  {
+   "text": "заказчик",
+   "start": 64.64,
+   "end": 65.26
+  },
+  {
+   "text": "или",
+   "start": 65.26,
+   "end": 65.66
+  },
+  {
+   "text": "ветер?",
+   "start": 65.66,
+   "end": 66.1
+  },
+  {
+   "text": "Подпишись.",
+   "start": 66.32,
+   "end": 66.92
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fs",
+   "start": 0,
+   "end": 2.54,
+   "say": "Ветер скрутил мост, как ленту.",
+   "props": {
+    "cont": false,
+    "orbit": "hook",
+    "tw": 1,
+    "hook": {
+     "lines": [
+      "ВЕТЕР СКРУТИЛ",
+      "МОСТ, КАК *ЛЕНТУ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "sounds": [
+     {
+      "q": "strong wind gust",
+      "at": 0,
+      "volume": 0.06,
+      "len": 2.5
+     }
+    ],
+    "world": "takoma",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 2.54,
+   "end": 4.78,
+   "say": "И это был даже не ураган.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "twist2",
+     "twist"
+    ],
+    "tw": 1,
+    "sounds": [
+     {
+      "q": "metal creaking groan",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "takoma",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 4.78,
+   "end": 8.92,
+   "say": "Новый висячий мост, пролёт — восемьсот пятьдесят метров.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "est",
+     "est2"
+    ],
+    "cars": 1,
+    "banner": "Такома, США · 1940",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "пролёт 853 м",
+      "t": "span",
+      "dx": -150,
+      "dy": -220,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "seagulls harbor ambience",
+      "at": 0.05,
+      "volume": 0.03,
+      "len": 3
+     }
+    ],
+    "world": "takoma",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 8.92,
+   "end": 14.28,
+   "say": "Его прозвали «Галопирующая Герти»: в ветер дорога ходила волнами.",
+   "props": {
+    "cam": [
+     "est2",
+     "gal"
+    ],
+    "cars": 1,
+    "gal": [
+     0,
+     1
+    ],
+    "tags": [
+     {
+      "s": "«Галопирующая Герти»",
+      "t": "deck",
+      "dx": 150,
+      "dy": -240,
+      "at": 0.1,
+      "end": 0.7
+     }
+    ],
+    "world": "takoma",
+    "tod": "day",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 14.28,
+   "end": 17.12,
+   "say": "Водители приезжали специально — покататься.",
+   "props": {
+    "cam": [
+     "gal",
+     "gal2"
+    ],
+    "cars": 1,
+    "gal": 1,
+    "sounds": [
+     {
+      "q": "old car horn honk",
+      "at": 0.3,
+      "volume": 0.04,
+      "len": 1.2
+     }
+    ],
+    "world": "takoma",
+    "tod": "day",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 17.12,
+   "end": 22.16,
+   "say": "Седьмое ноября. Ветер — всего шестьдесят четыре километра в час.",
+   "props": {
+    "cam": [
+     "gal2",
+     "wind"
+    ],
+    "tod": "morning",
+    "gal": [
+     1,
+     0.5
+    ],
+    "cars": 1,
+    "carsOut": [
+     0,
+     0.5
+    ],
+    "car1": [
+     0,
+     1
+    ],
+    "wind": [
+     0,
+     1
+    ],
+    "banner": "7 ноября 1940 · ветер 64 км/ч",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "wind howling",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 3
+     }
+    ],
+    "world": "takoma",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 22.16,
+   "end": 25.060000000000002,
+   "say": "И вдруг волны сменились скручиванием.",
+   "props": {
+    "cam": [
+     "wind",
+     "twist"
+    ],
+    "tod": "morning",
+    "gal": [
+     0.5,
+     0
+    ],
+    "tw": [
+     0,
+     0.8
+    ],
+    "cars": 1,
+    "carsOut": [
+     0.5,
+     1
+    ],
+    "car1": 1,
+    "wind": 1,
+    "sounds": [
+     {
+      "q": "steel bridge creak",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "takoma",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 25.060000000000002,
+   "end": 29.3,
+   "say": "Дорогу кренило на сорок пять градусов: то влево, то вправо.",
+   "props": {
+    "cam": [
+     "twist",
+     "twist3"
+    ],
+    "tod": "morning",
+    "tw": [
+     0.8,
+     1
+    ],
+    "car1": 1,
+    "banner": "крен до 45° · раз в 5 секунд",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "world": "takoma",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 29.3,
+   "end": 31.8,
+   "say": "Почему? Заглянем в разрез.",
+   "props": {
+    "cont": false,
+    "orbit": "mid",
+    "tod": "morning",
+    "tw": 1,
+    "car1": 1,
+    "world": "takoma",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 31.8,
+   "end": 35.440000000000005,
+   "say": "Балка — сплошная стена: ветру некуда деться.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "sec",
+     "sec2"
+    ],
+    "tod": "morning",
+    "tw": 0.5,
+    "cut": 1,
+    "wind": 1,
+    "tags": [
+     {
+      "s": "сплошная балка",
+      "t": "girder",
+      "dx": -160,
+      "dy": 230,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wind blowing strong",
+      "at": 0.05,
+      "volume": 0.04,
+      "len": 3
+     }
+    ],
+    "world": "takoma",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 35.440000000000005,
+   "end": 39.620000000000005,
+   "say": "За ней срываются вихри: сверху, снизу, сверху.",
+   "props": {
+    "cam": [
+     "sec2",
+     "sec3"
+    ],
+    "tod": "morning",
+    "tw": 0.5,
+    "cut": 1,
+    "wind": 1,
+    "vort": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "tags": [
+     {
+      "s": "вихри",
+      "t": "vort",
+      "dx": 150,
+      "dy": -220,
+      "at": 0.25,
+      "end": 1
+     }
+    ],
+    "world": "takoma",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 39.620000000000005,
+   "end": 44,
+   "say": "Мост наклонился — ветер давит сильнее — наклон растёт.",
+   "props": {
+    "cam": [
+     "sec3",
+     "sec4"
+    ],
+    "tod": "morning",
+    "tw": [
+     0.5,
+     1
+    ],
+    "cut": 1,
+    "wind": 1,
+    "vort": 1,
+    "tags": [
+     {
+      "s": "наклон растёт",
+      "t": "girder",
+      "dx": -160,
+      "dy": 240,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "world": "takoma",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 44,
+   "end": 47.54,
+   "say": "Он раскачивал сам себя. Это флаттер.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "twist2",
+     "twist2b"
+    ],
+    "tod": "morning",
+    "tw": 1,
+    "car1": 1,
+    "banner": "флаттер",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "metal creaking groan",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "takoma",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 47.54,
+   "end": 53.160000000000004,
+   "say": "Через час лопнули подвески — и сто восемьдесят метров дороги рухнули в пролив.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "fall",
+     "fall2"
+    ],
+    "tod": "morning",
+    "tw": 1,
+    "car1": 1,
+    "fallA": [
+     0,
+     1,
+     0.25,
+     0.95
+    ],
+    "banner": "11:02 · 180 м — в пролив",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "metal cable snap",
+      "at": 0.22,
+      "volume": 0.05,
+      "len": 1.2
+     },
+     {
+      "q": "bridge collapse crash",
+      "at": 0.35,
+      "volume": 0.06,
+      "len": 2.5
+     },
+     {
+      "q": "big water splash",
+      "at": 0.68,
+      "volume": 0.06,
+      "len": 2
+     }
+    ],
+    "world": "takoma",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 53.160000000000004,
+   "end": 55,
+   "say": "Люди успели уйти.",
+   "props": {
+    "cam": [
+     "fall2",
+     "after"
+    ],
+    "tod": "morning",
+    "tw": [
+     1,
+     0.4
+    ],
+    "fallA": 1,
+    "fallB": [
+     0,
+     1
+    ],
+    "sounds": [
+     {
+      "q": "big water splash",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 1.5
+     }
+    ],
+    "world": "takoma",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 55,
+   "end": 59.46,
+   "say": "Новый мост сделали с решётчатой фермой: ветер проходит насквозь.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "truss",
+     "truss2"
+    ],
+    "fallA": 1,
+    "fallB": 1,
+    "truss": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "wind": [
+     0,
+     1,
+     0.5,
+     0.7
+    ],
+    "wx": -14,
+    "banner": "1950 · ферма высотой 10 м",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "решётчатая ферма",
+      "t": "truss",
+      "dx": 150,
+      "dy": -230,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "construction steel clank",
+      "at": 0.1,
+      "volume": 0.04,
+      "len": 2
+     }
+    ],
+    "world": "takoma",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 59.46,
+   "end": 62.64,
+   "say": "А первый сделали тонким ради экономии.",
+   "props": {
+    "cam": [
+     "truss2",
+     "truss3"
+    ],
+    "fallA": 1,
+    "fallB": 1,
+    "truss": 1,
+    "banner": "балка 2,4 м вместо фермы 7,6 м",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "world": "takoma",
+    "tod": "day",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 62.64,
+   "end": 68.4,
+   "say": "Кто виноват: инженер, заказчик или ветер? Подпишись.",
+   "props": {
+    "orbit": "fin",
+    "tod": "golden",
+    "fallA": 1,
+    "fallB": 1,
+    "truss": 1,
+    "banner": "инженер · заказчик · ветер?",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "world": "takoma",
+    "cont": true,
+    "events": {}
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 0.02,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 2.39,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 4.63,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 29.32,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 29.150000000000002,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 31.650000000000002,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 43.85,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 47.39,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 54.85,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 62.660000000000004,
+   "volume": 0.32
+  },
+  {
+   "file": "snd/sfx_5c7791f249.wav",
+   "at": 0,
+   "volume": 0.06,
+   "len": 2.5
+  },
+  {
+   "file": "snd/sfx_e463163c2b.wav",
+   "at": 2.7640000000000002,
+   "volume": 0.05,
+   "len": 2
+  },
+  {
+   "file": "snd/sfx_d1b92850b2.wav",
+   "at": 15.132,
+   "volume": 0.04,
+   "len": 1.2
+  },
+  {
+   "file": "snd/sfx_997b9932f4.wav",
+   "at": 18.632,
+   "volume": 0.05,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_652fd3ec71.wav",
+   "at": 31.982,
+   "volume": 0.04,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_e463163c2b.wav",
+   "at": 44.354,
+   "volume": 0.05,
+   "len": 2
+  },
+  {
+   "file": "snd/sfx_50a0ec3c27.wav",
+   "at": 51.3616,
+   "volume": 0.06,
+   "len": 2
+  },
+  {
+   "file": "snd/sfx_50a0ec3c27.wav",
+   "at": 53.712,
+   "volume": 0.05,
+   "len": 1.5
+  }
+ ],
+ "music": null,
+ "accent": "#FF3D8B",
+ "keys": [],
+ "palette": null,
+ "ambience": [
+  {
+   "file": "snd/amb_219ebc7234.wav",
+   "from": 0,
+   "to": 68.4,
+   "volume": 0.012
+  }
+ ],
+ "captionStyle": "word",
+ "wide": false,
+ "brand": true
+}
