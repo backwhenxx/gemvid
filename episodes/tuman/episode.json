@@ -7,7 +7,7 @@
  "stillPairs": false,
  "ambience": [
   {
-   "q": "desert wind",
+   "q": "wind blowing",
    "from": 0,
    "to": 70,
    "volume": 0.03
@@ -191,14 +191,6 @@
       "dy": -260,
       "at": 0.4,
       "end": 1
-     }
-    ],
-    "sounds": [
-     {
-      "q": "ocean surf waves",
-      "at": 0.05,
-      "volume": 0.04,
-      "len": 3
      }
     ],
     "world": "tuman",
@@ -509,14 +501,6 @@
       "dy": -260,
       "at": 0.75,
       "end": 1
-     }
-    ],
-    "sounds": [
-     {
-      "q": "stream water flowing",
-      "at": 0.6,
-      "volume": 0.06,
-      "len": 2.5
      }
     ],
     "world": "tuman",
