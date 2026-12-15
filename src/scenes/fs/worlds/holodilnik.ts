@@ -39,6 +39,7 @@ export const CAMS = {
   back: {pos: [6, 22, 22], look: [-8, 17, -10], fov: 40},
   room: {pos: [-2, 16, 40], look: [-2, 12, -5], fov: 42},
   dial: {pos: [13, 18, 10], look: [16.5, 17.5, -11.2], fov: 40},
+  dial2: {pos: [9, 17, 22], look: [16, 16.8, -11.2], fov: 40},
   ac: {pos: [52, 26, 66], look: [90, 12, 4], fov: 42},
   ac2: {pos: [72, 15, 46], look: [91, 9, 6], fov: 40},
   cover: {pos: [8, 16, 42], look: [-1, 13, -6], fov: 44},
