@@ -1,0 +1,38 @@
+[
+ {
+  "file": "snd/amb_8bbc604276.wav",
+  "q": "strong wind storm",
+  "title": "Gale Wind.wav",
+  "creator": "LanDub",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/LanDub/sounds/181935"
+ },
+ {
+  "file": "snd/sfx_3c9fac507a.wav",
+  "q": "car passing by",
+  "title": "Car passing by.wav",
+  "creator": "hinzebeat",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/hinzebeat/sounds/171447"
+ },
+ {
+  "file": "snd/sfx_946cf93c15.wav",
+  "q": "metal crash impact",
+  "title": "ANI Big Pipe Hit",
+  "creator": "ani_music",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/ani_music/sounds/244983"
+ },
+ {
+  "file": "snd/sfx_528ed2d2db.wav",
+  "q": "wood breaking",
+  "title": "Wood Break",
+  "creator": "mlodydebus",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/mlodydebus/sounds/387014"
+ }
+]
