@@ -39,7 +39,7 @@ const st = (k, dx, y, dz, ly = 12, lz = -30, fov = 42) => ({pos: [XS[k] + dx, y,
 export const CAMS = {
   hookEnd: oEnd(ORBITS.hook), midEnd: oEnd(ORBITS.mid), finStart: {pos: [400 + 125 * Math.sin(-35 * Math.PI / 180), 24, -60 + 125 * Math.cos(-35 * Math.PI / 180)], look: [400, 16, -60], fov: 44},
   deck: {pos: [440, 14, 110], look: [400, 22, -60], fov: 44},
-  over: {pos: [0, 150, 330], look: [0, 0, -80], fov: 50},
+  over: {pos: [-170, 60, 190], look: [-330, 4, -20], fov: 46},
   s5: {pos: [-365, 9, 45], look: [-382, 6, -6], fov: 42}, s5b: {pos: [-280, 10, 30], look: [-382, 9, -12], fov: 42},
   s4: st(4, -30, 22, 130, 16, -20), s4b: {pos: [-280, 12, 112], look: [-212, 18, -15], fov: 42},
   s3: st(3, 70, 22, 140, 14, -30), s3b: st(3, 120, 14, 60, 14, -30),

@@ -81,7 +81,7 @@
     },
     "sounds": [
      {
-      "q": "big ocean wave crash",
+      "q": "sea waves crashing",
       "at": 0.0,
       "volume": 0.09,
       "len": 2.5
@@ -270,7 +270,7 @@
     ],
     "sounds": [
      {
-      "q": "ocean wave crash",
+      "q": "sea waves crashing",
       "at": 0.4,
       "volume": 0.08,
       "len": 2.5
@@ -319,7 +319,7 @@
     "rankOut": true,
     "sounds": [
      {
-      "q": "ocean wave crash",
+      "q": "sea waves crashing",
       "at": 0.6,
       "volume": 0.09,
       "len": 2.5
@@ -469,7 +469,7 @@
     ],
     "sounds": [
      {
-      "q": "ocean wave crash",
+      "q": "sea waves crashing",
       "at": 0.6,
       "volume": 0.09,
       "len": 2.5
@@ -693,7 +693,7 @@
     ],
     "sounds": [
      {
-      "q": "big ocean wave crash",
+      "q": "sea waves crashing",
       "at": 0.5,
       "volume": 0.09,
       "len": 2.5
