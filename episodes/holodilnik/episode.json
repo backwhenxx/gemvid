@@ -1,0 +1,593 @@
+{
+ "title": "Открытый холодильник греет кухню, а не холодит",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "summer birds countryside ambience",
+   "from": 0,
+   "to": 70,
+   "volume": 0.02
+  },
+  {
+   "q": "refrigerator hum",
+   "from": 8,
+   "to": 47,
+   "volume": 0.015
+  }
+ ],
+ "cover": {
+  "lines": [
+   "открыл",
+   "холодильник —",
+   "*стало жарче*"
+  ],
+  "sub": "почему кухня греется",
+  "fs": {
+   "world": "holodilnik",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3,
+   "cut": 1,
+   "door": 1,
+   "cold": 1,
+   "heat": 1,
+   "hot": 1,
+   "arrows": 1,
+   "temp": 29.5
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Открой холодильник в жару —",
+   "props": {
+    "cont": false,
+    "orbit": "hook",
+    "door": [
+     0,
+     1,
+     0.1,
+     0.7
+    ],
+    "cold": [
+     0,
+     1,
+     0.3,
+     0.95
+    ],
+    "hook": {
+     "lines": [
+      "ОТКРОЙ ХОЛОДИЛЬНИК",
+      "В ЖАРУ —",
+      "СТАНЕТ *ЖАРЧЕ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "sounds": [
+     {
+      "q": "refrigerator door open",
+      "at": 0.1,
+      "volume": 0.06,
+      "len": 1.5
+     }
+    ],
+    "tod": "day",
+    "world": "holodilnik",
+    "cut": 1,
+    "temp": 28
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и на кухне станет жарче. Дача, июль. На градуснике плюс двадцать восемь.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "wide",
+     "in"
+    ],
+    "cut": [
+     0,
+     1,
+     0.35,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "дача",
+      "t": "house",
+      "dx": -160,
+      "dy": 220,
+      "at": 0.05,
+      "end": 0.35
+     },
+     {
+      "s": "+28 °C",
+      "t": "dial",
+      "dx": -150,
+      "dy": 220,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "banner": "июль, на кухне +28 °C",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "tod": "day",
+    "world": "holodilnik",
+    "temp": 28
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дверцу открыли — холод стекает вниз. Кажется, сейчас станет свежо.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "in",
+     "front"
+    ],
+    "door": [
+     0,
+     1,
+     0.1,
+     0.5
+    ],
+    "cold": [
+     0,
+     1,
+     0.3,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "холод",
+      "t": "floor",
+      "dx": 150,
+      "dy": -220,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "refrigerator door open",
+      "at": 0.08,
+      "volume": 0.06,
+      "len": 1.5
+     }
+    ],
+    "tod": "day",
+    "world": "holodilnik",
+    "cut": 1,
+    "temp": 28
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но холодильник не делает холод. Он перекачивает тепло.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "front",
+     "xray"
+    ],
+    "door": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "cold": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "xray": [
+     0,
+     1,
+     0.3,
+     0.7
+    ],
+    "flow": [
+     0,
+     1,
+     0.5,
+     0.9
+    ],
+    "banner": "не делает холод — качает тепло",
+    "bannerAt": 0.5,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "refrigerator door close",
+      "at": 0.12,
+      "volume": 0.06,
+      "len": 1.2
+     }
+    ],
+    "tod": "day",
+    "world": "holodilnik",
+    "cut": 1,
+    "temp": 28
+   }
+  },
+  {
+   "type": "fs",
+   "say": "По стенке внутри вьётся трубка. В ней кипит хладагент — при минус двадцати пяти — и забирает тепло у еды.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "xray",
+     "evap"
+    ],
+    "xray": 1,
+    "flow": 1,
+    "evap": [
+     0,
+     1,
+     0.25,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "трубка",
+      "t": "evap",
+      "dx": 150,
+      "dy": -230,
+      "at": 0.1,
+      "end": 0.6
+     }
+    ],
+    "banner": "хладагент кипит при −25 °C",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "tod": "day",
+    "world": "holodilnik",
+    "cut": 1,
+    "temp": 28
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Компрессор внизу сжимает этот газ, и он раскаляется.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "evap",
+     "comp"
+    ],
+    "xray": 1,
+    "flow": 1,
+    "evap": 1,
+    "motor": [
+     0,
+     1,
+     0.15,
+     0.4
+    ],
+    "tags": [
+     {
+      "s": "компрессор",
+      "t": "comp",
+      "dx": 150,
+      "dy": -240,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "banner": "сжатый газ горячий",
+    "bannerAt": 0.6,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "refrigerator compressor hum",
+      "at": 0.2,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ],
+    "tod": "day",
+    "world": "holodilnik",
+    "cut": 1,
+    "temp": 28
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А решётка сзади отдаёт всё это тепло кухне. Она горячая — до пятидесяти градусов.",
+   "props": {
+    "cont": false,
+    "orbit": "mid",
+    "xray": 1,
+    "flow": 1,
+    "evap": 1,
+    "motor": 1,
+    "hot": [
+     0,
+     1,
+     0.1,
+     0.5
+    ],
+    "heat": [
+     0,
+     1,
+     0.3,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "решётка",
+      "t": "grille",
+      "dx": 160,
+      "dy": -220,
+      "at": 0.15,
+      "end": 0.6
+     }
+    ],
+    "banner": "решётка сзади до +50 °C",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "tod": "day",
+    "world": "holodilnik",
+    "cut": 1,
+    "temp": 28
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дверца открыта — холод уходит в комнату, а тепло сзади возвращается туда же.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "in",
+     "room"
+    ],
+    "xray": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "flow": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "evap": 1,
+    "motor": 1,
+    "hot": 1,
+    "heat": 1,
+    "door": [
+     0,
+     1,
+     0.1,
+     0.45
+    ],
+    "cold": [
+     0,
+     1,
+     0.3,
+     0.75
+    ],
+    "arrows": [
+     0,
+     1,
+     0.4,
+     1
+    ],
+    "tags": [
+     {
+      "s": "холод",
+      "t": "floor",
+      "dx": 150,
+      "dy": -200,
+      "at": 0.4,
+      "end": 1
+     },
+     {
+      "s": "тепло",
+      "t": "top",
+      "dx": 160,
+      "dy": 200,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "tod": "day",
+    "world": "holodilnik",
+    "cut": 1,
+    "temp": 28
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Плюс мотор: теперь он работает без остановки.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "room",
+     "comp"
+    ],
+    "xray": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "flow": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "evap": 1,
+    "motor": 1,
+    "hot": 1,
+    "heat": 1,
+    "door": 1,
+    "cold": 1,
+    "arrows": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "banner": "мотор работает без остановки",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "refrigerator compressor hum",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ],
+    "tod": "day",
+    "world": "holodilnik",
+    "cut": 1,
+    "temp": 28
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Итог — кухня не остывает, а нагревается.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "comp",
+     "dial"
+    ],
+    "xray": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "flow": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "evap": 1,
+    "motor": 1,
+    "hot": 1,
+    "heat": 1,
+    "door": 1,
+    "cold": 1,
+    "temp": [
+     28,
+     29.5,
+     0.25,
+     0.9
+    ],
+    "banner": "кухня нагревается",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tod": "day",
+    "world": "holodilnik",
+    "cut": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Кондиционер — тот же холодильник, только горячую решётку вынесли на улицу.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "ac",
+     "ac2"
+    ],
+    "ac": 1,
+    "door": 1,
+    "heat": 1,
+    "temp": 29.5,
+    "tags": [
+     {
+      "s": "решётка — на улице",
+      "t": "ac",
+      "dx": -170,
+      "dy": -240,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "banner": "кондиционер = холодильник наизнанку",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "air conditioner outdoor unit fan",
+      "at": 0.05,
+      "volume": 0.04,
+      "len": 3
+     }
+    ],
+    "tod": "day",
+    "world": "holodilnik",
+    "cut": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так что спасёт в жару без кондиционера: открытый холодильник, мокрая простыня на окне или вентилятор? Пишите! Подпишись.",
+   "props": {
+    "cont": false,
+    "orbit": "fin",
+    "door": 1,
+    "cold": 1,
+    "temp": 29.5,
+    "sheet": [
+     0,
+     1,
+     0.12,
+     0.4
+    ],
+    "fan": [
+     0,
+     1,
+     0.3,
+     0.55
+    ],
+    "tags": [
+     {
+      "s": "простыня",
+      "t": "sheet",
+      "dx": 150,
+      "dy": -220,
+      "at": 0.2,
+      "end": 0.6
+     },
+     {
+      "s": "вентилятор",
+      "t": "fan",
+      "dx": 150,
+      "dy": -220,
+      "at": 0.45,
+      "end": 0.85
+     }
+    ],
+    "banner": "холодильник, простыня или вентилятор?",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "tod": "day",
+    "world": "holodilnik",
+    "cut": 1
+   }
+  }
+ ]
+}
