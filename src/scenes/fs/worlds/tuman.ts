@@ -31,9 +31,9 @@ export const T = {
   truck: [TX - 9, S(TX - 9, TZ + 7) + 2.5, TZ + 7], ridge: [-70, 3, 0], fogin: [-4, 4.5, -6],
 };
 export const ORBITS = {
-  hook: {c: [0, 4, 0], r: [26, 15], h: [7, 2], a: [-120, 20], fov: 42},
+  hook: {c: [0, 4, 0], r: [26, 15], h: [7, 2], a: [-150, 0], fov: 42},
   mid: {c: [0, 4, 0], r: [15, 21], h: [2, 6], a: [35, -55], fov: 42},
-  fin: {c: [0, 4, 0], r: [15, 26], h: [2, 7], a: [20, -120], fov: 42},
+  fin: {c: [0, 4, 0], r: [15, 26], h: [2, 7], a: [0, -150], fov: 42},
 };
 const oEnd = (o) => { const a = o.a[1] * Math.PI / 180; return {pos: [o.c[0] + o.r[1] * Math.sin(a), o.c[1] + o.h[1], o.c[2] + o.r[1] * Math.cos(a)], look: [...o.c], fov: o.fov}; };
 export const CAMS = {
@@ -50,7 +50,8 @@ export const CAMS = {
   top2: {pos: [17, 13.5, 9.5], look: [0, 3.5, -3], fov: 44},
   up2: {pos: [TX + 6, TY + 9, TZ + 22], look: [-10, 3, 0], fov: 36},
   barrel: {pos: [11, 3.2, 6], look: [6, 1.5, 0], fov: 42},
-  pipe: {pos: [14, 9, 14], look: [45, -35, 150], fov: 44},
+  pipe: {pos: [11, 5.5, -3], look: [38, -26, 120], fov: 46},
+  up3: {pos: [70, 18, 55], look: [-40, 0, 0], fov: 50},
   tankC: {pos: [TX + 10, TY + 11, TZ + 12], look: [TX, TY + 2, TZ], fov: 42},
   ridge: {pos: [25, 9, 30], look: [-60, 0, -2], fov: 46},
   village: {pos: [TX + 4, TY + 24, TZ + 48], look: [TX - 18, TY, TZ + 4], fov: 44},
