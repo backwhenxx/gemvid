@@ -1,0 +1,657 @@
+{
+ "title": "В этой пустыне нет дождя. Воду ловят сеткой",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "desert wind ambience",
+   "from": 0,
+   "to": 70,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "воду",
+   "ловят",
+   "*сеткой*"
+  ],
+  "sub": "в пустыне без дождя",
+  "fs": {
+   "world": "tuman",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "morning",
+   "t": 3,
+   "l2": 1,
+   "fog": 1,
+   "flow": 1,
+   "gut": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "В этой пустыне годами нет дождя.",
+   "props": {
+    "tod": "morning",
+    "cont": false,
+    "orbit": "hook",
+    "l2": 1,
+    "fog": 1,
+    "flow": 1,
+    "gut": 1,
+    "hook": {
+     "lines": [
+      "ДОЖДЯ НЕТ.",
+      "ВОДУ ЛОВЯТ",
+      "*СЕТКОЙ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 110
+    },
+    "world": "tuman"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А воду ловят сеткой.",
+   "props": {
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "net",
+     "netC"
+    ],
+    "l2": 0,
+    "fog": 0.3,
+    "flow": 0.3,
+    "drops": 1,
+    "gut": 0.4,
+    "pz": 6,
+    "sounds": [
+     {
+      "q": "water drip",
+      "at": 0.2,
+      "volume": 0.08,
+      "len": 1.5
+     }
+    ],
+    "world": "tuman"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это туманоуловитель. Пустыня Атакама, Чили.",
+   "props": {
+    "tod": "morning",
+    "cam": [
+     "netC",
+     "wide"
+    ],
+    "l2": 0,
+    "fog": 0.3,
+    "flow": 0.3,
+    "drops": 1,
+    "gut": 0.4,
+    "banner": "пустыня Атакама, Чили",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "туманоуловитель",
+      "t": "net",
+      "dx": 150,
+      "dy": -260,
+      "at": 0.15,
+      "end": 1
+     }
+    ],
+    "world": "tuman",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сетка на гребне горы — сорок восемь квадратных метров.",
+   "props": {
+    "tod": "morning",
+    "cam": [
+     "wide",
+     "meas"
+    ],
+    "l2": 0,
+    "fog": 0.3,
+    "flow": 0.3,
+    "drops": 1,
+    "gut": 0.4,
+    "meas": [
+     0,
+     1,
+     0.45,
+     0.85
+    ],
+    "banner": "12 × 4 м = 48 м²",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "12 м",
+      "t": "wid",
+      "dx": 0,
+      "dy": 140,
+      "at": 0.6,
+      "end": 1
+     },
+     {
+      "s": "4 м",
+      "t": "hgt",
+      "dx": -140,
+      "dy": -120,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "world": "tuman",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "С океана каждое утро ползёт туман.",
+   "props": {
+    "tod": "morning",
+    "cam": [
+     "meas",
+     "sea"
+    ],
+    "l2": 0,
+    "fog": [
+     0.3,
+     1
+    ],
+    "flow": [
+     0.3,
+     1
+    ],
+    "drops": 1,
+    "gut": 0.4,
+    "tags": [
+     {
+      "s": "туман с океана",
+      "t": "sea",
+      "dx": -120,
+      "dy": -260,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ocean waves distant",
+      "at": 0.05,
+      "volume": 0.04,
+      "len": 3
+     }
+    ],
+    "world": "tuman",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Капли в нём такие мелкие, что не падают — ветер несёт их дальше.",
+   "props": {
+    "tod": "morning",
+    "cam": [
+     "sea",
+     "side"
+    ],
+    "l2": 0,
+    "fog": 1,
+    "flow": 1,
+    "drops": 1,
+    "gut": 0.4,
+    "banner": "капля тумана тоньше волоса",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "ветер →",
+      "t": "fogin",
+      "dx": -150,
+      "dy": -230,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wind gust",
+      "at": 0.5,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "tuman",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но на пути сетка. Капля бьётся о нить, к ней липнут соседние,",
+   "props": {
+    "tod": "morning",
+    "cam": [
+     "side",
+     "macro"
+    ],
+    "l2": 0,
+    "fog": 1,
+    "flow": 1,
+    "drops": 1,
+    "gut": 0.4,
+    "pz": [
+     22,
+     1,
+     0.2,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "нить сетки",
+      "t": "drop",
+      "dx": -170,
+      "dy": 250,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "world": "tuman",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "она тяжелеет — и стекает в жёлоб.",
+   "props": {
+    "tod": "morning",
+    "cam": [
+     "macro",
+     "gutter"
+    ],
+    "l2": 0,
+    "fog": 1,
+    "flow": 1,
+    "drops": 1,
+    "gut": [
+     0.4,
+     1
+    ],
+    "pz": 1,
+    "tags": [
+     {
+      "s": "жёлоб",
+      "t": "gutter",
+      "dx": -120,
+      "dy": 220,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water drops falling",
+      "at": 0.45,
+      "volume": 0.07,
+      "len": 2
+     }
+    ],
+    "world": "tuman",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Секрет в густоте. Плотнее — и ветер обходит сетку стороной.",
+   "props": {
+    "tod": [
+     "morning",
+     "day"
+    ],
+    "cam": [
+     "gutter",
+     "top"
+    ],
+    "l2": 0,
+    "fog": 1,
+    "flow": 1,
+    "drops": 1,
+    "gut": 1,
+    "pz": [
+     1,
+     22,
+     0,
+     0.4
+    ],
+    "dens": [
+     0,
+     1,
+     0.45,
+     0.8
+    ],
+    "banner": "плотная — ветер в обход",
+    "bannerAt": 0.5,
+    "bannerY": 250,
+    "world": "tuman",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Реже — туман пролетает насквозь.",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "top",
+     "top2"
+    ],
+    "l2": 0,
+    "fog": 1,
+    "flow": 1,
+    "drops": 1,
+    "gut": 1,
+    "dens": [
+     1,
+     -1,
+     0,
+     0.45
+    ],
+    "banner": "редкая — туман насквозь",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "world": "tuman",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому сетка — в два слоя.",
+   "props": {
+    "tod": "day",
+    "cont": false,
+    "orbit": "mid",
+    "l2": [
+     0,
+     1,
+     0.15,
+     0.85
+    ],
+    "fog": 1,
+    "flow": 1,
+    "drops": 1,
+    "gut": 1,
+    "tags": [
+     {
+      "s": "второй слой",
+      "t": "l2",
+      "dx": -150,
+      "dy": -240,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "world": "tuman"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Одна сетка — около ста пятидесяти литров в день.",
+   "props": {
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "midEnd",
+     "barrel"
+    ],
+    "l2": 1,
+    "fog": 1,
+    "flow": 1,
+    "drops": 1,
+    "gut": 1,
+    "banner": "около 150 литров в день",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "water pouring into barrel",
+      "at": 0.4,
+      "volume": 0.06,
+      "len": 2.5
+     }
+    ],
+    "world": "tuman"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Без насоса и розетки:",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "barrel",
+     "pipe"
+    ],
+    "l2": 1,
+    "fog": 1,
+    "flow": 1,
+    "drops": 1,
+    "gut": 1,
+    "pipe": [
+     0,
+     1,
+     0.2,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "ни насоса, ни розетки",
+      "t": "barrel",
+      "dx": 120,
+      "dy": -260,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "world": "tuman",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "вода сама бежит по трубе вниз, в бак деревни.",
+   "props": {
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cam": [
+     "pipe",
+     "tankC"
+    ],
+    "l2": 1,
+    "fog": 1,
+    "flow": 1,
+    "drops": 1,
+    "gut": 1,
+    "pipe": 1,
+    "tank": [
+     0.3,
+     0.85,
+     0.5,
+     1
+    ],
+    "tags": [
+     {
+      "s": "бак деревни",
+      "t": "tank",
+      "dx": -160,
+      "dy": -260,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water filling tank",
+      "at": 0.6,
+      "volume": 0.06,
+      "len": 2.5
+     }
+    ],
+    "world": "tuman",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В деревне Чунгунго пятьдесят таких сеток давали около одиннадцати тысяч литров в день.",
+   "props": {
+    "tod": "golden",
+    "cam": [
+     "tankC",
+     "up2"
+    ],
+    "l2": 1,
+    "fog": 1,
+    "flow": 1,
+    "drops": 1,
+    "gut": 1,
+    "pipe": 1,
+    "tank": 0.85,
+    "many": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "banner": "50 сеток — около 11 000 л в день",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "Чунгунго",
+      "t": "village",
+      "dx": 120,
+      "dy": 200,
+      "at": 0.1,
+      "end": 0.5
+     }
+    ],
+    "world": "tuman",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Раньше воду возили цистерной.",
+   "props": {
+    "tod": "golden",
+    "cam": [
+     "up2",
+     "village"
+    ],
+    "l2": 1,
+    "fog": 1,
+    "flow": 1,
+    "drops": 1,
+    "gut": 1,
+    "pipe": 1,
+    "tank": 0.85,
+    "many": 1,
+    "truck": [
+     0,
+     0.9
+    ],
+    "sounds": [
+     {
+      "q": "diesel truck engine",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "tuman",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Что выгоднее пустыне: сетка, опреснитель или цистерна? Пишите версию.",
+   "props": {
+    "tod": "golden",
+    "cam": [
+     "village",
+     "up2"
+    ],
+    "l2": 1,
+    "fog": 1,
+    "flow": 1,
+    "drops": 1,
+    "gut": 1,
+    "pipe": 1,
+    "tank": 0.85,
+    "many": 1,
+    "truck": [
+     0.9,
+     1
+    ],
+    "banner": "сетка, опреснитель или цистерна?",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "цистерна?",
+      "t": "truck",
+      "dx": 140,
+      "dy": -240,
+      "at": 0.2,
+      "end": 0.6
+     },
+     {
+      "s": "сетка?",
+      "t": "ridge",
+      "dx": 120,
+      "dy": 240,
+      "at": 0.65,
+      "end": 1
+     }
+    ],
+    "world": "tuman",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. А туман уже снова ползёт на гору.",
+   "props": {
+    "tod": "morning",
+    "cont": false,
+    "orbit": "fin",
+    "l2": 1,
+    "fog": 1,
+    "flow": 1,
+    "gut": 1,
+    "drops": 1,
+    "world": "tuman"
+   }
+  }
+ ]
+}

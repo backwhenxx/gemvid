@@ -225,7 +225,9 @@ export class Pipeline {
     const r = this.r;
     r.setRenderTarget(this.rtScene); r.setClearColor(0x000000, 1); r.clear(); r.render(scene, camera);
     const bg = scene.background, fog = scene.fog; sky.visible = false; scene.background = null; scene.fog = null; this.nmat.flatShading = !!flatNormals; scene.overrideMaterial = this.nmat;
+    const nl = []; scene.traverse((o) => { if (o.userData.noLine && o.visible) { nl.push(o); o.visible = false; } }); // без контура: полупрозрачный туман
     r.setRenderTarget(this.rtNormal); r.setClearColor(0x8080ff, 1); r.clear(); r.render(scene, camera);
+    nl.forEach((o) => { o.visible = true; });
     scene.overrideMaterial = null; sky.visible = true; scene.background = bg; scene.fog = fog;
     let src = this.rtScene.texture, fi = 0, hi = 0;
     passes.forEach((p, i) => {
