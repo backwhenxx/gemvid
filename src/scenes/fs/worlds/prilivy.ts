@@ -11,7 +11,7 @@ import {makeKit, rnd, sm, lerp, vnoise, hash3, house} from '../kit';
 export const NEAR = 0.5;
 export const LV = [13.4, 14, 15, 16, 16.3]; // №5..№1
 const TOP = 19, DECK = 17.5, BW = 14; // плато, настил, полуширина гавани (оси молов)
-const halfW = (z) => 24 + Math.max(0, -z - 30) * 0.55;
+const halfW = (z) => 17 + Math.max(0, -z - 30) * 0.6;
 const floorY = (z) => (z > -40 ? lerp(1.3, -0.9, (20 - z) / 60) : -0.9 - Math.min(9, (-40 - z) * 0.06));
 const ISL = [-34, -118];
 export function S(x, z) {
@@ -32,9 +32,9 @@ export const T = {
   m5: [RUL[0] + 0.3, LV[0], RUL[1] + 0.3], m4: [RUL[0] + 0.3, LV[1], RUL[1] + 0.3], m3: [RUL[0] + 0.3, LV[2], RUL[1] + 0.3], m2: [RUL[0] + 0.3, LV[3], RUL[1] + 0.3], m1: [RUL[0] + 0.3, LV[4], RUL[1] + 0.3],
 };
 export const ORBITS = {
-  hook: {c: [-1, 11, -12], r: [50, 40], h: [18, 10], a: [-48, 18], fov: 42},
+  hook: {c: [-1, 11, -12], r: [50, 40], h: [18, 12], a: [-12, 24], fov: 42},
   mid: {c: [2, 14, -2], r: [30, 24], h: [9, 6], a: [40, -5], fov: 42},
-  fin: {c: [-1, 11, -12], r: [40, 50], h: [10, 18], a: [18, -48], fov: 42},
+  fin: {c: [-1, 11, -12], r: [40, 50], h: [12, 18], a: [24, -12], fov: 42},
 };
 const oEnd = (o) => { const a = o.a[1] * Math.PI / 180; return {pos: [o.c[0] + o.r[1] * Math.sin(a), o.c[1] + o.h[1], o.c[2] + o.r[1] * Math.cos(a)], look: [...o.c], fov: o.fov}; };
 export const CAMS = {
