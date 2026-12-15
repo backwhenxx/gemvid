@@ -1,12 +1,12 @@
 [
  {
-  "file": "snd/amb_10ca2ab1fa.wav",
-  "q": "desert wind",
-  "title": "Footsteps with sneakers on coarse gravel from railway with slight desert wind",
+  "file": "snd/amb_78368909d5.wav",
+  "q": "wind blowing",
+  "title": "Wind blowing in some metal door (Storage Boxes)",
   "creator": "felix.blume",
   "license": "cc0",
   "source": "freesound",
-  "landing": "https://freesound.org/people/felix.blume/sounds/705510"
+  "landing": "https://freesound.org/people/felix.blume/sounds/171084"
  },
  {
   "file": "snd/sfx_c82a3d04a3.wav",
@@ -43,15 +43,6 @@
   "license": "cc0",
   "source": "freesound",
   "landing": "https://freesound.org/people/13F_Panska_Koprivikova_Klara/sounds/378317"
- },
- {
-  "file": "snd/sfx_6f0f2d124b.wav",
-  "q": "stream water flowing",
-  "title": "TAKHALLOUFT_FARRAH_LPCIM2018_Underwater.wav",
-  "creator": "iut_Paris8",
-  "license": "cc0",
-  "source": "freesound",
-  "landing": "https://freesound.org/people/iut_Paris8/sounds/428192"
  },
  {
   "file": "snd/sfx_13bdedc1f7.wav",
