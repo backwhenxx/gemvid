@@ -1,0 +1,547 @@
+{
+ "title": "Вода поднимается на 16 м дважды в день. Топ-5",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "harbor waves seagulls",
+   "from": 0,
+   "to": 65,
+   "volume": 0.04
+  }
+ ],
+ "cover": {
+  "lines": [
+   "16 метров",
+   "*воды за 6 часов*"
+  ],
+  "sub": "Топ-5 самых высоких приливов",
+  "fs": {
+   "wl": 16.3,
+   "mk": 5,
+   "world": "prilivy",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "morning"
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Вода поднимается на шестнадцать метров",
+   "props": {
+    "world": "prilivy",
+    "tod": "morning",
+    "cont": false,
+    "orbit": "hook",
+    "wl": [
+     12.5,
+     16
+    ],
+    "mk": 0,
+    "hook": {
+     "lines": [
+      "ВОДА ПОДНИМАЕТСЯ",
+      "НА *16 МЕТРОВ*",
+      "ДВАЖДЫ В СУТКИ"
+     ],
+     "y": 300
+    },
+    "sounds": [
+     {
+      "q": "ocean waves harbor",
+      "at": 0.0,
+      "volume": 0.08,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "— дважды в сутки. В отлив лодки лежат на дне,",
+   "props": {
+    "world": "prilivy",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "rise",
+     "low"
+    ],
+    "wl": {
+     "k": [
+      16,
+      0.4
+     ],
+     "at": [
+      0,
+      0.75
+     ]
+    },
+    "mk": 0,
+    "tags": [
+     {
+      "s": "отлив: лодки на дне",
+      "t": "boat",
+      "dx": -120,
+      "dy": -260,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water draining",
+      "at": 0.1,
+      "volume": 0.07,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "а через шесть часов всплывают до причала.",
+   "props": {
+    "world": "prilivy",
+    "tod": "morning",
+    "cam": [
+     "low",
+     "rise"
+    ],
+    "wl": [
+     0.4,
+     16
+    ],
+    "mk": 0,
+    "tags": [
+     {
+      "s": "+16 м за 6 часов",
+      "t": "deck",
+      "dx": 150,
+      "dy": -180,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wooden boat creaking",
+      "at": 0.3,
+      "volume": 0.08,
+      "len": 2.5
+     }
+    ],
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Топ-пять самых высоких приливов. О первом месте до сих пор спорят.",
+   "props": {
+    "world": "prilivy",
+    "tod": "morning",
+    "cam": [
+     "rise",
+     "wide"
+    ],
+    "wl": [
+     16,
+     0.2
+    ],
+    "mk": 0,
+    "banner": "топ-5\nсамых высоких приливов",
+    "bannerAt": 0.1,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пятое — Пенжинская губа, Камчатка: тринадцать с лишним метров.",
+   "props": {
+    "world": "prilivy",
+    "tod": "morning",
+    "cam": [
+     "wide",
+     "gauge"
+    ],
+    "camDur": 0.5,
+    "wl": [
+     0.2,
+     13.4,
+     0.1,
+     0.9
+    ],
+    "mk": [
+     0,
+     1,
+     0.75,
+     1
+    ],
+    "rank": 5,
+    "rankTitle": "Пенжинская губа, Россия",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "13,4 м",
+      "t": "m5",
+      "dx": 160,
+      "dy": -120,
+      "at": 0.82,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water rising waves",
+      "at": 0.3,
+      "volume": 0.07,
+      "len": 3.0
+     }
+    ],
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Четвёртое — Мон-Сен-Мишель, Франция: до четырнадцати. Остров то в море, то посреди песка.",
+   "props": {
+    "world": "prilivy",
+    "tod": "morning",
+    "cam": [
+     "gauge",
+     "island"
+    ],
+    "camDur": 0.45,
+    "wl": {
+     "k": [
+      13.4,
+      14,
+      14,
+      0.3
+     ],
+     "at": [
+      0,
+      0.25,
+      0.5,
+      0.95
+     ]
+    },
+    "mk": [
+     1,
+     2,
+     0.1,
+     0.3
+    ],
+    "rank": 4,
+    "rankTitle": "Мон-Сен-Мишель, Франция",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "до 14 м",
+      "t": "m4",
+      "dx": 160,
+      "dy": -120,
+      "at": 0.2,
+      "end": 0.42
+     },
+     {
+      "s": "остров среди песка",
+      "t": "island",
+      "dx": 120,
+      "dy": -260,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Третье — река Северн, Англия: около пятнадцати. Прилив бежит вверх по реке волной.",
+   "props": {
+    "world": "prilivy",
+    "tod": "morning",
+    "cam": [
+     "island",
+     "bore"
+    ],
+    "camDur": 0.4,
+    "wl": [
+     0.3,
+     15
+    ],
+    "bore": [
+     0,
+     1,
+     0.2,
+     0.95
+    ],
+    "mk": [
+     2,
+     3,
+     0.85,
+     1
+    ],
+    "rank": 3,
+    "rankTitle": "Северн, Англия",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "приливная волна",
+      "t": "bay",
+      "dx": -60,
+      "dy": -300,
+      "at": 0.45,
+      "end": 0.9
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ocean wave crash",
+      "at": 0.5,
+      "volume": 0.09,
+      "len": 2.5
+     }
+    ],
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А теперь — Канада.",
+   "props": {
+    "world": "prilivy",
+    "tod": "morning",
+    "cont": false,
+    "orbit": "mid",
+    "wl": 15,
+    "mk": 3
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Второе — залив Унгава: около шестнадцати. Зимой в отлив под лёд спускаются за мидиями.",
+   "props": {
+    "world": "prilivy",
+    "tod": "morning",
+    "cam": [
+     "midEnd",
+     "ice"
+    ],
+    "camDur": 0.4,
+    "wl": {
+     "k": [
+      15,
+      16,
+      16,
+      3
+     ],
+     "at": [
+      0,
+      0.25,
+      0.5,
+      1
+     ]
+    },
+    "ice": [
+     0,
+     1,
+     0,
+     0.55
+    ],
+    "mk": [
+     3,
+     4,
+     0.15,
+     0.35
+    ],
+    "rank": 2,
+    "rankTitle": "залив Унгава, Канада",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "около 16 м",
+      "t": "m2",
+      "dx": 150,
+      "dy": -140,
+      "at": 0.3,
+      "end": 0.6
+     },
+     {
+      "s": "лёд ложится на дно",
+      "t": "ice",
+      "dx": -100,
+      "dy": -280,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ice cracking",
+      "at": 0.7,
+      "volume": 0.08,
+      "len": 2.5
+     }
+    ],
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Первое — залив Фанди: шестнадцать метров. Это пятиэтажка.",
+   "props": {
+    "world": "prilivy",
+    "tod": "morning",
+    "cam": [
+     "ice",
+     "cover"
+    ],
+    "camDur": 0.6,
+    "wl": [
+     3,
+     16.3,
+     0,
+     0.85
+    ],
+    "ice": 1,
+    "mk": [
+     4,
+     5,
+     0.7,
+     0.9
+    ],
+    "rank": 1,
+    "rankTitle": "залив Фанди, Канада",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "16 м = 5 этажей",
+      "t": "m1",
+      "dx": 150,
+      "dy": -140,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ship horn distant",
+      "at": 0.5,
+      "volume": 0.07,
+      "len": 3.0
+     }
+    ],
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Почему? Залив сужается, как воронка, а вода качается в нём в такт приливу — как качели, которые толкают вовремя.",
+   "props": {
+    "world": "prilivy",
+    "tod": "morning",
+    "cam": [
+     "cover",
+     "top"
+    ],
+    "camDur": 0.4,
+    "wl": {
+     "k": [
+      16.3,
+      5,
+      14,
+      4,
+      16.3
+     ],
+     "at": [
+      0,
+      0.35,
+      0.6,
+      0.8,
+      1
+     ]
+    },
+    "arr": [
+     0,
+     1,
+     0.3,
+     0.65
+    ],
+    "ice": [
+     1,
+     0,
+     0.3,
+     0.9
+    ],
+    "mk": 5,
+    "tags": [
+     {
+      "s": "залив-воронка",
+      "t": "bay",
+      "dx": -150,
+      "dy": 200,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "По некоторым замерам Унгава не уступает Фанди. Кто, по-вашему, первый?",
+   "props": {
+    "world": "prilivy",
+    "tod": "morning",
+    "cam": [
+     "top",
+     "gauge2"
+    ],
+    "camDur": 0.6,
+    "wl": 16.3,
+    "mk": 5,
+    "arr": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "banner": "Фанди или Унгава?",
+    "bannerAt": 0.55,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. А вода снова поднимается — на шестнадцать метров.",
+   "props": {
+    "world": "prilivy",
+    "tod": "morning",
+    "cont": false,
+    "orbit": "fin",
+    "wl": [
+     14,
+     16
+    ],
+    "mk": 0
+   }
+  }
+ ]
+}
