@@ -1,0 +1,12 @@
+[{"cam":["hookEnd"],"tod":["storm"],"q":{"w1":1,"w2":0,"w3":0,"w4":0,"w5":0},"t":1},
+{"cam":["wide"],"tod":["storm"],"q":{},"t":3},
+{"cam":["wide2"],"tod":["storm"],"q":{},"t":5},
+{"cam":["st5"],"tod":["storm"],"q":{"w5":1},"t":8},
+{"cam":["st4"],"tod":["storm"],"q":{"w5":1,"w4":1},"t":12},
+{"cam":["st3"],"tod":["storm"],"q":{"w5":1,"w4":1,"w3":1},"t":15},
+{"cam":["midEnd"],"tod":["storm"],"q":{"w5":1,"w4":1,"w3":1},"t":18},
+{"cam":["st2"],"tod":["storm"],"q":{"w5":1,"w4":1,"w3":1,"w2":1},"t":22},
+{"cam":["mtn"],"tod":["storm"],"q":{"w2":1,"mech":0.6,"cl":0.5,"curtain":0},"t":25},
+{"cam":["mtn2"],"tod":["storm"],"q":{"w2":1,"mech":1,"cl":1,"curtain":1},"t":28},
+{"cam":["st1"],"tod":["storm"],"q":{"w3":1,"w2":1,"w1":0.6},"t":31},
+{"cam":["st1b"],"tod":["storm"],"q":{"w3":1,"w2":1,"w1":1},"t":34}]
