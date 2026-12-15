@@ -32,9 +32,9 @@ export const T = {
   m5: [RUL[0] + 0.3, LV[0], RUL[1] + 0.3], m4: [RUL[0] + 0.3, LV[1], RUL[1] + 0.3], m3: [RUL[0] + 0.3, LV[2], RUL[1] + 0.3], m2: [RUL[0] + 0.3, LV[3], RUL[1] + 0.3], m1: [RUL[0] + 0.3, LV[4], RUL[1] + 0.3],
 };
 export const ORBITS = {
-  hook: {c: [-1, 11, -2], r: [64, 50], h: [18, 10], a: [-48, 18], fov: 42},
+  hook: {c: [-1, 11, -12], r: [50, 40], h: [18, 10], a: [-48, 18], fov: 42},
   mid: {c: [2, 14, -2], r: [30, 24], h: [9, 6], a: [40, -5], fov: 42},
-  fin: {c: [-1, 11, -2], r: [50, 64], h: [10, 18], a: [18, -48], fov: 42},
+  fin: {c: [-1, 11, -12], r: [40, 50], h: [10, 18], a: [18, -48], fov: 42},
 };
 const oEnd = (o) => { const a = o.a[1] * Math.PI / 180; return {pos: [o.c[0] + o.r[1] * Math.sin(a), o.c[1] + o.h[1], o.c[2] + o.r[1] * Math.cos(a)], look: [...o.c], fov: o.fov}; };
 export const CAMS = {
@@ -120,7 +120,7 @@ export function build(scene, sky) {
   { const r = rnd(21); [[-24, 54], [-14, 58], [-4, 56], [7, 59], [17, 55], [27, 58], [-30, 68], [12, 72]].forEach(([x, z], i) => {
       const g = new THREE.Group(); g.position.set(x, S(x, z) - 0.05, z); g.rotation.y = (r() - 0.5) * 0.4; g.scale.setScalar(1.15); scene.add(g); house(K, 0, -3, 3, {parent: g, wall: ['wall', 'lhW', 'shutter', 'wall'][i % 4]}); }); }
   { const r = rnd(44); for (let i = 0; i < 260; i++) { const z = lerp(30, -330, r() ** 0.8), side = r() < 0.5 ? -1 : 1, x = side * (halfW(z) + 4 + r() * 40); const y = S(x, z);
-      if (y < TOP - 1 || (Math.abs(x) < 34 && z > 26 && z < 90)) continue; K.fir(x, y - 0.1, z, 2.2 + r() * 1.8); } }
+      if (y < TOP - 1 || (Math.abs(x) < 34 && z > 26 && z < 90) || (Math.abs(x) < 80 && z > -25)) continue; K.fir(x, y - 0.1, z, 2.2 + r() * 1.8); } }
   // скалы-«цветочные горшки»: узкие у основания, с елями наверху
   for (const [x, z, h] of STACKS) {
     const g = new THREE.Group(); g.position.set(x, S(x, z) - 0.5, z); scene.add(g);
@@ -172,6 +172,7 @@ export function build(scene, sky) {
   // пена на гребне вала
   const foam = new THREE.Mesh(new THREE.BoxGeometry(2 * WX, 0.6, 2), new THREE.MeshStandardMaterial({color: '#eef4f2', roughness: 1, transparent: true, opacity: 0.85, depthWrite: false})); foam.renderOrder = 6; scene.add(foam);
 
+  const fb = []; { const r = rnd(88); for (let i = 0; i < 70; i++) fb.push({m: add(blob(0.9 + r() * 0.8, 500 + i, 0.3, 1.4, 1.6, 0.45, 1.0, 0), 'iceW', 0, 0, 0, {cast: false}), u: r() * 2 - 1, dz: (r() - 0.5) * 2.5, ph: r() * 6}); }
   // ── стрелка прилива в заливе (вид сверху)
   const arrG = new THREE.Group(); scene.add(arrG);
   const curve = new THREE.CatmullRomCurve3([[0, 24, -430], [0, 24, -300], [0, 24, -170], [0, 24, -60]].map((p) => new THREE.Vector3(...p)));
@@ -187,11 +188,11 @@ export function build(scene, sky) {
     const zf = lerp(-200, 30, bore), on = bore > 0.001 && bore < 0.999;
     for (let i = 0; i < wp.count; i++) { const x = wp.getX(i), z = wz[i];
       let y = wl + 0.08 * Math.sin(x * 0.21 + t * 1.3) * Math.cos(z * 0.17 - t);
-      if (on) { const d = z - zf; y += d > 0 ? -1.4 : 0; y += 0.9 * Math.exp(-(((d + 1.2) / 2.2) ** 2)); }
+      if (on) { const d = z - zf; y += d > 0 ? -1.4 : 0; y += 1.3 * Math.exp(-(((d + 1.2) / 2.2) ** 2)); }
       wp.setY(i, y); }
     wp.needsUpdate = true; wg.computeVertexNormals();
     far.position.y = wl;
-    foam.visible = on; foam.position.set(0, wl + 0.6, zf - 0.6);
+    foam.visible = false; fb.forEach((o) => { o.m.visible = on; if (!on) return; const hw = halfW(zf) - 1; o.m.position.set(o.u * hw, wl + 0.35 + 0.15 * Math.sin(t * 3 + o.ph), zf - 1.0 + o.dz); o.m.rotation.y = o.ph + t * 0.5; }); foam.position.set(0, wl + 0.6, zf - 0.6);
     // метки мест на рейке
     const mk = q.mk ?? 0; marks.forEach((g, i) => { const s = sm(mk - i); g.visible = s > 0.01; g.scale.set(Math.max(0.001, s), 1, 1); });
     // лодки
