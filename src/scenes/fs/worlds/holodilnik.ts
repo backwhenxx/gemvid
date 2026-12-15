@@ -38,9 +38,9 @@ export const CAMS = {
   comp: {pos: [3, 7, 9], look: [-7, 5, -9.5], fov: 40},
   back: {pos: [6, 22, 22], look: [-8, 17, -10], fov: 40},
   room: {pos: [-2, 16, 40], look: [-2, 12, -5], fov: 42},
-  dial: {pos: [10, 18, 12], look: [15.5, 17.5, -11], fov: 40},
+  dial: {pos: [13, 18, 10], look: [16.5, 17.5, -11.2], fov: 40},
   ac: {pos: [52, 26, 66], look: [90, 12, 4], fov: 42},
-  ac2: {pos: [76, 15, 36], look: [92, 9, 6], fov: 40},
+  ac2: {pos: [72, 15, 46], look: [91, 9, 6], fov: 40},
   cover: {pos: [8, 16, 42], look: [-1, 13, -6], fov: 44},
 };
 export const ORBITS = {
@@ -292,7 +292,7 @@ export function build(scene, sky) {
     blades.rotation.z = -t * 7 * cl(q.fan ?? 0);
     const ac = cl(q.ac ?? 0); acBl.rotation.z = -t * 6 * ac;
     acHeat.forEach((m, i) => { const u = ((t * 0.2 + hash3(i, 4, 4)) % 1 + 1) % 1, k = hash3(i, 6, 6);
-      m.position.set(90.6 + (k - 0.5) * 4 - u * 4, 6.5 + (k - 0.5) * 3 + u * 5, NZ1 + 4.8 + u * 9);
+      m.position.set(90.6 + (k - 0.5) * 5 - u * 3, 6.5 + (k - 0.5) * 3 + u * 6, NZ1 + 7 + u * 10);
       const v = ac * Math.sin(Math.PI * u), s = Math.max(0.01, (0.6 + u * 1.4) * v); m.scale.set(s * 1.0, s * 0.5, s * 0.9); m.rotation.set(0, i, u * 0.3); m.visible = v > 0.02; });
   };
   animate({t: 0});
