@@ -162,7 +162,7 @@ export function build(scene, sky) {
   const pipeC = K.pipeCurve([[TX, 0.1, TZ], [TX, -0.3, TZ], [TX, -0.3, 0.32], [TX, -1.05, 0.32], [XB - 0.6, -1.05, 0.32]], 0.3);
   { const m = new THREE.Mesh(new THREE.TubeGeometry(pipeC, 120, 0.22, 10), pM); m.renderOrder = 8; scene.add(m); }
   { const g = new THREE.TorusGeometry(0.19, 0.04, 6, 14); for (const x of [-17.5, -20.5, -23]) add(g, 'metal', x, -1.05, 0.32, {cast: false, rot: [0, Math.PI / 2, 0]}); }
-  const dG = new THREE.IcosahedronGeometry(0.11, 0), beads = []; for (let i = 0; i < 70; i++) { const m = add(dG, 'drop', 0, 0, 0, {cast: false, mat: {emissive: 1, ei: 0.25}}); m.renderOrder = 9; beads.push(m); }
+  const dG = new THREE.IcosahedronGeometry(0.085, 0), beads = []; for (let i = 0; i < 70; i++) { const m = add(dG, 'drop', 0, 0, 0, {cast: false, mat: {emissive: 1, ei: 0.25}}); m.renderOrder = 9; beads.push(m); }
   const jets = []; for (let i = 0; i < 46; i++) { const m = add(new THREE.IcosahedronGeometry(0.035 + 0.025 * hash3(i, 2, 3), 0), 'drop', 0, 0, 0, {cast: false, mat: {emissive: 1, ei: 0.3}}); jets.push(m); }
 
   // ── пожар: языки пламени по деревянным домам, тёмный дым, пепелище
@@ -238,7 +238,7 @@ export function build(scene, sky) {
       const y = 0.62 + jet * hj * 4 * u * (1 - u), rr = sp * u * 2.2 * jet;
       m.position.set(TX + Math.cos(a) * rr, toilet.position.y + y, TZ + Math.sin(a) * rr);
       m.visible = jet > 0.05 && i < 46 * Math.min(1, jet * 1.3); });
-    puddle.scale.setScalar(Math.max(0.001, 0.2 + 0.55 * sm(jet))); puddle.visible = jet > 0.05; puddleM.opacity = 0.65 * Math.min(1, jet * 2);
+    puddle.scale.setScalar(Math.max(0.001, 0.2 + 0.4 * sm(jet))); puddle.visible = jet > 0.05; puddleM.opacity = 0.65 * Math.min(1, jet * 2);
     // пожар
     const fire = q.fire ?? 0, burn = sm(q.burn ?? 0);
     flames.forEach((m, i) => { const u = m.userData, k = sm(fire * 1.8 - u.d * 0.8) * (1 - sm((burn - 0.5) * 2.2)); const f = 0.75 + 0.25 * Math.sin(t * 9 + u.ph) + 0.1 * Math.sin(t * 23 + i);
