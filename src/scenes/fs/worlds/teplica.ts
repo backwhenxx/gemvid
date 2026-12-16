@@ -42,7 +42,7 @@ export const T = {
 };
 export const CAMS = {
   wide: {pos: [6, 6.5, 24], look: [-1, 1.2, -6], fov: 42},
-  glass: {pos: [-9, 3.6, 4], look: [-15, 1.4, -9], fov: 42},
+  glass: {pos: [-10.5, 3.4, -0.5], look: [-15, 1.2, -9], fov: 42},
   cut: {pos: [0.3, 2.4, 25], look: [0.3, 0.6, -2], fov: 40},
   wall: {pos: [5.5, 2.2, 12], look: [3.8, 0.9, -1], fov: 40},
   film: {pos: [-5, 4.2, 13], look: [-2.2, 2.0, -1], fov: 40},
@@ -180,7 +180,7 @@ export function build(scene, sky) {
   const sunA = [mkArrow([-13, 10.5, Z], [-2.6, arc(0.6)[1] - 0.6, Z], '#f2b23a', 0.55), mkArrow([-12, 8, Z], [3.3, 1.2, Z], '#f2b23a', 0.55), mkArrow([-12.5, 6.2, Z], [-0.5, -0.6, Z], '#f2b23a', 0.55)];
   const heatA = [mkArrow([3.3, 1.6, Z], [0.9, 1.4, Z], '#ec6a2c', 0.45), mkArrow([3.3, 0.4, Z], [1.0, 0.1, Z], '#ec6a2c', 0.45), mkArrow([3.3, 2.3, Z], [0.4, 2.6, Z], '#ec6a2c', 0.45)];
   const gndA = [mkArrow([-2.6, -2.6, Z], [-2.6, -0.95, Z], '#ec6a2c', 0.45), mkArrow([-0.4, -2.8, Z], [-0.4, -0.95, Z], '#ec6a2c', 0.45), mkArrow([1.8, -2.6, Z], [1.8, -0.95, Z], '#ec6a2c', 0.45)];
-  const coldA = [mkArrow([-11, 6.5, Z], [-5.6, 3.6, Z], '#4f8fe8', 0.5), mkArrow([-11.5, 2.6, Z], [-6.0, 1.4, Z], '#4f8fe8', 0.5), mkArrow([-7.5, 9.5, Z], [-2.6, 4.4, Z], '#4f8fe8', 0.5)];
+  const coldA = [mkArrow([-8.8, 5.6, Z], [-5.6, 3.6, Z], '#4f8fe8', 0.5), mkArrow([-9.2, 2.2, Z], [-6.0, 1.4, Z], '#4f8fe8', 0.5), mkArrow([-6.2, 7.6, Z], [-2.6, 4.4, Z], '#4f8fe8', 0.5)];
   const lossA = [mkArrow([GX - 0.8, 1.6, GZ], [GX - 1.6, 5.5, GZ], '#ec6a2c', 0.5, [0.3, 0, 1]), mkArrow([GX + 0.8, 1.6, GZ], [GX + 1.6, 5.5, GZ], '#ec6a2c', 0.5, [0.3, 0, 1]), mkArrow([GX, 1.3, GZ + 2], [GX, 1.8, GZ + 5.5], '#ec6a2c', 0.5, [1, 0, 0.3])];
   const showArr = (Ls, v, stagger = 0.3) => Ls.forEach((m, i) => { const k = sm(v * (1 + stagger * Ls.length) - i * stagger); m.visible = k > 0.01; m.scale.set(Math.max(0.01, k), Math.max(0.01, k), 1); });
 
