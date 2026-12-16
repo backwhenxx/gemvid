@@ -31,9 +31,10 @@ export const ORBITS = {
   mid: {c: [-6.8, 11, -1.8], r: [24, 24], h: [3, 6], a: [30, -40], fov: 42},
   fin: {c: [-6.8, 11, -1.8], r: [22, 34], h: [2, 9], a: [0, -130], fov: 42},
 };
-const oEnd = (o) => { const a = o.a[1] * Math.PI / 180; return {pos: [o.c[0] + o.r[1] * Math.sin(a), o.c[1] + o.h[1], o.c[2] + o.r[1] * Math.cos(a)], look: [...o.c], fov: o.fov}; };
+const oAt = (o, k) => { const a = o.a[k] * Math.PI / 180; return {pos: [o.c[0] + o.r[k] * Math.sin(a), o.c[1] + o.h[k], o.c[2] + o.r[k] * Math.cos(a)], look: [...o.c], fov: o.fov}; };
+const oEnd = (o) => oAt(o, 1);
 export const CAMS = {
-  hookEnd: oEnd(ORBITS.hook), midEnd: oEnd(ORBITS.mid),
+  hookStart: oAt(ORBITS.hook, 0), hookEnd: oEnd(ORBITS.hook), midEnd: oEnd(ORBITS.mid),
   front: {pos: [-2.5, 7, 34], look: [-2.5, 6, -3], fov: 42},
   front2: {pos: [-3.5, 9, 24], look: [-4.5, 8, -2], fov: 42},
   tw: {pos: [4, 16, 22], look: [-6.8, 12.5, -2], fov: 42},
@@ -41,8 +42,8 @@ export const CAMS = {
   therm: {pos: [7.2, 0.4, 13], look: [7.2, 0.1, -1], fov: 42},
   top: {pos: [-1.5, 17, 10], look: [-6.8, 15.6, -1.8], fov: 42},
   shaft: {pos: [-2, 8, 15], look: [-7, 6.5, -1.8], fov: 42},
-  base: {pos: [0.5, -1.0, 12], look: [-0.5, -2.7, -2.5], fov: 42},
-  pool: {pos: [2.4, -1.9, 5.5], look: [1.2, -3.5, -2.5], fov: 42},
+  base: {pos: [0.5, -1.7, 11], look: [0, -2.5, -3], fov: 42},
+  pool: {pos: [2.4, -2.3, 6.5], look: [1.3, -3.4, -3], fov: 42},
   hall: {pos: [0.5, 4, 14], look: [-4, 4.5, -2], fov: 42},
   lee: {pos: [-1, 13, 14], look: [-6, 12.5, -1.8], fov: 42},
   sunT: {pos: [8, 17, 21], look: [-6.8, 13, -2], fov: 42},
@@ -218,10 +219,10 @@ export function build(scene, sky) {
 
   // ── полосы ветра
   const streakG = new THREE.BoxGeometry(3.2, 0.13, 0.13), streakM = new THREE.MeshBasicMaterial({color: '#fbf6ec'});
-  const streaks = []; { const r = rnd(55); for (let i = 0; i < 34; i++) { const m = new THREE.Mesh(streakG, streakM); m.userData = {x0: r() * 90, y: lerp(9, 26, r()), z: lerp(-22, 6, r()), s: 0.8 + r() * 0.5, noLine: true}; m.renderOrder = 7; scene.add(m); streaks.push(m); } }
+  const streaks = []; { const r = rnd(55); for (let i = 0; i < 34; i++) { const m = new THREE.Mesh(streakG, streakM); m.userData = {x0: r() * 90, y: lerp(9, 24, r()), z: lerp(-12, -5, r()), s: 0.8 + r() * 0.5, noLine: true}; m.renderOrder = 7; scene.add(m); streaks.push(m); } }
 
   // ── пар над бассейном
-  const evM = new THREE.MeshBasicMaterial({color: '#f4fbff', transparent: true, opacity: 0.38, depthWrite: false});
+  const evM = new THREE.MeshBasicMaterial({color: '#f4fbff', transparent: true, opacity: 0.26, depthWrite: false});
   const wisps = []; for (let i = 0; i < 12; i++) { const m = new THREE.Mesh(blob(0.16, 400 + i, 0.2, 1.5, 1.4, 0.7, 1), evM); m.userData.noLine = true; m.renderOrder = 6; scene.add(m); wisps.push(m); }
 
   const cTw = new THREE.Color(COL.adobe), cTh = new THREE.Color('#e9a273');
@@ -230,7 +231,7 @@ export function build(scene, sky) {
     lid.visible = L < 0.995; lid.position.set(0, -34 * L * L, 0);
     clouds.forEach((g, i) => { g.userData.x0 ??= g.position.x; g.position.x = g.userData.x0 + t * (0.3 + 0.08 * i); });
     const wd = q.wind ?? 0;
-    streaks.forEach((m) => { const d = m.userData, x = -45 + ((d.x0 + t * 9 * d.s) % 90); m.position.set(x, d.y, d.z); const v = wd * sm((x + 45) / 8) * sm((45 - x) / 8); m.visible = v > 0.02; m.scale.set(Math.max(0.01, v), 1, 1); });
+    streaks.forEach((m) => { const d = m.userData, x = -45 + ((d.x0 + t * 9 * d.s) % 90); m.position.set(x, d.y, d.z); const v = wd * sm((x + 45) / 8) * sm((45 - x) / 8) * (Math.abs(d.z - ZC) < 4.5 ? sm((Math.abs(x + 6.8) - 4.5) / 4) : 1); m.visible = v > 0.02; m.scale.set(Math.max(0.01, v), 1, 1); });
     runSet(sets.wf, t, q.wf ?? 0); runSet(sets.sa, t, q.sf ?? 0); runSet(sets.sb, t, q.sf ?? 0);
     towerM.color.copy(cTw).lerp(cTh, sm(q.heat ?? 0));
     setCol(tOut, 0.86); setCol(tIn, lerp(0.86, 0.56, sm(q.tin ?? 0)));
