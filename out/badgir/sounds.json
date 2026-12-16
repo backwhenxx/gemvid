@@ -1,21 +1,12 @@
 [
  {
-  "file": "snd/amb_a0cb889e5d.wav",
-  "q": "hot desert wind ambience",
-  "title": "Semi desert insects ravens birds quiet with bad mic noise BADLANDS AB 190818.flac",
-  "creator": "TRP",
+  "file": "snd/amb_10ca2ab1fa.wav",
+  "q": "desert wind",
+  "title": "Footsteps with sneakers on coarse gravel from railway with slight desert wind",
+  "creator": "felix.blume",
   "license": "cc0",
   "source": "freesound",
-  "landing": "https://freesound.org/people/TRP/sounds/574397"
- },
- {
-  "file": "snd/sfx_10fb1f48b3.wav",
-  "q": "strong wind gust",
-  "title": "Ambiance_Wind_Strong_Warehouse_Loop.wav",
-  "creator": "Nox_Sound",
-  "license": "cc0",
-  "source": "freesound",
-  "landing": "https://freesound.org/people/Nox_Sound/sounds/591664"
+  "landing": "https://freesound.org/people/felix.blume/sounds/705510"
  },
  {
   "file": "snd/sfx_af79356a0f.wav",
@@ -27,12 +18,12 @@
   "landing": "https://freesound.org/people/crashoverride6/sounds/146932"
  },
  {
-  "file": "snd/sfx_ad5d48440f.wav",
-  "q": "water fountain trickle",
-  "title": "TAKHALLOUFT_FARRAH_LPCIM2018_Underwater.wav",
-  "creator": "iut_Paris8",
+  "file": "snd/sfx_025e47891d.wav",
+  "q": "water dripping",
+  "title": "Water Dripping on Water.aif",
+  "creator": "ftpalad",
   "license": "cc0",
   "source": "freesound",
-  "landing": "https://freesound.org/people/iut_Paris8/sounds/428192"
+  "landing": "https://freesound.org/people/ftpalad/sounds/119938"
  }
 ]
