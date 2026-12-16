@@ -119,6 +119,7 @@ import * as solnduh from './worlds/solnduh';
 import * as banya from './worlds/banya';
 import * as holodilnik from './worlds/holodilnik';
 import * as tuman from './worlds/tuman';
+import * as badgir from './worlds/badgir';
 import * as peigneur from './worlds/peigneur';
 import * as pivo from './worlds/pivo';
 import * as takoma from './worlds/takoma';
@@ -139,7 +140,7 @@ import * as livni from './worlds/livni';
 const {fontFamily: ROUND} = loadFont('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: SERIF} = loadSerif('italic', {weights: ['400'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: HOOK} = loadHook('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
-const WORLDS: Record<string, any> = {volny, prilivy, livni, teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, fontany, funikuler, polder, dok, razvod, akveduk, kolokola, kolesa, peshchery, meteority, kesson, snegpushka, gaes, paternoster, avsezd, seysmo, taran, kran, gorki, kanatka, nizina, kruche, skaly, holod, dyry, kyariz, neftbak, solbash, zimnik, kopenhill, gigant, podlodki, dyuny, izverzh, gory, vodmost, avtobashnya, batiskaf, kering, pilatus, vint, angary, geyzery, flagi, sneg, drevnie, patoka, centralia, zanzibar, tulpan, svinvoyna, lestnicy, pereezd, poezda, zhara, shiplift, zir, fan, kompost, solnduh, banya, peigneur, pivo, takoma, muka, vajont, grad, smerchi, holodilnik, tuman};
+const WORLDS: Record<string, any> = {volny, prilivy, livni, teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, fontany, funikuler, polder, dok, razvod, akveduk, kolokola, kolesa, peshchery, meteority, kesson, snegpushka, gaes, paternoster, avsezd, seysmo, taran, kran, gorki, kanatka, nizina, kruche, skaly, holod, dyry, kyariz, neftbak, solbash, zimnik, kopenhill, gigant, podlodki, dyuny, izverzh, gory, vodmost, avtobashnya, batiskaf, kering, pilatus, vint, angary, geyzery, flagi, sneg, drevnie, patoka, centralia, zanzibar, tulpan, svinvoyna, lestnicy, pereezd, poezda, zhara, shiplift, zir, fan, kompost, solnduh, banya, peigneur, pivo, takoma, muka, vajont, grad, smerchi, holodilnik, tuman, badgir};
 // размер кадра берётся из композиции: Short 1080×1920, Long 1920×1080
 const SS = 2;
 const clamp01 = (x: number) => Math.min(1, Math.max(0, x));

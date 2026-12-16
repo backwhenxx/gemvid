@@ -1,0 +1,569 @@
+{
+ "title": "Глиняная башня холодит дом на 10 °C — даже в штиль",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "hot desert wind ambience",
+   "from": 0,
+   "to": 70,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "холодит",
+   "*без розетки*"
+  ],
+  "sub": "башня-ветролов в пустыне",
+  "fs": {
+   "world": "badgir",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3,
+   "wind": 1,
+   "wf": 1,
+   "tin": 1,
+   "lid": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эта башня ловит ветер.",
+   "props": {
+    "tod": "day",
+    "orbit": "hook",
+    "lid": 0,
+    "wind": 1,
+    "wf": 1,
+    "hook": {
+     "lines": [
+      "ЛОВИТ ВЕТЕР.",
+      "ХОЛОДИТ ДОМ",
+      "*ДАЖЕ В ШТИЛЬ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 104
+    },
+    "sounds": [
+     {
+      "q": "strong wind gust",
+      "at": 0.05,
+      "volume": 0.06,
+      "len": 2
+     }
+    ],
+    "world": "badgir",
+    "cont": false
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И холодит дом даже в полный штиль.",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "front",
+     "front2"
+    ],
+    "lid": [
+     0,
+     1,
+     0,
+     0.55
+    ],
+    "wind": 1,
+    "wf": [
+     0,
+     1,
+     0.4,
+     0.9
+    ],
+    "world": "badgir",
+    "cont": false
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это бадгир, ветролов.",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "front2",
+     "tw"
+    ],
+    "wind": 1,
+    "wf": 1,
+    "tags": [
+     {
+      "s": "бадгир",
+      "t": "tower",
+      "dx": -160,
+      "dy": -200,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "world": "badgir",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Город Йезд, Иран.",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "tw",
+     "city"
+    ],
+    "wind": 1,
+    "wf": 1,
+    "banner": "Йезд, Иран",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "world": "badgir",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Летом тут за сорок, а в подвале — на десять градусов прохладнее.",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "city",
+     "therm"
+    ],
+    "wind": 1,
+    "wf": 1,
+    "tin": [
+     0,
+     1,
+     0.6,
+     0.95
+    ],
+    "banner": "в подвале на 10 °C прохладнее",
+    "bannerAt": 0.62,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "+40 °C",
+      "t": "tout",
+      "dx": 150,
+      "dy": -160,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "+30 °C",
+      "t": "tin",
+      "dx": -170,
+      "dy": -120,
+      "at": 0.85,
+      "end": 1
+     }
+    ],
+    "world": "badgir",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Наверху прорези на все стороны.",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "therm",
+     "top"
+    ],
+    "wind": 1,
+    "wf": 1,
+    "tin": 1,
+    "tags": [
+     {
+      "s": "прорези",
+      "t": "slot",
+      "dx": 170,
+      "dy": -200,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "world": "badgir",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ветер бьёт в башню и давит вниз по шахте —",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "top",
+     "shaft"
+    ],
+    "wind": 1,
+    "wf": 1,
+    "tin": 1,
+    "tags": [
+     {
+      "s": "ветер",
+      "t": "wind",
+      "dx": 120,
+      "dy": -170,
+      "at": 0.15,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wind gust",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "badgir",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "в подвал, над бассейном.",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "shaft",
+     "base"
+    ],
+    "wind": 1,
+    "wf": 1,
+    "tin": 1,
+    "evap": [
+     0,
+     1
+    ],
+    "tags": [
+     {
+      "s": "бассейн",
+      "t": "pool",
+      "dx": 140,
+      "dy": 180,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "world": "badgir",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода испаряется и забирает тепло. Воздух остывает.",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "base",
+     "pool"
+    ],
+    "wind": 1,
+    "wf": 1,
+    "tin": 1,
+    "evap": 1,
+    "banner": "испарение забирает тепло",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "water fountain trickle",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 3
+     }
+    ],
+    "world": "badgir",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А с другой стороны башни ветер, наоборот, высасывает горячий воздух.",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "pool",
+     "lee"
+    ],
+    "wind": 1,
+    "wf": 1,
+    "tin": 1,
+    "evap": 1,
+    "tags": [
+     {
+      "s": "горячий — наружу",
+      "t": "lee",
+      "dx": 190,
+      "dy": -160,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "world": "badgir",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но вот ветер стих.",
+   "props": {
+    "tod": "day",
+    "orbit": "mid",
+    "wind": [
+     1,
+     0,
+     0,
+     0.6
+    ],
+    "wf": [
+     1,
+     0,
+     0,
+     0.7
+    ],
+    "tin": 1,
+    "evap": 1,
+    "banner": "штиль",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "world": "badgir",
+    "cont": false
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Солнце греет кирпич башни.",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "midEnd",
+     "sunT"
+    ],
+    "tin": 1,
+    "evap": 1,
+    "heat": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "world": "badgir",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Воздух в ней греется и уходит вверх, как в печной трубе.",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "sunT",
+     "chim"
+    ],
+    "tin": 1,
+    "evap": 1,
+    "heat": 1,
+    "sf": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "banner": "как в печной трубе",
+    "bannerAt": 0.6,
+    "bannerY": 250,
+    "world": "badgir",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А на его место снизу тянется прохладный — из подвала, от воды.",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "chim",
+     "base2"
+    ],
+    "tin": 1,
+    "evap": 1,
+    "heat": 1,
+    "sf": 1,
+    "world": "badgir",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Самая высокая такая башня — в саду Доулатабад:",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "base2",
+     "dowl"
+    ],
+    "heat": 1,
+    "sf": 1,
+    "tin": 1,
+    "evap": 1,
+    "tags": [
+     {
+      "s": "Доулатабад",
+      "t": "dowl",
+      "dx": -170,
+      "dy": -150,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "world": "badgir",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "тридцать три метра, выше десятиэтажки.",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "dowl",
+     "dowl2"
+    ],
+    "heat": 1,
+    "sf": 1,
+    "tin": 1,
+    "meas": [
+     0,
+     1,
+     0,
+     0.7
+    ],
+    "banner": "33 м — выше 10-этажного дома",
+    "bannerAt": 0.4,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "33 м",
+      "t": "meas",
+      "dx": 150,
+      "dy": -120,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "world": "badgir",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А всего в Йезде около семисот бадгиров.",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "dowl2",
+     "aerial"
+    ],
+    "heat": 1,
+    "sf": 1,
+    "tin": 1,
+    "meas": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "banner": "около 700 бадгиров",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "world": "badgir",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Что бы вы поставили на дачу: такую башню, кондиционер или просто погреб? Пишите.",
+   "props": {
+    "tod": "day",
+    "cam": [
+     "aerial",
+     "wide"
+    ],
+    "heat": [
+     1,
+     0
+    ],
+    "sf": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "wf": [
+     0,
+     1,
+     0.4,
+     0.9
+    ],
+    "wind": [
+     0,
+     1,
+     0.4,
+     0.9
+    ],
+    "tin": 1,
+    "banner": "башня, кондиционер или погреб?",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "world": "badgir",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. А башня снова ловит ветер.",
+   "props": {
+    "tod": "day",
+    "orbit": "fin",
+    "lid": [
+     1,
+     0,
+     0,
+     0.55
+    ],
+    "wind": 1,
+    "wf": 1,
+    "tin": 1,
+    "sounds": [
+     {
+      "q": "strong wind gust",
+      "at": 0.5,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "badgir",
+    "cont": false
+   }
+  }
+ ]
+}
