@@ -1,0 +1,534 @@
+{
+ "title": "Теплица, где огурцы растут в мороз без отопления",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "winter wind snow",
+   "from": 0,
+   "to": 70,
+   "volume": 0.015
+  }
+ ],
+ "cover": {
+  "lines": [
+   "огурцы",
+   "*в мороз*",
+   "без отопления"
+  ],
+  "sub": "китайская солнечная теплица",
+  "fs": {
+   "world": "teplica",
+   "tod": "day",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "t": 3,
+   "warm": 0.5,
+   "frost": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Снаружи минус двадцать,",
+   "props": {
+    "world": "teplica",
+    "tod": "day",
+    "cont": false,
+    "orbit": "hook",
+    "warm": 0.3,
+    "hook": {
+     "lines": [
+      "−20 СНАРУЖИ.",
+      "ВНУТРИ — *ОГУРЦЫ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 100
+    },
+    "sounds": [
+     {
+      "q": "winter wind",
+      "at": 0.05,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "а тут растут огурцы.",
+   "props": {
+    "world": "teplica",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "inside",
+     "inside2"
+    ],
+    "warm": 0.3,
+    "tags": [
+     {
+      "s": "огурцы",
+      "t": "cuke",
+      "dx": -160,
+      "dy": -230,
+      "at": 0.15,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И никакого отопления. Это китайская солнечная теплица.",
+   "props": {
+    "world": "teplica",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "inside2",
+     "cut"
+    ],
+    "warm": 0.3,
+    "tags": [
+     {
+      "s": "солнечная теплица",
+      "t": "ridge",
+      "dx": -160,
+      "dy": -240,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "banner": "отопления нет",
+    "bannerAt": 0.15,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А в обычной, стеклянной, за ночь всё замерзает.",
+   "props": {
+    "world": "teplica",
+    "tod": [
+     "day",
+     "dusk"
+    ],
+    "cont": true,
+    "cam": [
+     "cut",
+     "glass"
+    ],
+    "warm": 0.3,
+    "frost": [
+     0,
+     1,
+     0.35,
+     0.95
+    ],
+    "loss": [
+     0,
+     1,
+     0.15,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "обычная теплица",
+      "t": "glass",
+      "dx": 150,
+      "dy": -230,
+      "at": 0.25,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ice cracking",
+      "at": 0.6,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "У китайской три хитрости. Первая — глухая северная стена из утрамбованной глины.",
+   "props": {
+    "world": "teplica",
+    "tod": [
+     "dusk",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "glass",
+     "wall"
+    ],
+    "warm": 0.3,
+    "frost": 1,
+    "loss": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "tags": [
+     {
+      "s": "стена из глины",
+      "t": "wall",
+      "dx": -170,
+      "dy": -250,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "banner": "№1 — толстая стена из глины",
+    "bannerAt": 0.55,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вторая — плёнка только с юга, к низкому зимнему солнцу.",
+   "props": {
+    "world": "teplica",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "wall",
+     "film"
+    ],
+    "warm": 0.3,
+    "frost": 1,
+    "sun": [
+     0,
+     1,
+     0.15,
+     0.7
+    ],
+    "tags": [
+     {
+      "s": "плёнка",
+      "t": "film",
+      "dx": 170,
+      "dy": -230,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "banner": "№2 — плёнка к солнцу",
+    "bannerAt": 0.4,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Днём солнце греет стену и пол, и они копят тепло, как печка.",
+   "props": {
+    "world": "teplica",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "film",
+     "cut"
+    ],
+    "frost": 1,
+    "sun": 1,
+    "warm": [
+     0.3,
+     1,
+     0.15,
+     0.85
+    ],
+    "tags": [
+     {
+      "s": "пол",
+      "t": "floor",
+      "dx": 170,
+      "dy": 220,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "banner": "стена и пол копят тепло",
+    "bannerAt": 0.5,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Третья — на закате теплицу укрывают одеялом из соломы.",
+   "props": {
+    "world": "teplica",
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": false,
+    "orbit": "mid",
+    "frost": 1,
+    "warm": 1,
+    "sun": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "mat": [
+     0,
+     1,
+     0.25,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "соломенное одеяло",
+      "t": "blanket",
+      "dx": -160,
+      "dy": -260,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "banner": "№3 — одеяло из соломы",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "rustling straw",
+      "at": 0.3,
+      "volume": 0.04,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Мороз упирается в солому, а стена всю ночь отдаёт тепло.",
+   "props": {
+    "world": "teplica",
+    "tod": [
+     "dusk",
+     "night"
+    ],
+    "cont": false,
+    "cam": [
+     "roof",
+     "cut"
+    ],
+    "frost": 1,
+    "mat": 1,
+    "warm": [
+     1,
+     0.6,
+     0.4,
+     1
+    ],
+    "cold": [
+     0,
+     1,
+     0.05,
+     0.4
+    ],
+    "heat": [
+     0,
+     1,
+     0.45,
+     0.85
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пол опущен в землю, а земля греет снизу.",
+   "props": {
+    "world": "teplica",
+    "tod": "night",
+    "cont": true,
+    "cam": [
+     "cut",
+     "pit"
+    ],
+    "frost": 1,
+    "mat": 1,
+    "warm": 0.6,
+    "cold": 1,
+    "heat": 1,
+    "gnd": [
+     0,
+     1,
+     0.3,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "мёрзлая земля",
+      "t": "frozen",
+      "dx": -120,
+      "dy": 230,
+      "at": 0.1,
+      "end": 0.6
+     },
+     {
+      "s": "пол ниже земли",
+      "t": "floor",
+      "dx": 160,
+      "dy": -240,
+      "at": 0.2,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Внутри бывает на двадцать пять градусов теплее, чем на улице.",
+   "props": {
+    "world": "teplica",
+    "tod": "night",
+    "cont": true,
+    "cam": [
+     "pit",
+     "inside"
+    ],
+    "frost": 1,
+    "mat": 1,
+    "warm": 0.6,
+    "cold": 1,
+    "heat": [
+     1,
+     0,
+     0.3,
+     0.7
+    ],
+    "gnd": [
+     1,
+     0,
+     0.3,
+     0.7
+    ],
+    "banner": "до 25 °C теплее, чем на улице",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "огурцы",
+      "t": "cuke",
+      "dx": -160,
+      "dy": -230,
+      "at": 0.55,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Утром одеяло скатывают — и всё по кругу.",
+   "props": {
+    "world": "teplica",
+    "tod": [
+     "night",
+     "morning"
+    ],
+    "cont": true,
+    "cam": [
+     "inside",
+     "roof"
+    ],
+    "frost": 1,
+    "mat": [
+     1,
+     0,
+     0.2,
+     0.9
+    ],
+    "warm": [
+     0.6,
+     0.4
+    ],
+    "cold": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "sun": [
+     0,
+     1,
+     0.65,
+     1
+    ],
+    "sounds": [
+     {
+      "q": "rustling straw",
+      "at": 0.3,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В Китае таких теплиц больше восьмисот тысяч гектаров. Это больше миллиона футбольных полей.",
+   "props": {
+    "world": "teplica",
+    "tod": [
+     "morning",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "roof",
+     "farm"
+    ],
+    "frost": 1,
+    "sun": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "warm": 0.4,
+    "banner": "больше 800 000 гектаров",
+    "bannerAt": 0.25,
+    "bannerEnd": 0.6,
+    "tags": [
+     {
+      "s": "больше миллиона футбольных полей",
+      "t": "farm",
+      "dx": -150,
+      "dy": -260,
+      "at": 0.62,
+      "end": 1
+     }
+    ],
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Без чего огурцы замёрзнут первыми: без глиняной стены, без плёнки или без соломы? Подписывайся.",
+   "props": {
+    "world": "teplica",
+    "tod": "day",
+    "cont": false,
+    "orbit": "fin",
+    "frost": 1,
+    "warm": 0.3
+   }
+  }
+ ]
+}
