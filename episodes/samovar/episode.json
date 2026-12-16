@@ -395,7 +395,7 @@
     ],
     "sounds": [
      {
-      "q": "bellows",
+      "q": "bicycle pump air",
       "at": 0.72,
       "volume": 0.05,
       "len": 2
@@ -451,7 +451,7 @@
     "bannerY": 250,
     "sounds": [
      {
-      "q": "kettle boiling",
+      "q": "simmering water pot",
       "at": 0.6,
       "volume": 0.05,
       "len": 3
