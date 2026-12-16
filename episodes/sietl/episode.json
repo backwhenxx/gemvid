@@ -1,0 +1,639 @@
+{
+ "title": "Туалеты в этом городе били фонтаном от прилива",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "harbor seagulls",
+   "from": 0,
+   "to": 20,
+   "volume": 0.012
+  },
+  {
+   "q": "city street ambience 1900",
+   "from": 20,
+   "to": 70,
+   "volume": 0.01
+  }
+ ],
+ "cover": {
+  "lines": [
+   "туалеты",
+   "*фонтаном*",
+   "от прилива"
+  ],
+  "sub": "подземный Сиэтл",
+  "fs": {
+   "world": "sietl",
+   "tod": "day",
+   "cam": [
+    "room",
+    "room"
+   ],
+   "t": 3,
+   "tide": 0.2,
+   "flow": 1,
+   "jet": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Прилив — и унитаз бьёт фонтаном.",
+   "props": {
+    "world": "sietl",
+    "tod": "day",
+    "cont": false,
+    "orbit": "hook",
+    "tide": 0.2,
+    "flow": 1,
+    "jet": [
+     0.6,
+     1,
+     0,
+     0.3
+    ],
+    "hook": {
+     "lines": [
+      "ПРИЛИВ —",
+      "И *УНИТАЗ*",
+      "ФОНТАНОМ"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 100
+    },
+    "sounds": [
+     {
+      "q": "toilet flush",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это не шутка.",
+   "props": {
+    "world": "sietl",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "room",
+     "room2"
+    ],
+    "tide": 0.2,
+    "flow": 1,
+    "jet": 1,
+    "tags": [
+     {
+      "s": "унитаз",
+      "t": "toilet",
+      "dx": 150,
+      "dy": -220,
+      "at": 0.1,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Город построили на приливной отмели — туалеты оказались на уровне моря.",
+   "props": {
+    "world": "sietl",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "room2",
+     "pipe"
+    ],
+    "tide": [
+     0.2,
+     -1.3,
+     0,
+     0.35
+    ],
+    "flow": [
+     1,
+     -1,
+     0,
+     0.35
+    ],
+    "jet": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "tags": [
+     {
+      "s": "труба в залив",
+      "t": "pipe",
+      "dx": 120,
+      "dy": 200,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "залив",
+      "t": "tide",
+      "dx": 140,
+      "dy": -240,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "banner": "туалет — на уровне моря",
+    "bannerAt": 0.55,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Прилив поднимается, и вода по трубе идёт обратно, вверх.",
+   "props": {
+    "world": "sietl",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "pipe",
+     "pipe2"
+    ],
+    "tide": [
+     -1.3,
+     0.2,
+     0,
+     0.6
+    ],
+    "flow": [
+     -1,
+     1,
+     0.1,
+     0.5
+    ],
+    "jet": [
+     0,
+     1,
+     0.6,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "прилив",
+      "t": "tide",
+      "dx": 150,
+      "dy": -230,
+      "at": 0.1,
+      "end": 0.6
+     }
+    ],
+    "banner": "прилив гонит воду назад",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "water gurgling",
+      "at": 0.35,
+      "volume": 0.04,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это Сиэтл. В тысяча восемьсот восемьдесят девятом его деревянный центр сгорел за одну ночь.",
+   "props": {
+    "world": "sietl",
+    "tod": [
+     "day",
+     "dusk"
+    ],
+    "cont": true,
+    "cam": [
+     "pipe2",
+     "fire"
+    ],
+    "tide": [
+     0.2,
+     -1,
+     0,
+     0.4
+    ],
+    "flow": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "jet": [
+     1,
+     0,
+     0,
+     0.2
+    ],
+    "fire": [
+     0,
+     1,
+     0.3,
+     0.75
+    ],
+    "burn": [
+     0,
+     0.35,
+     0.7,
+     1
+    ],
+    "banner": "Сиэтл, 6 июня 1889",
+    "bannerAt": 0.12,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "fire crackling",
+      "at": 0.35,
+      "volume": 0.05,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И решили: строим заново, но на этаж выше.",
+   "props": {
+    "world": "sietl",
+    "tod": [
+     "dusk",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "fire",
+     "street"
+    ],
+    "tide": -1,
+    "fire": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "burn": [
+     0.35,
+     1,
+     0,
+     0.4
+    ],
+    "brick": [
+     0,
+     1,
+     0.3,
+     0.95
+    ],
+    "banner": "на этаж выше",
+    "bannerAt": 0.6,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "hammer nails",
+      "at": 0.45,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вдоль улиц поставили каменные стены и засыпали между ними землю.",
+   "props": {
+    "world": "sietl",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "street",
+     "street2"
+    ],
+    "tide": -1,
+    "burn": 1,
+    "brick": 1,
+    "wall": [
+     0,
+     1,
+     0.05,
+     0.4
+    ],
+    "fill": [
+     0,
+     1,
+     0.4,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "подпорная стена",
+      "t": "wall",
+      "dx": 150,
+      "dy": -250,
+      "at": 0.2,
+      "end": 1
+     },
+     {
+      "s": "засыпка",
+      "t": "fill",
+      "dx": -150,
+      "dy": 220,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "shovel digging",
+      "at": 0.5,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А входы в новые дома остались внизу, и к магазинам спускались по лестницам.",
+   "props": {
+    "world": "sietl",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "street2",
+     "gap"
+    ],
+    "tide": -1,
+    "burn": 1,
+    "brick": 1,
+    "wall": 1,
+    "fill": 1,
+    "lad": [
+     0,
+     1,
+     0.45,
+     0.85
+    ],
+    "tags": [
+     {
+      "s": "старый вход",
+      "t": "door",
+      "dx": 150,
+      "dy": 200,
+      "at": 0.2,
+      "end": 1
+     },
+     {
+      "s": "лестница",
+      "t": "ladder",
+      "dx": 160,
+      "dy": -230,
+      "at": 0.65,
+      "end": 1
+     }
+    ],
+    "banner": "вход — на этаж ниже улицы",
+    "bannerAt": 0.25,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Потом тротуары накрыли и вставили в них стеклянные призмы — для света внизу.",
+   "props": {
+    "world": "sietl",
+    "tod": "day",
+    "cont": false,
+    "orbit": "mid",
+    "tide": -1,
+    "burn": 1,
+    "brick": 1,
+    "wall": 1,
+    "fill": 1,
+    "lad": 1,
+    "cover": [
+     0,
+     1,
+     0.05,
+     0.65
+    ],
+    "prism": [
+     0,
+     1,
+     0.55,
+     0.9
+    ],
+    "banner": "стеклянные призмы",
+    "bannerAt": 0.6,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "glass clink",
+      "at": 0.6,
+      "volume": 0.035,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "От солнца марганец в стекле окрасил их в фиолетовый.",
+   "props": {
+    "world": "sietl",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "top",
+     "top2"
+    ],
+    "tide": -1,
+    "burn": 1,
+    "brick": 1,
+    "wall": 1,
+    "fill": 1,
+    "lad": 1,
+    "cover": 1,
+    "prism": 1,
+    "purple": [
+     0,
+     1,
+     0.3,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "марганец → фиолетовый",
+      "t": "prism",
+      "dx": 140,
+      "dy": -240,
+      "at": 0.35,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Первые этажи ушли под землю — под Сиэтлом целые кварталы старого города.",
+   "props": {
+    "world": "sietl",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "top2",
+     "under"
+    ],
+    "tide": -1,
+    "burn": 1,
+    "brick": 1,
+    "wall": 1,
+    "fill": 1,
+    "lad": 1,
+    "cover": 1,
+    "prism": 1,
+    "purple": 1,
+    "tags": [
+     {
+      "s": "старый тротуар",
+      "t": "sidewalk",
+      "dx": 140,
+      "dy": 220,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "banner": "около 20 кварталов",
+    "bannerAt": 0.55,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В тысяча девятьсот седьмом их закрыли — боялись чумы.",
+   "props": {
+    "world": "sietl",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "under",
+     "under2"
+    ],
+    "tide": -1,
+    "burn": 1,
+    "brick": 1,
+    "wall": 1,
+    "fill": 1,
+    "lad": 1,
+    "cover": 1,
+    "prism": 1,
+    "purple": 1,
+    "dark": [
+     0,
+     1,
+     0.4,
+     0.8
+    ],
+    "banner": "1907 — закрыто",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "metal gate close",
+      "at": 0.55,
+      "volume": 0.04,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А с шестьдесят пятого туда водят экскурсии.",
+   "props": {
+    "world": "sietl",
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": true,
+    "cam": [
+     "under2",
+     "under"
+    ],
+    "tide": -1,
+    "burn": 1,
+    "brick": 1,
+    "wall": 1,
+    "fill": 1,
+    "lad": 1,
+    "cover": 1,
+    "prism": 1,
+    "purple": 1,
+    "dark": 1,
+    "tour": [
+     0,
+     1,
+     0.15,
+     0.6
+    ],
+    "banner": "с 1965 — экскурсии",
+    "bannerAt": 0.15,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы подняли улицы на этаж или перенесли город на холм? Подпишись.",
+   "props": {
+    "world": "sietl",
+    "tod": "golden",
+    "cont": false,
+    "orbit": "fin",
+    "tide": [
+     -1,
+     0.2,
+     0.4,
+     0.95
+    ],
+    "flow": [
+     -1,
+     1,
+     0.5,
+     0.85
+    ],
+    "jet": [
+     0,
+     0.7,
+     0.75,
+     1
+    ],
+    "burn": 1,
+    "brick": 1,
+    "wall": 1,
+    "fill": 1,
+    "lad": 1,
+    "cover": 1,
+    "prism": 1,
+    "purple": 1,
+    "dark": 1,
+    "tour": 1,
+    "banner": "улицы выше или город на холм?",
+    "bannerAt": 0.1,
+    "bannerY": 250
+   }
+  }
+ ]
+}
