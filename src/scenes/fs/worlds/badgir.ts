@@ -231,7 +231,7 @@ export function build(scene, sky) {
     lid.visible = L < 0.995; lid.position.set(0, -34 * L * L, 0);
     clouds.forEach((g, i) => { g.userData.x0 ??= g.position.x; g.position.x = g.userData.x0 + t * (0.3 + 0.08 * i); });
     const wd = q.wind ?? 0;
-    streaks.forEach((m) => { const d = m.userData, x = -45 + ((d.x0 + t * 9 * d.s) % 90); m.position.set(x, d.y, d.z); const v = wd * sm((x + 45) / 8) * sm((45 - x) / 8) * (Math.abs(d.z - ZC) < 4.5 ? sm((Math.abs(x + 6.8) - 4.5) / 4) : 1); m.visible = v > 0.02; m.scale.set(Math.max(0.01, v), 1, 1); });
+    streaks.forEach((m) => { const d = m.userData, x = -45 + ((d.x0 + t * 9 * d.s) % 90); m.position.set(x, d.y, d.z); const v = wd * sm((x + 45) / 8) * sm((45 - x) / 8) * (Math.abs(d.z - ZC) < 4.5 ? sm((Math.abs(x + 6.8) - 4.5) / 4) : 1) * (1 - sm((Math.hypot(x + 6.8, d.z - ZC) - 11) / 4)); m.visible = v > 0.02; m.scale.set(Math.max(0.01, v), 1, 1); });
     runSet(sets.wf, t, q.wf ?? 0); runSet(sets.sa, t, q.sf ?? 0); runSet(sets.sb, t, q.sf ?? 0);
     towerM.color.copy(cTw).lerp(cTh, sm(q.heat ?? 0));
     setCol(tOut, 0.86); setCol(tIn, lerp(0.86, 0.56, sm(q.tin ?? 0)));
