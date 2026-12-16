@@ -22,18 +22,18 @@ export function S(x, z) {
 const LV = [null, -7, -12, -40];
 const LAYERS = ['silt', 'gravelL', 'clayL'];
 const bound = (k, x) => { const s = S(x, 0); if (k === 0) return s; return Math.min(s - 0.6, LV[k] + 0.3 * Math.sin(x * 0.2 + k * 2)); };
-const COL = {silt: '#6e5a45', gravelL: '#a89878', clayL: '#8a8fa3', mud: '#6b5640', fillC: '#9b8466', granite: '#b5b0a8', brickS: '#b0583f',
+const COL = {silt: '#6e5a45', gravelL: '#a89878', clayL: '#8a8fa3', mud: '#6b5640', fillC: '#b3a68c', granite: '#b5b0a8', brickS: '#b0583f',
   sand: '#d9c39a', sandD: '#b9a37a', clock: '#f4efe2', gold: '#d9a83c', bridge: '#4f7f5e', sewage: '#6b5232', train: '#7a3a2f',
-  stinkC: '#a99d6c', rub: '#5a4630', cobble: '#8c857a', grassG: '#7fa55a', yellow: '#f2c230', lampP: '#2f3338', house1: '#b46a4e', house2: '#c9b796', house3: '#9e5a46'};
+  stinkC: '#cfc48c', rub: '#5a4630', cobble: '#8c857a', grassG: '#7fa55a', yellow: '#f2c230', lampP: '#2f3338', house1: '#b46a4e', house2: '#c9b796', house3: '#9e5a46'};
 export const T = {
   tower: [-4, 61, -82], palace: [-12.2, 9, -104], outlet: [-8.3, -1.45, 0.5], river: [-40, WL, -6], wall: [-15.4, -0.5, 0.25],
   sewer: [SX, SY + 0.6, 0.3], oldpipe: [3, -1.2, 0.5], newpipe: [-6, -1.2, 0.55], metro: [-5.8, -2.2, 0.25], road: [-11, 0.2, -4],
   garden: [-4, 1.2, -4], fill: [-4, -5.4, 0.25], bridge: [-60, 4.2, -74], house: [12, 6, -2],
 };
 export const CAMS = {
-  parlA: {pos: [-50, 24, -56], look: [-8, 32, -88], fov: 42},
-  parlB: {pos: [-50, 12, -64], look: [-12, 10, -102], fov: 42},
-  parlC: {pos: [-62, 18, -38], look: [-6, 30, -84], fov: 42},
+  parlA: {pos: [-80, 32, -40], look: [-6, 42, -84], fov: 42},
+  parlB: {pos: [-62, 14, -58], look: [-12, 12, -104], fov: 42},
+  parlC: {pos: [-95, 24, -18], look: [-6, 40, -84], fov: 42},
   pipeW: {pos: [1, 3, 30], look: [-2, -1.2, -3], fov: 42},
   river2: {pos: [-26, 9, 24], look: [-28, -1, -40], fov: 44},
   sect: {pos: [-8, 1, 36], look: [-8, -3, -2], fov: 42},
@@ -44,9 +44,9 @@ export const CAMS = {
   wide2: {pos: [-30, 14, 40], look: [-18, 2, -34], fov: 44},
 };
 export const ORBITS = {
-  hook: {c: [-4, 30, -82], r: [80, 55], h: [8, 14], a: [-80, -20], fov: 42},
+  hook: {c: [-4, 42, -82], r: [150, 112], h: [-6, 4], a: [-80, -25], fov: 42},
   mid: {c: [-8, -2, -2], r: [34, 24], h: [9, 4], a: [-40, 25], fov: 42},
-  fin: {c: [-4, 30, -82], r: [55, 80], h: [14, 8], a: [-20, -80], fov: 42},
+  fin: {c: [-4, 42, -82], r: [112, 150], h: [4, -6], a: [-25, -80], fov: 42},
 };
 
 export function build(scene, sky) {
@@ -67,13 +67,13 @@ export function build(scene, sky) {
     for (let j = 0; j < zs.length - 1; j++) for (let i = 0; i < xs.length - 1; i++) { const a = j * xs.length + i, b = a + 1, cc = a + xs.length, d = cc + 1; I.push(a, b, cc, b, d, cc); }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(C, 3)); g.setIndex(I); g.computeVertexNormals();
     const me = new THREE.Mesh(g, new THREE.MeshStandardMaterial({vertexColors: true, flatShading: true, roughness: 1})); me.receiveShadow = true; scene.add(me); return me; };
-  const cMud = new THREE.Color('#5e4c3a'), cBank = new THREE.Color('#8f8a76'), cCob = new THREE.Color('#8c857a'), cN = new THREE.Color('#a39a86');
+  const cMud = new THREE.Color('#6a5d4c'), cBank = new THREE.Color('#8f8a76'), cCob = new THREE.Color('#8c857a'), cN = new THREE.Color('#a39a86');
   surf(-200, -14.25, 1, -220, (c, x, z) => c.copy(x < -108 ? cBank : cMud).lerp(cN, 0.2 * vnoise(x * 0.3, 2, z * 0.3)));
   surf(0, 160, 1, -220, (c, x, z) => c.copy(cCob).lerp(cN, 0.25 * vnoise(x * 0.3, 2, z * 0.3)));
   const shore = surf(-14.25, 0, 0.25, -76, (c, x, z) => c.copy(cMud).lerp(new THREE.Color('#7a6a52'), 0.5 * sm((x + 9) / 9)));
 
   // ── Темза: верх воды и вода в разрезе (z=−0.3), мусор, дымка вони
-  const wM = K.M('water', {water: 1, opacity: 0.88, smooth: true}).clone(); const cDirty = new THREE.Color('#7d6a45'), cClean = new THREE.Color('#5a90b0');
+  const wM = K.M('water', {water: 1, opacity: 0.9, smooth: true, rough: 0.3}).clone(); const cDirty = new THREE.Color('#7f7a45'), cClean = new THREE.Color('#5a90b0');
   const wFM = wM.clone(); wFM.side = DS; wFM.opacity = 0.6;
   const wPl = (x0, x1, z1) => { const g = new THREE.PlaneGeometry(x1 - x0, -0.3 - z1); g.rotateX(-Math.PI / 2); g.translate((x0 + x1) / 2, WL, (z1 - 0.3) / 2); const m = new THREE.Mesh(g, wM); m.renderOrder = 5; scene.add(m);
     const g2 = new THREE.PlaneGeometry(x1 - x0, WL + 6.4); g2.translate((x0 + x1) / 2, (WL - 6.4) / 2, -0.3); const m2 = new THREE.Mesh(g2, wFM); m2.renderOrder = 6; scene.add(m2); return [m, m2]; };
@@ -200,7 +200,7 @@ export function build(scene, sky) {
     const clean = sm(q.clean ?? 0), dirt = (q.dirt ?? 1) * (1 - clean);
     wM.color.copy(cDirty).lerp(cClean, clean); wFM.color.copy(wM.color);
     rubbish.forEach((m, i) => { m.visible = dirt > 0.05 && hash3(i, 5, 5) < dirt; m.position.y = WL + 0.05 + 0.05 * Math.sin(t * 1.3 + m.userData.ph); m.rotation.y = m.userData.ph + t * 0.05; });
-    const stk = (q.stink ?? 1) * (1 - clean); stinkM.opacity = 0.32 * stk;
+    const stk = (q.stink ?? 1) * (1 - clean); stinkM.opacity = 0.45 * stk;
     stink.forEach((m) => { const u = m.userData; m.visible = stk > 0.03; m.position.x = u.x0 + 1.5 * Math.sin(t * 0.25 + u.ph); m.position.y = u.y0 + 0.4 * Math.sin(t * 0.4 + u.ph); m.scale.setScalar(0.85 + 0.15 * Math.sin(t * 0.3 + u.ph)); });
     // стена и засыпка растут снизу
     const wl = sm(q.wall ?? 0); wallG.scale.y = Math.max(0.001, wl); wallG.position.y = -6.3; wallG.visible = wl > 0.005;
