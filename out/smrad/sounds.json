@@ -1,0 +1,65 @@
+[
+ {
+  "file": "snd/amb_bd9c4669a2.wav",
+  "q": "river water lapping",
+  "title": "Water_Lapping_River.wav",
+  "creator": "ceich93",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/ceich93/sounds/318064"
+ },
+ {
+  "file": "snd/sfx_f77256b8a4.wav",
+  "q": "flies buzzing",
+  "title": "Flies buzzing",
+  "creator": "Mafon2",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Mafon2/sounds/443047"
+ },
+ {
+  "file": "snd/sfx_e4cf56abd3.wav",
+  "q": "toilet flush",
+  "title": "Toilet Flushing",
+  "creator": "lorenzgillner",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/lorenzgillner/sounds/274448"
+ },
+ {
+  "file": "snd/sfx_3aabc68ce6.wav",
+  "q": "rubber stamp",
+  "title": "LL-Q1860 (eng)-Flame, not lame-rubber stamp",
+  "creator": "Speaker: Flame, not lame Recorder: Flame, not lame",
+  "license": "cc0",
+  "source": "wikimedia_audio",
+  "landing": "https://commons.wikimedia.org/w/index.php?curid=157028816"
+ },
+ {
+  "file": "snd/sfx_2ebd1baa7f.wav",
+  "q": "shovel digging",
+  "title": "Shovel_dirt.wav",
+  "creator": "dr19",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/dr19/sounds/353907"
+ },
+ {
+  "file": "snd/sfx_1ca7543fcd.wav",
+  "q": "water flowing drain",
+  "title": "Drain glug.wav",
+  "creator": "majorasflask",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/majorasflask/sounds/137028"
+ },
+ {
+  "file": "snd/sfx_be3000a9a8.wav",
+  "q": "subway train passing",
+  "title": "Overground passing - 0.wav",
+  "creator": "angelkunev",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/angelkunev/sounds/517865"
+ }
+]
