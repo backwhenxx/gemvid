@@ -239,7 +239,7 @@ export function build(scene, sky) {
     const t = q.t ?? 0;
     if (scene.fog) { scene.fog.near = 90; scene.fog.far = 340; }
     clouds.forEach((g, k) => { g.userData.x0 ??= g.position.x; g.position.x = g.userData.x0 + t * (0.3 + 0.08 * k); });
-    const w = q.w ?? 1, WL = lerp(WLA, WLB, w);
+    const w = q.w ?? 1, WL = lerp(WLA, WLB, w * w);   // медленно у дна: вода не заливает плоское дно за пару кадров
     water.position.y = WL; water.visible = true;
     for (let i = 0; i < WNX; i++) {
       const x0 = lerp(-100, 100, i / WNX), x1 = lerp(-100, 100, (i + 1) / WNX), b0 = Math.min(S(x0, 0), WL), b1 = Math.min(S(x1, 0), WL);
@@ -247,7 +247,7 @@ export function build(scene, sky) {
     }
     fpp.needsUpdate = true; fG.computeVertexNormals(); fG.computeBoundingSphere(); wface.visible = WL > 0.05;
     // лёд
-    { const k = sm(q.ice ?? 0); iceM.opacity = 0.93 * k; ice.visible = k > 0.01; ice.position.y = WL + 0.15; WM.opacity = 0.86 * (1 - 0.5 * k); iceM.transparent = k < 0.999; iceM.depthWrite = k >= 0.999; }
+    { const k = sm(q.ice ?? 0); iceM.opacity = 0.93 * k; ice.visible = k > 0.01; ice.position.y = WL + 0.15; WM.opacity = 0.86 * (1 - 0.5 * k); }
     { const k = q.trail ?? 0; fp.count = Math.max(0, Math.min(NFP, Math.floor(NFP * k))); fp.visible = fp.count > 0; }
     // плотина
     { const k = sm(q.dam ?? 1); DAM.position.y = lerp(-12, 0, k); DAM.visible = k > 0.005; const ks = sm(((q.dam ?? 1) - 0.5) / 0.5); STN.position.y = lerp(-9.5, 0, ks); STN.visible = ks > 0.005; }
