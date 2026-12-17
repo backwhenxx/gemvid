@@ -1,0 +1,626 @@
+{
+ "title": "Небоскрёб мог упасть от ветра. Это скрывали 17 лет",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "city traffic ambience",
+   "from": 0,
+   "to": 70,
+   "volume": 0.008
+  }
+ ],
+ "cover": {
+  "lines": [
+   "небоскрёб",
+   "мог *упасть*",
+   "от ветра"
+  ],
+  "sub": "Нью-Йорк, 1978",
+  "fs": {
+   "world": "citicorp",
+   "tod": "golden",
+   "cam": [
+    "city2",
+    "city2"
+   ],
+   "t": 3,
+   "xray": 1,
+   "hlB": 0.5
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот небоскрёб мог упасть от ветра.",
+   "props": {
+    "cont": false,
+    "orbit": "hook",
+    "amp": 1,
+    "wind": 1,
+    "hook": {
+     "lines": [
+      "ЭТОТ НЕБОСКРЁБ",
+      "МОГ *УПАСТЬ*",
+      "ОТ ВЕТРА"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 100
+    },
+    "sounds": [
+     {
+      "q": "strong wind gust",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ],
+    "world": "citicorp",
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Нью-Йорк, пятьдесят девять этажей.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "city",
+     "city2"
+    ],
+    "amp": 0.3,
+    "tags": [
+     {
+      "s": "Ситикорп-центр",
+      "t": "tower",
+      "dx": -160,
+      "dy": -240,
+      "at": 0.25,
+      "end": 1
+     }
+    ],
+    "banner": "Нью-Йорк · 59 этажей",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "world": "citicorp",
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И стоит он не на углах, а на четырёх ногах посередине сторон.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "city2",
+     "base"
+    ],
+    "hlS": [
+     0,
+     1,
+     0.45,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "нога",
+      "t": "stilt",
+      "dx": 150,
+      "dy": -230,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "world": "citicorp",
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В углу была церковь, её нельзя было трогать — и башню подняли над ней на десять этажей.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "base",
+     "church"
+    ],
+    "hlS": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "hlC": [
+     0,
+     1,
+     0.2,
+     0.45
+    ],
+    "tags": [
+     {
+      "s": "церковь",
+      "t": "church",
+      "dx": 160,
+      "dy": 230,
+      "at": 0.25,
+      "end": 0.75
+     },
+     {
+      "s": "угол висит",
+      "t": "corner",
+      "dx": 150,
+      "dy": -240,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "banner": "ноги — 35 м",
+    "bannerAt": 0.65,
+    "bannerY": 250,
+    "world": "citicorp",
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ветер по фасаду уводят вниз огромные косые балки — буквой «V».",
+   "props": {
+    "cont": true,
+    "cam": [
+     "church",
+     "faceLo"
+    ],
+    "hlC": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "xray": [
+     0,
+     1,
+     0.3,
+     0.75
+    ],
+    "hlB": [
+     0,
+     1,
+     0.65,
+     0.95
+    ],
+    "wind": [
+     0,
+     0.6,
+     0.2,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "раскосы",
+      "t": "brace",
+      "dx": -150,
+      "dy": -230,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "world": "citicorp",
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "По проекту их стыки сваривали. Но строители поставили болты — так дешевле.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "faceLo",
+     "joint"
+    ],
+    "xray": 1,
+    "hlB": [
+     1,
+     0.3,
+     0,
+     0.4
+    ],
+    "hlJ": [
+     0,
+     1,
+     0.15,
+     0.5
+    ],
+    "wind": [
+     0.6,
+     0,
+     0,
+     0.5
+    ],
+    "tags": [
+     {
+      "s": "стык",
+      "t": "joint",
+      "dx": -140,
+      "dy": -240,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "banner": "сварка → болты",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "impact wrench",
+      "at": 0.62,
+      "volume": 0.04,
+      "len": 1.5
+     }
+    ],
+    "world": "citicorp",
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А ветер наискосок, в угол, нагружал эти болты в два с половиной раза сильнее.",
+   "props": {
+    "cont": false,
+    "orbit": "mid",
+    "xray": 1,
+    "hlJ": 1,
+    "red": [
+     0,
+     1,
+     0.35,
+     0.8
+    ],
+    "wind": 1,
+    "wdir": 1,
+    "amp": [
+     0.3,
+     1
+    ],
+    "banner": "нагрузка на болты ×2,5",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "strong wind howling",
+      "at": 0.05,
+      "volume": 0.04,
+      "len": 3
+     }
+    ],
+    "world": "citicorp",
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Наверху — бетонный груз в четыреста тонн, он гасит раскачку.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "topW",
+     "top"
+    ],
+    "xtop": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "tmd": 1,
+    "amp": 0.7,
+    "tags": [
+     {
+      "s": "груз 400 т",
+      "t": "tmd",
+      "dx": -150,
+      "dy": 230,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "banner": "400 тонн бетона",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "world": "citicorp",
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но без электричества он стоит.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "top",
+     "topW"
+    ],
+    "xtop": 1,
+    "tmd": 1,
+    "off": [
+     0,
+     1,
+     0.3,
+     0.55
+    ],
+    "amp": 0.8,
+    "tags": [
+     {
+      "s": "нет тока",
+      "t": "tmd",
+      "dx": -150,
+      "dy": 230,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "power down",
+      "at": 0.3,
+      "volume": 0.04,
+      "len": 1.5
+     }
+    ],
+    "world": "citicorp",
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И шанс рухнуть — один к шестнадцати. Каждый год.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "topW",
+     "diag2"
+    ],
+    "xtop": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "off": 1,
+    "amp": 1,
+    "wind": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "wdir": 1,
+    "banner": "шанс 1 к 16 — каждый год",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "world": "citicorp",
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ошибку нашли в семьдесят восьмом, когда в башне уже работали люди.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "diag2",
+     "face"
+    ],
+    "tod": [
+     "golden",
+     "dusk"
+    ],
+    "wind": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "wdir": 1,
+    "amp": [
+     1,
+     0.2
+    ],
+    "xray": [
+     0,
+     1,
+     0.5,
+     0.9
+    ],
+    "red": 1,
+    "banner": "1978: башне уже год",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "world": "citicorp"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Чинили ночью: на двести стыков приварили стальные плиты в пять сантиметров.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "face",
+     "night"
+    ],
+    "tod": "dusk",
+    "xray": 1,
+    "red": 1,
+    "weld": [
+     0,
+     0.6,
+     0.3,
+     1
+    ],
+    "spark": 1,
+    "banner": "200+ стыков · плиты 5 см",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "arc welding",
+      "at": 0.3,
+      "volume": 0.035,
+      "len": 3
+     }
+    ],
+    "world": "citicorp"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А днём офисы ничего не знали.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "night",
+     "faceLo"
+    ],
+    "tod": [
+     "dusk",
+     "golden"
+    ],
+    "xray": [
+     1,
+     0,
+     0.3,
+     1
+    ],
+    "red": 1,
+    "weld": [
+     0.6,
+     1
+    ],
+    "spark": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "banner": "днём — обычная работа",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "world": "citicorp"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "К городу шёл ураган «Элла».",
+   "props": {
+    "cont": false,
+    "cam": [
+     "storm",
+     "storm2"
+    ],
+    "tod": "dusk",
+    "storm": [
+     0.2,
+     1
+    ],
+    "wind": [
+     0.3,
+     1
+    ],
+    "amp": 0.6,
+    "weld": 1,
+    "red": 1,
+    "banner": "ураган «Элла», 1978",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "distant thunder",
+      "at": 0.2,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ],
+    "world": "citicorp"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Он свернул в океан.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "storm2",
+     "wide"
+    ],
+    "tod": [
+     "dusk",
+     "golden"
+    ],
+    "storm": [
+     1,
+     1.9
+    ],
+    "wind": [
+     1,
+     0.1
+    ],
+    "amp": [
+     0.6,
+     0.1
+    ],
+    "weld": 1,
+    "red": 1,
+    "world": "citicorp"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Правду рассказали только через семнадцать лет.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "wide",
+     "city"
+    ],
+    "weld": 1,
+    "red": 1,
+    "banner": "тайна — 17 лет",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "world": "citicorp",
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы как: сказали всем — или чинили тихо? Подпишись.",
+   "props": {
+    "cont": false,
+    "orbit": "fin",
+    "weld": 1,
+    "red": 1,
+    "amp": [
+     0,
+     1,
+     0.5,
+     1
+    ],
+    "wind": [
+     0,
+     1,
+     0.5,
+     1
+    ],
+    "banner": "сказать всем или чинить тихо?",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "world": "citicorp",
+    "tod": "golden"
+   }
+  }
+ ]
+}
