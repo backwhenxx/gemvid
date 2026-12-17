@@ -1,0 +1,734 @@
+{
+ "title": "Ветер 408 км/ч — быстрее болида Формулы-1. Топ-5",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "strong wind",
+   "from": 0,
+   "to": 70,
+   "volume": 0.05
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Ветер",
+   "*408 км/ч*"
+  ],
+  "sub": "Топ-5 рекордов ветра",
+  "fs": {
+   "world": "veter",
+   "tod": "day",
+   "post": {
+    "bloom": 0.2
+   },
+   "carX": -8,
+   "drift": 0.25,
+   "hur": 1,
+   "chain": 0,
+   "rime": 0,
+   "brk": 0,
+   "wind": 1,
+   "bend": 0.6,
+   "cam": [
+    "cover",
+    "cover"
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Ветер четыреста восемь километров в час.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": -60,
+    "drift": 0.25,
+    "hur": 1,
+    "chain": 0,
+    "rime": 0,
+    "brk": 0,
+    "wind": 1,
+    "bend": 0.6,
+    "cont": false,
+    "orbit": "hook",
+    "hook": {
+     "lines": [
+      "ВЕТЕР",
+      "*408 КМ/Ч*"
+     ],
+     "y": 300
+    },
+    "sounds": [
+     {
+      "q": "strong wind gust",
+      "at": 0.05,
+      "volume": 0.14,
+      "len": 2.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Быстрее болида Формулы-1.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": [
+     -40,
+     10
+    ],
+    "drift": 0.25,
+    "hur": 1,
+    "chain": 0,
+    "rime": 0,
+    "brk": 0,
+    "wind": 1,
+    "bend": 0.6,
+    "cont": false,
+    "cam": [
+     "c0",
+     "c1"
+    ],
+    "sounds": [
+     {
+      "q": "race car pass by",
+      "at": 0.05,
+      "volume": 0.12,
+      "len": 2.2
+     }
+    ],
+    "tags": [
+     {
+      "s": "болид — около 370 км/ч",
+      "t": "car",
+      "dx": 60,
+      "dy": -300,
+      "at": 0.25,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это первое место. Топ-пять рекордов ветра — с пятого.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": [
+     10,
+     60
+    ],
+    "drift": 0.25,
+    "hur": 1,
+    "chain": 0,
+    "rime": 0,
+    "brk": 0,
+    "wind": 1,
+    "bend": 0.6,
+    "cont": true,
+    "cam": [
+     "c1",
+     "wideA"
+    ],
+    "banner": "топ-5\nрекордов ветра",
+    "bannerAt": 0.3,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "№1 — 408 км/ч",
+      "t": "mast",
+      "dx": -80,
+      "dy": -300,
+      "at": 0.05,
+      "end": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пятое. Залив Содружества, Антарктида.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": 60,
+    "drift": 0.2,
+    "hur": 1,
+    "chain": 0,
+    "rime": 0,
+    "brk": 0,
+    "wind": 1,
+    "bend": 0.6,
+    "cont": true,
+    "cam": [
+     "wideA",
+     "a5a"
+    ],
+    "camDur": 0.7,
+    "rank": 5,
+    "rankTitle": "Залив Содружества, Антарктида",
+    "rankAt": 0.06,
+    "rankOut": true,
+    "sounds": [
+     {
+      "q": "howling wind",
+      "at": 0.3,
+      "volume": 0.11,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тут дует круглый год: в среднем восемьдесят километров в час. Порывы — за триста.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": 60,
+    "drift": [
+     0.2,
+     1
+    ],
+    "hur": 1,
+    "chain": 0,
+    "rime": 0,
+    "brk": 0,
+    "wind": 1,
+    "bend": 0.6,
+    "cont": true,
+    "cam": [
+     "a5a",
+     "a5b"
+    ],
+    "tags": [
+     {
+      "s": "хижина 1912 года",
+      "t": "hut",
+      "dx": 60,
+      "dy": -280,
+      "at": 0.1,
+      "end": 0.45
+     },
+     {
+      "s": "в среднем\n80 км/ч",
+      "t": "snowS",
+      "dx": -60,
+      "dy": -330,
+      "at": 0.45,
+      "end": 0.75
+     },
+     {
+      "s": "порывы — за 300",
+      "t": "ice",
+      "dx": -40,
+      "dy": -300,
+      "at": 0.78,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Четвёртое. Ураган Патрисия.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": 60,
+    "drift": 1,
+    "hur": [
+     0.3,
+     0.85
+    ],
+    "chain": 0,
+    "rime": 0,
+    "brk": 0,
+    "wind": 1,
+    "bend": 0.6,
+    "cont": false,
+    "cam": [
+     "h4a",
+     "h4b"
+    ],
+    "rank": 4,
+    "rankTitle": "Ураган Патрисия, 2015",
+    "rankAt": 0.06,
+    "rankOut": true,
+    "sounds": [
+     {
+      "q": "hurricane wind",
+      "at": 0.1,
+      "volume": 0.12,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Триста сорок пять в час — и не порыв, а целую минуту подряд.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": 60,
+    "drift": 1,
+    "hur": [
+     0.85,
+     1
+    ],
+    "chain": 0,
+    "rime": 0,
+    "brk": 0,
+    "wind": 1,
+    "bend": 0.6,
+    "cont": false,
+    "orbit": "mid",
+    "tags": [
+     {
+      "s": "345 км/ч\nцелую минуту",
+      "t": "eye",
+      "dx": -40,
+      "dy": -330,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wind whoosh",
+      "at": 0.05,
+      "volume": 0.1,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Третье. Гора Вашингтон, США.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": 60,
+    "drift": 1,
+    "hur": 1,
+    "chain": 0,
+    "rime": 0,
+    "brk": 0,
+    "wind": 1,
+    "bend": 0.6,
+    "cont": false,
+    "cam": [
+     "m3a",
+     "m3b"
+    ],
+    "rank": 3,
+    "rankTitle": "Гора Вашингтон, США",
+    "rankAt": 0.06,
+    "rankOut": true,
+    "sounds": [
+     {
+      "q": "mountain wind",
+      "at": 0.2,
+      "volume": 0.11,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Домики на вершине держат цепи.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": 60,
+    "drift": 1,
+    "hur": 1,
+    "chain": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "rime": 0,
+    "brk": 0,
+    "wind": 1,
+    "bend": 0.6,
+    "cont": true,
+    "cam": [
+     "m3b",
+     "m3c"
+    ],
+    "tags": [
+     {
+      "s": "цепи через крышу",
+      "t": "chain",
+      "dx": -60,
+      "dy": -300,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "chain rattle",
+      "at": 0.2,
+      "volume": 0.09,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В тридцать четвёртом тут намерили триста семьдесят два — рекорд мира на шестьдесят два года.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": 60,
+    "drift": 1,
+    "hur": 1,
+    "chain": 1,
+    "rime": [
+     0,
+     1,
+     0,
+     0.6
+    ],
+    "brk": 0,
+    "wind": 1,
+    "bend": 0.6,
+    "cont": true,
+    "cam": [
+     "m3c",
+     "m3d"
+    ],
+    "tags": [
+     {
+      "s": "1934: 372 км/ч",
+      "t": "mtop",
+      "dx": -60,
+      "dy": -300,
+      "at": 0.15,
+      "end": 0.6
+     },
+     {
+      "s": "рекорд мира\n62 года",
+      "t": "station",
+      "dx": -40,
+      "dy": -330,
+      "at": 0.62,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Второе. Гуам, тайфун Пака: триста семьдесят восемь.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": 60,
+    "drift": 1,
+    "hur": 1,
+    "chain": 1,
+    "rime": 1,
+    "brk": 0,
+    "wind": 1,
+    "bend": [
+     0.6,
+     1
+    ],
+    "cont": false,
+    "cam": [
+     "g2a",
+     "g2b"
+    ],
+    "rank": 2,
+    "rankTitle": "Тайфун Пака, Гуам, 1997",
+    "rankAt": 0.06,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "378 км/ч",
+      "t": "gmast",
+      "dx": -60,
+      "dy": -300,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "storm wind palm trees",
+      "at": 0.15,
+      "volume": 0.12,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но прибор сочли ненадёжным — рекорд не засчитали.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": 60,
+    "drift": 1,
+    "hur": 1,
+    "chain": 1,
+    "rime": 1,
+    "brk": [
+     0,
+     1,
+     0.15,
+     0.75
+    ],
+    "wind": 1,
+    "bend": 1,
+    "cont": true,
+    "cam": [
+     "g2b",
+     "g2c"
+    ],
+    "banner": "не засчитан",
+    "bannerAt": 0.6,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "прибор сочли\nненадёжным",
+      "t": "gmast",
+      "dx": -50,
+      "dy": -330,
+      "at": 0.1,
+      "end": 0.55
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal snap",
+      "at": 0.2,
+      "volume": 0.09,
+      "len": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Первое. Остров Барроу, Австралия, циклон Оливия.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": -80,
+    "drift": 1,
+    "hur": 1,
+    "chain": 1,
+    "rime": 1,
+    "brk": 0,
+    "wind": 1,
+    "bend": 0.6,
+    "cont": false,
+    "cam": [
+     "b1a",
+     "b1b"
+    ],
+    "rank": 1,
+    "rankTitle": "Остров Барроу, Австралия, 1996",
+    "rankAt": 0.06,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "качалки нефти",
+      "t": "jack",
+      "dx": 40,
+      "dy": -300,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "strong wind gust",
+      "at": 0.2,
+      "volume": 0.13,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Четыреста восемь в час. А признали рекорд только через четырнадцать лет.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": [
+     -80,
+     50
+    ],
+    "drift": 1,
+    "hur": 1,
+    "chain": 1,
+    "rime": 1,
+    "brk": 0,
+    "wind": 1,
+    "bend": 0.6,
+    "cont": true,
+    "cam": [
+     "b1b",
+     "b1c"
+    ],
+    "meter": "408 км/ч",
+    "meterIn": true,
+    "tags": [
+     {
+      "s": "порыв 408 км/ч\n3 секунды",
+      "t": "cups",
+      "dx": -60,
+      "dy": -320,
+      "at": 0.05,
+      "end": 0.5
+     },
+     {
+      "s": "признан в 2010",
+      "t": "mast",
+      "dx": -40,
+      "dy": -300,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "race car pass by",
+      "at": 0.15,
+      "volume": 0.09,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Что страшнее: порыв четыреста восемь на три секунды или триста сорок пять целую минуту? Пишите.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": 50,
+    "drift": 1,
+    "hur": 1,
+    "chain": 1,
+    "rime": 1,
+    "brk": 0,
+    "wind": 1,
+    "bend": 0.6,
+    "cont": true,
+    "cam": [
+     "b1c",
+     "q"
+    ],
+    "camDur": 0.5,
+    "banner": "408 на 3 секунды\nили 345 целую минуту?",
+    "bannerAt": 0.2,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "wind whoosh",
+      "at": 0.5,
+      "volume": 0.08,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. А над островом снова ветер — четыреста восемь в час.",
+   "props": {
+    "world": "veter",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "carX": 50,
+    "drift": 1,
+    "hur": 1,
+    "chain": 1,
+    "rime": 1,
+    "brk": 0,
+    "wind": 1,
+    "bend": 0.6,
+    "cont": false,
+    "orbit": "fin",
+    "sounds": [
+     {
+      "q": "strong wind gust",
+      "at": 0.3,
+      "volume": 0.13,
+      "len": 2.6
+     }
+    ]
+   }
+  }
+ ]
+}

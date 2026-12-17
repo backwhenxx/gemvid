@@ -8,17 +8,17 @@
 import * as THREE from 'three';
 import {makeKit, rnd, sm, lerp, vnoise} from '../kit';
 
-export const NEAR = 1.5;
+export const NEAR = 3;
 const AX = -210, AZ = 150, MX = -230, MZ = -230, GX = 230, GZ = -90, HX = 110, HY = 34, HZ = -440;
-const MH = 105, MR = 135; // гора: высота, радиус
+const MH = 105, MR = 135, PLAT = 86; // гора: высота, радиус, плато вершины
 const isl = (x, z, cx, cz, r, h, e = 0.2) => h * sm((r - Math.hypot(x - cx, z - cz)) / (r * e));
 export function S(x, z) {
   const n = vnoise(x * 0.02, 1, z * 0.02), n2 = vnoise(x * 0.07, 2, z * 0.07);
   let h = -9 + 2 * n;
   h = Math.max(h, isl(x, z, 0, 0, 105, 2.2 + 0.5 * n2, 0.25) - 0.6);
-  h = Math.max(h, isl(x, z, GX, GZ, 70, 5 + 3 * n, 0.3) - 0.6);
+  h = Math.max(h, isl(x, z, GX, GZ, 70, 5 + 0.8 * n, 0.3) - 0.6);
   h = Math.max(h, isl(x, z, AX, AZ, 85, 11 + 1.5 * n2, 0.08) - 0.6);
-  { const d = Math.hypot(x - MX, z - MZ) / MR; if (d < 1.15) h = Math.max(h, MH * Math.pow(Math.max(0, 1 - d), 1.35) * (0.85 + 0.3 * n2) - 4 * sm((d - 0.85) / 0.3)); }
+  { const d = Math.hypot(x - MX, z - MZ) / MR; if (d < 1.15) h = Math.max(h, Math.min(PLAT, MH * Math.pow(Math.max(0, 1 - d), 1.35) * (0.85 + 0.3 * n2)) - 4 * sm((d - 0.85) / 0.3)); }
   return h;
 }
 const MTOP = S(MX, MZ);
@@ -26,7 +26,7 @@ export const T = {
   mast: [0, 14, 0], cups: [0, 15.5, 0], car: [0, 1.5, 24], island: [-30, 4, -40], jack: [34, 5, -26],
   hut: [AX, 13.5, AZ + 6], ice: [AX + 40, 8, AZ + 70], snowS: [AX - 10, 16, AZ + 20],
   hur: [HX, HY + 20, HZ], eye: [HX, HY + 6, HZ],
-  station: [MX, MTOP + 6, MZ], chain: [MX + 2, MTOP + 5, MZ + 5], mtop: [MX, MTOP + 12, MZ], mount: [MX + 40, 50, MZ + 50],
+  station: [MX - 2, MTOP + 2, MZ + 1], chain: [MX - 1, MTOP + 3.4, MZ + 2], mtop: [MX + 4.3, MTOP + 12, MZ - 3.5], mount: [MX + 40, 50, MZ + 50],
   guam: [GX, 6, GZ + 20], gmast: [GX, 13, GZ], palm: [GX - 22, 12, GZ + 10],
 };
 export const ORBITS = {
@@ -49,6 +49,8 @@ export const CAMS = {
   m3a: {pos: [MX + 110, MTOP - 30, MZ + 150], look: [MX, MTOP - 12, MZ], fov: 44},
   m3b: {pos: [MX + 34, MTOP + 4, MZ + 40], look: [MX, MTOP + 3, MZ], fov: 42},
   m3c: {pos: [MX + 26, MTOP + 7, MZ + 26], look: [MX - 1, MTOP + 5, MZ], fov: 42},
+  m3d: {pos: [MX + 22, MTOP + 13, MZ + 16], look: [MX + 4, MTOP + 10, MZ - 3], fov: 42},
+  b1c: {pos: [-30, 9, 50], look: [4, 7, 2], fov: 42},
   g2a: {pos: [GX - 40, 18, GZ + 95], look: [GX, 8, GZ], fov: 44},
   g2b: {pos: [GX - 22, 14, GZ + 34], look: [GX + 2, 11, GZ], fov: 42},
   g2c: {pos: [GX - 13, 13, GZ + 22], look: [GX + 6, 13, GZ], fov: 42},
@@ -131,10 +133,9 @@ export function build(scene, sky) {
   for (let i = 0; i < 7; i++) { const a = i / 7 * Math.PI * 2; const x = AX + Math.cos(a) * 92, z = AZ + Math.sin(a) * 92; add(blob(9 + (i % 3) * 3, 40 + i, 0.25, 1.2, 1, 1.4, 1, 1), i % 2 ? 'iceA' : 'iceB', x, 2, z, {mat: {smooth: false}}); }
 
   // ── ГОРА ВАШИНГТОН: станция, башня, цепи
-  const st = new THREE.Group(); st.position.set(MX, MTOP - 0.3, MZ); st.rotation.y = 0.5; scene.add(st);
+  const st = new THREE.Group(); st.position.set(MX, MTOP + 0.02, MZ); st.rotation.y = 0.5; scene.add(st);
   const stMat = M('st'), stRoof = M('hutR');
   const bw = 9, bd = 6, bh = 3.4;
-  box(bw + 6, 6, bd + 6, 'mrock', 0, -2.9, 0, {parent: st, r: 0.4});
   box(bw, bh, bd, 'st', 0, bh / 2, 0, {parent: st, r: 0.05, material: stMat}); { const r = box(bw + 0.4, 0.3, bd + 0.4, 'hutR', 0, bh + 0.15, 0, {parent: st, r: 0.03}); }
   for (const wx of [-2.6, 0, 2.6]) box(1.1, 1.1, 0.1, 'glassDark', wx, 2, bd / 2 + 0.06, {parent: st, r: 0.02, cast: false});
   cyl(1.3, 1.6, 9, 'st', 5.5, 4.5, -1, {parent: st, seg: 10, material: stMat}); cyl(1.7, 1.7, 0.3, 'hutR', 5.5, 9.1, -1, {parent: st, seg: 10});
@@ -152,6 +153,10 @@ export function build(scene, sky) {
       for (let k = 0; k < 7; k++) { const f = add(blob(1, 70 + k, 0.15, 1, 2.4, 0.18, 0.7, 0), k % 2 ? 'frond' : 'frond2', 0, 0, 0, {parent: new THREE.Group()}); const fg = f.parent; fg.rotation.y = k / 7 * Math.PI * 2; fg.rotation.z = -0.35; f.position.x = 2; top.add(fg); }
       palms.push({b, ph: rr() * 6}); } }
   const GY = S(GX, GZ);
+  box(90, 2.4, 9, 'asph', GX + 5, GY - 0.9, GZ + 30, {r: 0.05, cast: false}); for (let x = -35; x <= 45; x += 10) box(5, 0.06, 0.5, 'line', GX + x, GY + 0.34, GZ + 30, {r: 0.01, cast: false});
+  { const rr = rnd(44); const g = blob(1.4, 9, 0.3, 1.5, 1.2, 0.7, 1.1, 0); const n = 160, im = new THREE.InstancedMesh(g, M('frond'), n); const o = new THREE.Object3D(); let k = 0;
+    for (let i = 0; i < n; i++) { const a2 = rr() * Math.PI * 2, r = 8 + rr() * 58, x = GX + Math.cos(a2) * r, z = GZ + Math.sin(a2) * r; if (Math.abs(z - GZ - 30) < 7 || S(x, z) < 1) continue; o.position.set(x, S(x, z), z); o.scale.setScalar(0.6 + rr() * 0.9); o.rotation.y = rr() * 3; o.updateMatrix(); im.setMatrixAt(k++, o.matrix); }
+    im.count = k; im.castShadow = true; scene.add(im); }
   box(10, 4, 7, 'gbld', GX + 9, GY + 2, GZ - 6, {r: 0.05}); box(10.4, 0.3, 7.4, 'redD', GX + 9, GY + 4.15, GZ - 6, {r: 0.03});
   cyl(0.16, 0.24, 12, 'mast', GX, GY + 6, GZ, {seg: 8});
   const gcups = new THREE.Group(); gcups.position.set(GX, GY + 12.4, GZ); scene.add(gcups); const garms = mkCups(gcups, 1.4);
