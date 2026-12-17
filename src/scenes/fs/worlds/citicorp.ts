@@ -48,7 +48,7 @@ export function build(scene, sky) {
   scene.traverse((o) => { if (o.isDirectionalLight && o.castShadow) { const c = o.shadow.camera; c.left = -90; c.right = 90; c.top = 90; c.bottom = -90; c.far = 500; c.updateProjectionMatrix(); } });
   const K = makeKit(scene, {alu: '#dfe2e0', glassT: '#9fb4c2', concreteC: '#c4bdb1', granite: '#9c948c', steel: '#7d8792', brace: '#b8603e', joint: '#5f6670', plate: '#3e454e',
     pave: '#c8c2b6', asphalt: '#5f6168', grassP: '#8fb65e', backing: '#6f8494', tmdC: '#b3aea4', spring: '#3a3d44', yellow: '#f2c230', red: '#d8432f', spark: '#ffb347',
-    taxi: '#f2c230', storm: '#5c6370', roofT: '#8d8a86', bldA: '#d8cfc0', bldB: '#b9bcc2', bldC: '#c9a487', bldD: '#8f7f78', chrys: '#c9ccd0', lampG: '#7cff9a'});
+    taxi: '#f2c230', storm: '#474d59', roofT: '#8d8a86', bldA: '#d8cfc0', bldB: '#b9bcc2', bldC: '#c9a487', bldD: '#8f7f78', chrys: '#c9ccd0', lampG: '#7cff9a'});
   const {add, box, cyl, tree, cloud, M} = K;
 
   // ── земля, улицы (Лексингтон-авеню спереди, 53-я сбоку)
@@ -158,7 +158,7 @@ export function build(scene, sky) {
   const clouds = [cloud(sky, -80, 120, -240, 10, 51), cloud(sky, 40, 130, -260, 12, 52), cloud(sky, 120, 110, -220, 9, 53), cloud(sky, -160, 125, -270, 11, 54)];
   // ураган: тёмная гряда туч у горизонта, подходит и уходит вправо (в океан)
   const stormM = K.M('storm', {}); const storm = new THREE.Group(); scene.add(storm);
-  for (let i = 0; i < 7; i++) { const g = cloud(storm, -90 + i * 30, 70 + (i % 2) * 10, -260 + (i % 3) * 15, 14 + (i % 3) * 3, 300 + i); g.traverse((o) => { if (o.isMesh) o.material = stormM; }); }
+  for (let i = 0; i < 7; i++) { const g = cloud(storm, -110 + i * 36, 62 + (i % 2) * 12, -240 + (i % 3) * 15, 18 + (i % 3) * 4, 300 + i); g.traverse((o) => { if (o.isMesh) o.material = stormM; }); }
 
   // ── ветер: светлые штрихи; держим позади переднего фасада (z ≤ HW + 1), далеко от камер
   const r2 = rnd(77); const streaks = []; for (let i = 0; i < 30; i++) { const m = box(1, 0.3, 0.3, 'white', 0, 0, 0, {r: 0.05, cast: false}); streaks.push({m, L: 3 + r2() * 5, u0: r2() * 90, y: lerp(14, 66, r2()), s: lerp(-26, 26, r2()), v: 22 + r2() * 12}); }
