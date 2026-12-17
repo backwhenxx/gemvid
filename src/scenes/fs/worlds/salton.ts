@@ -22,7 +22,7 @@ export const T = {
   river: [RX, 5.3, -6], ridge: [RX - 6, 1.5, 0.05], silt: [RX + 1, 1.2, 0.05], basin: [18, -16, 0.05], sea: [44, 0, 0.05],
   canal: [-20, 1.5, ZC], gate: [-26.6, 6.5, ZC], ditch: [-21, 2.0, ZD], breach: [-22, 2.5, ZD], mud: [-19.5, 1.6, ZC],
   lake: [18, -7, -34], rails: [24, -17.4, -16], salt: [12, -16.5, -50], village: [42, -9, -28], fields: [44, -8, -52],
-  trestle: [TX, 4.6, -22], train: [TX, 6.5, -26], rocks: [TX, 1.5, ZD], dry: [RX, 4.3, -10],
+  trestle: [TX, 4.6, -22], flood: [RX, 6, -44], sea2: [-6, 0, 0.1], train: [TX, 6.5, -26], rocks: [TX, 1.5, ZD], dry: [RX, 4.3, -10],
 };
 export const CAMS = {
   wide: {pos: [10, 22, 28], look: [2, -6, -32], fov: 40},
@@ -35,12 +35,14 @@ export const CAMS = {
   flood2: {pos: [2, 18, 2], look: [-16, -1, -27], fov: 40},
   rails: {pos: [36, 2, -4], look: [22, -14, -30], fov: 40},
   village: {pos: [32, 3, -6], look: [36, -11, -32], fov: 40},
+  trestle0: {pos: [6, 12, -2], look: [-18, 2, -28], fov: 40},
   trestle: {pos: [-2, 10, -10], look: [-18, 3, -26], fov: 40},
   train: {pos: [-6, 8, -14], look: [-18, 3.5, -26], fov: 40},
   closed: {pos: [-4, 14, -6], look: [-20, 2, -28], fov: 40},
   lake: {pos: [30, 22, 34], look: [12, -8, -32], fov: 40},
   lake2: {pos: [40, 18, 24], look: [14, -8, -34], fov: 40},
-  end: {pos: [-0.9, 16.5, -2.8], look: [-22, 1.5, -26], fov: 42},
+  end: {pos: [-43.85, 19.5, 0.05], look: [-22, 1.5, -26], fov: 42},
+  ridge2: {pos: [-14, 7, 34], look: [-22, 0, -4], fov: 40},
   cover: {pos: [8, 20, 10], look: [-6, -2, -28], fov: 42},
 };
 export const ORBITS = {
@@ -108,7 +110,7 @@ export function build(scene, sky) {
   const wmat = (c, o = 0.86) => new THREE.MeshStandardMaterial({color: c, transparent: true, opacity: o, roughness: 0.3, depthWrite: false, side: THREE.DoubleSide});
   const rUp = new THREE.Mesh(new THREE.PlaneGeometry(6.6, -ZE - Math.abs(ZD) + 2), wmat('#6a9fc0')); rUp.rotation.x = -Math.PI / 2; rUp.position.set(RX, 5.3, (ZE + ZD - 2) / 2); rUp.renderOrder = 6; scene.add(rUp);
   const rDn = new THREE.Mesh(new THREE.PlaneGeometry(6.6, Math.abs(ZD) + 2), wmat('#6a9fc0')); rDn.rotation.x = -Math.PI / 2; rDn.position.set(RX, 5.3, (ZD + 2) / 2); rDn.renderOrder = 6; scene.add(rDn);
-  const lake = new THREE.Mesh(new THREE.PlaneGeometry(74, -ZE), wmat('#3f92cc', 0.9)); lake.rotation.x = -Math.PI / 2; lake.position.set(21, 0, ZE / 2); lake.renderOrder = 6; scene.add(lake);
+  const lake = new THREE.Mesh(new THREE.PlaneGeometry(74, -ZE), wmat('#3f92cc', 0.9)); lake.material.emissive = new THREE.Color('#1d5f93'); lake.material.emissiveIntensity = 0.35; lake.material.roughness = 0.6; lake.rotation.x = -Math.PI / 2; lake.position.set(21, 0, ZE / 2); lake.renderOrder = 6; scene.add(lake);
   // профиль воды на срезе (z=0.03): река и озеро
   const XS = []; for (let x = -60; x <= 60 + 1e-6; x += 0.3) XS.push(+x.toFixed(2));
   const cutMat = new THREE.MeshBasicMaterial({color: '#4f97cc', transparent: true, opacity: 0.82, depthWrite: false});
@@ -164,6 +166,8 @@ export function build(scene, sky) {
     const tx = 30.5, tz = -36, tyy = ry(tx, tz); for (const [dx, dz] of [[-0.7, -0.7], [0.7, -0.7], [-0.7, 0.7], [0.7, 0.7]]) box(0.2, 4, 0.2, 'woodDark', tx + dx, tyy + 2, tz + dz, {r: 0.02});
     cyl(1.3, 1.3, 2.0, 'barrel', tx, tyy + 5, tz, {seg: 14}); cyl(1.45, 0.2, 0.8, 'roof', tx, tyy + 6.4, tz, {seg: 14});
     [[-12, 'red'], [-20, 'barrel'], [-28, 'red']].forEach(([z, c]) => { const y = ry(24, z) + 0.5; box(1.7, 1.6, 6.2, c, 24, y + 1.0, z, {r: 0.06}); for (const dz of [-2, 2]) for (const s of [-1, 1]) cyl(0.35, 0.35, 0.2, 'tyre', 24 + s * 0.75, y, z + dz, {rot: [0, 0, Math.PI / 2], seg: 10}); }); }
+  // телеграфные столбы вдоль рельсов: торчат из озера
+  for (let z = -4; z > -66; z -= 6.5) { const y = ry(26.4, z); box(0.24, 13.5, 0.24, 'woodDark', 26.4, y + 6.75, z, {r: 0.03}); box(2.0, 0.18, 0.2, 'woodDark', 26.4, y + 12.6, z, {r: 0.02}); for (const s of [-1, 1]) cyl(0.08, 0.08, 0.25, 'white', 26.4 + s * 0.8, y + 12.85, z, {seg: 6}); }
   { // соляной завод: кучи соли, сарай с трубой, вагонетка
     const r = rnd(5); for (let i = 0; i < 6; i++) { const x = 9 + (i % 3) * 3.4 + r(), z = -9 - Math.floor(i / 3) * 4.5 - r(); add(blob(1.5 + r() * 0.5, 40 + i, 0.2, 1.3, 1.3, 0.7, 1.3), 'salt', x, ry(x, z) + 0.3, z); }
     const hx = 19, hz = -18, y = ry(hx, hz); box(4.5, 3, 4, 'woodDark', hx, y + 1.5, hz, {r: 0.04}); box(5.2, 0.25, 4.7, 'roof', hx, y + 3.1, hz, {r: 0.05});
@@ -193,10 +197,10 @@ export function build(scene, sky) {
     box(2.6, 0.25, 0.3, 'woodDark', TX, DY - 1.6, z, {parent: g, r: 0.03}); piles.push(g); }
   const deck = new THREE.Group(); scene.add(deck);
   box(2.8, 0.35, TZ1 - TZ0 + 1, 'wood', TX, DY + 0.1, (TZ0 + TZ1) / 2, {parent: deck, r: 0.04});
-  const emb = []; for (const [z0, z1] of [[-66, TZ0 - 0.4], [TZ1 + 0.4, -4]]) { const L = z1 - z0, zc = (z0 + z1) / 2, gy = Sb(TX, zc);
+  const emb = []; for (const [z0, z1] of [[-112, TZ0 - 0.4], [TZ1 + 0.4, -4]]) { const L = z1 - z0, zc = (z0 + z1) / 2, gy = Sb(TX, zc);
     emb.push(box(5, DY - gy + 1, L, 'gravel', TX, (DY + gy - 1) / 2, zc, {r: 0.4, cast: false})); }
-  for (let z = -66; z < -4; z += 1.1) box(2.0, 0.14, 0.32, 'tie', TX, DY + 0.36, z, {r: 0.02, cast: false, parent: deck});
-  for (const s of [-1, 1]) box(0.16, 0.16, 62, 'rail', TX + s * 0.6, DY + 0.5, -35, {r: 0.02, cast: false, parent: deck});
+  for (let z = -110; z < -4; z += 1.1) box(2.0, 0.14, 0.32, 'tie', TX, DY + 0.36, z, {r: 0.02, cast: false, parent: deck});
+  for (const s of [-1, 1]) box(0.16, 0.16, 106, 'rail', TX + s * 0.6, DY + 0.5, -57, {r: 0.02, cast: false, parent: deck});
   const train = new THREE.Group(); scene.add(train);
   { const L = new THREE.Group(); train.add(L);
     cyl(0.75, 0.75, 4.2, 'loco', 0, 1.6, 0, {parent: L, rot: [Math.PI / 2, 0, 0], seg: 14}); box(2.0, 2.2, 1.8, 'loco', 0, 2.0, 2.8, {parent: L, r: 0.06}); box(2.3, 0.2, 2.1, 'red', 0, 3.15, 2.8, {parent: L, r: 0.03});
@@ -233,7 +237,7 @@ export function build(scene, sky) {
     const fl = q.flow ?? 0, br = st.br, dw = ditchW(br), dd = ditchD(br);
     dRib.m.visible = fl > 0.02 && st.dit > 0.5;
     const x1 = Lq > 0.005 ? Math.min(14, (() => { let x = RX + 2; while (x < 14 && bedLine(x, ZD) - (dd - 1) > lv) x += 0.5; return x + 1.5; })()) : 8;
-    if (dRib.m.visible) dRib.set(dw, dd, lerp(0.35, 1.4, br) * fl, x1, t, 0.25 + 0.5 * rv, -99);
+    if (dRib.m.visible) dRib.set(dw, dd, lerp(0.35, 1.4, br) * fl, x1, t, 0.12 + 0.28 * rv, -99);
     foamM.forEach((m, i) => { const [o1, o2] = m.userData.o, ph = ((t * 0.8 + o1) % 1); const end = i < 8; m.visible = fl > 0.1 && st.dit > 0.5 && br > 0.2;
       const x = end ? x1 - 1 + ph * 2.5 : RX + 3 + ph * 2, z = ZD + (o2 - 0.5) * dw * 1.6; m.position.set(x, (end ? Math.max(lv, bedLine(x, ZD) - (dd - 1)) : rl - 0.3) + 0.3 + ph * 0.4, z); m.scale.setScalar((0.5 + ph * 0.8) * br * fl); });
     // уровень моря

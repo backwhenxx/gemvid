@@ -1,0 +1,797 @@
+{
+ "title": "Река 2 года текла не туда и налила море в пустыне",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "river water flowing",
+   "from": 0,
+   "to": 45,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Река 2 года",
+   "текла",
+   "*не туда*"
+  ],
+  "sub": "и налила море в пустыне",
+  "fs": {
+   "can": 1,
+   "cfl": 0,
+   "silt": 1,
+   "dit": 1,
+   "br": 1,
+   "flow": 1,
+   "dry": 1,
+   "rv": 0.6,
+   "fld": 1,
+   "world": "salton",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3,
+   "L": 0.6
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эта река два года текла не туда.",
+   "props": {
+    "can": 1,
+    "cfl": 0,
+    "silt": 1,
+    "dit": 1,
+    "br": 1,
+    "flow": 1,
+    "dry": 1,
+    "rv": 0.6,
+    "fld": 1,
+    "cont": false,
+    "orbit": "hook",
+    "tod": "day",
+    "L": [
+     0.5,
+     0.6
+    ],
+    "hook": {
+     "lines": [
+      "РЕКА 2 ГОДА",
+      "ТЕКЛА",
+      "*НЕ ТУДА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 120
+    },
+    "sounds": [
+     {
+      "q": "river rapids roaring",
+      "at": 0.02,
+      "volume": 0.14,
+      "len": 2.5
+     }
+    ],
+    "world": "salton"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И налила в пустыне море длиной пятьдесят восемь километров.",
+   "props": {
+    "can": 1,
+    "cfl": 0,
+    "silt": 1,
+    "dit": 1,
+    "br": 1,
+    "flow": 1,
+    "dry": 1,
+    "rv": 0.6,
+    "fld": 1,
+    "cont": false,
+    "cam": [
+     "wide",
+     "wide2"
+    ],
+    "tod": "day",
+    "L": [
+     0.6,
+     0.85
+    ],
+    "banner": "Калифорния, 1905",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "море 58 км",
+      "t": "lake",
+      "dx": 150,
+      "dy": -260,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "world": "salton"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Как? Река Колорадо течёт по насыпи из собственного ила, выше равнины вокруг.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "ridge",
+     "ridge2"
+    ],
+    "tod": "day",
+    "can": 0,
+    "L": 0,
+    "tags": [
+     {
+      "s": "река Колорадо",
+      "t": "river",
+      "dx": 160,
+      "dy": -240,
+      "at": 0.25,
+      "end": 0.62
+     },
+     {
+      "s": "насыпь из ила",
+      "t": "silt",
+      "dx": 170,
+      "dy": -260,
+      "at": 0.62,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "river stream flowing",
+      "at": 0.05,
+      "volume": 0.07,
+      "len": 3
+     }
+    ],
+    "world": "salton"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А рядом впадина ниже уровня моря.",
+   "props": {
+    "cam": [
+     "ridge2",
+     "basin"
+    ],
+    "tod": "day",
+    "can": 0,
+    "L": 0,
+    "sl": [
+     0,
+     1,
+     0.3,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "уровень моря",
+      "t": "sea",
+      "dx": -150,
+      "dy": -230,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "salton"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Фермеры прокопали из реки канал, чтобы поливать пустыню.",
+   "props": {
+    "cam": [
+     "basin",
+     "canal"
+    ],
+    "tod": "day",
+    "sl": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "can": [
+     0,
+     1,
+     0.1,
+     0.55
+    ],
+    "cfl": [
+     0,
+     1,
+     0.45,
+     0.8
+    ],
+    "fld": [
+     0,
+     1,
+     0.55,
+     1
+    ],
+    "L": 0,
+    "tags": [
+     {
+      "s": "канал",
+      "t": "canal",
+      "dx": 150,
+      "dy": -200,
+      "at": 0.5,
+      "end": 1
+     },
+     {
+      "s": "поля",
+      "t": "fields",
+      "dx": -140,
+      "dy": -200,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "shovel digging dirt",
+      "at": 0.1,
+      "volume": 0.08,
+      "len": 2
+     }
+    ],
+    "cont": true,
+    "world": "salton"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Канал забился илом. И рядом прорыли новую канаву. Без заслонки.",
+   "props": {
+    "cam": [
+     "canal",
+     "ditch"
+    ],
+    "tod": "day",
+    "can": 1,
+    "cfl": 1,
+    "fld": 1,
+    "silt": [
+     0,
+     1,
+     0,
+     0.35
+    ],
+    "dit": [
+     0,
+     1,
+     0.4,
+     0.7
+    ],
+    "flow": [
+     0,
+     0.3,
+     0.6,
+     0.9
+    ],
+    "L": 0,
+    "tags": [
+     {
+      "s": "ил",
+      "t": "mud",
+      "dx": 150,
+      "dy": -220,
+      "at": 0.08,
+      "end": 0.42
+     },
+     {
+      "s": "заслонка",
+      "t": "gate",
+      "dx": -150,
+      "dy": -240,
+      "at": 0.42,
+      "end": 1
+     },
+     {
+      "s": "без заслонки!",
+      "t": "ditch",
+      "dx": 170,
+      "dy": 180,
+      "at": 0.78,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "shovel digging dirt",
+      "at": 0.45,
+      "volume": 0.08,
+      "len": 2
+     }
+    ],
+    "cont": true,
+    "world": "salton"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пришли паводки. Вода размыла берег,",
+   "props": {
+    "cam": [
+     "ditch",
+     "flood"
+    ],
+    "tod": "day",
+    "can": 1,
+    "cfl": 1,
+    "fld": 1,
+    "silt": 1,
+    "dit": 1,
+    "rv": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "br": [
+     0,
+     0.5,
+     0.3,
+     1
+    ],
+    "flow": [
+     0.3,
+     1,
+     0,
+     0.5
+    ],
+    "L": 0,
+    "tags": [
+     {
+      "s": "паводок",
+      "t": "flood",
+      "dx": -150,
+      "dy": -220,
+      "at": 0.1,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "flood water rushing",
+      "at": 0.2,
+      "volume": 0.12,
+      "len": 2.5
+     }
+    ],
+    "cont": true,
+    "world": "salton"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и вся река повернула в пустыню.",
+   "props": {
+    "cam": [
+     "flood",
+     "flood2"
+    ],
+    "tod": "day",
+    "can": 1,
+    "cfl": 1,
+    "fld": 1,
+    "silt": 1,
+    "dit": 1,
+    "rv": 1,
+    "br": [
+     0.5,
+     1
+    ],
+    "flow": 1,
+    "dry": [
+     0,
+     1,
+     0,
+     0.8
+    ],
+    "L": [
+     0,
+     0.1,
+     0.4,
+     1
+    ],
+    "tags": [
+     {
+      "s": "русло пересохло",
+      "t": "dry",
+      "dx": -120,
+      "dy": -230,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "salton"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Впадина стала наполняться:",
+   "props": {
+    "can": 1,
+    "cfl": 0,
+    "silt": 1,
+    "dit": 1,
+    "br": 1,
+    "flow": 1,
+    "dry": 1,
+    "rv": 0.8,
+    "fld": 1,
+    "cont": false,
+    "orbit": "mid",
+    "tod": "day",
+    "L": [
+     0.12,
+     0.35
+    ],
+    "sounds": [
+     {
+      "q": "waterfall",
+      "at": 0.05,
+      "volume": 0.1,
+      "len": 2
+     }
+    ],
+    "world": "salton"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "под воду ушли рельсы, соляной завод, посёлок.",
+   "props": {
+    "can": 1,
+    "cfl": 0,
+    "silt": 1,
+    "dit": 1,
+    "br": 1,
+    "flow": 1,
+    "dry": 1,
+    "rv": 0.8,
+    "fld": 1,
+    "cont": false,
+    "cam": [
+     "rails",
+     "village"
+    ],
+    "tod": "day",
+    "L": [
+     0.4,
+     1
+    ],
+    "banner": "1905–1906",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "рельсы",
+      "t": "rails",
+      "dx": -140,
+      "dy": -230,
+      "at": 0.05,
+      "end": 0.38
+     },
+     {
+      "s": "соляной завод",
+      "t": "salt",
+      "dx": 140,
+      "dy": -230,
+      "at": 0.38,
+      "end": 0.68
+     },
+     {
+      "s": "посёлок",
+      "t": "village",
+      "dx": -150,
+      "dy": -240,
+      "at": 0.68,
+      "end": 1
+     }
+    ],
+    "world": "salton"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тогда железная дорога построила мост прямо над прорывом,",
+   "props": {
+    "can": 1,
+    "cfl": 0,
+    "silt": 1,
+    "dit": 1,
+    "br": 1,
+    "flow": 1,
+    "dry": 1,
+    "rv": 0.6,
+    "fld": 1,
+    "cam": [
+     "trestle0",
+     "trestle"
+    ],
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "L": 1,
+    "tre": [
+     0,
+     1,
+     0.25,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "эстакада",
+      "t": "trestle",
+      "dx": 170,
+      "dy": -230,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "hammering wood construction",
+      "at": 0.3,
+      "volume": 0.08,
+      "len": 2
+     }
+    ],
+    "cont": false,
+    "world": "salton"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и три недели поезда без остановки сбрасывали в воду камни.",
+   "props": {
+    "can": 1,
+    "cfl": 0,
+    "silt": 1,
+    "dit": 1,
+    "br": 1,
+    "flow": 1,
+    "dry": 1,
+    "rv": 0.6,
+    "fld": 1,
+    "cam": [
+     "trestle",
+     "train"
+    ],
+    "tod": "golden",
+    "L": 1,
+    "tre": 1,
+    "tr": [
+     0.5,
+     0.9
+    ],
+    "dump": [
+     0,
+     1,
+     0,
+     0.15
+    ],
+    "rock": [
+     0,
+     0.75,
+     0.1,
+     1
+    ],
+    "banner": "3 недели без остановки",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "steam locomotive whistle",
+      "at": 0.05,
+      "volume": 0.08,
+      "len": 2
+     },
+     {
+      "q": "rocks falling into water",
+      "at": 0.4,
+      "volume": 0.12,
+      "len": 2.5
+     }
+    ],
+    "cont": true,
+    "world": "salton"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В феврале тысяча девятьсот седьмого река вернулась в русло.",
+   "props": {
+    "can": 1,
+    "cfl": 0,
+    "silt": 1,
+    "dit": 1,
+    "br": 1,
+    "flow": [
+     1,
+     0,
+     0.3,
+     0.8
+    ],
+    "dry": [
+     1,
+     0,
+     0.4,
+     1
+    ],
+    "rv": [
+     0.6,
+     0
+    ],
+    "fld": 1,
+    "cam": [
+     "train",
+     "closed"
+    ],
+    "tod": "golden",
+    "L": 1,
+    "tre": 1,
+    "tr": [
+     0.9,
+     1
+    ],
+    "dump": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "rock": [
+     0.75,
+     1,
+     0,
+     0.4
+    ],
+    "banner": "7 февраля 1907",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "дамба из камня",
+      "t": "rocks",
+      "dx": 170,
+      "dy": 180,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "salton"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А море осталось.",
+   "props": {
+    "can": 1,
+    "cfl": 0,
+    "silt": 1,
+    "dit": 1,
+    "br": 1,
+    "flow": 0,
+    "dry": 0,
+    "rv": 0,
+    "fld": 1,
+    "L": 1,
+    "tre": 1,
+    "tr": 1,
+    "rock": 1,
+    "cont": false,
+    "orbit": "fin",
+    "tod": "day",
+    "world": "salton"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это до сих пор самое большое озеро Калифорнии.",
+   "props": {
+    "can": 1,
+    "cfl": 0,
+    "silt": 1,
+    "dit": 1,
+    "br": 1,
+    "flow": 0,
+    "dry": 0,
+    "rv": 0,
+    "fld": 1,
+    "L": 1,
+    "tre": 1,
+    "tr": 1,
+    "rock": 1,
+    "cont": false,
+    "cam": [
+     "lake2",
+     "lake"
+    ],
+    "tod": "day",
+    "tags": [
+     {
+      "s": "Солтон-Си",
+      "t": "lake",
+      "dx": 160,
+      "dy": -240,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "banner": "самое большое озеро Калифорнии",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "world": "salton"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Кто виноват: те, кто копал без заслонки, или река, которая течёт выше долины? Подпишись.",
+   "props": {
+    "can": 1,
+    "cfl": 0,
+    "silt": 1,
+    "dit": 1,
+    "br": 1,
+    "flow": 0,
+    "dry": 0,
+    "rv": 0,
+    "fld": 1,
+    "L": 1,
+    "tre": 1,
+    "tr": 1,
+    "rock": 1,
+    "cam": [
+     "lake",
+     "end"
+    ],
+    "tod": "day",
+    "tags": [
+     {
+      "s": "без заслонки?",
+      "t": "ditch",
+      "dx": 170,
+      "dy": 180,
+      "at": 0.15,
+      "end": 0.9
+     },
+     {
+      "s": "река выше долины?",
+      "t": "river",
+      "dx": 170,
+      "dy": -220,
+      "at": 0.45,
+      "end": 0.9
+     }
+    ],
+    "cont": true,
+    "world": "salton"
+   }
+  }
+ ]
+}
