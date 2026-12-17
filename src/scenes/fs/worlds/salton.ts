@@ -202,8 +202,9 @@ export function build(scene, sky) {
   const emb = []; for (const [z0, z1] of [[-112, TZ0 - 0.4], [TZ1 + 0.4, -4]]) { const L = z1 - z0, zc = (z0 + z1) / 2, gy = Sb(TX, zc);
     const sh = new THREE.Shape(); sh.moveTo(-6, -2); sh.lineTo(6, -2); sh.lineTo(1.7, DY + 0.2); sh.lineTo(-1.7, DY + 0.2); sh.closePath();
     emb.push(add(new THREE.ExtrudeGeometry(sh, {depth: L, bevelEnabled: false}), 'sand2', TX, 0, z0, {cast: false})); }
-  for (let z = -110; z < -4; z += 1.1) box(2.0, 0.14, 0.32, 'tie', TX, DY + 0.36, z, {r: 0.02, cast: false, parent: deck});
-  for (const s of [-1, 1]) box(0.16, 0.16, 106, 'rail', TX + s * 0.6, DY + 0.5, -57, {r: 0.02, cast: false, parent: deck});
+  const track = new THREE.Group(); scene.add(track);
+  for (let z = -110; z < -4; z += 1.1) box(2.0, 0.14, 0.32, 'tie', TX, DY + 0.36, z, {r: 0.02, cast: false, parent: z > TZ0 - 0.4 && z < TZ1 + 0.4 ? deck : track});
+  for (const s of [-1, 1]) for (const [z0, z1, g] of [[-110, TZ0 - 0.4, track], [TZ0 - 0.4, TZ1 + 0.4, deck], [TZ1 + 0.4, -4, track]]) box(0.16, 0.16, z1 - z0, 'rail', TX + s * 0.6, DY + 0.5, (z0 + z1) / 2, {r: 0.02, cast: false, parent: g});
   const train = new THREE.Group(); scene.add(train);
   { const L = new THREE.Group(); train.add(L);
     cyl(0.75, 0.75, 4.2, 'loco', 0, 1.6, 0, {parent: L, rot: [Math.PI / 2, 0, 0], seg: 14}); box(2.0, 2.2, 1.8, 'loco', 0, 2.0, 2.8, {parent: L, r: 0.06}); box(2.3, 0.2, 2.1, 'red', 0, 3.15, 2.8, {parent: L, r: 0.03});
@@ -247,10 +248,10 @@ export function build(scene, sky) {
     const sl = q.sl ?? 0; sea.visible = sl > 0.02; sea.children.forEach((m, i) => { m.scale.x = Math.max(0.01, sm(sl * 1.6 - i / sea.children.length * 0.6)); });
     // эстакада
     const tre = q.tre ?? 0; piles.forEach((g, i) => { const s = sm((tre - i / piles.length * 0.6) / 0.4); g.visible = s > 0.01; g.position.y = -(1 - s) * 9; });
-    deck.visible = tre > 0.75; emb.forEach((m) => (m.visible = tre > 0.02));
+    deck.visible = tre > 0.75; emb.forEach((m) => (m.visible = tre > 0.02)); track.visible = tre > 0.02;
     // поезд: едет по эстакаде к −z, останавливается над прорывом
-    const tr = q.tr ?? -1; train.visible = tr > -0.5; const tz = lerp(4, -46, tr);
-    train.position.set(TX, DY + 0.45, tz);
+    const tr = q.tr ?? -1; train.visible = tr > -0.5; const tz = lerp(-120, -11, tr);
+    train.position.set(TX, DY + 0.45, tz); train.rotation.y = Math.PI;
     puffs.forEach((m, i) => { const u = ((t * 0.35 + i / puffs.length) % 1); m.position.set(0.3 * Math.sin(i * 2 + t), 3.4 + u * 3.2, -1.4 + u * u * 4.5); m.scale.setScalar(0.5 + u * 1.6); m.visible = u < 0.92; });
     // камни: падают с эстакады в поток, дамба растёт
     const dump = q.dump ?? 0, rock = q.rock ?? 0;
