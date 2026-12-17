@@ -1,0 +1,636 @@
+{
+ "title": "Из озера торчит колокольня. Под водой — деревня",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "mountain lake wind",
+   "from": 0,
+   "to": 75,
+   "volume": 0.015
+  },
+  {
+   "q": "lake water lapping",
+   "from": 0,
+   "to": 75,
+   "volume": 0.01
+  }
+ ],
+ "cover": {
+  "lines": [
+   "ПОД ОЗЕРОМ",
+   "*ДЕРЕВНЯ*"
+  ],
+  "sub": "торчит только колокольня",
+  "fs": {
+   "w": 1,
+   "dam": 1,
+   "demo": 1,
+   "bell": 0,
+   "nv": 1,
+   "flow": 1,
+   "ice": 0,
+   "trail": 0,
+   "world": "kuron",
+   "tod": "golden",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Из озера торчит колокольня.",
+   "props": {
+    "w": 1,
+    "dam": 1,
+    "demo": 1,
+    "bell": 0,
+    "nv": 1,
+    "flow": 1,
+    "ice": 0,
+    "trail": 0,
+    "world": "kuron",
+    "cont": false,
+    "orbit": "hook",
+    "tod": "golden",
+    "hook": {
+     "lines": [
+      "ИЗ ОЗЕРА",
+      "ТОРЧИТ *КОЛОКОЛЬНЯ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 92
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А под водой — целая деревня.",
+   "props": {
+    "w": 1,
+    "dam": 1,
+    "demo": 1,
+    "bell": 0,
+    "nv": 1,
+    "flow": 1,
+    "ice": 0,
+    "trail": 0,
+    "world": "kuron",
+    "cont": false,
+    "cam": [
+     "cut",
+     "cut2"
+    ],
+    "tod": "golden",
+    "tags": [
+     {
+      "s": "фундаменты домов",
+      "t": "found",
+      "dx": -140,
+      "dy": -200,
+      "at": 0.3,
+      "end": 0.98
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Италия, Альпы. До пятидесятого года здесь стояла деревня Курон.",
+   "props": {
+    "w": [
+     1,
+     0,
+     0.05,
+     0.6
+    ],
+    "dam": [
+     1,
+     0,
+     0.1,
+     0.6
+    ],
+    "demo": [
+     1,
+     0,
+     0.25,
+     0.85
+    ],
+    "bell": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "nv": [
+     1,
+     0,
+     0.1,
+     0.5
+    ],
+    "flow": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "ice": 0,
+    "trail": 0,
+    "world": "kuron",
+    "cont": true,
+    "cam": [
+     "cut2",
+     "wide"
+    ],
+    "tod": [
+     "golden",
+     "day"
+    ],
+    "banner": "Курон · Италия · до 1950",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "water draining",
+      "at": 0.05,
+      "volume": 0.04,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сто шестьдесят три дома, поля и церковь четырнадцатого века.",
+   "props": {
+    "w": 0,
+    "dam": 0,
+    "demo": 0,
+    "bell": 1,
+    "nv": 0,
+    "flow": 0,
+    "ice": 0,
+    "trail": 0,
+    "world": "kuron",
+    "cont": true,
+    "cam": [
+     "wide",
+     "church"
+    ],
+    "tod": "day",
+    "banner": "163 дома · 523 га полей",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "церковь XIV века",
+      "t": "church",
+      "dx": 140,
+      "dy": -220,
+      "at": 0.55,
+      "end": 0.98
+     }
+    ],
+    "sounds": [
+     {
+      "q": "church bell",
+      "at": 0.6,
+      "volume": 0.03,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Рядом — два маленьких озера. Энергетикам этого было мало.",
+   "props": {
+    "w": 0,
+    "dam": 0,
+    "demo": 0,
+    "bell": 1,
+    "nv": 0,
+    "flow": 0,
+    "ice": 0,
+    "trail": 0,
+    "world": "kuron",
+    "cont": true,
+    "cam": [
+     "church",
+     "lakes"
+    ],
+    "tod": "day",
+    "tags": [
+     {
+      "s": "два озера",
+      "t": "lake1",
+      "dx": 120,
+      "dy": -200,
+      "at": 0.35,
+      "end": 0.98
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В конце долины подняли плотину: из двух озёр — одно большое.",
+   "props": {
+    "w": 0,
+    "dam": [
+     0,
+     1,
+     0.15,
+     0.75
+    ],
+    "demo": 0,
+    "bell": 1,
+    "nv": 0,
+    "flow": 0,
+    "ice": 0,
+    "trail": 0,
+    "world": "kuron",
+    "cont": true,
+    "cam": [
+     "lakes",
+     "dam"
+    ],
+    "tod": "day",
+    "banner": "плотина · 1950",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "плотина",
+      "t": "dam",
+      "dx": -120,
+      "dy": -200,
+      "at": 0.7,
+      "end": 0.98
+     }
+    ],
+    "sounds": [
+     {
+      "q": "construction machinery",
+      "at": 0.1,
+      "volume": 0.03,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода по тоннелю уходит вниз, к турбинам. Озеро — это батарейка.",
+   "props": {
+    "w": 0,
+    "dam": 1,
+    "demo": 0,
+    "bell": 1,
+    "nv": 0,
+    "flow": [
+     0,
+     1,
+     0.3,
+     0.8
+    ],
+    "ice": 0,
+    "trail": 0,
+    "world": "kuron",
+    "cont": true,
+    "cam": [
+     "dam",
+     "station"
+    ],
+    "tod": "day",
+    "banner": "озеро → тоннель → турбины",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "ГЭС",
+      "t": "station",
+      "dx": -120,
+      "dy": -220,
+      "at": 0.5,
+      "end": 0.98
+     }
+    ],
+    "sounds": [
+     {
+      "q": "electric hum",
+      "at": 0.45,
+      "volume": 0.03,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Летом пятидесятого все дома взорвали. С церкви сняли колокола и снесли её.",
+   "props": {
+    "w": 0,
+    "dam": 1,
+    "demo": [
+     0,
+     1,
+     0.2,
+     0.95
+    ],
+    "bell": [
+     1,
+     0,
+     0.5,
+     0.7
+    ],
+    "nv": 0,
+    "flow": 1,
+    "ice": 0,
+    "trail": 0,
+    "world": "kuron",
+    "cont": true,
+    "cam": [
+     "station",
+     "vil"
+    ],
+    "tod": "day",
+    "banner": "лето 1950",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "distant explosion",
+      "at": 0.25,
+      "volume": 0.05,
+      "len": 1.5
+     },
+     {
+      "q": "building collapse rubble",
+      "at": 0.5,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А колокольню оставили — как памятник. Вода поднялась выше крыш.",
+   "props": {
+    "w": [
+     0,
+     1,
+     0.2,
+     0.95
+    ],
+    "dam": 1,
+    "demo": 1,
+    "bell": 0,
+    "nv": 0,
+    "flow": 1,
+    "ice": 0,
+    "trail": 0,
+    "world": "kuron",
+    "cont": false,
+    "orbit": "mid",
+    "tod": "day",
+    "banner": "осталась только башня",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "water flowing river",
+      "at": 0.2,
+      "volume": 0.04,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Около тысячи человек переехали.",
+   "props": {
+    "w": 1,
+    "dam": 1,
+    "demo": 1,
+    "bell": 0,
+    "nv": [
+     0,
+     1,
+     0.15,
+     0.9
+    ],
+    "flow": 1,
+    "ice": 0,
+    "trail": 0,
+    "world": "kuron",
+    "cont": true,
+    "cam": [
+     "midEnd",
+     "newv"
+    ],
+    "tod": "day",
+    "banner": "около 1000 жителей",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "новый Курон",
+      "t": "newv",
+      "dx": 140,
+      "dy": -200,
+      "at": 0.5,
+      "end": 0.98
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Зимой озеро замерзает, и к башне ходят прямо по льду.",
+   "props": {
+    "w": 1,
+    "dam": 1,
+    "demo": 1,
+    "bell": 0,
+    "nv": 1,
+    "flow": 1,
+    "ice": [
+     0,
+     1,
+     0,
+     0.55
+    ],
+    "trail": [
+     0,
+     1,
+     0.4,
+     1
+    ],
+    "world": "kuron",
+    "cont": true,
+    "cam": [
+     "newv",
+     "ice"
+    ],
+    "tod": [
+     "day",
+     "morning"
+    ],
+    "sounds": [
+     {
+      "q": "ice cracking",
+      "at": 0.15,
+      "volume": 0.03,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Говорят, подо льдом бывает слышен звон. Но колоколов там нет с пятидесятого.",
+   "props": {
+    "w": 1,
+    "dam": 1,
+    "demo": 1,
+    "bell": 0,
+    "nv": 1,
+    "flow": 1,
+    "ice": 1,
+    "trail": 1,
+    "world": "kuron",
+    "cont": true,
+    "cam": [
+     "ice",
+     "bel"
+    ],
+    "tod": "morning",
+    "banner": "колокола сняли 18.07.1950",
+    "bannerAt": 0.55,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "church bell single",
+      "at": 0.1,
+      "volume": 0.03,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А в двадцать первом году озеро частично спустили — и показались ступени и стены домов.",
+   "props": {
+    "w": [
+     1,
+     0.03,
+     0.2,
+     0.85
+    ],
+    "dam": 1,
+    "demo": 1,
+    "bell": 0,
+    "nv": 1,
+    "flow": 1,
+    "ice": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "trail": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "world": "kuron",
+    "cont": true,
+    "cam": [
+     "bel",
+     "drain"
+    ],
+    "tod": [
+     "morning",
+     "day"
+    ],
+    "banner": "2021: озеро спустили",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "ступени",
+      "t": "found",
+      "dx": -140,
+      "dy": -200,
+      "at": 0.75,
+      "end": 0.98
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Утопить деревню ради света — правильно? Или плотину надо было ставить в другом месте? Пишите.",
+   "props": {
+    "w": [
+     0.03,
+     1,
+     0.1,
+     0.7
+    ],
+    "dam": 1,
+    "demo": 1,
+    "bell": 0,
+    "nv": 1,
+    "flow": 1,
+    "ice": 0,
+    "trail": 0,
+    "world": "kuron",
+    "cont": true,
+    "cam": [
+     "drain",
+     "flood"
+    ],
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "banner": "свет или деревня?",
+    "bannerAt": 0.15,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. А колокольня так и стоит посреди озера.",
+   "props": {
+    "w": 1,
+    "dam": 1,
+    "demo": 1,
+    "bell": 0,
+    "nv": 1,
+    "flow": 1,
+    "ice": 0,
+    "trail": 0,
+    "world": "kuron",
+    "cont": false,
+    "orbit": "fin",
+    "tod": "golden"
+   }
+  }
+ ]
+}
