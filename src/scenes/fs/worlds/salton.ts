@@ -21,7 +21,7 @@ const LW = (L) => lerp(-19.6, -8.5, L);
 export const T = {
   river: [RX, 5.3, -6], ridge: [RX - 6, 1.5, 0.05], silt: [RX + 1, 1.2, 0.05], basin: [18, -16, 0.05], sea: [44, 0, 0.05],
   canal: [-20, 1.5, ZC], gate: [-26.6, 6.5, ZC], ditch: [-21, 2.0, ZD], breach: [-22, 2.5, ZD], mud: [-19.5, 1.6, ZC],
-  lake: [18, -7, -34], rails: [24, -17.4, -16], salt: [12, -16.5, -50], village: [42, -9, -28], fields: [44, -8, -52],
+  lake: [18, -7, -34], rails: [26.4, -6, -14], salt: [12, -16.5, -50], village: [42, -9, -28], fields: [44, -8, -52],
   trestle: [TX, 4.6, -22], flood: [RX, 6, -44], sea2: [-6, 0, 0.1], train: [TX, 6.5, -26], rocks: [TX, 1.5, ZD], dry: [RX, 4.3, -10],
 };
 export const CAMS = {
@@ -29,6 +29,8 @@ export const CAMS = {
   wide2: {pos: [24, 20, 22], look: [8, -9, -34], fov: 40},
   ridge: {pos: [-22, 6, 30], look: [-26, 1.5, -4], fov: 40},
   basin: {pos: [12, 4, 46], look: [14, -9, -6], fov: 40},
+  canal0: {pos: [-2, 15, -10], look: [-18, 1, -40], fov: 40},
+  shore: {pos: [58, 7, -10], look: [26, -7, -40], fov: 40},
   canal: {pos: [-6, 16, -6], look: [-22, 2, -32], fov: 40},
   ditch: {pos: [-10, 12, -12], look: [-22, 2.5, -30], fov: 40},
   flood: {pos: [-4, 15, -8], look: [-20, 1, -28], fov: 40},
@@ -39,7 +41,7 @@ export const CAMS = {
   trestle: {pos: [-2, 10, -10], look: [-18, 3, -26], fov: 40},
   train: {pos: [-6, 8, -14], look: [-18, 3.5, -26], fov: 40},
   closed: {pos: [-4, 14, -6], look: [-20, 2, -28], fov: 40},
-  lake: {pos: [30, 22, 34], look: [12, -8, -32], fov: 40},
+  lake: {pos: [38, 15, 8], look: [-2, -4, -32], fov: 40},
   lake2: {pos: [40, 18, 24], look: [14, -8, -34], fov: 40},
   end: {pos: [-43.85, 19.5, 0.05], look: [-22, 1.5, -26], fov: 42},
   ridge2: {pos: [-14, 7, 34], look: [-22, 0, -4], fov: 40},
@@ -48,7 +50,7 @@ export const CAMS = {
 export const ORBITS = {
   hook: {c: [-22, 1.5, -26], r: [34, 28], h: [18, 15], a: [-40, 50], fov: 42},
   mid: {c: [16, -10, -34], r: [46, 40], h: [24, 18], a: [60, -30], fov: 42},
-  fin: {c: [10, -8, -32], r: [48, 52], h: [22, 26], a: [-50, 30], fov: 42},
+  fin: {c: [-4, -4, -30], r: [44, 48], h: [20, 22], a: [70, 20], fov: 42},
 };
 
 export function build(scene, sky) {
@@ -198,7 +200,8 @@ export function build(scene, sky) {
   const deck = new THREE.Group(); scene.add(deck);
   box(2.8, 0.35, TZ1 - TZ0 + 1, 'wood', TX, DY + 0.1, (TZ0 + TZ1) / 2, {parent: deck, r: 0.04});
   const emb = []; for (const [z0, z1] of [[-112, TZ0 - 0.4], [TZ1 + 0.4, -4]]) { const L = z1 - z0, zc = (z0 + z1) / 2, gy = Sb(TX, zc);
-    emb.push(box(5, DY - gy + 1, L, 'gravel', TX, (DY + gy - 1) / 2, zc, {r: 0.4, cast: false})); }
+    const sh = new THREE.Shape(); sh.moveTo(-6, -2); sh.lineTo(6, -2); sh.lineTo(1.7, DY + 0.2); sh.lineTo(-1.7, DY + 0.2); sh.closePath();
+    emb.push(add(new THREE.ExtrudeGeometry(sh, {depth: L, bevelEnabled: false}), 'sand2', TX, 0, z0, {cast: false})); }
   for (let z = -110; z < -4; z += 1.1) box(2.0, 0.14, 0.32, 'tie', TX, DY + 0.36, z, {r: 0.02, cast: false, parent: deck});
   for (const s of [-1, 1]) box(0.16, 0.16, 106, 'rail', TX + s * 0.6, DY + 0.5, -57, {r: 0.02, cast: false, parent: deck});
   const train = new THREE.Group(); scene.add(train);
