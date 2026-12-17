@@ -1,0 +1,841 @@
+{
+ "title": "Молния длиной 829 км. Топ-5 рекордов молний",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "thunderstorm rain",
+   "from": 0,
+   "to": 66,
+   "volume": 0.045
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Молния",
+   "*длиной 829 км*"
+  ],
+  "sub": "Топ-5 рекордов молний",
+  "fs": {
+   "mega": 1,
+   "megaOp": 1,
+   "ruler": 1,
+   "many": 0,
+   "px": -999,
+   "pbolt": 0,
+   "pcur": 0,
+   "pexit": 0,
+   "fbolt": 0,
+   "fhot": 0,
+   "fglass": 1,
+   "long": 0,
+   "longOp": 1,
+   "tbolt": 0,
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "world": "molnii",
+   "tod": "storm",
+   "post": {
+    "bloom": 0.25
+   }
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Молния длиной восемьсот двадцать девять километров.",
+   "props": {
+    "world": "molnii",
+    "tod": "storm",
+    "post": {
+     "bloom": 0.25
+    },
+    "mega": [
+     0.2,
+     1,
+     0,
+     0.55
+    ],
+    "megaOp": 1,
+    "ruler": 0,
+    "many": 0,
+    "px": -999,
+    "pbolt": 0,
+    "pcur": 0,
+    "pexit": 0,
+    "fbolt": 0,
+    "fhot": 0,
+    "fglass": 0,
+    "long": 0,
+    "longOp": 1,
+    "tbolt": 0,
+    "cont": false,
+    "orbit": "hook",
+    "hook": {
+     "lines": [
+      "МОЛНИЯ",
+      "ДЛИНОЙ *829 КМ*"
+     ],
+     "y": 300
+    },
+    "sounds": [
+     {
+      "q": "thunder crack",
+      "at": 0.08,
+      "volume": 0.14,
+      "len": 2.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это первое место. Топ-пять рекордов — с пятого.",
+   "props": {
+    "world": "molnii",
+    "tod": "storm",
+    "post": {
+     "bloom": 0.25
+    },
+    "mega": 1,
+    "megaOp": [
+     1,
+     0,
+     0.35,
+     0.9
+    ],
+    "ruler": 0,
+    "many": 0,
+    "px": -999,
+    "pbolt": 0,
+    "pcur": 0,
+    "pexit": 0,
+    "fbolt": 0,
+    "fhot": 0,
+    "fglass": 0,
+    "long": 0,
+    "longOp": 1,
+    "tbolt": 0,
+    "cont": false,
+    "cam": [
+     "wide",
+     "wideB"
+    ],
+    "banner": "топ-5\nрекордов молний",
+    "bannerAt": 0.3,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "№1 — 829 км",
+      "t": "mega",
+      "dx": -60,
+      "dy": -260,
+      "at": 0.05,
+      "end": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пятое. Озеро Маракайбо, Венесуэла. Грозы тут почти каждую ночь: около двухсот тридцати вспышек на квадратный километр за год.",
+   "props": {
+    "world": "molnii",
+    "tod": "storm",
+    "post": {
+     "bloom": 0.25
+    },
+    "mega": 0,
+    "megaOp": 1,
+    "ruler": 0,
+    "many": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "px": -999,
+    "pbolt": 0,
+    "pcur": 0,
+    "pexit": 0,
+    "fbolt": 0,
+    "fhot": 0,
+    "fglass": 0,
+    "long": 0,
+    "longOp": 1,
+    "tbolt": 0,
+    "cont": true,
+    "cam": [
+     "wideB",
+     "st5b"
+    ],
+    "camDur": 0.3,
+    "rank": 5,
+    "rankTitle": "Озеро Маракайбо, Венесуэла",
+    "rankAt": 0.06,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "дома на сваях",
+      "t": "huts",
+      "dx": 40,
+      "dy": -260,
+      "at": 0.35,
+      "end": 0.62
+     },
+     {
+      "s": "нефтевышки",
+      "t": "rig",
+      "dx": -120,
+      "dy": -300,
+      "at": 0.45,
+      "end": 0.7
+     },
+     {
+      "s": "около 230 вспышек\nна км² за год",
+      "t": "boltL",
+      "dx": -40,
+      "dy": -360,
+      "at": 0.68,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "distant thunder",
+      "at": 0.35,
+      "volume": 0.1,
+      "len": 3
+     },
+     {
+      "q": "thunder crack",
+      "at": 0.7,
+      "volume": 0.08,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Четвёртое — самолёт.",
+   "props": {
+    "world": "molnii",
+    "tod": "storm",
+    "post": {
+     "bloom": 0.25
+    },
+    "mega": 0,
+    "megaOp": 1,
+    "ruler": 0,
+    "many": 1,
+    "px": -70,
+    "pbolt": 0,
+    "pcur": 0,
+    "pexit": 0,
+    "fbolt": 0,
+    "fhot": 0,
+    "fglass": 0,
+    "long": 0,
+    "longOp": 1,
+    "tbolt": 0,
+    "cont": true,
+    "cam": [
+     "st5b",
+     "pA"
+    ],
+    "rank": 4,
+    "rankTitle": "Самолёт в грозу",
+    "rankAt": 0.1,
+    "rankOut": true,
+    "sounds": [
+     {
+      "q": "jet airplane flyby",
+      "at": 0.1,
+      "volume": 0.1,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В каждый лайнер молния бьёт примерно раз в год. Ток бежит по обшивке и уходит с хвоста.",
+   "props": {
+    "world": "molnii",
+    "tod": "storm",
+    "post": {
+     "bloom": 0.25
+    },
+    "mega": 0,
+    "megaOp": 1,
+    "ruler": 0,
+    "many": 0,
+    "px": [
+     -70,
+     70
+    ],
+    "pbolt": [
+     0,
+     1,
+     0.12,
+     0.22
+    ],
+    "pcur": [
+     0,
+     1,
+     0.52,
+     0.82
+    ],
+    "pexit": [
+     0,
+     1,
+     0.8,
+     0.92
+    ],
+    "fbolt": 0,
+    "fhot": 0,
+    "fglass": 0,
+    "long": 0,
+    "longOp": 1,
+    "tbolt": 0,
+    "cont": true,
+    "cam": [
+     "pA",
+     "pB"
+    ],
+    "tags": [
+     {
+      "s": "примерно раз в год",
+      "t": "nose",
+      "dx": 40,
+      "dy": -330,
+      "at": 0.2,
+      "end": 0.5
+     },
+     {
+      "s": "ток по обшивке",
+      "t": "plane",
+      "dx": -60,
+      "dy": -280,
+      "at": 0.55,
+      "end": 0.8
+     },
+     {
+      "s": "выход с хвоста",
+      "t": "tail",
+      "dx": -120,
+      "dy": 260,
+      "at": 0.82,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "thunder crack",
+      "at": 0.13,
+      "volume": 0.13,
+      "len": 2.2
+     },
+     {
+      "q": "electric zap",
+      "at": 0.82,
+      "volume": 0.08,
+      "len": 1.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Третье — жар. Канал нагревается до тридцати тысяч градусов. В пять раз горячее поверхности Солнца.",
+   "props": {
+    "world": "molnii",
+    "tod": "storm",
+    "post": {
+     "bloom": 0.25
+    },
+    "mega": 0,
+    "megaOp": 1,
+    "ruler": 0,
+    "many": 0,
+    "px": [
+     70,
+     260,
+     0,
+     0.5
+    ],
+    "pbolt": 0,
+    "pcur": 0,
+    "pexit": 0,
+    "fbolt": [
+     0,
+     1,
+     0.42,
+     0.5
+    ],
+    "fhot": [
+     0,
+     1,
+     0.45,
+     0.75
+    ],
+    "fglass": 0,
+    "long": 0,
+    "longOp": 1,
+    "tbolt": 0,
+    "cont": true,
+    "cam": [
+     "pB",
+     "q3a"
+    ],
+    "camDur": 0.4,
+    "rank": 3,
+    "rankTitle": "Жар канала молнии",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "30 000 °C",
+      "t": "qbolt",
+      "dx": 60,
+      "dy": -260,
+      "at": 0.55,
+      "end": 1
+     },
+     {
+      "s": "в 5 раз горячее\nповерхности Солнца",
+      "t": "qtop",
+      "dx": -80,
+      "dy": -430,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "thunder crack",
+      "at": 0.43,
+      "volume": 0.15,
+      "len": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Песок под ударом плавится в стекло — вот такой корень. Это фульгурит.",
+   "props": {
+    "world": "molnii",
+    "tod": "storm",
+    "post": {
+     "bloom": 0.25
+    },
+    "mega": 0,
+    "megaOp": 1,
+    "ruler": 0,
+    "many": 0,
+    "px": -999,
+    "pbolt": 0,
+    "pcur": 0,
+    "pexit": 0,
+    "fbolt": 1,
+    "fhot": [
+     1,
+     0.15,
+     0.2,
+     1
+    ],
+    "fglass": [
+     0,
+     1,
+     0.05,
+     0.65
+    ],
+    "long": 0,
+    "longOp": 1,
+    "tbolt": 0,
+    "cont": false,
+    "orbit": "mid",
+    "tags": [
+     {
+      "s": "песок",
+      "t": "sand",
+      "dx": -40,
+      "dy": -220,
+      "at": 0.2,
+      "end": 0.55
+     },
+     {
+      "s": "фульгурит —\nстекло из песка",
+      "t": "glass",
+      "dx": 90,
+      "dy": -300,
+      "at": 0.62,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "fire crackling",
+      "at": 0.05,
+      "volume": 0.08,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Второе — самая долгая вспышка.",
+   "props": {
+    "world": "molnii",
+    "tod": "storm",
+    "post": {
+     "bloom": 0.25
+    },
+    "mega": 0,
+    "megaOp": 1,
+    "ruler": 0,
+    "many": 0,
+    "px": -999,
+    "pbolt": 0,
+    "pcur": 0,
+    "pexit": 0,
+    "fbolt": 0,
+    "fhot": 0,
+    "fglass": 1,
+    "long": [
+     0,
+     0.2,
+     0.3,
+     1
+    ],
+    "longOp": 1,
+    "tbolt": 0,
+    "cont": true,
+    "cam": [
+     "midEnd",
+     "st2a"
+    ],
+    "rank": 2,
+    "rankTitle": "17 секунд, Уругвай и Аргентина",
+    "rankAt": 0.1,
+    "rankOut": true,
+    "sounds": [
+     {
+      "q": "rolling thunder",
+      "at": 0.3,
+      "volume": 0.1,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Семнадцать секунд над Уругваем и Аргентиной. Обычная — меньше секунды.",
+   "props": {
+    "world": "molnii",
+    "tod": "storm",
+    "post": {
+     "bloom": 0.25
+    },
+    "mega": 0,
+    "megaOp": 1,
+    "ruler": 0,
+    "many": 0,
+    "px": -999,
+    "pbolt": 0,
+    "pcur": 0,
+    "pexit": 0,
+    "fbolt": 0,
+    "fhot": 0,
+    "fglass": 1,
+    "long": [
+     0.2,
+     1
+    ],
+    "longOp": 1,
+    "tbolt": 0,
+    "cont": true,
+    "cam": [
+     "st2a",
+     "st2b"
+    ],
+    "tags": [
+     {
+      "s": "17 секунд",
+      "t": "long",
+      "dx": -60,
+      "dy": -280,
+      "at": 0.15,
+      "end": 0.6
+     },
+     {
+      "s": "обычная — меньше 1 с",
+      "t": "longL",
+      "dx": -40,
+      "dy": -260,
+      "at": 0.68,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "rolling thunder",
+      "at": 0.2,
+      "volume": 0.1,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Первое. Две тысячи семнадцатый год: одна вспышка прошла от Техаса почти до Канзас-Сити.",
+   "props": {
+    "world": "molnii",
+    "tod": "storm",
+    "post": {
+     "bloom": 0.25
+    },
+    "mega": [
+     0,
+     1,
+     0.2,
+     0.9
+    ],
+    "megaOp": 1,
+    "ruler": 0,
+    "many": 0,
+    "px": -999,
+    "pbolt": 0,
+    "pcur": 0,
+    "pexit": 0,
+    "fbolt": 0,
+    "fhot": 0,
+    "fglass": 1,
+    "long": 1,
+    "longOp": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "tbolt": 0,
+    "cont": true,
+    "cam": [
+     "st2b",
+     "st1a"
+    ],
+    "camDur": 0.6,
+    "rank": 1,
+    "rankTitle": "Мегавспышка, США, 2017",
+    "rankAt": 0.06,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "Техас",
+      "t": "mega",
+      "dx": -80,
+      "dy": 220,
+      "at": 0.5,
+      "end": 1
+     },
+     {
+      "s": "Канзас-Сити",
+      "t": "megaFar",
+      "dx": 40,
+      "dy": -240,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "thunder rumble",
+      "at": 0.2,
+      "volume": 0.13,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Длиннее, чем от Москвы до Питера.",
+   "props": {
+    "world": "molnii",
+    "tod": "storm",
+    "post": {
+     "bloom": 0.25
+    },
+    "mega": 1,
+    "megaOp": 1,
+    "ruler": [
+     0,
+     1,
+     0.05,
+     0.75
+    ],
+    "many": 0,
+    "px": -999,
+    "pbolt": 0,
+    "pcur": 0,
+    "pexit": 0,
+    "fbolt": 0,
+    "fhot": 0,
+    "fglass": 1,
+    "long": 0,
+    "longOp": 1,
+    "tbolt": 0,
+    "cont": true,
+    "cam": [
+     "st1a",
+     "st1b"
+    ],
+    "tags": [
+     {
+      "s": "829 км",
+      "t": "rulerM",
+      "dx": 60,
+      "dy": 200,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "banner": "Москва — Питер\nпо прямой: около 630 км",
+    "bannerAt": 0.35,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А где бы вы переждали грозу в поле: в машине, под деревом или лёжа на земле? Пишите.",
+   "props": {
+    "world": "molnii",
+    "tod": "storm",
+    "post": {
+     "bloom": 0.25
+    },
+    "mega": 1,
+    "megaOp": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "ruler": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "many": 0,
+    "px": -999,
+    "pbolt": 0,
+    "pcur": 0,
+    "pexit": 0,
+    "fbolt": 0,
+    "fhot": 0,
+    "fglass": 1,
+    "long": 0,
+    "longOp": 1,
+    "tbolt": [
+     0,
+     1,
+     0.55,
+     0.62
+    ],
+    "cont": true,
+    "cam": [
+     "st1b",
+     "qa"
+    ],
+    "camDur": 0.38,
+    "tags": [
+     {
+      "s": "в машине?",
+      "t": "car",
+      "dx": -120,
+      "dy": -240,
+      "at": 0.4,
+      "end": 1
+     },
+     {
+      "s": "под деревом?",
+      "t": "tree",
+      "dx": 60,
+      "dy": -320,
+      "at": 0.55,
+      "end": 1
+     },
+     {
+      "s": "лёжа в поле?",
+      "t": "field",
+      "dx": 40,
+      "dy": 200,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "thunder crack",
+      "at": 0.56,
+      "volume": 0.14,
+      "len": 2.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. А над горизонтом снова молния — восемьсот двадцать девять километров.",
+   "props": {
+    "world": "molnii",
+    "tod": "storm",
+    "post": {
+     "bloom": 0.25
+    },
+    "mega": [
+     0,
+     1,
+     0.3,
+     0.85
+    ],
+    "megaOp": 1,
+    "ruler": 0,
+    "many": 0,
+    "px": -999,
+    "pbolt": 0,
+    "pcur": 0,
+    "pexit": 0,
+    "fbolt": 0,
+    "fhot": 0,
+    "fglass": 1,
+    "long": 0,
+    "longOp": 1,
+    "tbolt": 0,
+    "cont": false,
+    "orbit": "fin",
+    "sounds": [
+     {
+      "q": "thunder crack",
+      "at": 0.32,
+      "volume": 0.13,
+      "len": 2.6
+     }
+    ]
+   }
+  }
+ ]
+}
