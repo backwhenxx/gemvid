@@ -33,31 +33,31 @@ export const T = {
   car: [-6, 2, 2], tree: [TREE[0], 9, TREE[1]], field: [-30, 1, 30],
 };
 export const ORBITS = {
-  hook: {c: [20, 150, -170], r: [250, 215], h: [-118, -110], a: [-38, 28], fov: 44},
+  hook: {c: [20, 118, -170], r: [250, 215], h: [-86, -78], a: [-38, 28], fov: 44},
   mid: {c: [FX, 8, QZ1], r: [34, 27], h: [9, 5], a: [-48, 34], fov: 42},
-  fin: {c: [20, 150, -170], r: [215, 250], h: [-110, -118], a: [28, -38], fov: 44},
+  fin: {c: [20, 118, -170], r: [215, 250], h: [-78, -86], a: [28, -38], fov: 44},
 };
 const oEnd = (o) => { const a = o.a[1] * Math.PI / 180; return {pos: [o.c[0] + o.r[1] * Math.sin(a), o.c[1] + o.h[1], o.c[2] + o.r[1] * Math.cos(a)], look: [...o.c], fov: o.fov}; };
 const oStart = (o) => { const a = o.a[0] * Math.PI / 180; return {pos: [o.c[0] + o.r[0] * Math.sin(a), o.c[1] + o.h[0], o.c[2] + o.r[0] * Math.cos(a)], look: [...o.c], fov: o.fov}; };
 // самолёт: камера сзади-сбоку, едет вместе с ним (та же кривая, что и px)
-const pc = (x) => ({pos: [x - 58, PY - 22, PZ + 66], look: [x + 2, PY + 6, PZ], fov: 42});
+const pc = (x) => ({pos: [x - 44, PY - 15, PZ + 50], look: [x + 2, PY + 6, PZ], fov: 42});
 export const CAMS = {
   hookEnd: oEnd(ORBITS.hook), midEnd: oEnd(ORBITS.mid), midStart: oStart(ORBITS.mid), finStart: oStart(ORBITS.fin),
-  wide: {pos: [60, 26, 150], look: [10, 150, -200], fov: 44},
-  wideB: {pos: [40, 22, 130], look: [-20, 120, -220], fov: 44},
-  st5a: {pos: [-52, 12, -160], look: [-175, 45, -250], fov: 42},
-  st5b: {pos: [-58, 14, -168], look: [-185, 62, -258], fov: 42},
+  wide: {pos: [60, 26, 150], look: [10, 110, -200], fov: 44},
+  wideB: {pos: [40, 22, 130], look: [-20, 95, -220], fov: 44},
+  st5a: {pos: [-52, 12, -160], look: [-175, 22, -250], fov: 42},
+  st5b: {pos: [-58, 14, -168], look: [-185, 30, -258], fov: 42},
   pA: pc(-70), pB: pc(70),
-  q3a: {pos: [76, 30, 150], look: [62, 52, 30], fov: 42},
+  q3a: {pos: [76, 30, 150], look: [62, 24, 40], fov: 42},
   q3b: {pos: [74, 16, 104], look: [60, 14, 50], fov: 42},
-  st2a: {pos: [30, 14, 110], look: [-90, 175, -170], fov: 44},
-  st2b: {pos: [40, 14, 112], look: [80, 175, -230], fov: 44},
-  st1a: {pos: [-40, 24, 175], look: [20, 175, -200], fov: 44},
-  st1b: {pos: [-60, 30, 190], look: [40, 165, -260], fov: 44},
+  st2a: {pos: [30, 14, 110], look: [-90, 150, -170], fov: 44},
+  st2b: {pos: [40, 14, 112], look: [80, 150, -230], fov: 44},
+  st1a: {pos: [-40, 24, 175], look: [20, 140, -200], fov: 44},
+  st1b: {pos: [-60, 30, 190], look: [40, 130, -260], fov: 44},
   qa: {pos: [-2, 10, 66], look: [8, 6, -12], fov: 42},
   qb: {pos: [4, 9, 58], look: [10, 7, -14], fov: 42},
   dbg: {pos: [0, 160, 160], look: [0, 0, -120], fov: 60},
-  cover: {pos: [-30, 22, 160], look: [30, 160, -220], fov: 44},
+  cover: {pos: [-30, 22, 160], look: [30, 130, -220], fov: 44},
 };
 
 // ── молния: ломаная со смещением средних точек + ветки; рост по drawRange, без мигания
@@ -240,7 +240,7 @@ export function build(scene, sky) {
     pIn.set(q.pbolt ?? 0, 1 - sm(((q.pcur ?? 0) - 0.6) / 0.4) * 0.7);
     { const c = q.pcur ?? 0; ring.visible = c > 0.01 && c < 0.99; ring.position.x = lerp(19, -19, c); ring.material.opacity = Math.sin(Math.PI * c); }
     pOut.set(q.pexit ?? 0, 1 - sm(((q.pexit ?? 0) - 0.7) / 0.3) * 0.6);
-    qB.set(q.fbolt ?? 0, 1 - sm(((q.fhot ?? 0) - 0.5) / 0.5) * 0.9 * sm(q.fglass ?? 0));
+    qB.set(q.fbolt ?? 0, q.fbOp ?? 1);
     { const h = q.fhot ?? 0; hot.visible = h > 0.01; hot.scale.set(2.4 * h + 0.01, 0.35, 2.4 * h + 0.01); }
     { const u = q.fglass ?? 0; gm.emissiveIntensity = 1.2 * Math.max(0, q.fhot ?? 0); for (const p of glass) { const v = Math.min(1, Math.max(0, (u - p.s0) / (p.s1 - p.s0))); p.m.visible = v > 0.002; p.m.geometry.setDrawRange(0, Math.ceil(v * p.n / p.per) * p.per); } }
     tB.set(q.tbolt ?? 0, 1);
