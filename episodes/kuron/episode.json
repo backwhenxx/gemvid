@@ -155,7 +155,7 @@
      "golden",
      "day"
     ],
-    "banner": "Курон · Италия · до 1950",
+    "banner": "Курон, Италия, до 1950",
     "bannerAt": 0.15,
     "bannerY": 250,
     "sounds": [
@@ -187,7 +187,7 @@
      "church"
     ],
     "tod": "day",
-    "banner": "163 дома · 523 га полей",
+    "banner": "163 дома, 523 га полей",
     "bannerAt": 0.15,
     "bannerY": 250,
     "tags": [
@@ -265,7 +265,7 @@
      "dam"
     ],
     "tod": "day",
-    "banner": "плотина · 1950",
+    "banner": "плотина, 1950",
     "bannerAt": 0.15,
     "bannerY": 250,
     "tags": [
@@ -312,7 +312,7 @@
      "station"
     ],
     "tod": "day",
-    "banner": "озеро → тоннель → турбины",
+    "banner": "озеро — тоннель — турбины",
     "bannerAt": 0.15,
     "bannerY": 250,
     "tags": [

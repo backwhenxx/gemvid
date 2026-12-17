@@ -44,18 +44,18 @@ export const CAMS = {
   dam: {pos: [34, 42, -36], look: [4, 2, -98], fov: 40},
   station: {pos: [22, 27, -84], look: [12, -7, -118], fov: 40},
   vil2: {pos: [-14, 18, 26], look: [2, 2, -22], fov: 40},
-  newv: {pos: [-12, 22, 18], look: [-38, 9, -30], fov: 40},
+  newv: {pos: [-22, 19, -2], look: [-41, 10, -30], fov: 40},
   flood: {pos: [-8, 30, 52], look: [2, 4, -36], fov: 40},
-  ice: {pos: [-20, 13, 20], look: [2, 7, -14], fov: 40},
+  ice: {pos: [-15, 12, 13], look: [1, 7.5, -15], fov: 40},
   bel: {pos: [11, 13.5, -3], look: [TX, 11.6, TZ], fov: 40},
   drain: {pos: [14, 9, 14], look: [2, 0.5, -14], fov: 40},
   cover: {pos: [16, 12, 14], look: [TX, 8, TZ], fov: 40},
   midEnd: {pos: [TX + 30 * Math.sin((-10 * Math.PI) / 180), 12, TZ + 30 * Math.cos((-10 * Math.PI) / 180)], look: [TX, 5, TZ], fov: 42},
 };
 export const ORBITS = {
-  hook: {c: [TX, 6, TZ], r: [30, 26], h: [8, 5], a: [-80, 20], fov: 42},
+  hook: {c: [TX, 8, TZ], r: [36, 31], h: [7, 4], a: [-80, 20], fov: 42},
   mid: {c: [TX, 5, TZ], r: [36, 30], h: [12, 7], a: [70, -10], fov: 42},
-  fin: {c: [TX, 6, TZ], r: [26, 30], h: [5, 8], a: [20, -80], fov: 42},
+  fin: {c: [TX, 8, TZ], r: [31, 36], h: [4, 7], a: [20, -80], fov: 42},
 };
 
 const C3 = (h) => new THREE.Color(h);
@@ -215,18 +215,15 @@ export function build(scene, sky) {
   const pulses = []; for (let k = 0; k < 7; k++) { const m = add(new THREE.TorusGeometry(0.66, 0.1, 6, 16), 'water', 0, 0, 0, {mat: {emissive: 1, ei: 0.4}, cast: false}); pulses.push(m); }
   const chan = new THREE.Mesh(new THREE.PlaneGeometry(3, 34).rotateX(-Math.PI / 2), M('water', {water: 1, opacity: 0.9, smooth: true}));
   chan.position.set(SX + 1, SY + 0.35, SZ - 19.5); chan.renderOrder = 5; STN.add(chan);
-  const pyl = [];
-  { const ps = [[SX + 10, SZ + 2], [SX + 26, SZ + 10], [SX + 42, SZ + 18]];
-    ps.forEach(([x, z]) => { const y = S(x, z), g = new THREE.Group(); g.position.set(x, y - 0.2, z); STN.add(g); for (const s of [-1, 1]) add(new THREE.CylinderGeometry(0.12, 0.28, 9, 4).translate(s * 0.8, 4.5, 0).rotateZ(-s * 0.08), 'pylon', 0, 0, 0, {parent: g}); box(4.2, 0.25, 0.25, 'pylon', 0, 8.4, 0, {parent: g, r: 0.03}); box(3, 0.22, 0.22, 'pylon', 0, 6.6, 0, {parent: g, r: 0.03}); g.rotation.y = -0.45; pyl.push([x, y + 8.4, z]); });
-    for (let k = 0; k < pyl.length - 1; k++) for (const o of [-1.8, 1.8]) { const a = pyl[k], b = pyl[k + 1], c = Math.cos(-0.45), s = Math.sin(-0.45); const A = [a[0] + o * c, a[1], a[2] - o * s], B = [b[0] + o * c, b[1], b[2] - o * s];
-      Kt.tube([A, [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2 - 1.2, (A[2] + B[2]) / 2], B], 0.07, 'dark', {n: 16, rs: 4, cast: false, parent: STN}); } }
-
   // ── вода: поверхность (горизонтальная), передняя грань, лёд, следы
   const WM = M('water', {water: 1, opacity: 0.86, smooth: true}), WF = new THREE.MeshStandardMaterial({color: '#4f9fc8', transparent: true, opacity: 0.55, depthWrite: false, roughness: 0.4, side: THREE.DoubleSide});
   const water = new THREE.Mesh(new THREE.PlaneGeometry(150, 91.6).rotateX(-Math.PI / 2), WM); water.position.set(0, WLA, -45.8); water.renderOrder = 5; water.receiveShadow = true; scene.add(water);
   const WNX = 200, fG = new THREE.BufferGeometry(); fG.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(WNX * 18), 3));
   const wface = new THREE.Mesh(fG, WF); wface.renderOrder = 6; scene.add(wface);
-  const iceM = new THREE.MeshStandardMaterial({color: '#e8f0f4', emissive: '#dfe9f0', emissiveIntensity: 0.15, roughness: 0.7, transparent: true, opacity: 0, depthWrite: false});
+  const iceTex = (() => { const cv = document.createElement('canvas'); cv.width = cv.height = 256; const g = cv.getContext('2d'); g.fillStyle = '#c9dde8'; g.fillRect(0, 0, 256, 256); const rr = rnd(17);
+    for (let k = 0; k < 60; k++) { const x = rr() * 256, y = rr() * 256, R = 10 + rr() * 34, gr = g.createRadialGradient(x, y, 0, x, y, R); gr.addColorStop(0, 'rgba(250,252,255,0.85)'); gr.addColorStop(1, 'rgba(250,252,255,0)'); for (const ox of [-256, 0, 256]) for (const oy of [-256, 0, 256]) { g.save(); g.translate(ox, oy); g.fillStyle = gr; g.fillRect(x - R, y - R, 2 * R, 2 * R); g.restore(); } }
+    const t = new THREE.CanvasTexture(cv); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(7, 4.5); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+  const iceM = new THREE.MeshStandardMaterial({map: iceTex, color: '#ffffff', emissive: '#dfe9f0', emissiveIntensity: 0.15, roughness: 0.7, transparent: true, opacity: 0, depthWrite: false});
   const ice = new THREE.Mesh(new THREE.PlaneGeometry(150, 91.6).rotateX(-Math.PI / 2), iceM); ice.position.set(0, WLB + 0.15, -45.8); ice.renderOrder = 7; scene.add(ice);
   // следы по льду: от берега слева к башне
   const fpG = new THREE.CircleGeometry(0.3, 8).rotateX(-Math.PI / 2), NFP = 80;
