@@ -132,9 +132,9 @@ export function build(scene, sky) {
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(P, 3)); g.setAttribute('color', new THREE.BufferAttribute(C, 3)); g.setIndex(I);
     const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({vertexColors: true, side: THREE.DoubleSide})); m.renderOrder = 8; m.frustumCulled = false; scene.add(m);
     const cA = new THREE.Color('#4f93c4'), cB = new THREE.Color('#e4f1f7'), cM2 = new THREE.Color('#9a8a62'), tt = new THREE.Color();
-    const set = (w, d, h, x1, t, muddy, lvl) => {
+    const set = (w, d, h, x1, t, muddy, lvl, wk = 1) => {
       for (let i = 0; i <= NX; i++) {
-        const x = lerp(RX + 0.5, x1, i / NX), y = Math.max(bedLine(x, zc) - (d - 1) + h, lvl), hw = w + h * 0.9;
+        const x = lerp(RX + 0.5, x1, i / NX), y = Math.max(bedLine(x, zc) - (d - 1) + h, lvl), hw = Math.max(0.01, (w + h * 0.9) * wk);
         P.set([x, y, zc - hw, x, y, zc + hw], i * 6);
         for (let s = 0; s < 2; s++) {
           const st = 0.5 + 0.5 * Math.sin(x * 1.3 - t * 7 + s * 1.7), foam = Math.max(0, st - 0.55) * 1.6 * Math.min(1, Math.max(0, (bedLine(x - 1, zc) - bedLine(x + 1, zc)) / 1.2));
@@ -239,16 +239,16 @@ export function build(scene, sky) {
     gate.visible = st.can > 0.3; plank.position.y = lerp(6.7, 5.4, silt);
     // канава / прорыв
     const fl = q.flow ?? 0, br = st.br, dw = ditchW(br), dd = ditchD(br);
-    dRib.m.visible = fl > 0.02 && st.dit > 0.5;
+    dRib.m.visible = fl > 0.003 && st.dit > 0.5;
     const x1 = Lq > 0.005 ? Math.min(14, (() => { let x = RX + 2; while (x < 14 && bedLine(x, ZD) - (dd - 1) > lv) x += 0.5; return x + 1.5; })()) : 8;
-    if (dRib.m.visible) dRib.set(dw, dd, lerp(0.35, 1.4, br) * fl, x1, t, 0.12 + 0.28 * rv, -99);
+    if (dRib.m.visible) dRib.set(dw, dd, lerp(0.35, 1.4, br) * fl, x1, t, 0.12 + 0.28 * rv, -99, sm(fl * 2.5));
     foamM.forEach((m, i) => { const [o1, o2] = m.userData.o, ph = ((t * 0.8 + o1) % 1); const end = i < 8; m.visible = fl > 0.1 && st.dit > 0.5 && br > 0.2;
       const x = end ? x1 - 1 + ph * 2.5 : RX + 3 + ph * 2, z = ZD + (o2 - 0.5) * dw * 1.6; m.position.set(x, (end ? Math.max(lv, bedLine(x, ZD) - (dd - 1)) : rl - 0.3) + 0.3 + ph * 0.4, z); m.scale.setScalar((0.5 + ph * 0.8) * br * fl); });
     // уровень моря
     const sl = q.sl ?? 0; sea.visible = sl > 0.02; sea.children.forEach((m, i) => { m.scale.x = Math.max(0.01, sm(sl * 1.6 - i / sea.children.length * 0.6)); });
     // эстакада
     const tre = q.tre ?? 0; piles.forEach((g, i) => { const s = sm((tre - i / piles.length * 0.6) / 0.4); g.visible = s > 0.01; g.position.y = -(1 - s) * 9; });
-    deck.visible = tre > 0.75; emb.forEach((m) => (m.visible = tre > 0.02)); track.visible = tre > 0.02;
+    deck.visible = tre > 0.75; const eg = sm(tre / 0.3); emb.forEach((m) => { m.visible = eg > 0.003; m.scale.y = Math.max(0.001, eg); }); track.visible = eg > 0.003; track.position.y = (eg - 1) * (DY + 0.2);
     // поезд: едет по эстакаде к −z, останавливается над прорывом
     const tr = q.tr ?? -1; train.visible = tr > -0.5; const tz = lerp(-120, -11, tr);
     train.position.set(TX, DY + 0.45, tz); train.rotation.y = Math.PI;
