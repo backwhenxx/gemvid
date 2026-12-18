@@ -1,0 +1,770 @@
+{
+ "title": "Зимний лёд дожил до августа. Секрет — опилки",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "summer meadow birds",
+   "from": 0,
+   "to": 9,
+   "volume": 0.02
+  },
+  {
+   "q": "winter wind light",
+   "from": 9,
+   "to": 25,
+   "volume": 0.02
+  },
+  {
+   "q": "summer meadow birds",
+   "from": 25,
+   "to": 70,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "зимний лёд",
+   "*в августе*"
+  ],
+  "sub": "как устроен ледник",
+  "fs": {
+   "world": "lednik",
+   "tod": "day",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "t": 3,
+   "winter": 0,
+   "fill": 5,
+   "gap": 1,
+   "saw": 1,
+   "floor": 1,
+   "therm": 1,
+   "tOut": 30,
+   "tIn": 2
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Август, плюс тридцать.",
+   "props": {
+    "world": "lednik",
+    "tod": "day",
+    "cont": false,
+    "orbit": "hook",
+    "winter": 0,
+    "fill": 5,
+    "gap": 1,
+    "saw": 1,
+    "floor": 1,
+    "therm": 1,
+    "tOut": 30,
+    "tIn": 2,
+    "hook": {
+     "lines": [
+      "ЗИМНИЙ ЛЁД",
+      "В *АВГУСТЕ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 104
+    },
+    "sounds": [
+     {
+      "q": "ice cubes clinking glass",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А в этом сарае лежит зимний лёд.",
+   "props": {
+    "world": "lednik",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "cover",
+     "cutHi"
+    ],
+    "winter": 0,
+    "fill": 5,
+    "gap": 1,
+    "saw": 1,
+    "floor": 1,
+    "therm": 1,
+    "tOut": 30,
+    "tIn": 2,
+    "tags": [
+     {
+      "s": "+30 снаружи",
+      "t": "tOut",
+      "dx": -150,
+      "dy": -230,
+      "at": 0.05,
+      "end": 0.5
+     },
+     {
+      "s": "лёд",
+      "t": "ice",
+      "dx": 170,
+      "dy": 220,
+      "at": 0.45,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это ледник — деревенский холодильник без розетки.",
+   "props": {
+    "world": "lednik",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "cutHi",
+     "wide"
+    ],
+    "winter": 0,
+    "fill": 5,
+    "gap": 1,
+    "saw": 1,
+    "floor": 1,
+    "therm": 1,
+    "tOut": 30,
+    "tIn": 2,
+    "tags": [
+     {
+      "s": "ледник",
+      "t": "lednik",
+      "dx": -170,
+      "dy": -230,
+      "at": 0.15,
+      "end": 1
+     }
+    ],
+    "banner": "ледник — холодильник без электричества",
+    "bannerAt": 0.45,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В марте на пруду пилят лёд на блоки по полметра.",
+   "props": {
+    "world": "lednik",
+    "tod": [
+     "day",
+     "morning"
+    ],
+    "cont": true,
+    "cam": [
+     "wide",
+     "yard"
+    ],
+    "winter": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "fill": [
+     5,
+     0,
+     0,
+     0.35
+    ],
+    "gap": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "saw": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "floor": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "therm": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "tOut": 30,
+    "tIn": 2,
+    "pcut": [
+     0,
+     1,
+     0.5,
+     0.95
+    ],
+    "take": 0,
+    "load": 0,
+    "tags": [
+     {
+      "s": "пруд",
+      "t": "pond",
+      "dx": -160,
+      "dy": -240,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "banner": "март: блоки льда по 0,5 м",
+    "bannerAt": 0.5,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "hand saw cutting",
+      "at": 0.55,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Их укладывают в яму глубиной три метра,",
+   "props": {
+    "world": "lednik",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "yard",
+     "cut"
+    ],
+    "winter": 1,
+    "pcut": 1,
+    "take": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "load": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "fill": [
+     0,
+     5,
+     0.4,
+     1
+    ],
+    "gap": 0,
+    "saw": 0,
+    "floor": 0,
+    "therm": 0,
+    "tags": [
+     {
+      "s": "сани",
+      "t": "sled",
+      "dx": 170,
+      "dy": -230,
+      "at": 0.02,
+      "end": 0.35
+     }
+    ],
+    "banner": "яма — 3 метра",
+    "bannerAt": 0.6,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "ice block thud",
+      "at": 0.55,
+      "volume": 0.05,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "щели засыпают снегом — и лёд смерзается в одну глыбу.",
+   "props": {
+    "world": "lednik",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "cut",
+     "cut2"
+    ],
+    "winter": 1,
+    "pcut": 1,
+    "take": 1,
+    "load": 1,
+    "fill": 5,
+    "gap": [
+     0,
+     1,
+     0.05,
+     0.6
+    ],
+    "saw": 0,
+    "floor": 0,
+    "therm": 0,
+    "tags": [
+     {
+      "s": "снег",
+      "t": "snowGap",
+      "dx": -170,
+      "dy": 230,
+      "at": 0.15,
+      "end": 0.7
+     }
+    ],
+    "banner": "лёд смерзается в одну глыбу",
+    "bannerAt": 0.6,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "snow shovel",
+      "at": 0.1,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А сверху — опилки. Слой в полметра. Вся хитрость в них.",
+   "props": {
+    "world": "lednik",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "cut2",
+     "top"
+    ],
+    "winter": 1,
+    "pcut": 1,
+    "take": 1,
+    "load": 1,
+    "fill": 5,
+    "gap": 1,
+    "saw": [
+     0,
+     1,
+     0.05,
+     0.65
+    ],
+    "floor": 0,
+    "therm": 0,
+    "tags": [
+     {
+      "s": "опилки",
+      "t": "saw",
+      "dx": -160,
+      "dy": -240,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "banner": "слой опилок — полметра",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "pouring sand",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Приходит лето, и жара лезет со всех сторон.",
+   "props": {
+    "world": "lednik",
+    "tod": [
+     "morning",
+     "day"
+    ],
+    "cont": false,
+    "orbit": "mid",
+    "winter": [
+     1,
+     0,
+     0,
+     0.45
+    ],
+    "pcut": 1,
+    "take": 1,
+    "load": 1,
+    "fill": 5,
+    "gap": 1,
+    "saw": 1,
+    "floor": 0,
+    "therm": [
+     0,
+     1,
+     0.2,
+     0.5
+    ],
+    "tOut": [
+     -5,
+     30,
+     0.2,
+     0.6
+    ],
+    "tIn": 1,
+    "heat": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "sounds": [
+     {
+      "q": "summer birds meadow",
+      "at": 0.2,
+      "volume": 0.04,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но опилки — это дерево, полное воздуха, а воздух почти не проводит тепло.",
+   "props": {
+    "world": "lednik",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "top",
+     "lens"
+    ],
+    "winter": 0,
+    "fill": 5,
+    "gap": 1,
+    "saw": 1,
+    "therm": 1,
+    "tOut": 30,
+    "tIn": 2,
+    "floor": 0,
+    "heat": 1,
+    "lens": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "post": {
+     "dof": 1.5
+    },
+    "tags": [
+     {
+      "s": "опилка",
+      "t": "saw",
+      "dx": 170,
+      "dy": 240,
+      "at": 0.05,
+      "end": 0.3
+     }
+    ],
+    "banner": "опилки — дерево с пузырьками воздуха",
+    "bannerAt": 0.6,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Жара ползёт сквозь слой месяцами.",
+   "props": {
+    "world": "lednik",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "lens",
+     "heat"
+    ],
+    "winter": 0,
+    "fill": 5,
+    "gap": 1,
+    "saw": 1,
+    "therm": 1,
+    "tOut": 30,
+    "tIn": 2,
+    "floor": 0,
+    "heat": 1,
+    "lens": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "banner": "сквозь опилки жара идёт месяцами",
+    "bannerAt": 0.4,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Второе — сток. Талая вода уходит в гравий, и опилки остаются сухими.",
+   "props": {
+    "world": "lednik",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "heat",
+     "drain"
+    ],
+    "winter": 0,
+    "fill": 5,
+    "gap": 1,
+    "saw": 1,
+    "therm": 1,
+    "tOut": 30,
+    "tIn": 2,
+    "floor": 0,
+    "heat": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "melt": [
+     0,
+     1,
+     0.25,
+     0.5
+    ],
+    "tags": [
+     {
+      "s": "гравий",
+      "t": "gravel",
+      "dx": -170,
+      "dy": 230,
+      "at": 0.4,
+      "end": 1
+     },
+     {
+      "s": "сток",
+      "t": "drain",
+      "dx": 170,
+      "dy": 240,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water dripping",
+      "at": 0.35,
+      "volume": 0.04,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Третье — масса. Тает только корка снаружи.",
+   "props": {
+    "world": "lednik",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "drain",
+     "cut"
+    ],
+    "winter": 0,
+    "fill": 5,
+    "gap": 1,
+    "saw": 1,
+    "therm": 1,
+    "tOut": 30,
+    "tIn": 2,
+    "floor": 0,
+    "melt": [
+     1,
+     0.4,
+     0,
+     0.5
+    ],
+    "skin": [
+     0,
+     1,
+     0.35,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "корка",
+      "t": "skin",
+      "dx": -170,
+      "dy": -230,
+      "at": 0.55,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Растопить килограмм льда — как нагреть литр воды на восемьдесят градусов.",
+   "props": {
+    "world": "lednik",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "cut",
+     "cutHi"
+    ],
+    "winter": 0,
+    "fill": 5,
+    "gap": 1,
+    "saw": 1,
+    "therm": 1,
+    "tOut": 30,
+    "tIn": 2,
+    "floor": 0,
+    "melt": 0.4,
+    "skin": [
+     1,
+     0,
+     0.65,
+     1
+    ],
+    "banner": "растопить 1 кг льда = нагреть литр воды на 80 °C",
+    "bannerAt": 0.2,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому над льдом весь август стоят молоко, мясо и квас — при плюс двух.",
+   "props": {
+    "world": "lednik",
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": true,
+    "cam": [
+     "cutHi",
+     "food"
+    ],
+    "winter": 0,
+    "fill": 5,
+    "gap": 1,
+    "saw": 1,
+    "therm": 1,
+    "tOut": 30,
+    "tIn": 2,
+    "floor": [
+     0,
+     1,
+     0.1,
+     0.45
+    ],
+    "melt": [
+     0.4,
+     0,
+     0,
+     0.3
+    ],
+    "tags": [
+     {
+      "s": "молоко",
+      "t": "milk",
+      "dx": -170,
+      "dy": -230,
+      "at": 0.4,
+      "end": 1
+     },
+     {
+      "s": "квас",
+      "t": "kvass",
+      "dx": 170,
+      "dy": -200,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "banner": "внутри +2 °C",
+    "bannerAt": 0.7,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "glass jar clink",
+      "at": 0.45,
+      "volume": 0.04,
+      "len": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы что поставили на даче: ледник или ещё один холодильник?",
+   "props": {
+    "world": "lednik",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "food",
+     "therm"
+    ],
+    "winter": 0,
+    "fill": 5,
+    "gap": 1,
+    "saw": 1,
+    "floor": 1,
+    "therm": 1,
+    "tOut": 30,
+    "tIn": 2,
+    "banner": "ледник или холодильник?",
+    "bannerAt": 0.35,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. На дворе август — а в этом сарае лежит зимний лёд.",
+   "props": {
+    "world": "lednik",
+    "tod": [
+     "golden",
+     "day"
+    ],
+    "cont": false,
+    "orbit": "fin",
+    "winter": 0,
+    "fill": 5,
+    "gap": 1,
+    "saw": 1,
+    "floor": 1,
+    "therm": 1,
+    "tOut": 30,
+    "tIn": 2
+   }
+  }
+ ]
+}
