@@ -90,6 +90,7 @@ export function build(scene, sky) {
       add(blob(8, 40 + px, 0.18, 1.2, 1.2, 0.5, 1.1), 'rock2', x + px, -0.5, z); }
     for (const dz of [-5.5, 5.5]) { const pts = []; for (let i = 0; i <= 24; i++) { const u = i / 24, xx = -130 + 260 * u; const y = Math.abs(xx) < 80 ? H + 3 + 19 * (xx / 80) ** 2 : 64 - (Math.abs(xx) - 80) * 0.45; pts.push([x + xx, y, z + dz]); } K.tube(pts, 0.35, 'dark', {n: 80, tension: 0.2});
       for (let xx = -72; xx <= 72; xx += 12) cyl(0.08, 0.08, 19 * (xx / 80) ** 2 + 3, 'dark', x + xx, H + 1.3 + (19 * (xx / 80) ** 2 + 3) / 2, z + dz, {seg: 4, cast: false}); }
+    for (const sx of [-1, 1]) { box(10, H + 2, 12, 'bridgeW', x + sx * 126, H / 2, z, {r: 0.2}); add(blob(9, 45 + sx, 0.18, 1.2, 1.3, 0.6, 1.2), 'rock2', x + sx * 126, 0, z); }
     shore(x - 150, -40, 30, 41, 'grassT', 0.8); shore(x + 150, -36, 30, 42, 'grassT', 0.8); }
 
   // №3 Олд-Соу: ели на мысу, маячок, буйки ловцов омаров
@@ -121,6 +122,7 @@ export function build(scene, sky) {
     { const pts = []; for (let i = 0; i <= 30; i++) { const u = i / 30, z = -70 + 140 * u; pts.push([bx, 1 + (H - 2) * Math.sin(Math.PI * u) ** 0.8, z]); } for (const dx of [-4, 4]) K.tube(pts.map((p) => [p[0] + dx, p[1], p[2]]), 1.3, 'concrete', {n: 90}); }
     for (let z = -56; z <= 56; z += 14) { const u = (z + 70) / 140, ya = 1 + (H - 2) * Math.sin(Math.PI * u) ** 0.8; if (H - ya > 1.5) for (const dx of [-4, 4]) box(1, H - ya, 1, 'concrete', bx + dx, (H + ya) / 2, z, {r: 0.05}); }
     for (const z of [-82, 82]) box(10, 12, 10, 'rock2', bx, 4, z, {r: 0.3});
+    for (const z of [-90, 90]) box(9, H + 1, 10, 'concrete', bx, H / 2, z, {r: 0.2});
     const r = rnd(66); for (let i = 0; i < 5; i++) { const hx = x - 60 + i * 11 + r() * 3; box(7, 5, 6, i % 2 ? 'cabR' : 'cabW', hx, 9.5, -70 - r() * 4, {r: 0.1}); add(new THREE.ConeGeometry(5.2, 2.6, 4).rotateY(Math.PI / 4), 'dark', hx, 13.3, -72); }
     for (let i = 0; i < 16; i++) fir(x + 100 + r() * 50, 9 + r() * 3, -84 - r() * 14, 2.6 + r() * 1.2); }
   // жёлтые мерки №1: ширина (вдоль x через центр) и глубина (вертикаль по оси воронки)
