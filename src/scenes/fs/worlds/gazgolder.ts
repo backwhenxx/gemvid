@@ -93,12 +93,12 @@ export function build(scene, sky) {
   for (const s of [-1, 1]) box(0.95, TY + 0.03, 0.07, 'concrete', s * (TR + TW + 0.45), (TY + 0.03) / 2, -0.035, {r: 0.005, cast: false});
 
   // ── вода
-  const wM = new THREE.MeshStandardMaterial({color: '#3f86b8', transparent: true, opacity: 0.55, roughness: 0.2, depthWrite: false, side: THREE.DoubleSide});
+  const wM = new THREE.MeshStandardMaterial({color: '#3f86b8', transparent: true, opacity: 0.55, roughness: 0.45, depthWrite: false, side: THREE.DoubleSide});
   const wH = WY - TB - 0.02;
   { const wb = new THREE.Mesh(new THREE.CylinderGeometry(TR - 0.03, TR - 0.03, wH, 40, 1, true, Math.PI / 2, Math.PI), wM); wb.position.y = TB + 0.02 + wH / 2; wb.renderOrder = 5; scene.add(wb);
     const wf = new THREE.Mesh(new THREE.PlaneGeometry(2 * (TR - 0.03), wH), wM); wf.position.set(0, TB + 0.02 + wH / 2, 0.025); wf.renderOrder = 5; scene.add(wf);
     const wtG = new THREE.CircleGeometry(TR - 0.03, 40, 0, Math.PI); wtG.rotateX(-Math.PI / 2);
-    const wt = new THREE.Mesh(wtG, new THREE.MeshStandardMaterial({color: '#5aa0cf', transparent: true, opacity: 0.7, roughness: 0.1, metalness: 0.1, depthWrite: false, side: THREE.DoubleSide})); wt.position.y = WY; wt.renderOrder = 6; scene.add(wt); }
+    const wt = new THREE.Mesh(wtG, new THREE.MeshStandardMaterial({color: '#5aa0cf', transparent: true, opacity: 0.7, roughness: 0.45, metalness: 0, depthWrite: false, side: THREE.DoubleSide})); wt.position.y = WY; wt.renderOrder = 6; scene.add(wt); }
 
   // ── наружное кольцо (группа, origin — низ)
   const g2 = new THREE.Group(); scene.add(g2);
