@@ -63,6 +63,7 @@ export const CAMS = {
   n1b: {pos: [NX - 20, 75, NZ + 90], look: [NX + 50, 4, NZ + 6], fov: 44},
   n1c: {pos: [NX + 20, 34, NZ + 38], look: [NX + 80, 4, NZ + 10], fov: 42},
   n1d: {pos: [NX + 30, 15, NZ + 32], look: [NX + 90, 5, NZ + 12], fov: 42},
+  n1e: {pos: [NX + 27, 17.5, NZ + 34], look: [NX + 90, 5, NZ + 12], fov: 44},
   q: {pos: [NX - 60, 140, NZ + 170], look: [NX + 40, 4, NZ], fov: 46},
   cover: {pos: [-24, 8, 34], look: [0, 9, 0], fov: 44},
   dbg: {pos: [0, 330, 160], look: [0, 0, -60], fov: 80},
