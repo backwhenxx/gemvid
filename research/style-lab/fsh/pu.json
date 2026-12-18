@@ -1,0 +1,12 @@
+[{"cam":["dbg"],"tod":["day"],"q":{"dust":1,"ruler":1,"gauge":0.5},"t":2},
+{"cam":["hookEnd"],"tod":["golden"],"q":{},"t":2},
+{"cam":["wideA"],"tod":["day"],"q":{},"t":2},
+{"cam":["r5b"],"tod":["day"],"q":{"ruler":1},"t":2},
+{"cam":["u4b"],"tod":["day"],"q":{},"t":2},
+{"cam":["u4c"],"tod":["day"],"q":{"rust":1},"t":2},
+{"cam":["s3c"],"tod":["day"],"q":{"dust":1},"t":2},
+{"cam":["midStart"],"tod":["morning"],"q":{},"t":2},
+{"cam":["c2b"],"tod":["morning"],"q":{"gauge":0.6},"t":2},
+{"cam":["n1b"],"tod":["day"],"q":{},"t":2},
+{"cam":["n1d"],"tod":["day"],"q":{"blow":0.5},"t":2},
+{"cam":["q"],"tod":["day"],"q":{"blow":1},"t":2}]
