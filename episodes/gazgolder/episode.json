@@ -1,0 +1,676 @@
+{
+ "title": "Этот газовый бак днём растёт, а вечером тонет",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "industrial wind ambience",
+   "from": 0,
+   "to": 70,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "бак *тонет*",
+   "каждый вечер"
+  ],
+  "sub": "как устроен газгольдер",
+  "fs": {
+   "world": "gazgolder",
+   "tod": "day",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "t": 3,
+   "H": 0.7,
+   "gas": 1,
+   "bells": 1,
+   "smk": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот бак днём растёт, а вечером тонет.",
+   "props": {
+    "world": "gazgolder",
+    "tod": "day",
+    "cont": false,
+    "gas": 1,
+    "bells": 1,
+    "smk": 1,
+    "orbit": "hook",
+    "H": [
+     0.55,
+     0.8
+    ],
+    "gin": 1,
+    "hook": {
+     "lines": [
+      "ДНЁМ РАСТЁТ,",
+      "ВЕЧЕРОМ *ТОНЕТ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 100
+    },
+    "sounds": [
+     {
+      "q": "large metal creak",
+      "at": 0.25,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это газгольдер — склад газа на весь город, шестьдесят метров в ширину.",
+   "props": {
+    "world": "gazgolder",
+    "tod": "day",
+    "cont": false,
+    "gas": 1,
+    "bells": 1,
+    "smk": 1,
+    "cam": [
+     "wide",
+     "wide2"
+    ],
+    "H": 0.8,
+    "gin": 1,
+    "dim": [
+     0,
+     1,
+     0.45,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "газгольдер",
+      "t": "holder",
+      "dx": -150,
+      "dy": -250,
+      "at": 0.1,
+      "end": 0.6
+     }
+    ],
+    "banner": "газгольдер: 60 м в ширину",
+    "bannerAt": 0.5,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Внизу — бассейн с водой, в нём вверх дном плавает стальной колокол.",
+   "props": {
+    "world": "gazgolder",
+    "tod": "day",
+    "cont": true,
+    "gas": 1,
+    "bells": 1,
+    "smk": 1,
+    "cam": [
+     "wide2",
+     "cut"
+    ],
+    "H": [
+     0.8,
+     0.2
+    ],
+    "dim": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "tags": [
+     {
+      "s": "вода",
+      "t": "water",
+      "dx": -150,
+      "dy": 220,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "колокол",
+      "t": "bell",
+      "dx": -140,
+      "dy": -240,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water splash large",
+      "at": 0.6,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Газ подают под колокол — и он всплывает.",
+   "props": {
+    "world": "gazgolder",
+    "tod": "day",
+    "cont": true,
+    "gas": 1,
+    "bells": 1,
+    "smk": 1,
+    "cam": [
+     "cut",
+     "gas"
+    ],
+    "H": [
+     0.2,
+     0.45
+    ],
+    "gin": 1,
+    "tags": [
+     {
+      "s": "газ",
+      "t": "gas",
+      "dx": 150,
+      "dy": -230,
+      "at": 0.35,
+      "end": 1
+     },
+     {
+      "s": "газ с завода",
+      "t": "pipeIn",
+      "dx": 150,
+      "dy": 230,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "gas hiss pipe",
+      "at": 0.1,
+      "volume": 0.03,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Уйти газу некуда: нижний край колокола всегда под водой.",
+   "props": {
+    "world": "gazgolder",
+    "tod": "day",
+    "cont": true,
+    "gas": 1,
+    "bells": 1,
+    "smk": 1,
+    "cam": [
+     "gas",
+     "edge"
+    ],
+    "H": 0.45,
+    "gin": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "edge": [
+     0,
+     1,
+     0.4,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "край под водой",
+      "t": "edge",
+      "dx": -170,
+      "dy": -240,
+      "at": 0.55,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Колокол собран из колец, как подзорная труба.",
+   "props": {
+    "world": "gazgolder",
+    "tod": "day",
+    "cont": false,
+    "gas": 1,
+    "bells": 1,
+    "smk": 1,
+    "orbit": "mid",
+    "H": [
+     0.45,
+     0.8
+    ],
+    "edge": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "gin": 1,
+    "banner": "кольца, как у подзорной трубы",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "heavy metal sliding",
+      "at": 0.15,
+      "volume": 0.04,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поднимаясь, кольцо зачерпывает воду краем и тянет следующее.",
+   "props": {
+    "world": "gazgolder",
+    "tod": "day",
+    "cont": false,
+    "gas": 1,
+    "bells": 1,
+    "smk": 1,
+    "cam": [
+     "cup",
+     "cup"
+    ],
+    "fovK": [
+     1,
+     0.86
+    ],
+    "H": [
+     0.47,
+     0.62
+    ],
+    "cup": [
+     0,
+     1,
+     0.35,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "чаша с водой — затвор",
+      "t": "cup",
+      "dx": -180,
+      "dy": -250,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water pouring bucket",
+      "at": 0.3,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А давит на газ сам колокол — своим весом.",
+   "props": {
+    "world": "gazgolder",
+    "tod": "day",
+    "cont": true,
+    "gas": 1,
+    "bells": 1,
+    "smk": 1,
+    "cam": [
+     "cup",
+     "press"
+    ],
+    "H": [
+     0.62,
+     0.75
+    ],
+    "cup": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "press": [
+     0,
+     1,
+     0.4,
+     0.75
+    ],
+    "banner": "давление = вес колокола",
+    "bannerAt": 0.55,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И газ идёт в город без насосов.",
+   "props": {
+    "world": "gazgolder",
+    "tod": "day",
+    "cont": true,
+    "gas": 1,
+    "bells": 1,
+    "smk": 1,
+    "cam": [
+     "press",
+     "city"
+    ],
+    "H": 0.75,
+    "press": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "gout": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "tags": [
+     {
+      "s": "город",
+      "t": "city",
+      "dx": -150,
+      "dy": -240,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "banner": "без насосов",
+    "bannerAt": 0.4,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Завод делает газ круглые сутки, а город жжёт его вечером.",
+   "props": {
+    "world": "gazgolder",
+    "tod": "day",
+    "cont": true,
+    "gas": 1,
+    "bells": 1,
+    "smk": 1,
+    "cam": [
+     "city",
+     "works"
+    ],
+    "H": [
+     0.75,
+     0.85
+    ],
+    "gin": 1,
+    "gout": 1,
+    "tags": [
+     {
+      "s": "газовый завод",
+      "t": "works",
+      "dx": 150,
+      "dy": -250,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "steam factory",
+      "at": 0.3,
+      "volume": 0.03,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Днём колокол растёт, вечером опускается.",
+   "props": {
+    "world": "gazgolder",
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": true,
+    "gas": 1,
+    "bells": 1,
+    "smk": 1,
+    "cam": [
+     "works",
+     "dusk"
+    ],
+    "H": [
+     0.85,
+     0.3,
+     0.3,
+     1
+    ],
+    "gin": 0.4,
+    "gout": 1,
+    "banner": "днём вверх, вечером вниз",
+    "bannerAt": 0.4,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Колонны вокруг — рельсы для роликов, чтобы ветер не перекосил колокол.",
+   "props": {
+    "world": "gazgolder",
+    "tod": "golden",
+    "cont": true,
+    "gas": 1,
+    "bells": 1,
+    "smk": 1,
+    "cam": [
+     "dusk",
+     "roller"
+    ],
+    "H": 0.3,
+    "gout": 1,
+    "tags": [
+     {
+      "s": "колонны-рельсы",
+      "t": "frame",
+      "dx": 150,
+      "dy": -250,
+      "at": 0.15,
+      "end": 0.6
+     },
+     {
+      "s": "ролики",
+      "t": "roller",
+      "dx": -150,
+      "dy": 230,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "strong wind gust",
+      "at": 0.6,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сегодня газ хранят в трубах под давлением — и газгольдеры опустели.",
+   "props": {
+    "world": "gazgolder",
+    "tod": [
+     "golden",
+     "morning"
+    ],
+    "cont": true,
+    "gas": 1,
+    "bells": [
+     1,
+     0,
+     0.35,
+     0.9
+    ],
+    "smk": [
+     1,
+     0,
+     0,
+     0.6
+    ],
+    "cam": [
+     "roller",
+     "empty"
+    ],
+    "H": [
+     0.3,
+     0.05
+    ],
+    "gout": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "banner": "сейчас газ хранят в трубах",
+    "bannerAt": 0.3,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В Лондоне в трёх старых каркасах построили сто сорок пять квартир, в четвёртом — парк.",
+   "props": {
+    "world": "gazgolder",
+    "tod": [
+     "morning",
+     "day"
+    ],
+    "cont": true,
+    "gas": 1,
+    "bells": 0,
+    "smk": 0,
+    "cam": [
+     "empty",
+     "reuse"
+    ],
+    "H": 0.05,
+    "flats": [
+     0,
+     1,
+     0.25,
+     0.65
+    ],
+    "park": [
+     0,
+     1,
+     0.6,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "парк",
+      "t": "park",
+      "dx": 150,
+      "dy": -220,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "banner": "Лондон: 145 квартир в каркасах 1860-х",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "construction site",
+      "at": 0.3,
+      "volume": 0.03,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы что сделали: квартиры, парк или снести?",
+   "props": {
+    "world": "gazgolder",
+    "tod": "day",
+    "cont": true,
+    "gas": 1,
+    "bells": 0,
+    "smk": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "cam": [
+     "reuse",
+     "choice"
+    ],
+    "H": [
+     0.05,
+     0.55,
+     0.3,
+     1
+    ],
+    "gin": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "flats": 1,
+    "park": 1,
+    "banner": "квартиры, парк или снести?",
+    "bannerAt": 0.3,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. Этот бак днём растёт, а вечером тонет.",
+   "props": {
+    "world": "gazgolder",
+    "tod": "day",
+    "cont": false,
+    "gas": 1,
+    "bells": 0,
+    "smk": 1,
+    "orbit": "fin",
+    "H": [
+     0.55,
+     0.8
+    ],
+    "gin": 1,
+    "flats": 1,
+    "park": 1
+   }
+  }
+ ]
+}
