@@ -126,7 +126,7 @@
     "cont": true,
     "cam": [
      "wideA2",
-     "wideB"
+     "wideA3"
     ],
     "tags": [
      {
@@ -135,7 +135,7 @@
       "dx": -40,
       "dy": -300,
       "at": 0.05,
-      "end": 0.55
+      "end": 1
      }
     ]
    }
@@ -155,10 +155,10 @@
     "gauge": 0,
     "blow": 0,
     "tod": "day",
-    "cont": true,
+    "cont": false,
     "cam": [
-     "wideB",
-     "r5a"
+     "r5a",
+     "r5b"
     ],
     "rank": 5,
     "rankTitle": "Аравийская пустыня",
@@ -206,7 +206,7 @@
     "tod": "day",
     "cont": true,
     "cam": [
-     "r5a",
+     "r5b",
      "r5c"
     ],
     "tags": [
@@ -521,7 +521,7 @@
      "c2b",
      "c2c"
     ],
-    "banner": "пустыня — меньше 250 мм\nосадков в год",
+    "banner": "пустыня — это\nменьше 250 мм в год",
     "bannerAt": 0.25,
     "bannerEnd": 1,
     "bannerY": 230,
@@ -529,8 +529,8 @@
      {
       "s": "250 мм",
       "t": "ring",
-      "dx": -80,
-      "dy": -260,
+      "dx": 90,
+      "dy": -120,
       "at": 0.1,
       "end": 1
      }
