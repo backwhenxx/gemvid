@@ -12,7 +12,7 @@ import {makeKit, rnd, sm, lerp, vnoise, hash3, house, fence} from '../kit';
 export const NEAR = 1;
 export const SKYFOLLOW = true;
 const ZS = [25, 35], ZG = [-35, -25], ZM = [30, -95], ZV = [-30, -175];
-const TH = {S: [19.5, 78], G: [ZG[0] + 9, ZG[1] + 10], M: [ZM[0] - 11, ZM[1] + 12], V: [ZV[0] + 11, ZV[1] + 10]};
+const TH = {S: [19.5, 78], G: [ZG[0] + 9, ZG[1] + 10], M: [ZM[0] + 14, ZM[1] + 14], V: [ZV[0] + 11, ZV[1] + 10]};
 export function S(x, z) {
   const flat = sm((Math.abs(x - 25) - 6) / 8) + sm((z - 90) / 10) + sm((-12 - z) / 10);
   return (0.35 * Math.sin(x * 0.13 + z * 0.09) + 0.5 * vnoise(x * 0.05, 3, z * 0.05)) * Math.min(1, flat) + 3 * sm((-z - 215) / 45);
@@ -25,7 +25,7 @@ export const T = {
   tubeS: [TH.S[0], 4, TH.S[1] + 0.4], tubeM: [TH.M[0], 4, TH.M[1] + 0.4],
   V: [ZV[0], 6, ZV[1]], M: [ZM[0], 8, ZM[1]], G: [ZG[0], 14, ZG[1]], S: [ZS[0], 6, ZS[1]],
   smokeV: [ZV[0] - 4, 14, ZV[1] - 4], front: [ZM[0], 34, ZM[1] - 110], arch: [0, 72, -300],
-  wind: [ZM[0] + 4, 12, ZM[1] - 20], snowM: [ZM[0] + 8, 0.6, ZM[1] + 14], car: [ZS[0] + 2.4, 1.5, 50],
+  wind: [ZM[0] + 4, 12, ZM[1] - 20], snowM: [ZM[0] + 8, 0.6, ZM[1] + 14], car: [ZS[0] + 2.4, 1.5, 70],
   barn: [ZM[0] + 6, 6, ZM[1] - 6], elev: [ZG[0] - 4, 16, ZG[1] - 6], mts: [60, 70, -330],
 };
 const th = (k, r, h, a0, a1, fov = 42) => ({c: [TH[k][0], 6, TH[k][1]], r, h, a: [a0, a1], fov});
@@ -45,7 +45,7 @@ export const CAMS = {
   v5b: {pos: [ZV[0] + 22, 9, ZV[1] + 30], look: [ZV[0] + 4, 6, ZV[1]], fov: 42},
   v5c: front('V', 9, 7, 20, 6.5),
   m4a: {pos: [ZM[0] + 36, 14, ZM[1] + 52], look: [ZM[0] - 4, 9, ZM[1] - 20], fov: 44},
-  m4b: {pos: [ZM[0] + 10, 10, ZM[1] + 55], look: [ZM[0] - 3, 6, ZM[1] + 7], fov: 44},
+  m4b: {pos: [ZM[0] + 16, 10, ZM[1] + 58], look: [ZM[0] + 8, 6, ZM[1] + 7], fov: 44},
   m3a: {pos: [ZM[0] - 30, 10, ZM[1] + 40], look: [ZM[0] - 4, 9, ZM[1] - 20], fov: 44},
   m3b: front('M', -6, 7, 19, 6.5),
   g2a: {pos: [ZG[0] + 32, 14, ZG[1] + 46], look: [ZG[0], 9, ZG[1]], fov: 44},
@@ -54,7 +54,7 @@ export const CAMS = {
   s1b: front('S', 6, 7, 21, 7),
   s1c: front('S', 3, 6.5, 14, 6.5),
   s1d: {pos: [ZS[0] + 9, 4.5, 72], look: [ZS[0], 2, 50], fov: 42},
-  s1e: {pos: [ZS[0] + 5.5, 2.6, 37], look: [ZS[0] + 2, 1.7, 48], fov: 40},
+  s1e: {pos: [ZS[0] - 3, 3.4, 100], look: [ZS[0] - 2.5, 3.6, 70], fov: 40},
   vs: {pos: [40, 44, 128], look: [-4, 0, -60], fov: 44},
   cover: front('S', 5, 6, 15, 7),
   dbg: {pos: [0, 300, 200], look: [0, 0, -80], fov: 60},
@@ -248,7 +248,7 @@ export function build(scene, sky) {
     wM(t, q.windM ?? 0); wS(t, q.windS ?? 0);
     rotor.rotation.z = -t * (1.2 + 3 * (q.windM ?? 0));
     const fr = sm(q.frost ?? 0); glassMats.forEach((m) => m.color.set('#33415a').lerp(new THREE.Color('#e6eef5'), fr));
-    mover.position.set(ZS[0] + 2.4, 0, q.carZ ?? 90); mover.rotation.y = Math.PI;
+    mover.position.set(ZS[0] + 2.4, 0, q.carZ ?? -20); mover.rotation.y = 0;
   };
   animate({t: 0});
   return {animate, T, wins: K.wins, lamps: K.lamps};
