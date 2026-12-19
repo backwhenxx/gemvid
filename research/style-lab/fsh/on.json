@@ -1,0 +1,12 @@
+[{"cam":["hookStart"],"tod":["golden"],"q":{"lid":1,"smk":1,"fire":1,"steam":1},"t":1},
+{"cam":["hookEnd"],"tod":["golden"],"q":{"lid":1,"smk":1,"fire":1,"steam":1,"heat":0.5},"t":2},
+{"cam":["ext"],"tod":["golden"],"q":{"lid":0,"fire":1},"t":3},
+{"cam":["village"],"tod":["golden"],"q":{"lid":0},"t":5},
+{"cam":["kitch"],"tod":["golden"],"q":{"lid":1,"fire":1,"steam":1,"smk":1},"t":8},
+{"cam":["flue"],"tod":["golden"],"q":{"lid":1,"fire":1,"smk":1,"heat":0.3},"t":11},
+{"cam":["lay"],"tod":["golden"],"q":{"lid":1,"fire":1,"smk":1,"heat":0.5},"t":14},
+{"cam":["chim"],"tod":["golden"],"q":{"lid":1,"fire":1,"smk":1,"heat":0.6},"t":17},
+{"cam":["midStart"],"tod":["golden"],"q":{"lid":1,"fire":1,"smk":1,"heat":0.9,"warm":1},"t":20},
+{"cam":["room"],"tod":["night"],"q":{"lid":1,"fire":0,"heat":1,"warm":1},"t":24},
+{"cam":["hot"],"tod":["morning"],"q":{"lid":1,"fire":0.3,"heat":1,"warm":1},"t":27},
+{"cam":["pipes"],"tod":["golden"],"q":{"lid":1,"lay":1,"pipes":1},"t":30}]

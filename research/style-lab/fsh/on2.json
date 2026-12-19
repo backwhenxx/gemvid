@@ -1,0 +1,12 @@
+[{"cam":["hookEnd"],"tod":["golden"],"q":{"lid":1,"smk":1,"fire":1,"steam":1,"heat":0.5,"warm":0.6},"t":2},
+{"cam":["ext2"],"tod":["golden"],"q":{"lid":0,"fire":1},"t":3},
+{"cam":["front"],"tod":["golden"],"q":{"lid":0.5,"smk":1},"t":6},
+{"cam":["flue"],"tod":["golden"],"q":{"lid":1,"fire":1,"smk":1,"heat":0.2},"t":11},
+{"cam":["flueB"],"tod":["golden"],"q":{"lid":1,"fire":1,"smk":1,"heat":0.3},"t":12},
+{"cam":["lay"],"tod":["golden"],"q":{"lid":1,"fire":1,"smk":1,"heat":0.4},"t":14},
+{"cam":["layB"],"tod":["golden"],"q":{"lid":1,"fire":1,"smk":1,"heat":0.5},"t":15},
+{"cam":["sleep"],"tod":["night"],"q":{"lid":1,"heat":1,"warm":1,"fire":0},"t":24},
+{"cam":["hot2"],"tod":["morning"],"q":{"lid":1,"fire":0,"heat":1,"warm":1},"t":27},
+{"cam":["sleep2"],"tod":["morning"],"q":{"lid":1,"fire":0,"heat":1,"warm":1},"t":28},
+{"cam":["pipes"],"tod":["golden"],"q":{"lid":1,"lay":1,"pipes":1,"heat":1,"warm":1},"t":30},
+{"cam":["wide"],"tod":["golden"],"q":{"lid":1,"lay":1,"pipes":1,"heat":1},"t":33}]
