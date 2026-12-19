@@ -1,0 +1,648 @@
+{
+ "title": "Кастрюля кипит за 10 минут без огня и розетки",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "birds chirping summer garden",
+   "from": 0,
+   "to": 31,
+   "volume": 0.02
+  },
+  {
+   "q": "city street india ambience",
+   "from": 31,
+   "to": 50.5,
+   "volume": 0.015
+  },
+  {
+   "q": "birds chirping summer garden",
+   "from": 50.5,
+   "to": 75,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "кипит",
+   "*без огня*"
+  ],
+  "sub": "зеркальная тарелка в разрезе",
+  "fs": {
+   "world": "parabola",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3,
+   "glow": 1,
+   "steam": 1,
+   "boil": 1,
+   "rays": 1,
+   "refl": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эта кастрюля закипит за десять минут.",
+   "props": {
+    "orbit": "hook",
+    "cont": false,
+    "glow": 1,
+    "steam": 1,
+    "boil": 1,
+    "rays": 1,
+    "refl": 1,
+    "hook": {
+     "lines": [
+      "КАСТРЮЛЯ КИПИТ",
+      "*БЕЗ ОГНЯ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 100
+    },
+    "sounds": [
+     {
+      "q": "boiling water pot",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "parabola",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Без огня, без газа и без розетки.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "ext",
+     "ext2"
+    ],
+    "glow": 1,
+    "steam": [
+     0.6,
+     1
+    ],
+    "boil": 1,
+    "banner": "без огня · без газа · без розетки",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "world": "parabola",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Весь секрет — в зеркальной тарелке.",
+   "props": {
+    "cam": [
+     "ext2",
+     "bowl"
+    ],
+    "glow": 1,
+    "steam": 1,
+    "tags": [
+     {
+      "s": "зеркальная тарелка",
+      "t": "dish",
+      "dx": 150,
+      "dy": 170,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Её изгиб — парабола.",
+   "props": {
+    "cam": [
+     "bowl",
+     "cut"
+    ],
+    "glow": [
+     1,
+     0
+    ],
+    "steam": 1,
+    "cut": [
+     0,
+     1,
+     0,
+     0.7
+    ],
+    "curve": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "tags": [
+     {
+      "s": "парабола",
+      "t": "curve",
+      "dx": 120,
+      "dy": -200,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Луч падает в любое место тарелки",
+   "props": {
+    "cam": [
+     "cut",
+     "cut2"
+    ],
+    "steam": 1,
+    "cut": 1,
+    "curve": 1,
+    "rays": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и отскакивает в одну точку — в фокус.",
+   "props": {
+    "cam": [
+     "cut2",
+     "focus"
+    ],
+    "steam": 1,
+    "cut": 1,
+    "curve": 1,
+    "rays": 1,
+    "refl": [
+     0,
+     1,
+     0,
+     0.7
+    ],
+    "glow": [
+     0,
+     1,
+     0.6,
+     1
+    ],
+    "tags": [
+     {
+      "s": "фокус",
+      "t": "focus",
+      "dx": -150,
+      "dy": -180,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Там и стоит кастрюля.",
+   "props": {
+    "cam": [
+     "focus",
+     "pot"
+    ],
+    "cut": 1,
+    "curve": [
+     1,
+     0
+    ],
+    "rays": 1,
+    "refl": 1,
+    "glow": 1,
+    "steam": [
+     0.3,
+     1
+    ],
+    "boil": [
+     0,
+     0.6
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тарелка в полтора метра ловит около киловатта солнца.",
+   "props": {
+    "cam": [
+     "pot",
+     "ext2"
+    ],
+    "cut": [
+     1,
+     0,
+     0,
+     0.6
+    ],
+    "rays": 1,
+    "refl": 1,
+    "glow": 1,
+    "steam": 1,
+    "boil": 0.6,
+    "banner": "Ø 1,5 м → около 1 кВт",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "cont": true,
+    "world": "parabola",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это как электроплитка.",
+   "props": {
+    "cam": [
+     "ext2",
+     "plate"
+    ],
+    "glow": 1,
+    "steam": 1,
+    "plate": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "banner": "как электроплитка",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "1 кВт",
+      "t": "plate",
+      "dx": -140,
+      "dy": -170,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дно кастрюли чёрное: оно не отражает свет, а впитывает.",
+   "props": {
+    "cam": [
+     "plate",
+     "pot"
+    ],
+    "plate": [
+     1,
+     0
+    ],
+    "glow": 1,
+    "steam": 1,
+    "boil": 0.6,
+    "rays": 1,
+    "refl": 1,
+    "tags": [
+     {
+      "s": "чёрное дно",
+      "t": "pot",
+      "dx": 170,
+      "dy": 150,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В фокусе больше двухсот восьмидесяти градусов.",
+   "props": {
+    "orbit": "mid",
+    "cont": false,
+    "glow": 1,
+    "steam": 1,
+    "boil": 1,
+    "rays": 1,
+    "refl": 1,
+    "banner": "в фокусе больше 280 °C",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "boiling water pot",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "parabola",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Бумага там вспыхивает.",
+   "props": {
+    "cam": [
+     "midEnd",
+     "paper"
+    ],
+    "glow": 1,
+    "lift": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "paper": [
+     0,
+     1,
+     0.25,
+     0.6
+    ],
+    "burn": [
+     0,
+     1,
+     0.6,
+     1
+    ],
+    "steam": 1,
+    "sounds": [
+     {
+      "q": "paper catching fire",
+      "at": 0.6,
+      "volume": 0.06,
+      "len": 2
+     }
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А теперь масштаб.",
+   "props": {
+    "world": "shirdi",
+    "orbit": "mid",
+    "cont": false,
+    "aim": 1,
+    "glint": 1,
+    "steam": 1,
+    "flow": 1,
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В индийском городе Ширди на крыше храмовой кухни — семьдесят три такие тарелки.",
+   "props": {
+    "world": "shirdi",
+    "cam": [
+     "midEnd",
+     "roof"
+    ],
+    "aim": 1,
+    "glint": 1,
+    "steam": 1,
+    "flow": 1,
+    "count": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "banner": "Ширди, Индия · 73 тарелки",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "cont": true,
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Каждая — шестнадцать квадратных метров.",
+   "props": {
+    "world": "shirdi",
+    "cam": [
+     "roof",
+     "dish"
+    ],
+    "aim": 1,
+    "glint": [
+     1,
+     0.3
+    ],
+    "steam": 1,
+    "flow": 1,
+    "count": 1,
+    "banner": "16 м² каждая",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "cont": true,
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Они кипятят воду в пар, а пар по трубам идёт в котлы.",
+   "props": {
+    "world": "shirdi",
+    "cam": [
+     "dish",
+     "pipes"
+    ],
+    "aim": 1,
+    "glint": 1,
+    "steam": [
+     0.3,
+     1
+    ],
+    "flow": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "tags": [
+     {
+      "s": "пар",
+      "t": "drum",
+      "dx": -160,
+      "dy": -170,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "steam hiss",
+      "at": 0.4,
+      "volume": 0.04,
+      "len": 2
+     }
+    ],
+    "cont": true,
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так варят еду на двадцать тысяч человек.",
+   "props": {
+    "world": "shirdi",
+    "cam": [
+     "pipes",
+     "kitchen"
+    ],
+    "aim": 1,
+    "steam": 1,
+    "flow": 1,
+    "banner": "еда на 20 000 человек",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "котлы",
+      "t": "pots",
+      "dx": -150,
+      "dy": -160,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И экономят около ста тонн газа в год.",
+   "props": {
+    "world": "shirdi",
+    "cam": [
+     "kitchen",
+     "crowd"
+    ],
+    "aim": 1,
+    "steam": 1,
+    "flow": 1,
+    "glint": 1,
+    "banner": "−100 т газа в год",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "cont": true,
+    "tod": "golden"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А что бы вы поставили на дачу: зеркальную тарелку, мангал или электроплитку?",
+   "props": {
+    "cont": false,
+    "cam": [
+     "trio",
+     "trio"
+    ],
+    "glow": 1,
+    "steam": 1,
+    "mangal": 1,
+    "plate": [
+     0,
+     1,
+     0.7,
+     1
+    ],
+    "tags": [
+     {
+      "s": "тарелка",
+      "t": "dish",
+      "dx": 60,
+      "dy": -260,
+      "at": 0.3,
+      "end": 1
+     },
+     {
+      "s": "мангал",
+      "t": "mangal",
+      "dx": -60,
+      "dy": -200,
+      "at": 0.5,
+      "end": 1
+     },
+     {
+      "s": "электроплитка",
+      "t": "plate",
+      "dx": 40,
+      "dy": -200,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "world": "parabola",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись — кастрюля уже закипает.",
+   "props": {
+    "orbit": "fin",
+    "cont": false,
+    "glow": 1,
+    "steam": 1,
+    "boil": 1,
+    "rays": 1,
+    "refl": 1,
+    "sounds": [
+     {
+      "q": "boiling water pot",
+      "at": 0.2,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "parabola",
+    "tod": "day"
+   }
+  }
+ ]
+}
