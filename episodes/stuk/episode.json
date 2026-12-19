@@ -1,0 +1,682 @@
+{
+ "title": "Почему поезд больше не стучит «тук-тук»",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "summer meadow birds crickets",
+   "from": 0,
+   "to": 70,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "куда делся",
+   "*тук-тук*?"
+  ],
+  "sub": "почему поезд больше не стучит",
+  "fs": {
+   "world": "stuk",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3,
+   "tr": 30,
+   "joint": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Почему поезд больше не стучит",
+   "props": {
+    "orbit": "hook",
+    "cont": false,
+    "tr": [
+     -30,
+     40
+    ],
+    "joint": 1,
+    "hook": {
+     "lines": [
+      "КУДА ДЕЛСЯ",
+      "*ТУК-ТУК*?"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 104
+    },
+    "sounds": [
+     {
+      "q": "train wheels clacking rail joints",
+      "at": 0.05,
+      "volume": 0.06,
+      "len": 2
+     }
+    ],
+    "world": "stuk",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "«тук-тук»?",
+   "props": {
+    "cont": false,
+    "cam": [
+     "joint",
+     "joint2"
+    ],
+    "tr": [
+     4,
+     18
+    ],
+    "joint": 1,
+    "sounds": [
+     {
+      "q": "train wheel clack rail joint",
+      "at": 0.2,
+      "volume": 0.07,
+      "len": 1.5
+     }
+    ],
+    "world": "stuk",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Раньше рельс был длиной двадцать пять метров.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "len",
+     "len"
+    ],
+    "joint": 1,
+    "banner": "рельс — 25 м",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "стык",
+      "t": "gap",
+      "dx": 160,
+      "dy": -170,
+      "at": 0.35,
+      "end": 1
+     },
+     {
+      "s": "стык",
+      "t": "j50",
+      "dx": -150,
+      "dy": -190,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "world": "stuk",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Между рельсами оставляли щель — и каждое колесо на ней стучало.",
+   "props": {
+    "cam": [
+     "len",
+     "joint"
+    ],
+    "camDur": 0.6,
+    "joint": 1,
+    "tr": [
+     -60,
+     40,
+     0.4,
+     1
+    ],
+    "tags": [
+     {
+      "s": "щель",
+      "t": "gap",
+      "dx": 150,
+      "dy": -200,
+      "at": 0.2,
+      "end": 0.5
+     }
+    ],
+    "sounds": [
+     {
+      "q": "train wheels clacking rail joints",
+      "at": 0.45,
+      "volume": 0.06,
+      "len": 3
+     }
+    ],
+    "world": "stuk",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Щель нужна, потому что летом сталь удлиняется.",
+   "props": {
+    "cam": [
+     "therm",
+     "joint2"
+    ],
+    "joint": 1,
+    "temp": [
+     18,
+     40
+    ],
+    "heat": [
+     0,
+     1
+    ],
+    "grow": [
+     0,
+     1,
+     0.35,
+     1
+    ],
+    "banner": "жара: рельс длиннее на 1 см",
+    "bannerAt": 0.4,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "щель закрылась",
+      "t": "gap",
+      "dx": 160,
+      "dy": -200,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "world": "stuk",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А теперь рельсы сваривают в одну плеть",
+   "props": {
+    "cam": [
+     "joint2",
+     "weld"
+    ],
+    "temp": 22,
+    "joint": [
+     1,
+     0,
+     0.2,
+     0.85
+    ],
+    "weld": [
+     0,
+     1,
+     0.15,
+     0.95
+    ],
+    "sounds": [
+     {
+      "q": "welding sparks",
+      "at": 0.15,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ],
+    "tags": [
+     {
+      "s": "сварка",
+      "t": "weld",
+      "dx": -160,
+      "dy": -200,
+      "at": 0.3,
+      "end": 0.9
+     }
+    ],
+    "world": "stuk",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "на километры, без единой щели.",
+   "props": {
+    "cam": [
+     "weld",
+     "wide"
+    ],
+    "temp": 22,
+    "joint": 0,
+    "banner": "плеть — километры без щелей",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "world": "stuk",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но жара-то осталась!",
+   "props": {
+    "cam": [
+     "wide",
+     "therm"
+    ],
+    "joint": 0,
+    "temp": [
+     22,
+     40
+    ],
+    "heat": [
+     0,
+     1
+    ],
+    "world": "stuk",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Километр рельса от мороза до жары вырос бы почти на метр.",
+   "props": {
+    "cam": [
+     "therm",
+     "ruler"
+    ],
+    "camDur": 0.6,
+    "joint": 0,
+    "heat": 1,
+    "temp": {
+     "k": [
+      -40,
+      40
+     ],
+     "at": [
+      0.05,
+      0.5
+     ]
+    },
+    "ruler": [
+     0,
+     1,
+     0.45,
+     0.85
+    ],
+    "banner": "1 км: от −40 до +40 → почти +1 м",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "1 метр",
+      "t": "ruler",
+      "dx": 150,
+      "dy": -190,
+      "at": 0.85,
+      "end": 1
+     }
+    ],
+    "world": "stuk",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А он не растёт.",
+   "props": {
+    "orbit": "mid",
+    "cont": false,
+    "joint": 0,
+    "heat": 1,
+    "temp": 40,
+    "force": [
+     0,
+     0.4
+    ],
+    "world": "stuk",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Середина плети не сдвигается ни на сантиметр.",
+   "props": {
+    "cam": [
+     "midEnd",
+     "clips"
+    ],
+    "joint": 0,
+    "heat": 1,
+    "temp": 40,
+    "force": [
+     0.4,
+     0
+    ],
+    "banner": "середина — ни на 1 см",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "world": "stuk",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Его держат шпалы, зажимы и тонны щебня.",
+   "props": {
+    "cam": [
+     "clips",
+     "clips2"
+    ],
+    "joint": 0,
+    "heat": 1,
+    "temp": 40,
+    "tags": [
+     {
+      "s": "шпала",
+      "t": "sleeper",
+      "dx": 160,
+      "dy": 170,
+      "at": 0.1,
+      "end": 1
+     },
+     {
+      "s": "зажим",
+      "t": "clip",
+      "dx": -150,
+      "dy": -200,
+      "at": 0.35,
+      "end": 1
+     },
+     {
+      "s": "щебень",
+      "t": "ballast",
+      "dx": 150,
+      "dy": 160,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "world": "stuk",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сталь хочет удлиниться, но ей не дают — и рельс давит.",
+   "props": {
+    "cam": [
+     "clips2",
+     "force"
+    ],
+    "joint": 0,
+    "heat": 1,
+    "temp": 40,
+    "force": [
+     0,
+     1,
+     0.4,
+     0.8
+    ],
+    "hold": [
+     0,
+     1,
+     0.15,
+     0.4
+    ],
+    "world": "stuk",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Две тонны на каждый градус!",
+   "props": {
+    "cam": [
+     "force",
+     "force2"
+    ],
+    "joint": 0,
+    "heat": 1,
+    "force": 1,
+    "hold": 1,
+    "temp": [
+     40,
+     45
+    ],
+    "banner": "2 тонны на каждый 1 °C",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "world": "stuk",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В сильную жару — до сотни тонн в каждом рельсе.",
+   "props": {
+    "cam": [
+     "force2",
+     "force3"
+    ],
+    "joint": 0,
+    "heat": 1,
+    "force": 1,
+    "hold": 1,
+    "temp": 45,
+    "banner": "до 100 тонн в рельсе",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "world": "stuk",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому плеть закрепляют в тёплый день: тогда и жара, и мороз давят слабее.",
+   "props": {
+    "cam": [
+     "force3",
+     "cold"
+    ],
+    "joint": 0,
+    "heat": [
+     1,
+     0.3
+    ],
+    "force": [
+     1,
+     0.4
+    ],
+    "hold": 1,
+    "temp": {
+     "k": [
+      45,
+      25,
+      -30,
+      25
+     ],
+     "at": [
+      0,
+      0.3,
+      0.65,
+      0.95
+     ]
+    },
+    "banner": "закрепляют в тёплый день",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "world": "stuk",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А если щебня не хватит — рельс в жару выгнет змейкой.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "buck",
+     "buck2"
+    ],
+    "joint": 0,
+    "heat": [
+     0,
+     1
+    ],
+    "temp": 40,
+    "buckle": [
+     0,
+     1,
+     0.45,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "мало щебня",
+      "t": "shoulder",
+      "dx": 150,
+      "dy": 170,
+      "at": 0.1,
+      "end": 0.5
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal creak bend",
+      "at": 0.45,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "stuk",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это называется выброс пути.",
+   "props": {
+    "cam": [
+     "buck2",
+     "buck2"
+    ],
+    "joint": 0,
+    "heat": 1,
+    "temp": 40,
+    "buckle": 1,
+    "banner": "выброс пути",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "выброс",
+      "t": "buckle",
+      "dx": -150,
+      "dy": -220,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "world": "stuk",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так что тишина в вагоне — это сто тонн, которые держит щебень.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "quiet",
+     "quiet"
+    ],
+    "joint": 0,
+    "buckle": 1,
+    "temp": 30,
+    "heat": 0.3,
+    "tr": [
+     -60,
+     240
+    ],
+    "sounds": [
+     {
+      "q": "modern train passing by",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 3
+     }
+    ],
+    "world": "stuk",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вам чего не хватает: стука колёс или тишины? Пишите.",
+   "props": {
+    "cam": [
+     "quiet",
+     "trio"
+    ],
+    "joint": 0,
+    "buckle": 1,
+    "temp": 30,
+    "heat": 0.3,
+    "tr": -400,
+    "banner": "стук колёс или тишина?",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "world": "stuk",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись.",
+   "props": {
+    "orbit": "fin",
+    "cont": false,
+    "joint": 0,
+    "buckle": 1,
+    "temp": 30,
+    "tr": [
+     -30,
+     40
+    ],
+    "sounds": [
+     {
+      "q": "modern train passing by",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "stuk",
+    "tod": "day"
+   }
+  }
+ ]
+}
