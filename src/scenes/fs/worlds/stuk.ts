@@ -15,7 +15,7 @@ const cl = (v) => Math.min(1, Math.max(0, v));
 const DS = THREE.DoubleSide;
 const X0 = -300, X1 = 300, JL = 50, GAP = 0.09;      // путь, длина звена (25 м), щель (преувеличена)
 const RZ = 1.57, RTOP = 1.74, RB = 1.38, SLP = 1.1;  // ось рельса, верх головки, низ подошвы, шаг шпал
-const XB = -120, WB = 36, AB = 1.7;                  // выброс: центр, длина, размах
+const XB = -120, WB = 36, AB = 2.6;                  // выброс: центр, длина, размах
 const bshape = (x) => { const u = (x - (XB - WB / 2)) / WB; return u <= 0 || u >= 1 ? 0 : Math.sin(2 * Math.PI * u) * Math.sin(Math.PI * u); };
 const bslope = (x) => (bshape(x + 0.05) - bshape(x - 0.05)) / 0.1;
 
@@ -27,15 +27,15 @@ export function S(x, z) {
 }
 export const T = {
   gap: [0, RTOP + 0.05, RZ], rail: [6, RTOP, RZ], sleeper: [3.3, 1.3, 2.9], clip: [2.2, 1.5, RZ + 0.25], ballast: [4, 1.25, 3.4],
-  plates: [0.4, 1.6, RZ + 0.1], therm: [4.5, 4.6, 6.8], weld: [0, RTOP, RZ], ruler: [1, RTOP + 0.15, RZ + 0.55], buckle: [XB, 1.8, 0],
+  plates: [0.4, 1.6, RZ + 0.1], therm: [-5, 4.6, 7.3], weld: [0, RTOP, RZ], ruler: [1, RTOP + 0.15, RZ + 0.55], buckle: [XB, 1.8, 0],
   shoulder: [XB + 10, 1.0, 3.6], j50: [50, RTOP, RZ], wheelT: [-9, 3.0, RZ], train: [-30, 7, 3.3], wheel: [0, 2.7, RZ + 0.2], forceL: [-6, 2.6, RZ], track: [40, 1.5, 0],
 };
 export const CAMS = {
   side: {pos: [9, 4.5, 17], look: [0, 2.2, 0], fov: 42},
   len: {pos: [-10, 7, 13], look: [30, 0.6, 0], fov: 42},
-  joint: {pos: [2.2, 2.9, 5.2], look: [0, 1.9, RZ], fov: 40},
+  joint: {pos: [3.5, 3.0, 8.5], look: [0, 2.3, RZ], fov: 40},
   joint2: {pos: [-1.8, 2.5, 4.6], look: [0, 1.8, RZ], fov: 40},
-  therm: {pos: [-4, 3.6, 10], look: [2.4, 2.6, 2.5], fov: 42},
+  therm: {pos: [2, 3.8, 12], look: [-3, 3, 3], fov: 42},
   weld: {pos: [1.6, 2.6, 4.2], look: [0, 1.75, RZ], fov: 40},
   wide: {pos: [-14, 16, 28], look: [30, 0, 0], fov: 42},
   ruler: {pos: [3.6, 3.4, 5.6], look: [1, 1.8, RZ], fov: 40},
@@ -47,15 +47,15 @@ export const CAMS = {
   force2: {pos: [8, 7, 16], look: [0, 1.6, 0], fov: 42},
   cold: {pos: [-6, 8, 18], look: [6, 1.6, 0], fov: 42},
   buck: {pos: [XB + 14, 16, 24], look: [XB - 2, 1, 0], fov: 42},
-  buck2: {pos: [XB + 6, 22, 16], look: [XB, 1, 0], fov: 42},
+  buck2: {pos: [XB + 34, 9, 9], look: [XB - 6, 1, 0], fov: 42},
   quiet: {pos: [14, 6, 26], look: [-6, 5, 0], fov: 42},
   trio: {pos: [-12, 9, 30], look: [8, 4, 0], fov: 44},
   cover: {pos: [8, 4, 15], look: [-1, 3, 0], fov: 42},
 };
 export const ORBITS = {
-  hook: {c: [0, 3.2, 0], r: [26, 15], h: [8, 2.4], a: [75, -15], fov: 42},
+  hook: {c: [0, 3.2, 0], r: [44, 30], h: [14, 6], a: [75, -15], fov: 42},
   mid: {c: [0, 2.2, 0], r: [14, 10.5], h: [6, 2.6], a: [70, -27], fov: 42},
-  fin: {c: [0, 3.2, 0], r: [15, 26], h: [2.4, 8], a: [-15, 75], fov: 42},
+  fin: {c: [0, 3.2, 0], r: [30, 44], h: [6, 14], a: [-15, 75], fov: 42},
 };
 
 const arrowGeo = (len, w) => { const s = new THREE.Shape(), hw = w / 2, hl = w * 1.1; s.moveTo(0, -hw * 0.45); s.lineTo(len - hl, -hw * 0.45); s.lineTo(len - hl, -hw); s.lineTo(len, 0); s.lineTo(len - hl, hw); s.lineTo(len - hl, hw * 0.45); s.lineTo(0, hw * 0.45); s.closePath(); return new THREE.ShapeGeometry(s); };
@@ -183,9 +183,9 @@ export function build(scene, sky) {
   let tempKey = null; const drawTemp = (v) => { const k = Math.round(v); if (k === tempKey) return; tempKey = k;
     ctx.fillStyle = '#1d2a33'; ctx.fillRect(0, 0, 256, 160); ctx.fillStyle = '#f2efe6'; ctx.fillRect(10, 10, 236, 140); ctx.fillStyle = k >= 30 ? '#c8352b' : k <= 0 ? '#2f6fb0' : '#2a2a2a';
     ctx.font = 'bold 92px sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText((k > 0 ? '+' : k < 0 ? '−' : '') + Math.abs(k) + '°', 128, 84); tex.needsUpdate = true; };
-  drawTemp(20);
-  { cyl(0.09, 0.09, 4.4, 'postB', 4.5, 2.2 + 0.9, 7.0, {seg: 6}); box(3.0, 1.95, 0.16, 'postB', 4.5, 4.7, 7.0, {r: 0.05});
-    const pl = new THREE.Mesh(new THREE.PlaneGeometry(2.8, 1.75), new THREE.MeshBasicMaterial({map: tex})); pl.position.set(4.5, 4.7, 7.1); scene.add(pl); }
+  drawTemp(20); let board = null;
+  { const bg = new THREE.Group(); scene.add(bg); bg.position.set(-5, 0, 7.5); board = bg; cyl(0.09, 0.09, 4.4, 'postB', 0, 2.2 + 0.9, 0, {parent: bg, seg: 6}); box(3.0, 1.95, 0.16, 'postB', 0, 4.7, 0, {parent: bg, r: 0.05});
+    const pl = new THREE.Mesh(new THREE.PlaneGeometry(2.8, 1.75), new THREE.MeshBasicMaterial({map: tex})); pl.position.set(0, 4.7, 0.1); bg.add(pl); }
   // километровый столб и пикетные столбики
   { cyl(0.22, 0.22, 3, 'kmpost', -14, 0.9 + 1.5, 7.3, {seg: 8}); for (let i = 0; i < 3; i++) cyl(0.225, 0.225, 0.3, 'kmstripe', -14, 1.6 + i * 0.7, 7.3, {seg: 8, cast: false});
     for (const x of [-64, 36, 86]) cyl(0.1, 0.1, 1.3, 'kmpost', x, 0.9 + 0.65, 7.0, {seg: 6}); }
@@ -224,9 +224,9 @@ export function build(scene, sky) {
     weldM.opacity = 0.95 * Math.sin(Math.PI * wd); welds.forEach((w) => { w.visible = wd > 0.01 && wd < 0.99; });
     sparks.forEach((m, i) => { const u = ((t * 1.7 + hash3(i, 1, 2)) % 1), on = Math.sin(Math.PI * wd) > 0.3; m.visible = on;
       if (on) { const a = hash3(i, 2, 3) * 6.283; m.position.set(0.3 * Math.cos(a) * u * 4, RTOP + 0.2 + 1.6 * u - 2.6 * u * u, RZ + 0.3 * Math.sin(a) * u * 4); m.rotation.set(t * 9 + i, i, 0); } });
-    const ht = cl(q.heat ?? 0); railM.emissiveIntensity = 0.18 * ht;
+    const ht = cl(q.heat ?? 0); railM.emissiveIntensity = 0.07 * ht;
     hazeM.opacity = 0.12 * ht; haze.forEach((m, i) => { const u = ((t * 0.18 + hash3(i, 4, 5)) % 1); m.position.set(-8 + i * 2.2 + Math.sin(t + i) * 0.3, RTOP + 0.3 + u * 2.5, (i % 2 ? RZ : -RZ)); const s_ = Math.sin(Math.PI * u); m.scale.setScalar(Math.max(0.01, s_)); m.visible = ht > 0.02; });
-    drawTemp(q.temp ?? 20);
+    drawTemp(q.temp ?? 20); board.visible = (q.board ?? 0) > 0.5;
     const ru = sm(cl(q.ruler ?? 0)); rulerG.visible = ru > 0.01; rulerM.scale.x = Math.max(0.01, ru); rulerM.position.x = ru;
     const fo = cl(q.force ?? 0), ho = cl(q.hold ?? 0); fM.opacity = 0.92 * sm(fo); hM.opacity = 0.9 * sm(ho);
     fArr.forEach((m) => { const {dir, i} = m.userData, p = ((t * 0.6 + i * 0.25) % 1); m.visible = fo > 0.01; m.position.set(dir * (0.6 + i * 3.2 + p * 0.8), RTOP + 0.95, RZ); });

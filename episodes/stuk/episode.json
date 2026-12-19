@@ -203,7 +203,8 @@
     ],
     "world": "stuk",
     "tod": "day",
-    "cont": true
+    "cont": true,
+    "board": 1
    }
   },
   {
@@ -287,7 +288,8 @@
     ],
     "world": "stuk",
     "tod": "day",
-    "cont": true
+    "cont": true,
+    "board": 1
    }
   },
   {
@@ -332,7 +334,8 @@
     ],
     "world": "stuk",
     "tod": "day",
-    "cont": true
+    "cont": true,
+    "board": 1
    }
   },
   {
@@ -466,7 +469,8 @@
     "bannerY": 250,
     "world": "stuk",
     "tod": "day",
-    "cont": true
+    "cont": true,
+    "board": 1
    }
   },
   {
@@ -527,7 +531,8 @@
     "bannerY": 250,
     "world": "stuk",
     "tod": "day",
-    "cont": true
+    "cont": true,
+    "board": 1
    }
   },
   {
