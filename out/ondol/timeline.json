@@ -1,0 +1,1525 @@
+{
+ "fps": 30,
+ "durationInFrames": 2016,
+ "base": "ep/ondol",
+ "voice": "voice.mp3",
+ "words": [
+  {
+   "text": "Этот",
+   "start": 0,
+   "end": 0.68
+  },
+  {
+   "text": "пол",
+   "start": 0.68,
+   "end": 1
+  },
+  {
+   "text": "топят",
+   "start": 1,
+   "end": 1.6
+  },
+  {
+   "text": "дымом.",
+   "start": 1.6,
+   "end": 2.3
+  },
+  {
+   "text": "И",
+   "start": 2.56,
+   "end": 2.78
+  },
+  {
+   "text": "в",
+   "start": 2.78,
+   "end": 2.98
+  },
+  {
+   "text": "доме",
+   "start": 2.98,
+   "end": 3.22
+  },
+  {
+   "text": "не",
+   "start": 3.22,
+   "end": 3.36
+  },
+  {
+   "text": "пахнет",
+   "start": 3.36,
+   "end": 3.74
+  },
+  {
+   "text": "гарью.",
+   "start": 3.74,
+   "end": 4.24
+  },
+  {
+   "text": "Это",
+   "start": 4.88,
+   "end": 5.04
+  },
+  {
+   "text": "ондоль",
+   "start": 5.04,
+   "end": 5.7
+  },
+  {
+   "text": "—",
+   "start": 5.7,
+   "end": 5.94
+  },
+  {
+   "text": "корейский",
+   "start": 5.94,
+   "end": 6.58
+  },
+  {
+   "text": "тёплый",
+   "start": 6.58,
+   "end": 7.12
+  },
+  {
+   "text": "пол.",
+   "start": 7.12,
+   "end": 7.38
+  },
+  {
+   "text": "Ему",
+   "start": 7.72,
+   "end": 8.06
+  },
+  {
+   "text": "около",
+   "start": 8.06,
+   "end": 8.58
+  },
+  {
+   "text": "трёх",
+   "start": 8.58,
+   "end": 8.96
+  },
+  {
+   "text": "тысяч",
+   "start": 8.96,
+   "end": 9.34
+  },
+  {
+   "text": "лет.",
+   "start": 9.34,
+   "end": 9.7
+  },
+  {
+   "text": "Заглянем",
+   "start": 10.14,
+   "end": 10.64
+  },
+  {
+   "text": "внутрь.",
+   "start": 10.64,
+   "end": 11.24
+  },
+  {
+   "text": "На",
+   "start": 11.54,
+   "end": 11.7
+  },
+  {
+   "text": "кухне",
+   "start": 11.7,
+   "end": 12.32
+  },
+  {
+   "text": "—",
+   "start": 12.32,
+   "end": 12.32
+  },
+  {
+   "text": "топка,",
+   "start": 12.32,
+   "end": 12.92
+  },
+  {
+   "text": "на",
+   "start": 13.22,
+   "end": 13.4
+  },
+  {
+   "text": "ней",
+   "start": 13.4,
+   "end": 13.66
+  },
+  {
+   "text": "котёл",
+   "start": 13.72,
+   "end": 14.12
+  },
+  {
+   "text": "с",
+   "start": 14.12,
+   "end": 14.3
+  },
+  {
+   "text": "рисом.",
+   "start": 14.3,
+   "end": 14.76
+  },
+  {
+   "text": "Но",
+   "start": 15.02,
+   "end": 15.32
+  },
+  {
+   "text": "жар",
+   "start": 15.32,
+   "end": 15.6
+  },
+  {
+   "text": "не",
+   "start": 15.6,
+   "end": 15.76
+  },
+  {
+   "text": "улетает",
+   "start": 15.76,
+   "end": 16.22
+  },
+  {
+   "text": "в",
+   "start": 16.22,
+   "end": 16.38
+  },
+  {
+   "text": "трубу",
+   "start": 16.38,
+   "end": 16.62
+  },
+  {
+   "text": "сразу.",
+   "start": 16.62,
+   "end": 17.12
+  },
+  {
+   "text": "Дым",
+   "start": 17.48,
+   "end": 17.7
+  },
+  {
+   "text": "ныряет",
+   "start": 17.7,
+   "end": 18.24
+  },
+  {
+   "text": "под",
+   "start": 18.24,
+   "end": 18.54
+  },
+  {
+   "text": "пол",
+   "start": 18.54,
+   "end": 18.72
+  },
+  {
+   "text": "соседней",
+   "start": 18.72,
+   "end": 19.32
+  },
+  {
+   "text": "комнаты.",
+   "start": 19.32,
+   "end": 19.88
+  },
+  {
+   "text": "Там",
+   "start": 20.08,
+   "end": 20.32
+  },
+  {
+   "text": "каналы,",
+   "start": 20.32,
+   "end": 20.96
+  },
+  {
+   "text": "а",
+   "start": 21.06,
+   "end": 21.34
+  },
+  {
+   "text": "сверху",
+   "start": 21.34,
+   "end": 22.02
+  },
+  {
+   "text": "—",
+   "start": 22.02,
+   "end": 22.12
+  },
+  {
+   "text": "плоские",
+   "start": 22.12,
+   "end": 22.68
+  },
+  {
+   "text": "камни.",
+   "start": 22.68,
+   "end": 23.1
+  },
+  {
+   "text": "Над",
+   "start": 23.46,
+   "end": 23.66
+  },
+  {
+   "text": "камнями",
+   "start": 23.66,
+   "end": 24.38
+  },
+  {
+   "text": "—",
+   "start": 24.38,
+   "end": 24.58
+  },
+  {
+   "text": "глина",
+   "start": 24.58,
+   "end": 24.92
+  },
+  {
+   "text": "и",
+   "start": 24.92,
+   "end": 25.1
+  },
+  {
+   "text": "бумага,",
+   "start": 25.1,
+   "end": 25.62
+  },
+  {
+   "text": "пропитанная",
+   "start": 25.72,
+   "end": 26.3
+  },
+  {
+   "text": "маслом.",
+   "start": 26.3,
+   "end": 26.76
+  },
+  {
+   "text": "Дым",
+   "start": 27.14,
+   "end": 27.42
+  },
+  {
+   "text": "сквозь",
+   "start": 27.42,
+   "end": 27.8
+  },
+  {
+   "text": "них",
+   "start": 27.8,
+   "end": 27.96
+  },
+  {
+   "text": "не",
+   "start": 27.96,
+   "end": 28.22
+  },
+  {
+   "text": "пройдёт.",
+   "start": 28.22,
+   "end": 28.68
+  },
+  {
+   "text": "Он",
+   "start": 28.68,
+   "end": 29.12
+  },
+  {
+   "text": "отдаёт",
+   "start": 29.12,
+   "end": 29.58
+  },
+  {
+   "text": "жар",
+   "start": 29.58,
+   "end": 29.94
+  },
+  {
+   "text": "камню",
+   "start": 29.94,
+   "end": 30.36
+  },
+  {
+   "text": "и",
+   "start": 30.36,
+   "end": 30.58
+  },
+  {
+   "text": "уходит",
+   "start": 30.58,
+   "end": 31.02
+  },
+  {
+   "text": "в",
+   "start": 31.02,
+   "end": 31.22
+  },
+  {
+   "text": "трубу",
+   "start": 31.22,
+   "end": 31.62
+  },
+  {
+   "text": "—",
+   "start": 31.62,
+   "end": 31.84
+  },
+  {
+   "text": "на",
+   "start": 31.84,
+   "end": 32.04
+  },
+  {
+   "text": "другом",
+   "start": 32.04,
+   "end": 32.4
+  },
+  {
+   "text": "конце",
+   "start": 32.4,
+   "end": 32.68
+  },
+  {
+   "text": "дома.",
+   "start": 32.68,
+   "end": 33.06
+  },
+  {
+   "text": "Одна",
+   "start": 33.62,
+   "end": 33.88
+  },
+  {
+   "text": "топка:",
+   "start": 33.88,
+   "end": 34.42
+  },
+  {
+   "text": "сварили",
+   "start": 34.7,
+   "end": 35.2
+  },
+  {
+   "text": "ужин",
+   "start": 35.2,
+   "end": 35.66
+  },
+  {
+   "text": "и",
+   "start": 35.66,
+   "end": 35.96
+  },
+  {
+   "text": "нагрели",
+   "start": 35.96,
+   "end": 36.4
+  },
+  {
+   "text": "пол.",
+   "start": 36.4,
+   "end": 36.7
+  },
+  {
+   "text": "Камни",
+   "start": 37.06,
+   "end": 37.56
+  },
+  {
+   "text": "копят",
+   "start": 37.56,
+   "end": 38.04
+  },
+  {
+   "text": "тепло.",
+   "start": 38.04,
+   "end": 38.56
+  },
+  {
+   "text": "Огонь",
+   "start": 38.96,
+   "end": 39.28
+  },
+  {
+   "text": "гаснет",
+   "start": 39.28,
+   "end": 39.72
+  },
+  {
+   "text": "вечером,",
+   "start": 39.72,
+   "end": 40.3
+  },
+  {
+   "text": "а",
+   "start": 40.6,
+   "end": 40.82
+  },
+  {
+   "text": "пол",
+   "start": 40.82,
+   "end": 41
+  },
+  {
+   "text": "тёплый",
+   "start": 41,
+   "end": 41.56
+  },
+  {
+   "text": "до",
+   "start": 41.56,
+   "end": 41.74
+  },
+  {
+   "text": "утра.",
+   "start": 41.74,
+   "end": 42.14
+  },
+  {
+   "text": "Самое",
+   "start": 42.52,
+   "end": 42.94
+  },
+  {
+   "text": "горячее",
+   "start": 42.94,
+   "end": 43.48
+  },
+  {
+   "text": "место",
+   "start": 43.48,
+   "end": 43.86
+  },
+  {
+   "text": "—",
+   "start": 43.86,
+   "end": 44.12
+  },
+  {
+   "text": "у",
+   "start": 44.12,
+   "end": 44.3
+  },
+  {
+   "text": "топки.",
+   "start": 44.3,
+   "end": 44.78
+  },
+  {
+   "text": "Его",
+   "start": 44.98,
+   "end": 45.28
+  },
+  {
+   "text": "отдают",
+   "start": 45.28,
+   "end": 45.72
+  },
+  {
+   "text": "гостю",
+   "start": 45.72,
+   "end": 46.26
+  },
+  {
+   "text": "или",
+   "start": 46.26,
+   "end": 46.56
+  },
+  {
+   "text": "старшему.",
+   "start": 46.56,
+   "end": 47.14
+  },
+  {
+   "text": "Поэтому",
+   "start": 47.42,
+   "end": 47.84
+  },
+  {
+   "text": "в",
+   "start": 47.84,
+   "end": 48.06
+  },
+  {
+   "text": "таком",
+   "start": 48.06,
+   "end": 48.38
+  },
+  {
+   "text": "доме",
+   "start": 48.38,
+   "end": 48.72
+  },
+  {
+   "text": "спят",
+   "start": 48.72,
+   "end": 49.04
+  },
+  {
+   "text": "прямо",
+   "start": 49.04,
+   "end": 49.36
+  },
+  {
+   "text": "на",
+   "start": 49.36,
+   "end": 49.6
+  },
+  {
+   "text": "полу.",
+   "start": 49.6,
+   "end": 50.08
+  },
+  {
+   "text": "А",
+   "start": 50.14,
+   "end": 50.42
+  },
+  {
+   "text": "сегодня",
+   "start": 50.42,
+   "end": 50.86
+  },
+  {
+   "text": "под",
+   "start": 50.86,
+   "end": 51.22
+  },
+  {
+   "text": "полом",
+   "start": 51.22,
+   "end": 51.64
+  },
+  {
+   "text": "вместо",
+   "start": 51.64,
+   "end": 52.12
+  },
+  {
+   "text": "дыма",
+   "start": 52.12,
+   "end": 52.72
+  },
+  {
+   "text": "—",
+   "start": 52.72,
+   "end": 52.72
+  },
+  {
+   "text": "трубы",
+   "start": 52.72,
+   "end": 53.1
+  },
+  {
+   "text": "с",
+   "start": 53.1,
+   "end": 53.26
+  },
+  {
+   "text": "горячей",
+   "start": 53.26,
+   "end": 53.74
+  },
+  {
+   "text": "водой.",
+   "start": 53.74,
+   "end": 54.08
+  },
+  {
+   "text": "Тёплый",
+   "start": 54.42,
+   "end": 54.94
+  },
+  {
+   "text": "пол",
+   "start": 54.94,
+   "end": 55.16
+  },
+  {
+   "text": "—",
+   "start": 55.16,
+   "end": 55.16
+  },
+  {
+   "text": "почти",
+   "start": 55.16,
+   "end": 55.72
+  },
+  {
+   "text": "в",
+   "start": 55.72,
+   "end": 55.96
+  },
+  {
+   "text": "каждом",
+   "start": 55.96,
+   "end": 56.48
+  },
+  {
+   "text": "доме",
+   "start": 56.48,
+   "end": 56.84
+  },
+  {
+   "text": "Кореи.",
+   "start": 56.84,
+   "end": 57.24
+  },
+  {
+   "text": "Что",
+   "start": 57.24,
+   "end": 57.92
+  },
+  {
+   "text": "бы",
+   "start": 57.92,
+   "end": 57.92
+  },
+  {
+   "text": "вы",
+   "start": 57.92,
+   "end": 58.18
+  },
+  {
+   "text": "выбрали",
+   "start": 58.18,
+   "end": 58.58
+  },
+  {
+   "text": "зимой:",
+   "start": 58.58,
+   "end": 59.08
+  },
+  {
+   "text": "тёплый",
+   "start": 59.22,
+   "end": 59.72
+  },
+  {
+   "text": "пол,",
+   "start": 59.72,
+   "end": 59.94
+  },
+  {
+   "text": "батареи",
+   "start": 60.24,
+   "end": 60.84
+  },
+  {
+   "text": "или",
+   "start": 60.84,
+   "end": 61.06
+  },
+  {
+   "text": "печку?",
+   "start": 61.06,
+   "end": 61.58
+  },
+  {
+   "text": "Пишите.",
+   "start": 61.78,
+   "end": 62.38
+  },
+  {
+   "text": "Подпишись.",
+   "start": 62.68,
+   "end": 63.4
+  },
+  {
+   "text": "А",
+   "start": 63.76,
+   "end": 63.98
+  },
+  {
+   "text": "пол",
+   "start": 63.98,
+   "end": 64.26
+  },
+  {
+   "text": "снова",
+   "start": 64.26,
+   "end": 64.92
+  },
+  {
+   "text": "топят",
+   "start": 64.92,
+   "end": 65.38
+  },
+  {
+   "text": "дымом.",
+   "start": 65.38,
+   "end": 65.82
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fs",
+   "start": 0,
+   "end": 2.48,
+   "say": "Этот пол топят дымом.",
+   "props": {
+    "orbit": "hook",
+    "cont": false,
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": 0.5,
+    "warm": 0.6,
+    "hook": {
+     "lines": [
+      "ЭТОТ ПОЛ",
+      "ТОПЯТ *ДЫМОМ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 104
+    },
+    "sounds": [
+     {
+      "q": "fire crackling",
+      "at": 0.05,
+      "volume": 0.06,
+      "len": 2
+     }
+    ],
+    "tod": "golden",
+    "world": "ondol",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 2.48,
+   "end": 4.8,
+   "say": "И в доме не пахнет гарью.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "ext",
+     "ext2"
+    ],
+    "lid": 0,
+    "fire": 1,
+    "chim": 1,
+    "tod": "golden",
+    "world": "ondol",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 4.8,
+   "end": 7.64,
+   "say": "Это ондоль — корейский тёплый пол.",
+   "props": {
+    "cam": [
+     "ext2",
+     "village"
+    ],
+    "lid": 0,
+    "chim": 1,
+    "banner": "ондоль — корейский тёплый пол",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 7.64,
+   "end": 10.06,
+   "say": "Ему около трёх тысяч лет.",
+   "props": {
+    "cam": [
+     "village",
+     "front"
+    ],
+    "lid": 0,
+    "chim": 1,
+    "banner": "около 3000 лет",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 10.06,
+   "end": 11.459999999999999,
+   "say": "Заглянем внутрь.",
+   "props": {
+    "cam": [
+     "front",
+     "front"
+    ],
+    "lid": [
+     0,
+     1,
+     0,
+     0.8
+    ],
+    "fire": 1,
+    "chim": 1,
+    "smk": [
+     0,
+     1,
+     0.5,
+     1
+    ],
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 11.459999999999999,
+   "end": 14.94,
+   "say": "На кухне — топка, на ней котёл с рисом.",
+   "props": {
+    "cam": [
+     "front",
+     "kitch"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "tags": [
+     {
+      "s": "топка",
+      "t": "fire",
+      "dx": -150,
+      "dy": 180,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "котёл",
+      "t": "pot",
+      "dx": 150,
+      "dy": -190,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "fireplace crackling",
+      "at": 0.4,
+      "volume": 0.05,
+      "len": 3
+     }
+    ],
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 14.94,
+   "end": 17.400000000000002,
+   "say": "Но жар не улетает в трубу сразу.",
+   "props": {
+    "cam": [
+     "kitch",
+     "flue"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 17.400000000000002,
+   "end": 20,
+   "say": "Дым ныряет под пол соседней комнаты.",
+   "props": {
+    "cam": [
+     "flue",
+     "flueB"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": [
+     0,
+     0.2
+    ],
+    "tags": [
+     {
+      "s": "дым",
+      "t": "flue",
+      "dx": -120,
+      "dy": 190,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 20,
+   "end": 23.380000000000003,
+   "say": "Там каналы, а сверху — плоские камни.",
+   "props": {
+    "cam": [
+     "flueB",
+     "slab"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": [
+     0.2,
+     0.4
+    ],
+    "tags": [
+     {
+      "s": "каналы",
+      "t": "flue",
+      "dx": -150,
+      "dy": 200,
+      "at": 0.2,
+      "end": 1
+     },
+     {
+      "s": "камни",
+      "t": "slab",
+      "dx": 140,
+      "dy": -200,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 23.380000000000003,
+   "end": 27.060000000000002,
+   "say": "Над камнями — глина и бумага, пропитанная маслом.",
+   "props": {
+    "cam": [
+     "slab",
+     "lay"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": 0.4,
+    "tags": [
+     {
+      "s": "глина",
+      "t": "clay",
+      "dx": -160,
+      "dy": 190,
+      "at": 0.25,
+      "end": 1
+     },
+     {
+      "s": "бумага с маслом",
+      "t": "paper",
+      "dx": -60,
+      "dy": -230,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 27.060000000000002,
+   "end": 28.6,
+   "say": "Дым сквозь них не пройдёт.",
+   "props": {
+    "cam": [
+     "lay",
+     "layB"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": 0.45,
+    "banner": "дым идёт только под полом",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 28.6,
+   "end": 33.54,
+   "say": "Он отдаёт жар камню и уходит в трубу — на другом конце дома.",
+   "props": {
+    "cam": [
+     "layB",
+     "chim"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": [
+     0.45,
+     0.8
+    ],
+    "warm": [
+     0,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "труба",
+      "t": "chim",
+      "dx": -170,
+      "dy": -150,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 33.54,
+   "end": 36.980000000000004,
+   "say": "Одна топка: сварили ужин и нагрели пол.",
+   "props": {
+    "orbit": "mid",
+    "cont": false,
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": 0.85,
+    "warm": 1,
+    "banner": "ужин + тёплый пол",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "ondol",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 36.980000000000004,
+   "end": 38.88,
+   "say": "Камни копят тепло.",
+   "props": {
+    "cam": [
+     "midEnd",
+     "room"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": [
+     1,
+     0.6
+    ],
+    "steam": [
+     1,
+     0
+    ],
+    "heat": [
+     0.85,
+     1
+    ],
+    "warm": 1,
+    "tod": [
+     "golden",
+     "dusk"
+    ],
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 38.88,
+   "end": 42.440000000000005,
+   "say": "Огонь гаснет вечером, а пол тёплый до утра.",
+   "props": {
+    "cam": [
+     "room",
+     "sleep"
+    ],
+    "lid": 1,
+    "fire": [
+     0.6,
+     0,
+     0,
+     0.4
+    ],
+    "smk": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "chim": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "heat": 1,
+    "warm": 1,
+    "tod": [
+     "dusk",
+     "night",
+     "morning"
+    ],
+    "banner": "тёплый до утра",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 42.440000000000005,
+   "end": 44.9,
+   "say": "Самое горячее место — у топки.",
+   "props": {
+    "cam": [
+     "sleep",
+     "hot"
+    ],
+    "lid": 1,
+    "fire": 0,
+    "smk": 0,
+    "chim": 0,
+    "heat": 1,
+    "warm": 1,
+    "tod": "morning",
+    "tags": [
+     {
+      "s": "самое тёплое",
+      "t": "hot",
+      "dx": 140,
+      "dy": -210,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 44.9,
+   "end": 47.34,
+   "say": "Его отдают гостю или старшему.",
+   "props": {
+    "cam": [
+     "hot",
+     "hot2"
+    ],
+    "lid": 1,
+    "fire": 0,
+    "smk": 0,
+    "chim": 0,
+    "heat": 1,
+    "warm": 1,
+    "tod": "morning",
+    "tags": [
+     {
+      "s": "место для гостя",
+      "t": "hot",
+      "dx": 120,
+      "dy": -220,
+      "at": 0.25,
+      "end": 1
+     }
+    ],
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 47.34,
+   "end": 50.06,
+   "say": "Поэтому в таком доме спят прямо на полу.",
+   "props": {
+    "cam": [
+     "hot2",
+     "sleep2"
+    ],
+    "lid": 1,
+    "fire": 0,
+    "smk": 0,
+    "chim": 0,
+    "heat": 1,
+    "warm": 1,
+    "tod": "morning",
+    "tags": [
+     {
+      "s": "матрас",
+      "t": "mat",
+      "dx": -140,
+      "dy": -200,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 50.06,
+   "end": 54.34,
+   "say": "А сегодня под полом вместо дыма — трубы с горячей водой.",
+   "props": {
+    "cam": [
+     "sleep2",
+     "pipes"
+    ],
+    "lid": 1,
+    "fire": 0,
+    "smk": 0,
+    "chim": 0,
+    "heat": 1,
+    "warm": 1,
+    "lay": [
+     0,
+     1,
+     0.2,
+     0.6
+    ],
+    "pipes": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "tod": [
+     "morning",
+     "golden"
+    ],
+    "tags": [
+     {
+      "s": "трубы с водой",
+      "t": "pipes",
+      "dx": 120,
+      "dy": -230,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 54.34,
+   "end": 57.160000000000004,
+   "say": "Тёплый пол — почти в каждом доме Кореи.",
+   "props": {
+    "cam": [
+     "pipes",
+     "village"
+    ],
+    "lid": 1,
+    "fire": 0,
+    "smk": 0,
+    "chim": 0,
+    "heat": 1,
+    "warm": 1,
+    "lay": 1,
+    "pipes": 1,
+    "banner": "почти в каждом доме Кореи",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 57.160000000000004,
+   "end": 62.6,
+   "say": "Что бы вы выбрали зимой: тёплый пол, батареи или печку? Пишите.",
+   "props": {
+    "cam": [
+     "village",
+     "wide"
+    ],
+    "lid": 1,
+    "fire": 0,
+    "smk": 0,
+    "chim": 0,
+    "heat": 1,
+    "warm": 1,
+    "lay": 1,
+    "pipes": 1,
+    "banner": "тёплый пол, батареи или печь?",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 62.6,
+   "end": 67.2,
+   "say": "Подпишись. А пол снова топят дымом.",
+   "props": {
+    "orbit": "fin",
+    "cont": false,
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": 0.5,
+    "warm": 0.6,
+    "sounds": [
+     {
+      "q": "fire crackling",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "tod": "golden",
+    "world": "ondol",
+    "events": {}
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 0.02,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 2.33,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 33.56,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 33.39,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 62.620000000000005,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 62.45,
+   "volume": 0.22
+  },
+  {
+   "file": "snd/sfx_738dc0fdc9.wav",
+   "at": 0.124,
+   "volume": 0.06,
+   "len": 2
+  },
+  {
+   "file": "snd/sfx_2fc72fc8ae.wav",
+   "at": 12.852,
+   "volume": 0.05,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_738dc0fdc9.wav",
+   "at": 63.980000000000004,
+   "volume": 0.05,
+   "len": 2
+  }
+ ],
+ "music": null,
+ "accent": "#FF3D8B",
+ "keys": [],
+ "palette": null,
+ "ambience": [
+  {
+   "file": "snd/amb_579443a12c.wav",
+   "from": 0,
+   "to": 67.2,
+   "volume": 0.025
+  }
+ ],
+ "captionStyle": "word",
+ "wide": false,
+ "brand": true
+}
