@@ -1,0 +1,1397 @@
+{
+ "fps": 30,
+ "durationInFrames": 1813,
+ "base": "ep/parabola",
+ "voice": "voice.mp3",
+ "words": [
+  {
+   "text": "Эта",
+   "start": 0,
+   "end": 0.38
+  },
+  {
+   "text": "кастрюля",
+   "start": 0.38,
+   "end": 0.9
+  },
+  {
+   "text": "закипит",
+   "start": 0.9,
+   "end": 1.34
+  },
+  {
+   "text": "за",
+   "start": 1.34,
+   "end": 1.64
+  },
+  {
+   "text": "десять",
+   "start": 1.64,
+   "end": 1.98
+  },
+  {
+   "text": "минут.",
+   "start": 1.98,
+   "end": 2.46
+  },
+  {
+   "text": "Без",
+   "start": 2.64,
+   "end": 2.86
+  },
+  {
+   "text": "огня,",
+   "start": 2.86,
+   "end": 3.3
+  },
+  {
+   "text": "без",
+   "start": 3.48,
+   "end": 3.74
+  },
+  {
+   "text": "газа",
+   "start": 3.74,
+   "end": 4.16
+  },
+  {
+   "text": "и",
+   "start": 4.16,
+   "end": 4.32
+  },
+  {
+   "text": "без",
+   "start": 4.32,
+   "end": 4.64
+  },
+  {
+   "text": "розетки.",
+   "start": 4.64,
+   "end": 5.38
+  },
+  {
+   "text": "Весь",
+   "start": 5.66,
+   "end": 5.92
+  },
+  {
+   "text": "секрет",
+   "start": 5.92,
+   "end": 6.5
+  },
+  {
+   "text": "—",
+   "start": 6.5,
+   "end": 6.5
+  },
+  {
+   "text": "в",
+   "start": 6.5,
+   "end": 6.72
+  },
+  {
+   "text": "зеркальной",
+   "start": 6.72,
+   "end": 7.32
+  },
+  {
+   "text": "тарелке.",
+   "start": 7.32,
+   "end": 8.08
+  },
+  {
+   "text": "Её",
+   "start": 8.28,
+   "end": 8.5
+  },
+  {
+   "text": "изгиб",
+   "start": 8.5,
+   "end": 9.04
+  },
+  {
+   "text": "—",
+   "start": 9.04,
+   "end": 9.08
+  },
+  {
+   "text": "парабола.",
+   "start": 9.08,
+   "end": 9.74
+  },
+  {
+   "text": "Луч",
+   "start": 10.1,
+   "end": 10.36
+  },
+  {
+   "text": "падает",
+   "start": 10.36,
+   "end": 10.78
+  },
+  {
+   "text": "в",
+   "start": 10.78,
+   "end": 11.04
+  },
+  {
+   "text": "любое",
+   "start": 11.04,
+   "end": 11.36
+  },
+  {
+   "text": "место",
+   "start": 11.36,
+   "end": 11.64
+  },
+  {
+   "text": "тарелки",
+   "start": 11.64,
+   "end": 12.16
+  },
+  {
+   "text": "и",
+   "start": 12.16,
+   "end": 12.34
+  },
+  {
+   "text": "отскакивает",
+   "start": 12.34,
+   "end": 12.98
+  },
+  {
+   "text": "в",
+   "start": 12.98,
+   "end": 13.2
+  },
+  {
+   "text": "одну",
+   "start": 13.2,
+   "end": 13.36
+  },
+  {
+   "text": "точку",
+   "start": 13.36,
+   "end": 14
+  },
+  {
+   "text": "—",
+   "start": 14,
+   "end": 14.11
+  },
+  {
+   "text": "в",
+   "start": 14.11,
+   "end": 14.22
+  },
+  {
+   "text": "фокус.",
+   "start": 14.22,
+   "end": 14.8
+  },
+  {
+   "text": "Там",
+   "start": 14.98,
+   "end": 15.18
+  },
+  {
+   "text": "и",
+   "start": 15.18,
+   "end": 15.42
+  },
+  {
+   "text": "стоит",
+   "start": 15.42,
+   "end": 15.64
+  },
+  {
+   "text": "кастрюля.",
+   "start": 15.64,
+   "end": 16.26
+  },
+  {
+   "text": "Тарелка",
+   "start": 16.5,
+   "end": 16.96
+  },
+  {
+   "text": "в",
+   "start": 16.96,
+   "end": 17.12
+  },
+  {
+   "text": "полтора",
+   "start": 17.12,
+   "end": 17.48
+  },
+  {
+   "text": "метра",
+   "start": 17.48,
+   "end": 17.86
+  },
+  {
+   "text": "ловит",
+   "start": 17.86,
+   "end": 18.26
+  },
+  {
+   "text": "около",
+   "start": 18.26,
+   "end": 18.64
+  },
+  {
+   "text": "киловатта",
+   "start": 18.64,
+   "end": 19.38
+  },
+  {
+   "text": "солнца.",
+   "start": 19.38,
+   "end": 19.92
+  },
+  {
+   "text": "Это",
+   "start": 20.16,
+   "end": 20.36
+  },
+  {
+   "text": "как",
+   "start": 20.36,
+   "end": 20.58
+  },
+  {
+   "text": "электроплитка.",
+   "start": 20.58,
+   "end": 21.4
+  },
+  {
+   "text": "Дно",
+   "start": 21.66,
+   "end": 21.98
+  },
+  {
+   "text": "кастрюли",
+   "start": 21.98,
+   "end": 22.54
+  },
+  {
+   "text": "чёрное:",
+   "start": 22.54,
+   "end": 23.06
+  },
+  {
+   "text": "оно",
+   "start": 23.34,
+   "end": 23.56
+  },
+  {
+   "text": "не",
+   "start": 23.56,
+   "end": 23.78
+  },
+  {
+   "text": "отражает",
+   "start": 23.78,
+   "end": 24.34
+  },
+  {
+   "text": "свет,",
+   "start": 24.34,
+   "end": 24.6
+  },
+  {
+   "text": "а",
+   "start": 24.76,
+   "end": 24.96
+  },
+  {
+   "text": "впитывает.",
+   "start": 24.96,
+   "end": 25.58
+  },
+  {
+   "text": "В",
+   "start": 25.88,
+   "end": 26.12
+  },
+  {
+   "text": "фокусе",
+   "start": 26.12,
+   "end": 26.7
+  },
+  {
+   "text": "больше",
+   "start": 26.7,
+   "end": 27.1
+  },
+  {
+   "text": "двухсот",
+   "start": 27.1,
+   "end": 27.58
+  },
+  {
+   "text": "восьмидесяти",
+   "start": 27.58,
+   "end": 28.06
+  },
+  {
+   "text": "градусов.",
+   "start": 28.06,
+   "end": 29
+  },
+  {
+   "text": "Бумага",
+   "start": 29,
+   "end": 29.88
+  },
+  {
+   "text": "там",
+   "start": 29.88,
+   "end": 30.06
+  },
+  {
+   "text": "вспыхивает.",
+   "start": 30.06,
+   "end": 30.94
+  },
+  {
+   "text": "А",
+   "start": 31.24,
+   "end": 31.44
+  },
+  {
+   "text": "теперь",
+   "start": 31.44,
+   "end": 31.92
+  },
+  {
+   "text": "масштаб.",
+   "start": 31.92,
+   "end": 32.76
+  },
+  {
+   "text": "В",
+   "start": 32.9,
+   "end": 33.02
+  },
+  {
+   "text": "индийском",
+   "start": 33.02,
+   "end": 33.56
+  },
+  {
+   "text": "городе",
+   "start": 33.56,
+   "end": 34.04
+  },
+  {
+   "text": "Ширди",
+   "start": 34.04,
+   "end": 34.46
+  },
+  {
+   "text": "на",
+   "start": 34.46,
+   "end": 34.72
+  },
+  {
+   "text": "крыше",
+   "start": 34.72,
+   "end": 35.04
+  },
+  {
+   "text": "храмовой",
+   "start": 35.04,
+   "end": 35.54
+  },
+  {
+   "text": "кухни",
+   "start": 35.54,
+   "end": 36.1
+  },
+  {
+   "text": "—",
+   "start": 36.1,
+   "end": 36.42
+  },
+  {
+   "text": "семьдесят",
+   "start": 36.42,
+   "end": 36.74
+  },
+  {
+   "text": "три",
+   "start": 36.74,
+   "end": 37.06
+  },
+  {
+   "text": "такие",
+   "start": 37.06,
+   "end": 37.56
+  },
+  {
+   "text": "тарелки.",
+   "start": 37.56,
+   "end": 38.22
+  },
+  {
+   "text": "Каждая",
+   "start": 38.46,
+   "end": 38.98
+  },
+  {
+   "text": "—",
+   "start": 38.98,
+   "end": 39.34
+  },
+  {
+   "text": "шестнадцать",
+   "start": 39.34,
+   "end": 39.7
+  },
+  {
+   "text": "квадратных",
+   "start": 39.7,
+   "end": 40.38
+  },
+  {
+   "text": "метров.",
+   "start": 40.38,
+   "end": 40.84
+  },
+  {
+   "text": "Они",
+   "start": 41.04,
+   "end": 41.34
+  },
+  {
+   "text": "кипятят",
+   "start": 41.34,
+   "end": 41.88
+  },
+  {
+   "text": "воду",
+   "start": 41.88,
+   "end": 42.22
+  },
+  {
+   "text": "в",
+   "start": 42.22,
+   "end": 42.38
+  },
+  {
+   "text": "пар,",
+   "start": 42.38,
+   "end": 42.56
+  },
+  {
+   "text": "а",
+   "start": 42.8,
+   "end": 43.02
+  },
+  {
+   "text": "пар",
+   "start": 43.02,
+   "end": 43.22
+  },
+  {
+   "text": "по",
+   "start": 43.22,
+   "end": 43.5
+  },
+  {
+   "text": "трубам",
+   "start": 43.5,
+   "end": 43.78
+  },
+  {
+   "text": "идёт",
+   "start": 43.78,
+   "end": 44.08
+  },
+  {
+   "text": "в",
+   "start": 44.08,
+   "end": 44.24
+  },
+  {
+   "text": "котлы.",
+   "start": 44.24,
+   "end": 44.6
+  },
+  {
+   "text": "Так",
+   "start": 44.8,
+   "end": 45.08
+  },
+  {
+   "text": "варят",
+   "start": 45.08,
+   "end": 45.42
+  },
+  {
+   "text": "еду",
+   "start": 45.42,
+   "end": 45.72
+  },
+  {
+   "text": "на",
+   "start": 45.72,
+   "end": 46.08
+  },
+  {
+   "text": "двадцать",
+   "start": 46.08,
+   "end": 46.56
+  },
+  {
+   "text": "тысяч",
+   "start": 46.56,
+   "end": 46.94
+  },
+  {
+   "text": "человек.",
+   "start": 46.94,
+   "end": 47.54
+  },
+  {
+   "text": "И",
+   "start": 47.54,
+   "end": 47.92
+  },
+  {
+   "text": "экономят",
+   "start": 47.92,
+   "end": 48.46
+  },
+  {
+   "text": "около",
+   "start": 48.46,
+   "end": 48.84
+  },
+  {
+   "text": "ста",
+   "start": 48.84,
+   "end": 49.24
+  },
+  {
+   "text": "тонн",
+   "start": 49.24,
+   "end": 49.6
+  },
+  {
+   "text": "газа",
+   "start": 49.6,
+   "end": 50.02
+  },
+  {
+   "text": "в",
+   "start": 50.02,
+   "end": 50.14
+  },
+  {
+   "text": "год.",
+   "start": 50.14,
+   "end": 50.3
+  },
+  {
+   "text": "А",
+   "start": 50.66,
+   "end": 50.98
+  },
+  {
+   "text": "что",
+   "start": 50.98,
+   "end": 51.18
+  },
+  {
+   "text": "бы",
+   "start": 51.18,
+   "end": 51.28
+  },
+  {
+   "text": "вы",
+   "start": 51.28,
+   "end": 51.46
+  },
+  {
+   "text": "поставили",
+   "start": 51.46,
+   "end": 51.92
+  },
+  {
+   "text": "на",
+   "start": 51.92,
+   "end": 52.1
+  },
+  {
+   "text": "дачу:",
+   "start": 52.1,
+   "end": 52.54
+  },
+  {
+   "text": "зеркальную",
+   "start": 52.7,
+   "end": 53.26
+  },
+  {
+   "text": "тарелку,",
+   "start": 53.26,
+   "end": 53.92
+  },
+  {
+   "text": "мангал",
+   "start": 54.1,
+   "end": 54.7
+  },
+  {
+   "text": "или",
+   "start": 54.7,
+   "end": 55.14
+  },
+  {
+   "text": "электроплитку?",
+   "start": 55.14,
+   "end": 55.98
+  },
+  {
+   "text": "Подпишись",
+   "start": 56.3,
+   "end": 57.02
+  },
+  {
+   "text": "—",
+   "start": 57.02,
+   "end": 57.24
+  },
+  {
+   "text": "кастрюля",
+   "start": 57.24,
+   "end": 57.96
+  },
+  {
+   "text": "уже",
+   "start": 57.96,
+   "end": 58.46
+  },
+  {
+   "text": "закипает.",
+   "start": 58.46,
+   "end": 59
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fs",
+   "start": 0,
+   "end": 2.56,
+   "say": "Эта кастрюля закипит за десять минут.",
+   "props": {
+    "orbit": "hook",
+    "cont": false,
+    "glow": 1,
+    "steam": 1,
+    "boil": 1,
+    "rays": 1,
+    "refl": 1,
+    "hook": {
+     "lines": [
+      "КАСТРЮЛЯ КИПИТ",
+      "*БЕЗ ОГНЯ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 100
+    },
+    "sounds": [
+     {
+      "q": "boiling water pot",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "parabola",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 2.56,
+   "end": 5.58,
+   "say": "Без огня, без газа и без розетки.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "ext",
+     "ext2"
+    ],
+    "glow": 1,
+    "steam": [
+     0.6,
+     1
+    ],
+    "boil": 1,
+    "banner": "без огня · без газа · без розетки",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "world": "parabola",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 5.58,
+   "end": 8.2,
+   "say": "Весь секрет — в зеркальной тарелке.",
+   "props": {
+    "cam": [
+     "ext2",
+     "bowl"
+    ],
+    "glow": 1,
+    "steam": 1,
+    "tags": [
+     {
+      "s": "зеркальная тарелка",
+      "t": "dish",
+      "dx": 150,
+      "dy": 170,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 8.2,
+   "end": 10.02,
+   "say": "Её изгиб — парабола.",
+   "props": {
+    "cam": [
+     "bowl",
+     "cut"
+    ],
+    "glow": [
+     1,
+     0
+    ],
+    "steam": 1,
+    "cut": [
+     0,
+     1,
+     0,
+     0.7
+    ],
+    "curve": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "tags": [
+     {
+      "s": "парабола",
+      "t": "curve",
+      "dx": 120,
+      "dy": -200,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 10.02,
+   "end": 12.08,
+   "say": "Луч падает в любое место тарелки",
+   "props": {
+    "cam": [
+     "cut",
+     "cut2"
+    ],
+    "steam": 1,
+    "cut": 1,
+    "curve": 1,
+    "rays": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 12.08,
+   "end": 14.9,
+   "say": "и отскакивает в одну точку — в фокус.",
+   "props": {
+    "cam": [
+     "cut2",
+     "focus"
+    ],
+    "steam": 1,
+    "cut": 1,
+    "curve": 1,
+    "rays": 1,
+    "refl": [
+     0,
+     1,
+     0,
+     0.7
+    ],
+    "glow": [
+     0,
+     1,
+     0.6,
+     1
+    ],
+    "tags": [
+     {
+      "s": "фокус",
+      "t": "focus",
+      "dx": -150,
+      "dy": -180,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 14.9,
+   "end": 16.42,
+   "say": "Там и стоит кастрюля.",
+   "props": {
+    "cam": [
+     "focus",
+     "pot"
+    ],
+    "cut": 1,
+    "curve": [
+     1,
+     0
+    ],
+    "rays": 1,
+    "refl": 1,
+    "glow": 1,
+    "steam": [
+     0.3,
+     1
+    ],
+    "boil": [
+     0,
+     0.6
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 16.42,
+   "end": 20.080000000000002,
+   "say": "Тарелка в полтора метра ловит около киловатта солнца.",
+   "props": {
+    "cam": [
+     "pot",
+     "ext2"
+    ],
+    "cut": [
+     1,
+     0,
+     0,
+     0.6
+    ],
+    "rays": 1,
+    "refl": 1,
+    "glow": 1,
+    "steam": 1,
+    "boil": 0.6,
+    "banner": "Ø 1,5 м → около 1 кВт",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "cont": true,
+    "world": "parabola",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 20.080000000000002,
+   "end": 21.580000000000002,
+   "say": "Это как электроплитка.",
+   "props": {
+    "cam": [
+     "ext2",
+     "plate"
+    ],
+    "glow": 1,
+    "steam": 1,
+    "plate": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "banner": "как электроплитка",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "1 кВт",
+      "t": "plate",
+      "dx": -140,
+      "dy": -170,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 21.580000000000002,
+   "end": 25.8,
+   "say": "Дно кастрюли чёрное: оно не отражает свет, а впитывает.",
+   "props": {
+    "cam": [
+     "plate",
+     "pot"
+    ],
+    "plate": [
+     1,
+     0
+    ],
+    "glow": 1,
+    "steam": 1,
+    "boil": 0.6,
+    "rays": 1,
+    "refl": 1,
+    "tags": [
+     {
+      "s": "чёрное дно",
+      "t": "pot",
+      "dx": 170,
+      "dy": 150,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 25.8,
+   "end": 28.92,
+   "say": "В фокусе больше двухсот восьмидесяти градусов.",
+   "props": {
+    "orbit": "mid",
+    "cont": false,
+    "glow": 1,
+    "steam": 1,
+    "boil": 1,
+    "rays": 1,
+    "refl": 1,
+    "banner": "в фокусе больше 280 °C",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "boiling water pot",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "parabola",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 28.92,
+   "end": 31.16,
+   "say": "Бумага там вспыхивает.",
+   "props": {
+    "cam": [
+     "midEnd",
+     "paper"
+    ],
+    "glow": 1,
+    "lift": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "paper": [
+     0,
+     1,
+     0.25,
+     0.6
+    ],
+    "burn": [
+     0,
+     1,
+     0.6,
+     1
+    ],
+    "steam": 1,
+    "sounds": [
+     {
+      "q": "paper catching fire",
+      "at": 0.6,
+      "volume": 0.06,
+      "len": 2
+     }
+    ],
+    "cont": true,
+    "world": "parabola",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 31.16,
+   "end": 32.82,
+   "say": "А теперь масштаб.",
+   "props": {
+    "world": "shirdi",
+    "orbit": "mid",
+    "cont": false,
+    "aim": 1,
+    "glint": 1,
+    "steam": 1,
+    "flow": 1,
+    "tod": "golden",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 32.82,
+   "end": 38.38,
+   "say": "В индийском городе Ширди на крыше храмовой кухни — семьдесят три такие тарелки.",
+   "props": {
+    "world": "shirdi",
+    "cam": [
+     "midEnd",
+     "roof"
+    ],
+    "aim": 1,
+    "glint": 1,
+    "steam": 1,
+    "flow": 1,
+    "count": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "banner": "Ширди, Индия · 73 тарелки",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "cont": true,
+    "tod": "golden",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 38.38,
+   "end": 40.96,
+   "say": "Каждая — шестнадцать квадратных метров.",
+   "props": {
+    "world": "shirdi",
+    "cam": [
+     "roof",
+     "dish"
+    ],
+    "aim": 1,
+    "glint": [
+     1,
+     0.3
+    ],
+    "steam": 1,
+    "flow": 1,
+    "count": 1,
+    "banner": "16 м² каждая",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "cont": true,
+    "tod": "golden",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 40.96,
+   "end": 44.72,
+   "say": "Они кипятят воду в пар, а пар по трубам идёт в котлы.",
+   "props": {
+    "world": "shirdi",
+    "cam": [
+     "dish",
+     "pipes"
+    ],
+    "aim": 1,
+    "glint": 1,
+    "steam": [
+     0.3,
+     1
+    ],
+    "flow": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "tags": [
+     {
+      "s": "пар",
+      "t": "drum",
+      "dx": -160,
+      "dy": -170,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "steam hiss",
+      "at": 0.4,
+      "volume": 0.04,
+      "len": 2
+     }
+    ],
+    "cont": true,
+    "tod": "golden",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 44.72,
+   "end": 47.46,
+   "say": "Так варят еду на двадцать тысяч человек.",
+   "props": {
+    "world": "shirdi",
+    "cam": [
+     "pipes",
+     "kitchen"
+    ],
+    "aim": 1,
+    "steam": 1,
+    "flow": 1,
+    "banner": "еда на 20 000 человек",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "котлы",
+      "t": "pots",
+      "dx": -150,
+      "dy": -160,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "tod": "golden",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 47.46,
+   "end": 50.58,
+   "say": "И экономят около ста тонн газа в год.",
+   "props": {
+    "world": "shirdi",
+    "cam": [
+     "kitchen",
+     "crowd"
+    ],
+    "aim": 1,
+    "steam": 1,
+    "flow": 1,
+    "glint": 1,
+    "banner": "−100 т газа в год",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "cont": true,
+    "tod": "golden",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 50.58,
+   "end": 56.22,
+   "say": "А что бы вы поставили на дачу: зеркальную тарелку, мангал или электроплитку?",
+   "props": {
+    "cont": false,
+    "cam": [
+     "trio",
+     "trio"
+    ],
+    "glow": 1,
+    "steam": 1,
+    "mangal": 1,
+    "plate": [
+     0,
+     1,
+     0.7,
+     1
+    ],
+    "tags": [
+     {
+      "s": "тарелка",
+      "t": "dish",
+      "dx": 60,
+      "dy": -260,
+      "at": 0.3,
+      "end": 1
+     },
+     {
+      "s": "мангал",
+      "t": "mangal",
+      "dx": -60,
+      "dy": -200,
+      "at": 0.5,
+      "end": 1
+     },
+     {
+      "s": "электроплитка",
+      "t": "plate",
+      "dx": 40,
+      "dy": -200,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "world": "parabola",
+    "tod": "day",
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 56.22,
+   "end": 60.400000000000006,
+   "say": "Подпишись — кастрюля уже закипает.",
+   "props": {
+    "orbit": "fin",
+    "cont": false,
+    "glow": 1,
+    "steam": 1,
+    "boil": 1,
+    "rays": 1,
+    "refl": 1,
+    "sounds": [
+     {
+      "q": "boiling water pot",
+      "at": 0.2,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "world": "parabola",
+    "tod": "day",
+    "events": {}
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 0.02,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 2.41,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 25.82,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 25.650000000000002,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 31.18,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 31.01,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 50.43,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 56.24,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 56.07,
+   "volume": 0.22
+  }
+ ],
+ "music": null,
+ "accent": "#FF3D8B",
+ "keys": [],
+ "palette": null,
+ "ambience": [],
+ "captionStyle": "word",
+ "wide": false,
+ "brand": true
+}
