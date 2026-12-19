@@ -26,9 +26,9 @@ export const T = {
   jars: [-12.5, 1.6, -3], mat: [-0.3, 2.1, -5.85], pipes: [2.5, 1.9, -2.5], cold: [6.6, PY1 + 0.05, -2.2],
 };
 export const ORBITS = {
-  hook: {c: [-0.5, 2.4, -3], r: [32, 23], h: [9, 2.2], a: [-110, 0], fov: 42},
-  mid: {c: [-0.5, 2.4, -3], r: [22, 22], h: [5, 4], a: [40, -35], fov: 42},
-  fin: {c: [-0.5, 2.4, -3], r: [23, 32], h: [2.2, 9], a: [0, -110], fov: 42},
+  hook: {c: [-1, 3.0, -3], r: [32, 18], h: [9, 1.6], a: [-110, 0], fov: 42},
+  mid: {c: [-1, 3.0, -3], r: [20, 20], h: [5, 3.5], a: [40, -35], fov: 42},
+  fin: {c: [-1, 3.0, -3], r: [18, 32], h: [1.6, 9], a: [0, -110], fov: 42},
 };
 const oAt = (o, k) => { const a = o.a[k] * Math.PI / 180; return {pos: [o.c[0] + o.r[k] * Math.sin(a), o.c[1] + o.h[k], o.c[2] + o.r[k] * Math.cos(a)], look: [...o.c], fov: o.fov}; };
 export const CAMS = {
@@ -50,7 +50,7 @@ export const CAMS = {
   layB: {pos: [4.2, 3.1, 7.5], look: [4.6, 1.95, -1], fov: 42},
   hot2: {pos: [-3.2, 4.6, 6.5], look: [-2.0, 2.1, -2.4], fov: 42},
   sleep2: {pos: [1.2, 4.1, 6.5], look: [0, 2.1, -5.6], fov: 42},
-  wide: {pos: [1, 6.5, 44], look: [1, 3.5, -3], fov: 42},
+  wide: {pos: [1, 8, 40], look: [1, 5, -3], fov: 42},
   cover: {pos: [0, 4.5, 25], look: [0, 2.6, -3], fov: 42},
 };
 
@@ -89,7 +89,7 @@ export function build(scene, sky) {
   const LAY = ['snowG', 'frost', 'soilC', 'clay', 'stoneD'];
   const bnd = (k, x) => { const s = S(x, 0), w = 0.15 * Math.sin(x * 0.4 + k * 1.7); return [s, s - 0.2, -1.2 + w, -4 + w, -8 + w, -60][k]; };
   cutFace(K, LAY, bnd, -130, 130, [], 0, 0.5);
-  { const r = rnd(4); for (let i = 0; i < 60; i++) { const x = lerp(-50, 50, r()), y = lerp(-1.4, -12, r()); add(blob(0.12 + r() * 0.22, i, 0.25, 1.3, 1.3, 0.8, 0.4), 'stoneF', x, y, 0.05, {cast: false}); } }
+  { const r = rnd(4); for (let i = 0; i < 170; i++) { const x = lerp(-40, 40, r()), y = lerp(-0.6, -14, r()); add(blob(0.12 + r() * 0.22, i, 0.25, 1.3, 1.3, 0.8, 0.4), 'stoneF', x, y, 0.05, {cast: false}); } }
 
   const W = (x0, x1, y0, y1, z0, z1, role = 'wallW', o = {}) => box(x1 - x0, y1 - y0, z1 - z0, role, (x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2, Object.assign({r: 0.04}, o));
 
