@@ -1,0 +1,669 @@
+{
+ "title": "Этот пол топят дымом — и в доме не пахнет",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "fireplace crackling",
+   "from": 0,
+   "to": 75,
+   "volume": 0.025
+  }
+ ],
+ "cover": {
+  "lines": [
+   "пол топят",
+   "*дымом*"
+  ],
+  "sub": "корейский ондоль в разрезе",
+  "fs": {
+   "world": "ondol",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3,
+   "lid": 1,
+   "smk": 1,
+   "fire": 1,
+   "steam": 1,
+   "heat": 0.7,
+   "warm": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот пол топят дымом.",
+   "props": {
+    "orbit": "hook",
+    "cont": false,
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": 0.5,
+    "warm": 0.6,
+    "hook": {
+     "lines": [
+      "ЭТОТ ПОЛ",
+      "ТОПЯТ *ДЫМОМ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 104
+    },
+    "sounds": [
+     {
+      "q": "fire crackling",
+      "at": 0.05,
+      "volume": 0.06,
+      "len": 2
+     }
+    ],
+    "tod": "golden",
+    "world": "ondol"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И в доме не пахнет гарью.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "ext",
+     "ext2"
+    ],
+    "lid": 0,
+    "fire": 1,
+    "chim": 1,
+    "tod": "golden",
+    "world": "ondol"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это ондоль — корейский тёплый пол.",
+   "props": {
+    "cam": [
+     "ext2",
+     "village"
+    ],
+    "lid": 0,
+    "chim": 1,
+    "banner": "ондоль — корейский тёплый пол",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ему около трёх тысяч лет.",
+   "props": {
+    "cam": [
+     "village",
+     "front"
+    ],
+    "lid": 0,
+    "chim": 1,
+    "banner": "около 3000 лет",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Заглянем внутрь.",
+   "props": {
+    "cam": [
+     "front",
+     "front"
+    ],
+    "lid": [
+     0,
+     1,
+     0,
+     0.8
+    ],
+    "fire": 1,
+    "chim": 1,
+    "smk": [
+     0,
+     1,
+     0.5,
+     1
+    ],
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "На кухне — топка, на ней котёл с рисом.",
+   "props": {
+    "cam": [
+     "front",
+     "kitch"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "tags": [
+     {
+      "s": "топка",
+      "t": "fire",
+      "dx": -150,
+      "dy": 180,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "котёл",
+      "t": "pot",
+      "dx": 150,
+      "dy": -190,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "fireplace crackling",
+      "at": 0.4,
+      "volume": 0.05,
+      "len": 3
+     }
+    ],
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но жар не улетает в трубу сразу.",
+   "props": {
+    "cam": [
+     "kitch",
+     "flue"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дым ныряет под пол соседней комнаты.",
+   "props": {
+    "cam": [
+     "flue",
+     "flueB"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": [
+     0,
+     0.2
+    ],
+    "tags": [
+     {
+      "s": "дым",
+      "t": "flue",
+      "dx": -120,
+      "dy": 190,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Там каналы, а сверху — плоские камни.",
+   "props": {
+    "cam": [
+     "flueB",
+     "slab"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": [
+     0.2,
+     0.4
+    ],
+    "tags": [
+     {
+      "s": "каналы",
+      "t": "flue",
+      "dx": -150,
+      "dy": 200,
+      "at": 0.2,
+      "end": 1
+     },
+     {
+      "s": "камни",
+      "t": "slab",
+      "dx": 140,
+      "dy": -200,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Над камнями — глина и бумага, пропитанная маслом.",
+   "props": {
+    "cam": [
+     "slab",
+     "lay"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": 0.4,
+    "tags": [
+     {
+      "s": "глина",
+      "t": "clay",
+      "dx": -160,
+      "dy": 190,
+      "at": 0.25,
+      "end": 1
+     },
+     {
+      "s": "бумага с маслом",
+      "t": "paper",
+      "dx": -60,
+      "dy": -230,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дым сквозь них не пройдёт.",
+   "props": {
+    "cam": [
+     "lay",
+     "layB"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": 0.45,
+    "banner": "дым идёт только под полом",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Он отдаёт жар камню и уходит в трубу — на другом конце дома.",
+   "props": {
+    "cam": [
+     "layB",
+     "chim"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": [
+     0.45,
+     0.8
+    ],
+    "warm": [
+     0,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "труба",
+      "t": "chim",
+      "dx": -170,
+      "dy": -150,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Одна топка: сварили ужин и нагрели пол.",
+   "props": {
+    "orbit": "mid",
+    "cont": false,
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": 0.85,
+    "warm": 1,
+    "banner": "ужин + тёплый пол",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "ondol"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Камни копят тепло.",
+   "props": {
+    "cam": [
+     "midEnd",
+     "room"
+    ],
+    "lid": 1,
+    "smk": 1,
+    "fire": [
+     1,
+     0.6
+    ],
+    "steam": [
+     1,
+     0
+    ],
+    "heat": [
+     0.85,
+     1
+    ],
+    "warm": 1,
+    "tod": [
+     "golden",
+     "dusk"
+    ],
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Огонь гаснет вечером, а пол тёплый до утра.",
+   "props": {
+    "cam": [
+     "room",
+     "sleep"
+    ],
+    "lid": 1,
+    "fire": [
+     0.6,
+     0,
+     0,
+     0.4
+    ],
+    "smk": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "chim": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "heat": 1,
+    "warm": 1,
+    "tod": [
+     "dusk",
+     "night",
+     "morning"
+    ],
+    "banner": "тёплый до утра",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Самое горячее место — у топки.",
+   "props": {
+    "cam": [
+     "sleep",
+     "hot"
+    ],
+    "lid": 1,
+    "fire": 0,
+    "smk": 0,
+    "chim": 0,
+    "heat": 1,
+    "warm": 1,
+    "tod": "morning",
+    "tags": [
+     {
+      "s": "самое тёплое",
+      "t": "hot",
+      "dx": 140,
+      "dy": -210,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Его отдают гостю или старшему.",
+   "props": {
+    "cam": [
+     "hot",
+     "hot2"
+    ],
+    "lid": 1,
+    "fire": 0,
+    "smk": 0,
+    "chim": 0,
+    "heat": 1,
+    "warm": 1,
+    "tod": "morning",
+    "tags": [
+     {
+      "s": "место для гостя",
+      "t": "hot",
+      "dx": 120,
+      "dy": -220,
+      "at": 0.25,
+      "end": 1
+     }
+    ],
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому в таком доме спят прямо на полу.",
+   "props": {
+    "cam": [
+     "hot2",
+     "sleep2"
+    ],
+    "lid": 1,
+    "fire": 0,
+    "smk": 0,
+    "chim": 0,
+    "heat": 1,
+    "warm": 1,
+    "tod": "morning",
+    "tags": [
+     {
+      "s": "матрас",
+      "t": "mat",
+      "dx": -140,
+      "dy": -200,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А сегодня под полом вместо дыма — трубы с горячей водой.",
+   "props": {
+    "cam": [
+     "sleep2",
+     "pipes"
+    ],
+    "lid": 1,
+    "fire": 0,
+    "smk": 0,
+    "chim": 0,
+    "heat": 1,
+    "warm": 1,
+    "lay": [
+     0,
+     1,
+     0.2,
+     0.6
+    ],
+    "pipes": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "tod": [
+     "morning",
+     "golden"
+    ],
+    "tags": [
+     {
+      "s": "трубы с водой",
+      "t": "pipes",
+      "dx": 120,
+      "dy": -230,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тёплый пол — почти в каждом доме Кореи.",
+   "props": {
+    "cam": [
+     "pipes",
+     "village"
+    ],
+    "lid": 1,
+    "fire": 0,
+    "smk": 0,
+    "chim": 0,
+    "heat": 1,
+    "warm": 1,
+    "lay": 1,
+    "pipes": 1,
+    "banner": "почти в каждом доме Кореи",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Что бы вы выбрали зимой: тёплый пол, батареи или печку? Пишите.",
+   "props": {
+    "cam": [
+     "village",
+     "wide"
+    ],
+    "lid": 1,
+    "fire": 0,
+    "smk": 0,
+    "chim": 0,
+    "heat": 1,
+    "warm": 1,
+    "lay": 1,
+    "pipes": 1,
+    "banner": "тёплый пол, батареи или печь?",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "ondol",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. А пол снова топят дымом.",
+   "props": {
+    "orbit": "fin",
+    "cont": false,
+    "lid": 1,
+    "smk": 1,
+    "fire": 1,
+    "steam": 1,
+    "heat": 0.5,
+    "warm": 0.6,
+    "sounds": [
+     {
+      "q": "fire crackling",
+      "at": 0.3,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "tod": "golden",
+    "world": "ondol"
+   }
+  }
+ ]
+}
