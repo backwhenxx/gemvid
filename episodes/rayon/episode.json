@@ -1,0 +1,570 @@
+{
+ "title": "Этот небоскрёб плавил машины на улице",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "city traffic street ambience",
+   "from": 0,
+   "to": 70,
+   "volume": 0.015
+  }
+ ],
+ "cover": {
+  "lines": [
+   "НЕБОСКРЁБ",
+   "*ПЛАВИЛ* МАШИНЫ"
+  ],
+  "sub": "Лондон, 2013",
+  "fs": {
+   "sun": 1,
+   "ray": 1,
+   "spot": 1,
+   "melt": 1,
+   "egg": 0,
+   "fins": 0,
+   "hl": 0,
+   "world": "rayon",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот небоскрёб плавил машины —",
+   "props": {
+    "sun": 1,
+    "ray": 1,
+    "spot": 1,
+    "melt": 1,
+    "egg": 0,
+    "fins": 0,
+    "hl": 0,
+    "cont": false,
+    "orbit": "hook",
+    "hook": {
+     "lines": [
+      "НЕБОСКРЁБ",
+      "*ПЛАВИЛ* МАШИНЫ"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "прямо на улице под ним.",
+   "props": {
+    "sun": 1,
+    "ray": 1,
+    "spot": 1,
+    "melt": [
+     0.3,
+     1
+    ],
+    "egg": 0,
+    "fins": 0,
+    "hl": 0,
+    "cont": false,
+    "cam": [
+     "car2",
+     "car"
+    ],
+    "tags": [
+     {
+      "s": "зеркало",
+      "t": "mirror",
+      "dx": -140,
+      "dy": -200,
+      "at": 0.2,
+      "end": 0.98
+     }
+    ],
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Лондон, две тысячи тринадцатый.",
+   "props": {
+    "sun": 0,
+    "ray": 0,
+    "spot": 0,
+    "melt": 0,
+    "egg": 0,
+    "fins": 0,
+    "hl": 0,
+    "cont": false,
+    "cam": [
+     "wide",
+     "wide2"
+    ],
+    "banner": "Лондон · 2013",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Новая башня «Уоки-токи», тридцать семь этажей.",
+   "props": {
+    "sun": 0,
+    "ray": 0,
+    "spot": 0,
+    "melt": 0,
+    "egg": 0,
+    "fins": 0,
+    "hl": 0,
+    "cam": [
+     "wide2",
+     "side"
+    ],
+    "banner": "37 этажей · 160 метров",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "«Уоки-токи»",
+      "t": "tower",
+      "dx": -160,
+      "dy": -160,
+      "at": 0.1,
+      "end": 0.95
+     }
+    ],
+    "cont": true,
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Кверху она шире, чем внизу.",
+   "props": {
+    "sun": 0,
+    "ray": 0,
+    "spot": 0,
+    "melt": 0,
+    "egg": 0,
+    "fins": 0,
+    "hl": 0,
+    "cam": [
+     "side",
+     "side2"
+    ],
+    "banner": "вверху шире, чем внизу",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "cont": true,
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А южный фасад выгнут внутрь — как огромная тарелка из стекла.",
+   "props": {
+    "sun": 0,
+    "ray": 0,
+    "spot": 0,
+    "melt": 0,
+    "egg": 0,
+    "fins": 0,
+    "hl": [
+     0,
+     1,
+     0.4,
+     0.9
+    ],
+    "cam": [
+     "side2",
+     "face"
+    ],
+    "tags": [
+     {
+      "s": "вогнутый фасад",
+      "t": "face",
+      "dx": -170,
+      "dy": -200,
+      "at": 0.45,
+      "end": 0.98
+     }
+    ],
+    "cont": true,
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В конце лета солнце стоит низко и бьёт прямо в этот фасад.",
+   "props": {
+    "sun": [
+     0,
+     1,
+     0.2,
+     0.7
+    ],
+    "ray": 0,
+    "spot": 0,
+    "melt": 0,
+    "egg": 0,
+    "fins": 0,
+    "hl": 1,
+    "cam": [
+     "face",
+     "sun"
+    ],
+    "banner": "конец лета: солнце ниже",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "cont": true,
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тысячи стёкол отражают его в одно пятно на улице внизу.",
+   "props": {
+    "sun": 1,
+    "ray": [
+     0,
+     1,
+     0.1,
+     0.6
+    ],
+    "spot": [
+     0,
+     1,
+     0.4,
+     0.9
+    ],
+    "melt": 0,
+    "egg": 0,
+    "fins": 0,
+    "hl": 1,
+    "cam": [
+     "sun",
+     "rays"
+    ],
+    "tags": [
+     {
+      "s": "пятно",
+      "t": "spot",
+      "dx": -160,
+      "dy": -260,
+      "at": 0.55,
+      "end": 0.98
+     }
+    ],
+    "sounds": [
+     {
+      "q": "electric hum",
+      "at": 0.4,
+      "volume": 0.02,
+      "len": 2
+     }
+    ],
+    "cont": true,
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Получилась гигантская лупа.",
+   "props": {
+    "sun": 1,
+    "ray": 1,
+    "spot": 1,
+    "melt": 0,
+    "egg": 0,
+    "fins": 0,
+    "hl": 1,
+    "cont": false,
+    "orbit": "mid",
+    "banner": "фасад = лупа",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Там стоял «Ягуар». За час-другой у него оплавились зеркало и значок.",
+   "props": {
+    "sun": 1,
+    "ray": 1,
+    "spot": 1,
+    "melt": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "egg": 0,
+    "fins": 0,
+    "hl": 1,
+    "cont": false,
+    "cam": [
+     "street",
+     "car"
+    ],
+    "tags": [
+     {
+      "s": "«Ягуар»",
+      "t": "car",
+      "dx": -150,
+      "dy": -220,
+      "at": 0.08,
+      "end": 0.45
+     },
+     {
+      "s": "зеркало",
+      "t": "mirror",
+      "dx": -140,
+      "dy": -200,
+      "at": 0.65,
+      "end": 0.98
+     }
+    ],
+    "sounds": [
+     {
+      "q": "sizzle",
+      "at": 0.6,
+      "volume": 0.03,
+      "len": 2
+     }
+    ],
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В пятне было больше семидесяти градусов.",
+   "props": {
+    "sun": 1,
+    "ray": 1,
+    "spot": 1,
+    "melt": 1,
+    "egg": 0,
+    "fins": 0,
+    "hl": 1,
+    "cam": [
+     "car",
+     "badge"
+    ],
+    "banner": "больше 70 °C",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "значок",
+      "t": "badge",
+      "dx": -160,
+      "dy": -200,
+      "at": 0.35,
+      "end": 0.98
+     }
+    ],
+    "cont": true,
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Журналисты пожарили там яичницу.",
+   "props": {
+    "sun": 1,
+    "ray": 1,
+    "spot": 1,
+    "melt": 1,
+    "egg": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "fins": 0,
+    "hl": 1,
+    "cont": false,
+    "cam": [
+     "egg2",
+     "egg"
+    ],
+    "tags": [
+     {
+      "s": "яичница",
+      "t": "pan",
+      "dx": -150,
+      "dy": -220,
+      "at": 0.3,
+      "end": 0.98
+     }
+    ],
+    "sounds": [
+     {
+      "q": "frying egg sizzle",
+      "at": 0.05,
+      "volume": 0.035,
+      "len": 2.5
+     }
+    ],
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Учёные потом посчитали: излучения в пятне было в пятнадцать раз больше, чем на обычной улице.",
+   "props": {
+    "sun": 1,
+    "ray": 1,
+    "spot": 1,
+    "melt": 1,
+    "egg": 1,
+    "fins": 0,
+    "hl": 1,
+    "cam": [
+     "egg",
+     "up"
+    ],
+    "banner": "в 15 раз больше излучения",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "cont": true,
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Починили просто: на фасад повесили ряды горизонтальных козырьков.",
+   "props": {
+    "sun": 1,
+    "ray": 1,
+    "spot": 1,
+    "melt": 1,
+    "egg": 1,
+    "fins": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "hl": [
+     1,
+     0
+    ],
+    "cam": [
+     "up",
+     "fins"
+    ],
+    "tags": [
+     {
+      "s": "козырьки",
+      "t": "fins",
+      "dx": -150,
+      "dy": -220,
+      "at": 0.5,
+      "end": 0.98
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal clank",
+      "at": 0.4,
+      "volume": 0.02,
+      "len": 1
+     }
+    ],
+    "cont": true,
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Они ловят солнце раньше стекла.",
+   "props": {
+    "sun": 1,
+    "ray": 0,
+    "spot": 0,
+    "melt": 1,
+    "egg": 1,
+    "fins": 1,
+    "hl": 0,
+    "cam": [
+     "fins",
+     "fins2"
+    ],
+    "banner": "луча больше нет",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "cont": true,
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы что сделали: козырьки, матовое стекло — или плоский фасад?",
+   "props": {
+    "sun": 1,
+    "ray": 0,
+    "spot": 0,
+    "melt": 1,
+    "egg": 1,
+    "fins": 1,
+    "hl": 0,
+    "cam": [
+     "fins2",
+     "end"
+    ],
+    "banner": "козырьки · матовое стекло · плоский фасад?",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "cont": true,
+    "world": "rayon",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись — и смотри, как башня снова плавит машины.",
+   "props": {
+    "sun": 1,
+    "ray": 1,
+    "spot": 1,
+    "melt": 1,
+    "egg": 0,
+    "fins": 0,
+    "hl": 0,
+    "cont": false,
+    "orbit": "fin",
+    "world": "rayon",
+    "tod": "day"
+   }
+  }
+ ]
+}

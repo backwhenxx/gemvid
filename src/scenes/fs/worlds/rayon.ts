@@ -9,10 +9,11 @@ import * as THREE from 'three';
 import {makeKit, hills, rnd, sm, lerp, vnoise} from '../kit';
 
 export const NEAR = 0.5;
+export const SKYFOLLOW = true;
 export function S(x, z) { return 0; }
 const H = 150, C = 5;
-const W = (y) => 22 + 9 * Math.pow(y / H, 1.3);
-const ZS = (y) => 14 + 12 * Math.pow(y / H, 1.6);
+const W = (y) => 20 + 13 * Math.pow(y / H, 1.4);
+const ZS = (y) => 13 + 15 * Math.pow(y / H, 1.6);
 const ZN = (y) => -14 - 4 * Math.pow(y / H, 2);
 const zs = (x, y) => ZS(y) - C * (1 - (x / W(y)) ** 2);
 const F = [6, 0.18, 32];
@@ -23,12 +24,16 @@ export const T = {
 };
 export const CAMS = {
   wide: {pos: [-130, 70, 270], look: [0, 78, 0], fov: 42},
+  wide2: {pos: [-90, 62, 235], look: [0, 80, 10], fov: 42},
+  side2: {pos: [-150, 40, 95], look: [0, 88, 10], fov: 42},
+  car2: {pos: [10.6, 2.5, 38.6], look: [6.2, 1.1, 33.7], fov: 38},
+  egg2: {pos: [1.0, 2.1, 25.2], look: [3.4, 0.15, 28.6], fov: 40},
   side: {pos: [-190, 55, 60], look: [0, 80, 4], fov: 42},
   face: {pos: [24, 62, 150], look: [0, 84, 12], fov: 42},
   sun: {pos: [-70, 24, 130], look: [0, 88, 14], fov: 42},
   rays: {pos: [80, 36, 120], look: [4, 40, 24], fov: 42},
   street: {pos: [-16, 6, 54], look: [6, 1.2, 32], fov: 40},
-  car: {pos: [3.6, 1.8, 36.8], look: [6.2, 1.1, 33.6], fov: 38},
+  car: {pos: [8.4, 1.75, 36.4], look: [6.2, 1.1, 33.7], fov: 38},
   badge: {pos: [10.8, 1.7, 35.0], look: [7.7, 0.9, 32.6], fov: 38},
   egg: {pos: [2.0, 1.5, 26.1], look: [3.4, 0.15, 28.6], fov: 40},
   up: {pos: [10, 3, 44], look: [0, 80, 14], fov: 44},
@@ -38,9 +43,9 @@ export const CAMS = {
   cover: {pos: [-70, 30, 150], look: [2, 70, 14], fov: 42},
 };
 export const ORBITS = {
-  hook: {c: [2, 70, 18], r: [178, 150], h: [-36, -46], a: [-50, -12], fov: 42},
-  mid: {c: [2, 74, 14], r: [165, 160], h: [-24, -14], a: [25, 70], fov: 42},
-  fin: {c: [2, 70, 18], r: [150, 178], h: [-46, -36], a: [-12, -50], fov: 42},
+  hook: {c: [2, 70, 18], r: [235, 205], h: [2, -8], a: [-55, -15], fov: 42},
+  mid: {c: [2, 74, 14], r: [215, 205], h: [-6, 4], a: [25, 70], fov: 42},
+  fin: {c: [2, 70, 18], r: [205, 235], h: [-8, 2], a: [-15, -55], fov: 42},
 };
 
 export function build(scene, sky) {
@@ -57,7 +62,7 @@ export function build(scene, sky) {
   box(600, 0.16, 0.4, 'kerb', 0, 0.08, 29.8, {r: 0.02, cast: false}); box(600, 0.16, 0.4, 'kerb', 0, 0.08, 42.2, {r: 0.02, cast: false});
   for (let i = -30; i <= 30; i++) box(2.2, 0.02, 0.18, 'white', i * 6, 0.135, 36, {r: 0.005, cast: false});
   box(16, 0.12, 600, 'asphalt', -70, 0.055, -40, {r: 0.02, cast: false}); box(16, 0.12, 600, 'asphalt', 80, 0.05, -40, {r: 0.02, cast: false});
-  box(1200, 0.2, 70, 'water', 0, 0.1, 235, {r: 0.02, cast: false});
+  box(1200, 0.2, 90, 'water', 0, 0.1, 160, {r: 0.02, cast: false});
   // фонари и деревья вдоль улицы, красная телефонная будка
   for (let i = -6; i <= 6; i++) { const x = i * 14 + 3; if (Math.abs(x - 6) < 6) continue; cyl(0.09, 0.12, 5, 'lampP', x, 2.52, 29.4, {seg: 6}); box(0.5, 0.25, 0.9, 'lampP', x, 5, 29.8, {r: 0.04}); }
   for (const x of [-34, -20, 22, 36]) tree(x, 0.05, 44.2, 3.2, 1.6, 300 + x);
@@ -122,7 +127,7 @@ export function build(scene, sky) {
     m.position.copy(a).addScaledVector(d, 0.5); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); m.renderOrder = ro; scene.add(m); return m; };
   const Fv = new THREE.Vector3(...F); let coneMesh; const rays = [];
   const facePts = []; for (const y of [55, 85, 115, 140]) for (const x of [-0.75, -0.25, 0.25, 0.75]) { const xx = x * W(y); facePts.push(new THREE.Vector3(xx, y, zs(xx, y) + 0.3)); }
-  facePts.forEach((p) => { rays.push([seg(p.clone().addScaledVector(sunD, 90), p, 1.1, inM, 6), seg(p, Fv, 0.9, outM, 7)]); });
+  facePts.forEach((p) => { rays.push([seg(p.clone().addScaledVector(sunD, 60), p, 1.4, inM, 6), seg(p, Fv, 0.9, outM, 7)]); });
   { const top = new THREE.Vector3(0, 98, zs(0, 98) + 0.5), d = new THREE.Vector3().subVectors(Fv, top), L = d.length();
     const g = new THREE.CylinderGeometry(0.6, 30, L, 20, 1, true); const m = new THREE.Mesh(g, coneM); m.position.copy(top).addScaledVector(d, 0.5);
     m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.clone().normalize()); m.renderOrder = 5; coneMesh = m; scene.add(m); }
@@ -149,7 +154,6 @@ export function build(scene, sky) {
   const drip = new THREE.Mesh(K.blob(0.07, 9, 0.2, 1.4, 1, 1.6, 1, 1), mirM); drip.position.set(0, -0.12, 0.2); mirG.add(drip);
   const badgeM = new THREE.MeshStandardMaterial({color: '#d6d9dc', roughness: 0.25, metalness: 0.6, flatShading: true}), badgeBase = badgeM.color.clone();
   const badge = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.11, 0.04, 12), badgeM); badge.rotation.z = Math.PI / 2; badge.position.set(2.55, 0.82, 0); car.add(badge);
-  const smoke = K.smoke(6.2, 1.25, 33.75, 5, 0.22);
   // сковорода с яичницей на тротуаре
   const pan = new THREE.Group(); pan.position.set(3.4, 0.02, 28.6); scene.add(pan);
   cyl(0.34, 0.3, 0.07, 'pan', 0, 0.035, 0, {parent: pan, seg: 16}); box(0.5, 0.04, 0.07, 'pan', 0.56, 0.06, 0, {parent: pan, r: 0.015});
@@ -168,11 +172,11 @@ export function build(scene, sky) {
     const x = bx * 34 + (r1() - 0.5) * 6, z = bz * 34 + 10 + (r1() - 0.5) * 6;
     if (Math.abs(x) < 52 && z > -60 && z < 130) continue; // площадка у башни и улица
     if (z > 20 && z < 52) continue; if (Math.abs(x + 70) < 20 || Math.abs(x - 80) < 20) continue;
-    if (z > 190) continue; // Темза
+    if (z > 95) continue; // набережная и Темза
     const far = Math.hypot(x, z); const h = 14 + r1() * 16 + (far > 120 ? r1() * 30 : 0);
     bld(x, z, 22 + r1() * 6, 20 + r1() * 6, h, bx * 7 + bz * 3 + 20);
   }
-  for (let i = 0; i < 6; i++) bld(-50 + i * 20, 70 + r1() * 4, 16, 14, 14 + r1() * 6, i); // низкие дома через улицу
+  for (const [i, x] of [-130, -110, -90, 70, 90, 110].entries()) bld(x, 70 + r1() * 4, 16, 14, 12 + r1() * 6, i); // низкие дома через улицу (не перед башней)
   // «Огурец» (30 Сент-Мэри-Экс) вдали
   { const pts = []; for (let i = 0; i <= 14; i++) { const v = i / 14; pts.push(new THREE.Vector2(Math.max(0.5, 27 * Math.sin(Math.PI * (0.18 + 0.82 * v)) * (1 - 0.15 * v)), v * 180)); }
     add(new THREE.LatheGeometry(pts, 14), 'gher', -150, 0, -220, {}); }
@@ -199,7 +203,6 @@ export function build(scene, sky) {
     drip.scale.setScalar(Math.max(0.01, ml)); drip.visible = ml > 0.02; mirM.color.copy(mirBase).lerp(Dk, 0.7 * ml);
     badge.scale.set(1 - 0.3 * ml, 1, 1 - 0.35 * ml); badge.rotation.x = 0.6 * ml; badgeM.color.copy(badgeBase).lerp(Dull, ml); badgeM.metalness = 0.6 * (1 - ml);
     jagM.color.copy(jagBase);
-    smoke(t, sm(q.smoke ?? 0));
     const e = q.egg ?? 0; pan.visible = e > 0.001; whiteM.color.copy(wA).lerp(wB, sm(e)); whiteM.opacity = 0.6 + 0.4 * sm(e); eggW.scale.set(0.8 + 0.25 * sm(e), 1, 0.8 + 0.25 * sm(e));
     const ub = ((t * 7 + 60) % 300) - 150; bus.position.set(ub, 0.12, 39.4);
     const uc = 150 - ((t * 9 + 40) % 300); cab.position.set(uc, 0.12, 34.8); cab.rotation.y = Math.PI;
