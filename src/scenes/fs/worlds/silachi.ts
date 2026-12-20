@@ -31,8 +31,8 @@ const oEnd = (o) => { const a = o.a[1] * Math.PI / 180; return {pos: [o.c[0] + o
 const oStart = (o) => { const a = o.a[0] * Math.PI / 180; return {pos: [o.c[0] + o.r[0] * Math.sin(a), o.c[1] + o.h[0], o.c[2] + o.r[0] * Math.cos(a)], look: [...o.c], fov: o.fov}; };
 export const CAMS = {
   hookEnd: oEnd(ORBITS.hook), midStart: oStart(ORBITS.mid), midEnd: oEnd(ORBITS.mid), finStart: oStart(ORBITS.fin),
-  wide: {pos: [-26, 24, 34], look: [-56, 2, -24], fov: 42},
-  wideB: {pos: [-12, 20, 40], look: [6, 3, 0], fov: 42},
+  wide: {pos: [-14, 30, 20], look: [-14, 4, -52], fov: 42},
+  wideB: {pos: [-4, 28, 24], look: [-6, 4, -46], fov: 42},
   r5a: {pos: [LTM[0] + 11, 4.5, LTM[1] + 11], look: [LTM[0] + 0.5, 2.6, LTM[1] - 1], fov: 42},
   r5b: {pos: [LTM[0] + 15, 7, LTM[1] + 13], look: [LTM[0] + 0.5, 4.8, LTM[1] - 1.5], fov: 42},
   r4a: {pos: [CARL[0] + 20, 9, CARL[1] + 24], look: [CARL[0] - 2, 6, CARL[1]], fov: 42},
@@ -43,7 +43,7 @@ export const CAMS = {
   r1b: {pos: [PS.x + 28, 12, PZ + 30], look: [PS.x, 2.0, PZ - 4], fov: 42},
   r1c: {pos: [PS.x + 21, 8.5, PZ + 23], look: [PS.x, 2.6, PZ - 1], fov: 42},
   r1d: {pos: [PS.x + 28, 13, PZ + 31], look: [PS.x, 3.2, PZ - 3], fov: 42},
-  qa: {pos: [-16, 26, 34], look: [-44, 3, -32], fov: 42},
+  qa: {pos: [-85, 22, 30], look: [-38, 3, -42], fov: 42},
   cover: {pos: [PS.x + 30, 12, PZ + 30], look: [PS.x, 3, PZ - 6], fov: 42},
 };
 
