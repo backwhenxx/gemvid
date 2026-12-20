@@ -52,13 +52,13 @@ export const CAMS = {
   gas: {pos: [-4, 19, 28], look: [16, -3, -20], fov: 40},
   village: {pos: [12, 20, 0], look: [23, -5, -25], fov: 40},
   village2: {pos: [15, 16, -6], look: [24, -6, -27], fov: 40},
-  rust: {pos: [0, 28, 26], look: [0, 0, -6], fov: 40},
-  rust2: {pos: [6, 22, 24], look: [0, 0, -6], fov: 40},
+  rust: {pos: [2, 44, 6], look: [0, 0, -9], fov: 40},
+  rust2: {pos: [6, 38, 2], look: [1, 0, -9], fov: 40},
   cut: {pos: [0, -16, 80], look: [0, -20, 0], fov: 40},
   deep: {pos: [0, -12, 50], look: [0, -12, 0], fov: 40},
   deep2: {pos: [-3, -12, 40], look: [-3, -11, 0], fov: 40},
   magma: {pos: [2, -30, 42], look: [2, -34, 0], fov: 40},
-  slide: {pos: [-4, 7, 26], look: [-12, 0, -5], fov: 40},
+  slide: {pos: [-5, 6, 20], look: [-12, 0.5, -5], fov: 40},
   boil: {pos: [0, -7, 46], look: [0, -9, 0], fov: 40},
   boil2: {pos: [0, -2, 40], look: [0, -4, -2], fov: 40},
   raft: {pos: [-1, 4, 20], look: [-4, 0.5, -1.2], fov: 40},
@@ -181,16 +181,16 @@ export function build(scene, sky) {
   const pipe1 = cyl(0.3, 0.3, 1, 'steel', -4, 0, -0.6, {seg: 12, cast: false});
 
   // ── оползень со стены кратера
-  const slideR = Array.from({length: 8}, (_, i) => add(blob(0.7 + (i % 3) * 0.3, 500 + i, 0.3, 1.4, 1.2, 0.8, 1), 'basalt', 0, 0, 0, {}));
+  const slideR = Array.from({length: 8}, (_, i) => add(blob(1.2 + (i % 3) * 0.4, 500 + i, 0.3, 1.4, 1.2, 0.8, 1), 'basalt', 0, 0, 0, {}));
 
   // ── облако газа (тяжелее воздуха — стекает по долине)
-  const gasMat = new THREE.MeshStandardMaterial({color: '#e2e8e6', emissive: '#7d8684', transparent: true, opacity: 0.3, roughness: 1, depthWrite: false});
+  const gasMat = new THREE.MeshStandardMaterial({color: '#e2e8e6', emissive: '#7d8684', transparent: true, opacity: 0.24, roughness: 1, depthWrite: false});
   const GR = rnd(77), NG = 56, gas = Array.from({length: NG}, (_, i) => {
     const m = new THREE.Mesh(blob(1, 600 + i, 0.18, 1.2, 1.5, 0.42, 1.3, 2), gasMat); m.renderOrder = 10; m.visible = false; scene.add(m);
     const s = i / NG; let x, z, y;
     if (s < 0.3) { const a = Math.PI * (1.05 + 0.9 * GR()), r = 0.15 + 0.7 * Math.sqrt(GR()); x = Math.cos(a) * A * r; z = Math.min(-1.5, Math.sin(a) * B * r); y = 1.4 + GR() * 2.2; }
     else { const t = (s - 0.3) / 0.7 * 1.1, [vx, vz] = vAt(t), off = (GR() - 0.5) * (5 + 3 * t); x = vx - VD[1] * off; z = vz + VD[0] * off; y = S(x, z) + 1.3 + GR() * 1.8; }
-    m.userData = {s, x, y: y - 0.4, z, k: 2.4 + GR() * 1.4, ph: GR() * 6};
+    m.userData = {s, x, y: y - 0.4, z, k: s < 0.3 ? 2.4 + GR() * 1.4 : 1.5 + GR() * 0.9, ph: GR() * 6};
     return m;
   });
 
