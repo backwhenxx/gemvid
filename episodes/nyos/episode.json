@@ -1,0 +1,612 @@
+{
+ "title": "Это озеро взорвалось, как бутылка газировки",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "night crickets ambience",
+   "from": 0,
+   "to": 20,
+   "volume": 0.02
+  },
+  {
+   "q": "lake water lapping birds",
+   "from": 20,
+   "to": 80,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "озеро",
+   "*взорвалось*"
+  ],
+  "sub": "как бутылка газировки",
+  "fs": {
+   "world": "nyos",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3,
+   "erupt": 1,
+   "gas": 0.3,
+   "sat": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Это озеро взорвалось, как бутылка газировки.",
+   "props": {
+    "orbit": "hook",
+    "cont": false,
+    "erupt": [
+     0.4,
+     1
+    ],
+    "gas": [
+     0.05,
+     0.3
+    ],
+    "sat": 1,
+    "hook": {
+     "lines": [
+      "ОЗЕРО ВЗОРВАЛОСЬ,",
+      "КАК *ГАЗИРОВКА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 100
+    },
+    "sounds": [
+     {
+      "q": "geyser eruption water",
+      "at": 0.05,
+      "volume": 0.06,
+      "len": 2
+     }
+    ],
+    "world": "nyos",
+    "tod": "dusk",
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Камерун, озеро Ньос. Август восемьдесят шестого.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "eve",
+     "eve2"
+    ],
+    "sat": 1,
+    "banner": "Ньос, Камерун · 21.08.1986",
+    "bannerAt": 0.15,
+    "tags": [
+     {
+      "s": "деревни",
+      "t": "village",
+      "dx": -120,
+      "dy": -160,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "world": "nyos",
+    "tod": "dusk",
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ударил фонтан, и встало белое облако.",
+   "props": {
+    "cam": [
+     "eve2",
+     "eve2"
+    ],
+    "sat": [
+     1,
+     0.6
+    ],
+    "erupt": [
+     0,
+     1,
+     0.05,
+     0.5
+    ],
+    "gas": [
+     0,
+     0.28,
+     0.3,
+     1
+    ],
+    "sounds": [
+     {
+      "q": "geyser eruption water",
+      "at": 0.05,
+      "volume": 0.07,
+      "len": 2.5
+     }
+    ],
+    "world": "nyos",
+    "tod": "dusk",
+    "bannerY": 250,
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Полтора миллиона тонн углекислого газа.",
+   "props": {
+    "cam": [
+     "eve2",
+     "gas"
+    ],
+    "sat": 0.6,
+    "erupt": [
+     1,
+     0.5
+    ],
+    "gas": [
+     0.28,
+     0.45
+    ],
+    "banner": "1,6 млн тонн CO2",
+    "bannerAt": 0.15,
+    "world": "nyos",
+    "tod": "dusk",
+    "bannerY": 250,
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Газ тяжелее воздуха — он стёк в долину слоем метров в пятьдесят.",
+   "props": {
+    "cam": [
+     "gas",
+     "village"
+    ],
+    "sat": 0.6,
+    "erupt": [
+     0.5,
+     0,
+     0,
+     0.5
+    ],
+    "gas": [
+     0.45,
+     0.85
+    ],
+    "banner": "газ тяжелее воздуха",
+    "bannerAt": 0.1,
+    "tags": [
+     {
+      "s": "слой около 50 м",
+      "t": "layer",
+      "dx": -140,
+      "dy": -170,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "world": "nyos",
+    "tod": "dusk",
+    "bannerY": 250,
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В деревнях погасли окна. Погибли почти тысяча семьсот человек.",
+   "props": {
+    "cam": [
+     "village",
+     "village2"
+    ],
+    "gas": [
+     0.85,
+     1
+    ],
+    "dark": [
+     0,
+     1,
+     0.05,
+     0.45
+    ],
+    "banner": "погибли около 1700 человек",
+    "bannerAt": 0.45,
+    "world": "nyos",
+    "tod": "dusk",
+    "bannerY": 250,
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А утром озеро стало ржавым.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "rust",
+     "rust2"
+    ],
+    "tod": "morning",
+    "rust": [
+     0,
+     1,
+     0.1,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "вода стала ржавой",
+      "t": "lake",
+      "dx": 120,
+      "dy": -180,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "world": "nyos",
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Откуда газ? Под дном — старый вулкан.",
+   "props": {
+    "orbit": "mid",
+    "cont": false,
+    "tod": "day",
+    "seep": 1,
+    "sat": 0.5,
+    "tags": [
+     {
+      "s": "магма",
+      "t": "magma",
+      "dx": -150,
+      "dy": -120,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "bubbles underwater",
+      "at": 0.3,
+      "volume": 0.04,
+      "len": 2
+     }
+    ],
+    "world": "nyos",
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Газ копится на глубине двухсот метров.",
+   "props": {
+    "cam": [
+     "midEnd",
+     "deep"
+    ],
+    "tod": "day",
+    "seep": 1,
+    "sat": [
+     0.5,
+     1
+    ],
+    "banner": "глубина 208 м",
+    "bannerAt": 0.3,
+    "tags": [
+     {
+      "s": "газ растворён в воде",
+      "t": "low",
+      "dx": 140,
+      "dy": 170,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "world": "nyos",
+    "bannerY": 250,
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Внизу холодный слой не перемешивается. Давление держит газ, как крышка бутылки.",
+   "props": {
+    "cam": [
+     "deep",
+     "deep2"
+    ],
+    "tod": "day",
+    "seep": 1,
+    "sat": 1,
+    "tags": [
+     {
+      "s": "холодный тяжёлый слой",
+      "t": "bottom",
+      "dx": 150,
+      "dy": 190,
+      "at": 0.1,
+      "end": 0.55
+     },
+     {
+      "s": "давление = крышка",
+      "t": "up",
+      "dx": -140,
+      "dy": -200,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "world": "nyos",
+    "bannerY": 250,
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Возможно, её сорвал оползень.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "slide",
+     "slide"
+    ],
+    "tod": "day",
+    "sat": 1,
+    "slide": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "оползень",
+      "t": "slide",
+      "dx": 140,
+      "dy": -160,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "rockfall",
+      "at": 0.15,
+      "volume": 0.06,
+      "len": 2
+     }
+    ],
+    "world": "nyos",
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Глубинная вода пошла вверх, давление упало — и газ вскипел.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "boil",
+     "boil2"
+    ],
+    "tod": "day",
+    "sat": 1,
+    "slide": 1,
+    "boil": [
+     0,
+     1,
+     0.1,
+     0.95
+    ],
+    "erupt": [
+     0,
+     0.7,
+     0.55,
+     1
+    ],
+    "sounds": [
+     {
+      "q": "boiling water bubbling",
+      "at": 0.2,
+      "volume": 0.05,
+      "len": 3
+     }
+    ],
+    "world": "nyos",
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Теперь в озеро опустили трубу до самого дна.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "raft",
+     "pipecut"
+    ],
+    "tod": "golden",
+    "sat": 0.4,
+    "seep": 1,
+    "pipe": [
+     0,
+     1,
+     0.15,
+     0.9
+    ],
+    "banner": "труба около 200 м",
+    "bannerAt": 0.4,
+    "world": "nyos",
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Её раз подкачали насосом — дальше пузыри гонят воду сами.",
+   "props": {
+    "cam": [
+     "pipecut",
+     "pipecut"
+    ],
+    "tod": "golden",
+    "sat": 0.4,
+    "seep": 1,
+    "pipe": 1,
+    "flow": [
+     0,
+     1,
+     0.1,
+     0.6
+    ],
+    "fount": [
+     0,
+     0.4,
+     0.5,
+     1
+    ],
+    "tags": [
+     {
+      "s": "пузыри тянут воду вверх",
+      "t": "pipe",
+      "dx": 150,
+      "dy": -150,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "bubbling water",
+      "at": 0.3,
+      "volume": 0.04,
+      "len": 2
+     }
+    ],
+    "world": "nyos",
+    "bannerY": 250,
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Фонтан почти сорок метров — без насоса и электричества.",
+   "props": {
+    "cam": [
+     "pipecut",
+     "fount"
+    ],
+    "tod": "golden",
+    "sat": 0.4,
+    "pipe": 1,
+    "flow": 1,
+    "fount": [
+     0.4,
+     1,
+     0,
+     0.6
+    ],
+    "banner": "фонтан около 40 м · без насоса",
+    "bannerAt": 0.3,
+    "sounds": [
+     {
+      "q": "water fountain",
+      "at": 0.2,
+      "volume": 0.05,
+      "len": 3
+     }
+    ],
+    "world": "nyos",
+    "bannerY": 250,
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Труб уже три: газ снизу идёт до сих пор.",
+   "props": {
+    "cam": [
+     "fount",
+     "three"
+    ],
+    "tod": "golden",
+    "sat": 0.3,
+    "seep": 1,
+    "pipe": 1,
+    "flow": 1,
+    "fount": 1,
+    "f2": [
+     0,
+     1,
+     0.1,
+     0.5
+    ],
+    "f3": [
+     0,
+     1,
+     0.4,
+     0.8
+    ],
+    "banner": "3 трубы (2001 и 2011)",
+    "bannerAt": 0.3,
+    "world": "nyos",
+    "bannerY": 250,
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вы бы жили у такого озера?",
+   "props": {
+    "cam": [
+     "three",
+     "cover"
+    ],
+    "tod": "golden",
+    "sat": 0.3,
+    "pipe": 1,
+    "fount": 1,
+    "f2": 1,
+    "f3": 1,
+    "banner": "жили бы у такого озера?",
+    "bannerAt": 0.15,
+    "world": "nyos",
+    "bannerY": 250,
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. Без труб оно снова может взорваться, как бутылка газировки.",
+   "props": {
+    "orbit": "fin",
+    "cont": false,
+    "tod": [
+     "golden",
+     "dusk"
+    ],
+    "pipe": 1,
+    "fount": 1,
+    "f2": 1,
+    "f3": 1,
+    "sat": 1,
+    "world": "nyos",
+    "bannerY": 250
+   }
+  }
+ ]
+}
