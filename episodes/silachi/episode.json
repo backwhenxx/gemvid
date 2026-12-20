@@ -1,0 +1,821 @@
+{
+ "title": "Корабль без крана поднял 24 000 тонн. Топ-5",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "harbor waves seagulls",
+   "from": 0,
+   "to": 70,
+   "volume": 0.035
+  }
+ ],
+ "cover": {
+  "lines": [
+   "24 000 тонн",
+   "*без крана*"
+  ],
+  "sub": "Топ-5 машин-силачей",
+  "fs": {
+   "world": "silachi",
+   "tod": "golden",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tele": 1,
+   "ltmUp": 1,
+   "carl": 1,
+   "carlUp": 1,
+   "sl": 1,
+   "ts": 1,
+   "tsBarge": 1,
+   "ps": 1,
+   "bal": 1,
+   "lift": 1,
+   "post": {
+    "bloom": 0.2
+   }
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот корабль поднял двадцать четыре тысячи тонн",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 0,
+    "ltmUp": 0,
+    "carl": 0,
+    "carlUp": 0,
+    "sl": 0,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 1,
+    "bal": 1,
+    "lift": [
+     0.5,
+     1,
+     0,
+     0.85
+    ],
+    "cont": false,
+    "orbit": "hook",
+    "hook": {
+     "lines": [
+      "24 000 ТОНН",
+      "*БЕЗ КРАНА*"
+     ],
+     "y": 300
+    },
+    "sounds": [
+     {
+      "q": "hydraulic press",
+      "at": 0.1,
+      "len": 2,
+      "volume": 0.12
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "без единого крана.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 0,
+    "ltmUp": 0,
+    "carl": 0,
+    "carlUp": 0,
+    "sl": 0,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 1,
+    "bal": 1,
+    "lift": 1,
+    "cont": false,
+    "cam": [
+     "r1d",
+     "r1c"
+    ],
+    "tags": [
+     {
+      "s": "ни одного крана",
+      "t": "top",
+      "dx": -60,
+      "dy": -260,
+      "at": 0.1,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Топ-пять машин-силачей. Как он это сделал — в конце.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 0,
+    "ltmUp": 0,
+    "carl": 0,
+    "carlUp": 0,
+    "sl": 0,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": false,
+    "cam": [
+     "wide",
+     "wideB"
+    ],
+    "banner": "топ-5\nмашин-силачей",
+    "bannerAt": 0.1,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "№1 — 24 200 т",
+      "t": "ps",
+      "dx": -40,
+      "dy": -240,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ship horn",
+      "at": 0.15,
+      "len": 2.5,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пятое. Автокран Либхерр: девять осей,",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": [
+     0,
+     0.25,
+     0.4,
+     1
+    ],
+    "ltmUp": 0,
+    "carl": 0,
+    "carlUp": 0,
+    "sl": 0,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "wideB",
+     "r5a"
+    ],
+    "camDur": 0.55,
+    "rank": 5,
+    "rankTitle": "Автокран Liebherr LTM 11200",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "9 осей",
+      "t": "ltm",
+      "dx": -80,
+      "dy": 220,
+      "at": 0.6,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "стрела — сто метров. Поднимает тысячу двести тонн.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": [
+     0.25,
+     1,
+     0,
+     0.45
+    ],
+    "ltmUp": [
+     0,
+     1,
+     0.5,
+     1
+    ],
+    "carl": 0,
+    "carlUp": 0,
+    "sl": 0,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "r5a",
+     "r5b"
+    ],
+    "tags": [
+     {
+      "s": "стрела 100 м",
+      "t": "boom",
+      "dx": 60,
+      "dy": -200,
+      "at": 0.2,
+      "end": 0.6
+     },
+     {
+      "s": "1200 т",
+      "t": "ltmLoad",
+      "dx": -60,
+      "dy": -240,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "crane motor",
+      "at": 0.1,
+      "len": 3,
+      "volume": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Четвёртое. Биг Карл — кран, который ездит по кольцевым рельсам.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": [
+     0,
+     0.5,
+     0.6,
+     1
+    ],
+    "carlUp": [
+     0,
+     1,
+     0.3,
+     0.75
+    ],
+    "sl": 0,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "r5b",
+     "r4a"
+    ],
+    "camDur": 0.4,
+    "rank": 4,
+    "rankTitle": "Кран Big Carl, Англия",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "кольцевой рельс",
+      "t": "ring",
+      "dx": 60,
+      "dy": 200,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "heavy machinery engine",
+      "at": 0.3,
+      "len": 3,
+      "volume": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "До пяти тысяч тонн.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": [
+     0.5,
+     1
+    ],
+    "carlUp": 1,
+    "sl": 0,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "r4a",
+     "r4b"
+    ],
+    "tags": [
+     {
+      "s": "до 5000 т",
+      "t": "dome",
+      "dx": 60,
+      "dy": -240,
+      "at": 0.1,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Третье. Судно Слейпнир. Два крана вместе подняли пятнадцать тысяч триста тонн.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": [
+     0,
+     1,
+     0.3,
+     0.95
+    ],
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": false,
+    "orbit": "mid",
+    "rank": 3,
+    "rankTitle": "Судно-кран Sleipnir",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "два крана",
+      "t": "slCranes",
+      "dx": -40,
+      "dy": -220,
+      "at": 0.3,
+      "end": 0.65
+     },
+     {
+      "s": "15 300 т",
+      "t": "slLoad",
+      "dx": 60,
+      "dy": -240,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ship horn",
+      "at": 0.12,
+      "len": 2.5,
+      "volume": 0.22
+     },
+     {
+      "q": "metal chain winch",
+      "at": 0.4,
+      "len": 3,
+      "volume": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Второе. Козловой кран Тайсун в Китае — сто тридцать метров в высоту.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "midEnd",
+     "r2a"
+    ],
+    "camDur": 0.55,
+    "rank": 2,
+    "rankTitle": "Козловой кран Taisun, Китай",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "133 м",
+      "t": "ts",
+      "dx": -60,
+      "dy": -200,
+      "at": 0.6,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Двадцать тысяч сто тридцать три тонны — рекорд Гиннесса.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": [
+     0,
+     1,
+     0,
+     0.7
+    ],
+    "tsBarge": [
+     0,
+     1,
+     0.65,
+     1
+    ],
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "r2a",
+     "r2b"
+    ],
+    "banner": "рекорд Гиннесса, 2008",
+    "bannerAt": 0.55,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "20 133 т",
+      "t": "tsLoad",
+      "dx": -60,
+      "dy": -260,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal chain winch",
+      "at": 0.05,
+      "len": 3,
+      "volume": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Первое. «Пайониринг Спирит» — катамаран почти в четыреста метров.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": 1,
+    "tsBarge": 1,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "r2b",
+     "r1a"
+    ],
+    "camDur": 0.5,
+    "rank": 1,
+    "rankTitle": "Pioneering Spirit",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "382 м",
+      "t": "ps",
+      "dx": -40,
+      "dy": 240,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ship horn",
+      "at": 0.1,
+      "len": 2.5,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Он набирает воду, садится ниже и заходит щелью под платформу.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": 1,
+    "tsBarge": 1,
+    "ps": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "bal": [
+     0,
+     1,
+     0,
+     0.35
+    ],
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "r1a",
+     "r1b"
+    ],
+    "tags": [
+     {
+      "s": "принял воду —\nсел ниже",
+      "t": "ps",
+      "dx": -40,
+      "dy": -260,
+      "at": 0.1,
+      "end": 0.4
+     },
+     {
+      "s": "щель",
+      "t": "slot",
+      "dx": 60,
+      "dy": 220,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water pump",
+      "at": 0.05,
+      "len": 3,
+      "volume": 0.08
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Балки подхватывают верх — и гидравлика отрывает его от опор.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": 1,
+    "tsBarge": 1,
+    "ps": 1,
+    "bal": 1,
+    "lift": [
+     0,
+     1,
+     0.25,
+     0.95
+    ],
+    "cont": true,
+    "cam": [
+     "r1b",
+     "r1c"
+    ],
+    "tags": [
+     {
+      "s": "балки",
+      "t": "beams",
+      "dx": 60,
+      "dy": 220,
+      "at": 0.1,
+      "end": 0.5
+     },
+     {
+      "s": "верх платформы",
+      "t": "top",
+      "dx": -60,
+      "dy": -260,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "hydraulic press",
+      "at": 0.4,
+      "len": 2.5,
+      "volume": 0.12
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Двадцать четыре тысячи двести тонн. Больше двух Эйфелевых башен.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": 1,
+    "tsBarge": 1,
+    "ps": 1,
+    "bal": 1,
+    "lift": 1,
+    "cont": true,
+    "cam": [
+     "r1c",
+     "r1d"
+    ],
+    "banner": "24 200 т —\nбольше двух Эйфелевых башен",
+    "bannerAt": 0.1,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А кто тут настоящий силач: корабль на гидравлике или кран на тросах? Пишите.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": 1,
+    "tsBarge": 1,
+    "ps": 1,
+    "bal": 1,
+    "lift": 1,
+    "cont": true,
+    "cam": [
+     "r1d",
+     "qa"
+    ],
+    "camDur": 0.45,
+    "tags": [
+     {
+      "s": "корабль на гидравлике?",
+      "t": "top",
+      "dx": -20,
+      "dy": -260,
+      "at": 0.35,
+      "end": 1
+     },
+     {
+      "s": "кран на тросах?",
+      "t": "ts",
+      "dx": -80,
+      "dy": -220,
+      "at": 0.6,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. А корабль снова поднимает двадцать четыре тысячи тонн.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": 1,
+    "tsBarge": 1,
+    "ps": 1,
+    "bal": 1,
+    "lift": [
+     0,
+     0.5,
+     0.25,
+     1
+    ],
+    "cont": false,
+    "orbit": "fin",
+    "sounds": [
+     {
+      "q": "hydraulic press",
+      "at": 0.45,
+      "len": 2,
+      "volume": 0.1
+     }
+    ]
+   }
+  }
+ ]
+}
