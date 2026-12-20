@@ -1,0 +1,847 @@
+{
+ "title": "Камень 1500 тонн сдвинули без единой машины. Топ-5",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "cold winter wind",
+   "from": 0,
+   "to": 11,
+   "volume": 0.03
+  },
+  {
+   "q": "city night traffic distant",
+   "from": 11,
+   "to": 18,
+   "volume": 0.03
+  },
+  {
+   "q": "desert wind",
+   "from": 24,
+   "to": 41,
+   "volume": 0.03
+  },
+  {
+   "q": "cold winter wind",
+   "from": 41,
+   "to": 66,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "1500 тонн",
+   "*без машин*"
+  ],
+  "sub": "Топ-5 самых тяжёлых камней",
+  "fs": {
+   "world": "kamni",
+   "tod": "golden",
+   "post": {
+    "bloom": 0.2
+   },
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "go": 0.4,
+   "la": 1,
+   "ob": 1,
+   "st": 1,
+   "fall": 1,
+   "brk": 1,
+   "bl": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Полторы тысячи тонн.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": [
+     0,
+     0.1
+    ],
+    "relay": 0,
+    "bl": 0,
+    "st": 0,
+    "fall": 0,
+    "brk": 0,
+    "ob": 0,
+    "la": 0,
+    "cont": false,
+    "cam": [
+     "g1",
+     "g2"
+    ],
+    "banner": "1500 тонн",
+    "bannerAt": 0.02,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "heavy stone scraping",
+      "at": 0.05,
+      "len": 2,
+      "volume": 0.14
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Этот камень сдвинули без единой машины.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": [
+     0.1,
+     0.3
+    ],
+    "relay": 0,
+    "bl": 0,
+    "st": 0,
+    "fall": 0,
+    "brk": 0,
+    "ob": 0,
+    "la": 0,
+    "cont": true,
+    "cam": [
+     "g2",
+     "g3"
+    ],
+    "tags": [
+     {
+      "s": "без машин",
+      "t": "g",
+      "dx": -90,
+      "dy": -260,
+      "at": 0.3,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Топ-пять самых тяжёлых камней, которые двигали люди.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": 0.3,
+    "relay": 0,
+    "bl": 0,
+    "st": 0,
+    "fall": 0,
+    "brk": 0,
+    "ob": 0,
+    "la": 0,
+    "cont": false,
+    "cam": [
+     "all",
+     "allB"
+    ],
+    "banner": "топ-5\nсамых тяжёлых камней",
+    "bannerAt": 0.05,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "№5",
+      "t": "la",
+      "dx": -30,
+      "dy": -200,
+      "at": 0.3,
+      "end": 1
+     },
+     {
+      "s": "№4",
+      "t": "ob",
+      "dx": -30,
+      "dy": -200,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "№3",
+      "t": "st",
+      "dx": -30,
+      "dy": -180,
+      "at": 0.6,
+      "end": 1
+     },
+     {
+      "s": "№2",
+      "t": "cols",
+      "dx": -30,
+      "dy": -160,
+      "at": 0.75,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Как двигали первый — в конце.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": 0.3,
+    "relay": 0,
+    "bl": 0,
+    "st": 0,
+    "fall": 0,
+    "brk": 0,
+    "ob": 0,
+    "la": [
+     0,
+     0.15
+    ],
+    "cont": true,
+    "cam": [
+     "allB",
+     "l1"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пятое. Скала в триста десять тонн:",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": 0.3,
+    "relay": 0,
+    "bl": 0,
+    "st": 0,
+    "fall": 0,
+    "brk": 0,
+    "ob": 0,
+    "la": [
+     0.15,
+     0.55
+    ],
+    "cont": true,
+    "cam": [
+     "l1",
+     "l2"
+    ],
+    "rank": 5,
+    "rankTitle": "Levitated Mass, Лос-Анджелес",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "310 т",
+      "t": "la",
+      "dx": -60,
+      "dy": -260,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "truck engine idle",
+      "at": 0.1,
+      "len": 3,
+      "volume": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "её везли в музей Лос-Анджелеса одиннадцать ночей.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": 0.3,
+    "relay": 0,
+    "bl": 0,
+    "st": 0,
+    "fall": 0,
+    "brk": 0,
+    "ob": 0,
+    "la": [
+     0.55,
+     1,
+     0,
+     0.85
+    ],
+    "cont": true,
+    "cam": [
+     "l2",
+     "l3"
+    ],
+    "tags": [
+     {
+      "s": "11 ночей в пути",
+      "t": "truck",
+      "dx": -40,
+      "dy": -300,
+      "at": 0.35,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Четвёртое. Рим, обелиск в триста шестьдесят тонн.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": 0.3,
+    "relay": 0,
+    "bl": 0,
+    "st": 0,
+    "fall": 0,
+    "brk": 0,
+    "ob": [
+     0,
+     0.25
+    ],
+    "la": 1,
+    "cont": false,
+    "cam": [
+     "r1",
+     "r2"
+    ],
+    "rank": 4,
+    "rankTitle": "Ватиканский обелиск, 1586",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "361 т",
+      "t": "ob",
+      "dx": 60,
+      "dy": -200,
+      "at": 0.55,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Его подняли сорок воротов.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": 0.3,
+    "relay": 0,
+    "bl": 0,
+    "st": 0,
+    "fall": 0,
+    "brk": 0,
+    "ob": [
+     0.25,
+     1,
+     0,
+     0.9
+    ],
+    "la": 1,
+    "cont": true,
+    "cam": [
+     "r2",
+     "r3"
+    ],
+    "tags": [
+     {
+      "s": "40 воротов",
+      "t": "capR",
+      "dx": 40,
+      "dy": 220,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wooden winch creak",
+      "at": 0.1,
+      "len": 2.5,
+      "volume": 0.12
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Третье. Аксум, стела в пятьсот двадцать тонн.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": 0.3,
+    "relay": 0,
+    "bl": 0,
+    "st": [
+     0,
+     0.6
+    ],
+    "fall": 0,
+    "brk": 0,
+    "ob": 1,
+    "la": 1,
+    "cont": false,
+    "cam": [
+     "a1",
+     "a1b"
+    ],
+    "rank": 3,
+    "rankTitle": "Великая стела, Аксум",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "520 т · 33 м",
+      "t": "st",
+      "dx": 70,
+      "dy": -120,
+      "at": 0.55,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Её начали ставить — и она, похоже, рухнула.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": 0.3,
+    "relay": 0,
+    "bl": 0,
+    "st": [
+     0.6,
+     1,
+     0,
+     0.4
+    ],
+    "fall": [
+     0,
+     1,
+     0.5,
+     0.9
+    ],
+    "brk": 0,
+    "ob": 1,
+    "la": 1,
+    "cont": true,
+    "cam": [
+     "a1b",
+     "a2"
+    ],
+    "sounds": [
+     {
+      "q": "rock crash",
+      "at": 0.85,
+      "len": 2,
+      "volume": 0.22
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так и лежит, расколотая.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": 0.3,
+    "relay": 0,
+    "bl": 0,
+    "st": 1,
+    "fall": 1,
+    "brk": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "ob": 1,
+    "la": 1,
+    "cont": true,
+    "cam": [
+     "a2",
+     "a3"
+    ],
+    "tags": [
+     {
+      "s": "лежит с IV века",
+      "t": "stLying",
+      "dx": -40,
+      "dy": -260,
+      "at": 0.35,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Второе. Баальбек: три блока по восемьсот тонн",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": 0.3,
+    "relay": 0,
+    "bl": [
+     0,
+     0.55
+    ],
+    "st": 1,
+    "fall": 1,
+    "brk": 1,
+    "ob": 1,
+    "la": 1,
+    "cont": false,
+    "cam": [
+     "b1",
+     "b1b"
+    ],
+    "rank": 2,
+    "rankTitle": "Трилитон, Баальбек",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "800 т",
+      "t": "blS",
+      "dx": -60,
+      "dy": -240,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "stone sliding",
+      "at": 0.4,
+      "len": 2.5,
+      "volume": 0.12
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "подняли на высоту семи метров.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": 0.3,
+    "relay": 0,
+    "bl": [
+     0.55,
+     1,
+     0,
+     0.8
+    ],
+    "st": 1,
+    "fall": 1,
+    "brk": 1,
+    "ob": 1,
+    "la": 1,
+    "cont": true,
+    "cam": [
+     "b1b",
+     "b2"
+    ],
+    "tags": [
+     {
+      "s": "7 м",
+      "t": "h7",
+      "dx": -60,
+      "dy": 200,
+      "at": 0.5,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Как — спорят до сих пор.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": 0.3,
+    "relay": 0,
+    "bl": 1,
+    "st": 1,
+    "fall": 1,
+    "brk": 1,
+    "ob": 1,
+    "la": 1,
+    "cont": true,
+    "cam": [
+     "b2",
+     "b3"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И первое. Гром-камень в Петербурге.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": [
+     0.3,
+     0.42
+    ],
+    "relay": 0,
+    "bl": 1,
+    "st": 1,
+    "fall": 1,
+    "brk": 1,
+    "ob": 1,
+    "la": 1,
+    "cont": false,
+    "cam": [
+     "g3",
+     "g1"
+    ],
+    "rank": 1,
+    "rankTitle": "Гром-камень, Петербург",
+    "rankAt": 0.05,
+    "rankOut": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Его поставили на сани, а сани — на бронзовые шары, как в подшипнике.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": [
+     0.42,
+     0.62
+    ],
+    "relay": 0,
+    "bl": 1,
+    "st": 1,
+    "fall": 1,
+    "brk": 1,
+    "ob": 1,
+    "la": 1,
+    "cont": true,
+    "cam": [
+     "g1",
+     "gBall"
+    ],
+    "camDur": 0.6,
+    "tags": [
+     {
+      "s": "сани",
+      "t": "sled",
+      "dx": -80,
+      "dy": 240,
+      "at": 0.1,
+      "end": 0.45
+     },
+     {
+      "s": "бронзовые шары",
+      "t": "balls",
+      "dx": -60,
+      "dy": 260,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal balls rolling",
+      "at": 0.55,
+      "len": 2.5,
+      "volume": 0.12
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Рельсов было всего сто метров: проехали — разобрали и положили впереди.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": [
+     0.62,
+     0.85
+    ],
+    "relay": [
+     0,
+     1,
+     0.3,
+     0.95
+    ],
+    "bl": 1,
+    "st": 1,
+    "fall": 1,
+    "brk": 1,
+    "ob": 1,
+    "la": 1,
+    "cont": true,
+    "cam": [
+     "gBall",
+     "g4"
+    ],
+    "camDur": 0.35,
+    "tags": [
+     {
+      "s": "всего 100 м пути",
+      "t": "rail",
+      "dx": 40,
+      "dy": -260,
+      "at": 0.25,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Четыреста человек, девять месяцев.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": [
+     0.85,
+     1
+    ],
+    "relay": 1,
+    "bl": 1,
+    "st": 1,
+    "fall": 1,
+    "brk": 1,
+    "ob": 1,
+    "la": 1,
+    "cont": true,
+    "cam": [
+     "g4",
+     "gq1"
+    ],
+    "banner": "400 человек\n9 месяцев",
+    "bannerAt": 0.1,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Что сложнее: катить полторы тысячи тонн по болоту или поднять восемьсот на семь метров?",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": 1,
+    "relay": 1,
+    "bl": 1,
+    "st": 1,
+    "fall": 1,
+    "brk": 1,
+    "ob": 1,
+    "la": 1,
+    "cont": true,
+    "cam": [
+     "gq1",
+     "bq1"
+    ],
+    "banner": "1500 т по болоту\nили 800 т на 7 м?",
+    "bannerAt": 0.1,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пишите. Подписывайтесь.",
+   "props": {
+    "world": "kamni",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "go": 1,
+    "relay": 1,
+    "bl": 1,
+    "st": 1,
+    "fall": 1,
+    "brk": 1,
+    "ob": 1,
+    "la": 1,
+    "cont": false,
+    "cam": [
+     "g3",
+     "gEnd"
+    ]
+   }
+  }
+ ]
+}
