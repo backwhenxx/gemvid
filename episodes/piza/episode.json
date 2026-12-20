@@ -1,0 +1,634 @@
+{
+ "title": "Чтобы башня не упала, из-под неё вынули землю",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "city square pigeons ambience",
+   "from": 0,
+   "to": 75,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "башню спасли",
+   "*подкопом*"
+  ],
+  "sub": "Пизанская башня в разрезе",
+  "fs": {
+   "world": "piza",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "golden",
+   "t": 3,
+   "tilt": 5.5,
+   "xr": 1,
+   "lead": 1,
+   "drill": 1,
+   "ext": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Пизанскую башню спасли подкопом.",
+   "props": {
+    "orbit": "hook",
+    "cont": false,
+    "tilt": 5,
+    "hook": {
+     "lines": [
+      "БАШНЮ СПАСЛИ",
+      "*ПОДКОПОМ*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 104
+    },
+    "sounds": [
+     {
+      "q": "church bell",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 2
+     }
+    ],
+    "tod": "golden",
+    "world": "piza"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Четырнадцать с половиной тысяч тонн камня.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "front",
+     "front2"
+    ],
+    "tilt": 5,
+    "banner": "14 500 тонн камня",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "piza"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А под ними — мягкая глина.",
+   "props": {
+    "cam": [
+     "front2",
+     "xr"
+    ],
+    "tilt": 5,
+    "xr": [
+     0,
+     1,
+     0.15,
+     0.8
+    ],
+    "sink": [
+     0,
+     1,
+     0.5,
+     1
+    ],
+    "tags": [
+     {
+      "s": "мягкая глина",
+      "t": "clay",
+      "dx": 150,
+      "dy": -180,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "tod": "golden",
+    "world": "piza",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Башню начали в тысяча сто семьдесят третьем.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "xrT",
+     "xrT"
+    ],
+    "tilt": 0,
+    "xr": 1,
+    "fl": [
+     0,
+     1.6
+    ],
+    "banner": "1173 год",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "piza"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "На четвёртом этаже она уже накренилась.",
+   "props": {
+    "cam": [
+     "xrT",
+     "xrT2"
+    ],
+    "xr": 1,
+    "fl": [
+     1.6,
+     3.25,
+     0,
+     0.6
+    ],
+    "tilt": [
+     0,
+     1.2,
+     0.4,
+     1
+    ],
+    "sink": [
+     0,
+     1,
+     0.4,
+     0.8
+    ],
+    "banner": "наклон — уже на 4-м этаже",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "piza",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И стройка встала почти на сто лет. Это её и спасло.",
+   "props": {
+    "cam": [
+     "xrT2",
+     "clay2"
+    ],
+    "xr": 1,
+    "fl": 3.25,
+    "tilt": 1.2,
+    "sink": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "wd": [
+     0,
+     1,
+     0.5,
+     1
+    ],
+    "banner": "стройка стоит почти 100 лет",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "piza",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Глина под весом выжала воду и окрепла.",
+   "props": {
+    "cam": [
+     "clay2",
+     "clay"
+    ],
+    "xr": 1,
+    "fl": 3.25,
+    "tilt": 1.2,
+    "wd": [
+     1,
+     0.6
+    ],
+    "cons": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "tags": [
+     {
+      "s": "вода уходит",
+      "t": "water",
+      "dx": 140,
+      "dy": -200,
+      "at": 0.2,
+      "end": 1
+     },
+     {
+      "s": "глина плотнее",
+      "t": "clay",
+      "dx": -120,
+      "dy": 190,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "tod": "golden",
+    "world": "piza",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Верх достраивали с изгибом — чтобы выровнять. Не вышло.",
+   "props": {
+    "cam": [
+     "clay",
+     "xrT"
+    ],
+    "camDur": 0.75,
+    "xr": [
+     1,
+     0,
+     0.75,
+     1
+    ],
+    "fl": [
+     3.25,
+     8,
+     0.1,
+     0.75
+    ],
+    "tilt": [
+     1.2,
+     3.4
+    ],
+    "cons": 1,
+    "banner": "верх — с изгибом",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "piza",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "К тысяча девятьсот девяностому верх нависал на четыре с половиной метра.",
+   "props": {
+    "orbit": "mid",
+    "cont": false,
+    "tilt": 5.5,
+    "cons": 1,
+    "plumb": [
+     0,
+     1,
+     0.35,
+     0.9
+    ],
+    "banner": "1990: нависает на 4,5 м",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "piza"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Башню закрыли.",
+   "props": {
+    "cam": [
+     "midEnd",
+     "base"
+    ],
+    "tilt": 5.5,
+    "cons": 1,
+    "plumb": [
+     1,
+     0
+    ],
+    "closed": [
+     0,
+     1,
+     0.1,
+     0.8
+    ],
+    "banner": "закрыта для всех",
+    "bannerAt": 0.3,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "piza",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сначала на северный край положили девятьсот тонн свинца.",
+   "props": {
+    "cam": [
+     "base",
+     "lead"
+    ],
+    "tilt": 5.5,
+    "cons": 1,
+    "closed": 1,
+    "lead": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "banner": "900 тонн свинца",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "северный край",
+      "t": "lead",
+      "dx": -60,
+      "dy": -220,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal clank heavy",
+      "at": 0.5,
+      "volume": 0.05,
+      "len": 1.5
+     }
+    ],
+    "tod": "golden",
+    "world": "piza",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А потом сделали странное:",
+   "props": {
+    "cam": [
+     "lead",
+     "lead2"
+    ],
+    "tilt": 5.5,
+    "cons": 1,
+    "closed": 1,
+    "lead": 1,
+    "xr": [
+     0,
+     1
+    ],
+    "tod": "golden",
+    "world": "piza",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "под этот край загнали сорок одну трубу и стали вынимать землю.",
+   "props": {
+    "cam": [
+     "lead2",
+     "drill"
+    ],
+    "tilt": 5.5,
+    "cons": 1,
+    "closed": 1,
+    "lead": 1,
+    "xr": 1,
+    "drill": [
+     0,
+     1,
+     0,
+     0.6
+    ],
+    "ext": [
+     0,
+     1,
+     0.6,
+     1
+    ],
+    "banner": "41 труба",
+    "bannerAt": 0.35,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "бур",
+      "t": "drill",
+      "dx": -120,
+      "dy": -200,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "power drill",
+      "at": 0.2,
+      "volume": 0.04,
+      "len": 2.5
+     }
+    ],
+    "tod": "golden",
+    "world": "piza",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "По сто двадцать литров в сутки.",
+   "props": {
+    "cam": [
+     "drill",
+     "ext"
+    ],
+    "tilt": 5.5,
+    "cons": 1,
+    "closed": 1,
+    "lead": 1,
+    "xr": 1,
+    "drill": 1,
+    "ext": 1,
+    "banner": "120 литров в сутки",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "вынимают землю",
+      "t": "tip",
+      "dx": 120,
+      "dy": 190,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "tod": "golden",
+    "world": "piza",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Северный край осел — и верх вернулся на сорок четыре сантиметра.",
+   "props": {
+    "cam": [
+     "ext",
+     "xrT2"
+    ],
+    "camDur": 0.7,
+    "tilt": [
+     5.5,
+     5.0,
+     0.35,
+     1
+    ],
+    "cons": 1,
+    "closed": 1,
+    "lead": 1,
+    "xr": 1,
+    "drill": 1,
+    "ext": 1,
+    "nsink": [
+     0,
+     1,
+     0.2,
+     0.5
+    ],
+    "plumb": [
+     0,
+     1,
+     0.5,
+     0.8
+    ],
+    "banner": "верх вернулся на 44 см",
+    "bannerAt": 0.6,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "piza",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Как двести лет назад.",
+   "props": {
+    "cam": [
+     "xrT2",
+     "front"
+    ],
+    "tilt": 5,
+    "cons": 1,
+    "closed": 1,
+    "lead": [
+     1,
+     0
+    ],
+    "xr": [
+     1,
+     0
+    ],
+    "drill": [
+     1,
+     0
+    ],
+    "ext": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "nsink": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "plumb": [
+     1,
+     0
+    ],
+    "banner": "как в 1838 году",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "piza",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Выпрямить совсем могли. Но наклон оставили.",
+   "props": {
+    "cam": [
+     "front",
+     "wide"
+    ],
+    "tilt": 5,
+    "cons": 1,
+    "closed": [
+     1,
+     0,
+     0.2,
+     0.7
+    ],
+    "banner": "наклон оставили",
+    "bannerAt": 0.5,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "piza",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы выпрямили её до конца — или пусть стоит как есть?",
+   "props": {
+    "cam": [
+     "wide",
+     "hero"
+    ],
+    "tilt": 5,
+    "cons": 1,
+    "banner": "выпрямить или оставить?",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "tod": "golden",
+    "world": "piza",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. Ведь башню спасли подкопом.",
+   "props": {
+    "orbit": "fin",
+    "cont": false,
+    "tilt": 5,
+    "cons": 1,
+    "sounds": [
+     {
+      "q": "church bell",
+      "at": 0.4,
+      "volume": 0.04,
+      "len": 2
+     }
+    ],
+    "tod": "golden",
+    "world": "piza"
+   }
+  }
+ ]
+}
