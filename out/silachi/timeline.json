@@ -1,0 +1,1629 @@
+{
+ "fps": 30,
+ "durationInFrames": 2110,
+ "base": "ep/silachi",
+ "voice": "voice.mp3",
+ "words": [
+  {
+   "text": "Этот",
+   "start": 0,
+   "end": 0.4
+  },
+  {
+   "text": "корабль",
+   "start": 0.4,
+   "end": 0.92
+  },
+  {
+   "text": "поднял",
+   "start": 0.92,
+   "end": 1.4
+  },
+  {
+   "text": "двадцать",
+   "start": 1.4,
+   "end": 1.81
+  },
+  {
+   "text": "четыре",
+   "start": 1.81,
+   "end": 2.22
+  },
+  {
+   "text": "тысячи",
+   "start": 2.22,
+   "end": 2.98
+  },
+  {
+   "text": "тонн",
+   "start": 2.98,
+   "end": 3.4
+  },
+  {
+   "text": "без",
+   "start": 3.4,
+   "end": 3.72
+  },
+  {
+   "text": "единого",
+   "start": 3.72,
+   "end": 4.54
+  },
+  {
+   "text": "крана.",
+   "start": 4.54,
+   "end": 5.16
+  },
+  {
+   "text": "Топ-пять",
+   "start": 5.16,
+   "end": 6.220000000000001
+  },
+  {
+   "text": "машин-силачей.",
+   "start": 6.220000000000001,
+   "end": 7.28
+  },
+  {
+   "text": "Как",
+   "start": 7.28,
+   "end": 7.52
+  },
+  {
+   "text": "он",
+   "start": 7.52,
+   "end": 7.66
+  },
+  {
+   "text": "это",
+   "start": 7.66,
+   "end": 8
+  },
+  {
+   "text": "сделал",
+   "start": 8,
+   "end": 8.34
+  },
+  {
+   "text": "—",
+   "start": 8.34,
+   "end": 8.58
+  },
+  {
+   "text": "в",
+   "start": 8.58,
+   "end": 8.74
+  },
+  {
+   "text": "конце.",
+   "start": 8.74,
+   "end": 9.16
+  },
+  {
+   "text": "Пятое.",
+   "start": 9.62,
+   "end": 10.38
+  },
+  {
+   "text": "Автокран",
+   "start": 10.48,
+   "end": 11.1
+  },
+  {
+   "text": "Либхерр:",
+   "start": 11.1,
+   "end": 12.12
+  },
+  {
+   "text": "девять",
+   "start": 12.12,
+   "end": 12.54
+  },
+  {
+   "text": "осей,",
+   "start": 12.54,
+   "end": 13.02
+  },
+  {
+   "text": "стрела",
+   "start": 13.28,
+   "end": 13.66
+  },
+  {
+   "text": "—",
+   "start": 13.66,
+   "end": 13.89
+  },
+  {
+   "text": "сто",
+   "start": 13.89,
+   "end": 14.12
+  },
+  {
+   "text": "метров.",
+   "start": 14.12,
+   "end": 14.74
+  },
+  {
+   "text": "Поднимает",
+   "start": 15.02,
+   "end": 15.68
+  },
+  {
+   "text": "тысячу",
+   "start": 15.68,
+   "end": 16.119999999999997
+  },
+  {
+   "text": "двести",
+   "start": 16.119999999999997,
+   "end": 16.56
+  },
+  {
+   "text": "тонн.",
+   "start": 16.56,
+   "end": 17.4
+  },
+  {
+   "text": "Четвёртое.",
+   "start": 17.56,
+   "end": 18.36
+  },
+  {
+   "text": "Биг",
+   "start": 18.64,
+   "end": 19
+  },
+  {
+   "text": "Карл",
+   "start": 19,
+   "end": 19.56
+  },
+  {
+   "text": "—",
+   "start": 19.56,
+   "end": 19.56
+  },
+  {
+   "text": "кран,",
+   "start": 19.56,
+   "end": 19.98
+  },
+  {
+   "text": "который",
+   "start": 20.14,
+   "end": 20.42
+  },
+  {
+   "text": "ездит",
+   "start": 20.42,
+   "end": 20.84
+  },
+  {
+   "text": "по",
+   "start": 20.84,
+   "end": 21.02
+  },
+  {
+   "text": "кольцевым",
+   "start": 21.02,
+   "end": 21.54
+  },
+  {
+   "text": "рельсам.",
+   "start": 21.54,
+   "end": 22.06
+  },
+  {
+   "text": "До",
+   "start": 22.28,
+   "end": 22.5
+  },
+  {
+   "text": "пяти",
+   "start": 22.5,
+   "end": 22.8
+  },
+  {
+   "text": "тысяч",
+   "start": 22.8,
+   "end": 23.1
+  },
+  {
+   "text": "тонн.",
+   "start": 23.1,
+   "end": 23.92
+  },
+  {
+   "text": "Третье.",
+   "start": 24.1,
+   "end": 24.7
+  },
+  {
+   "text": "Судно",
+   "start": 24.94,
+   "end": 25.42
+  },
+  {
+   "text": "Слейпнир.",
+   "start": 25.42,
+   "end": 26.26
+  },
+  {
+   "text": "Два",
+   "start": 26.26,
+   "end": 26.62
+  },
+  {
+   "text": "крана",
+   "start": 26.62,
+   "end": 27.08
+  },
+  {
+   "text": "вместе",
+   "start": 27.08,
+   "end": 27.52
+  },
+  {
+   "text": "подняли",
+   "start": 27.52,
+   "end": 28.04
+  },
+  {
+   "text": "пятнадцать",
+   "start": 28.04,
+   "end": 28.58
+  },
+  {
+   "text": "тысяч",
+   "start": 28.58,
+   "end": 29.12
+  },
+  {
+   "text": "триста",
+   "start": 29.12,
+   "end": 29.66
+  },
+  {
+   "text": "тонн.",
+   "start": 29.66,
+   "end": 30.48
+  },
+  {
+   "text": "Второе.",
+   "start": 30.78,
+   "end": 31.16
+  },
+  {
+   "text": "Козловой",
+   "start": 31.34,
+   "end": 31.88
+  },
+  {
+   "text": "кран",
+   "start": 31.88,
+   "end": 32.2
+  },
+  {
+   "text": "Тайсун",
+   "start": 32.2,
+   "end": 32.74
+  },
+  {
+   "text": "в",
+   "start": 32.74,
+   "end": 32.92
+  },
+  {
+   "text": "Китае",
+   "start": 32.92,
+   "end": 33.58
+  },
+  {
+   "text": "—",
+   "start": 33.58,
+   "end": 33.839999999999996
+  },
+  {
+   "text": "сто",
+   "start": 33.839999999999996,
+   "end": 34.1
+  },
+  {
+   "text": "тридцать",
+   "start": 34.1,
+   "end": 34.36
+  },
+  {
+   "text": "метров",
+   "start": 34.36,
+   "end": 34.88
+  },
+  {
+   "text": "в",
+   "start": 34.88,
+   "end": 35
+  },
+  {
+   "text": "высоту.",
+   "start": 35,
+   "end": 35.5
+  },
+  {
+   "text": "Двадцать",
+   "start": 35.5,
+   "end": 35.988
+  },
+  {
+   "text": "тысяч",
+   "start": 35.988,
+   "end": 36.476
+  },
+  {
+   "text": "сто",
+   "start": 36.476,
+   "end": 36.964
+  },
+  {
+   "text": "тридцать",
+   "start": 36.964,
+   "end": 37.452
+  },
+  {
+   "text": "три",
+   "start": 37.452,
+   "end": 37.94
+  },
+  {
+   "text": "тонны",
+   "start": 37.94,
+   "end": 38.48
+  },
+  {
+   "text": "—",
+   "start": 38.48,
+   "end": 38.62
+  },
+  {
+   "text": "рекорд",
+   "start": 38.62,
+   "end": 39.16
+  },
+  {
+   "text": "Гиннесса.",
+   "start": 39.16,
+   "end": 39.84
+  },
+  {
+   "text": "Первое.",
+   "start": 40.2,
+   "end": 40.76
+  },
+  {
+   "text": "«Пайониринг",
+   "start": 40.96,
+   "end": 41.64
+  },
+  {
+   "text": "Спирит»",
+   "start": 41.64,
+   "end": 42.18
+  },
+  {
+   "text": "—",
+   "start": 42.18,
+   "end": 42.34
+  },
+  {
+   "text": "катамаран",
+   "start": 42.34,
+   "end": 42.86
+  },
+  {
+   "text": "почти",
+   "start": 42.86,
+   "end": 43.26
+  },
+  {
+   "text": "в",
+   "start": 43.26,
+   "end": 43.48
+  },
+  {
+   "text": "четыреста",
+   "start": 43.48,
+   "end": 44.06
+  },
+  {
+   "text": "метров.",
+   "start": 44.06,
+   "end": 44.6
+  },
+  {
+   "text": "Он",
+   "start": 44.8,
+   "end": 45.04
+  },
+  {
+   "text": "набирает",
+   "start": 45.04,
+   "end": 45.54
+  },
+  {
+   "text": "воду,",
+   "start": 45.54,
+   "end": 45.98
+  },
+  {
+   "text": "садится",
+   "start": 46.1,
+   "end": 46.58
+  },
+  {
+   "text": "ниже",
+   "start": 46.58,
+   "end": 47.06
+  },
+  {
+   "text": "и",
+   "start": 47.06,
+   "end": 47.3
+  },
+  {
+   "text": "заходит",
+   "start": 47.3,
+   "end": 47.74
+  },
+  {
+   "text": "щелью",
+   "start": 47.74,
+   "end": 48.28
+  },
+  {
+   "text": "под",
+   "start": 48.28,
+   "end": 48.46
+  },
+  {
+   "text": "платформу.",
+   "start": 48.46,
+   "end": 49.12
+  },
+  {
+   "text": "Балки",
+   "start": 49.32,
+   "end": 49.66
+  },
+  {
+   "text": "подхватывают",
+   "start": 49.66,
+   "end": 50.3
+  },
+  {
+   "text": "верх",
+   "start": 50.3,
+   "end": 50.8
+  },
+  {
+   "text": "—",
+   "start": 50.8,
+   "end": 50.88
+  },
+  {
+   "text": "и",
+   "start": 50.88,
+   "end": 51.04
+  },
+  {
+   "text": "гидравлика",
+   "start": 51.04,
+   "end": 51.76
+  },
+  {
+   "text": "отрывает",
+   "start": 51.76,
+   "end": 52.36
+  },
+  {
+   "text": "его",
+   "start": 52.36,
+   "end": 52.62
+  },
+  {
+   "text": "от",
+   "start": 52.62,
+   "end": 52.8
+  },
+  {
+   "text": "опор.",
+   "start": 52.8,
+   "end": 53.14
+  },
+  {
+   "text": "Двадцать",
+   "start": 53.14,
+   "end": 53.730000000000004
+  },
+  {
+   "text": "четыре",
+   "start": 53.730000000000004,
+   "end": 54.32
+  },
+  {
+   "text": "тысячи",
+   "start": 54.32,
+   "end": 54.91
+  },
+  {
+   "text": "двести",
+   "start": 54.91,
+   "end": 55.5
+  },
+  {
+   "text": "тонн.",
+   "start": 55.5,
+   "end": 56.26
+  },
+  {
+   "text": "Больше",
+   "start": 56.4,
+   "end": 56.72
+  },
+  {
+   "text": "двух",
+   "start": 56.72,
+   "end": 57.24
+  },
+  {
+   "text": "Эйфелевых",
+   "start": 57.24,
+   "end": 57.92
+  },
+  {
+   "text": "башен.",
+   "start": 57.92,
+   "end": 58.4
+  },
+  {
+   "text": "А",
+   "start": 58.72,
+   "end": 58.94
+  },
+  {
+   "text": "кто",
+   "start": 58.94,
+   "end": 59.14
+  },
+  {
+   "text": "тут",
+   "start": 59.14,
+   "end": 59.38
+  },
+  {
+   "text": "настоящий",
+   "start": 59.38,
+   "end": 60.02
+  },
+  {
+   "text": "силач:",
+   "start": 60.02,
+   "end": 60.4
+  },
+  {
+   "text": "корабль",
+   "start": 60.6,
+   "end": 61.02
+  },
+  {
+   "text": "на",
+   "start": 61.02,
+   "end": 61.14
+  },
+  {
+   "text": "гидравлике",
+   "start": 61.14,
+   "end": 61.84
+  },
+  {
+   "text": "или",
+   "start": 61.84,
+   "end": 62.18
+  },
+  {
+   "text": "кран",
+   "start": 62.18,
+   "end": 62.54
+  },
+  {
+   "text": "на",
+   "start": 62.54,
+   "end": 62.72
+  },
+  {
+   "text": "тросах?",
+   "start": 62.72,
+   "end": 63.12
+  },
+  {
+   "text": "Пишите.",
+   "start": 63.34,
+   "end": 63.9
+  },
+  {
+   "text": "Подпишись.",
+   "start": 64.18,
+   "end": 64.88
+  },
+  {
+   "text": "А",
+   "start": 65.12,
+   "end": 65.36
+  },
+  {
+   "text": "корабль",
+   "start": 65.36,
+   "end": 65.82
+  },
+  {
+   "text": "снова",
+   "start": 65.82,
+   "end": 66.26
+  },
+  {
+   "text": "поднимает",
+   "start": 66.26,
+   "end": 67.1
+  },
+  {
+   "text": "двадцать",
+   "start": 67.1,
+   "end": 67.59333333333333
+  },
+  {
+   "text": "четыре",
+   "start": 67.59333333333333,
+   "end": 68.08666666666666
+  },
+  {
+   "text": "тысячи",
+   "start": 68.08666666666666,
+   "end": 68.58
+  },
+  {
+   "text": "тонн.",
+   "start": 68.58,
+   "end": 68.98
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fs",
+   "start": 0,
+   "end": 3.32,
+   "say": "Этот корабль поднял двадцать четыре тысячи тонн",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 0,
+    "ltmUp": 0,
+    "carl": 0,
+    "carlUp": 0,
+    "sl": 0,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 1,
+    "bal": 1,
+    "lift": [
+     0.5,
+     1,
+     0,
+     0.85
+    ],
+    "cont": false,
+    "orbit": "hook",
+    "hook": {
+     "lines": [
+      "24 000 ТОНН",
+      "*БЕЗ КРАНА*"
+     ],
+     "y": 300
+    },
+    "sounds": [
+     {
+      "q": "hydraulic press",
+      "at": 0.1,
+      "len": 2,
+      "volume": 0.12
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 3.32,
+   "end": 5.08,
+   "say": "без единого крана.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 0,
+    "ltmUp": 0,
+    "carl": 0,
+    "carlUp": 0,
+    "sl": 0,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 1,
+    "bal": 1,
+    "lift": 1,
+    "cont": false,
+    "cam": [
+     "r1d",
+     "r1c"
+    ],
+    "tags": [
+     {
+      "s": "ни одного крана",
+      "t": "top",
+      "dx": -60,
+      "dy": -260,
+      "at": 0.1,
+      "end": 1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 5.08,
+   "end": 9.54,
+   "say": "Топ-пять машин-силачей. Как он это сделал — в конце.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 0,
+    "ltmUp": 0,
+    "carl": 0,
+    "carlUp": 0,
+    "sl": 0,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": false,
+    "cam": [
+     "wide",
+     "wideB"
+    ],
+    "banner": "топ-5\nмашин-силачей",
+    "bannerAt": 0.1,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "№1 — 24 200 т",
+      "t": "ps",
+      "dx": -40,
+      "dy": -240,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ship horn",
+      "at": 0.15,
+      "len": 2.5,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 9.54,
+   "end": 13.2,
+   "say": "Пятое. Автокран Либхерр: девять осей,",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": [
+     0,
+     0.25,
+     0.4,
+     1
+    ],
+    "ltmUp": 0,
+    "carl": 0,
+    "carlUp": 0,
+    "sl": 0,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "wideB",
+     "r5a"
+    ],
+    "camDur": 0.55,
+    "rank": 5,
+    "rankTitle": "Автокран Liebherr LTM 11200",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "9 осей",
+      "t": "ltm",
+      "dx": -80,
+      "dy": 220,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 13.2,
+   "end": 17.48,
+   "say": "стрела — сто метров. Поднимает тысячу двести тонн.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": [
+     0.25,
+     1,
+     0,
+     0.45
+    ],
+    "ltmUp": [
+     0,
+     1,
+     0.5,
+     1
+    ],
+    "carl": 0,
+    "carlUp": 0,
+    "sl": 0,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "r5a",
+     "r5b"
+    ],
+    "tags": [
+     {
+      "s": "стрела 100 м",
+      "t": "boom",
+      "dx": 60,
+      "dy": -200,
+      "at": 0.2,
+      "end": 0.6
+     },
+     {
+      "s": "1200 т",
+      "t": "ltmLoad",
+      "dx": -60,
+      "dy": -240,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "crane motor",
+      "at": 0.1,
+      "len": 3,
+      "volume": 0.1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 17.48,
+   "end": 22.200000000000003,
+   "say": "Четвёртое. Биг Карл — кран, который ездит по кольцевым рельсам.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": [
+     0,
+     0.5,
+     0.6,
+     1
+    ],
+    "carlUp": [
+     0,
+     1,
+     0.3,
+     0.75
+    ],
+    "sl": 0,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "r5b",
+     "r4a"
+    ],
+    "camDur": 0.4,
+    "rank": 4,
+    "rankTitle": "Кран Big Carl, Англия",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "кольцевой рельс",
+      "t": "ring",
+      "dx": 60,
+      "dy": 200,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "heavy machinery engine",
+      "at": 0.3,
+      "len": 3,
+      "volume": 0.1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 22.200000000000003,
+   "end": 24.020000000000003,
+   "say": "До пяти тысяч тонн.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": [
+     0.5,
+     1
+    ],
+    "carlUp": 1,
+    "sl": 0,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "r4a",
+     "r4b"
+    ],
+    "tags": [
+     {
+      "s": "до 5000 т",
+      "t": "dome",
+      "dx": 60,
+      "dy": -240,
+      "at": 0.1,
+      "end": 1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 24.020000000000003,
+   "end": 30.700000000000003,
+   "say": "Третье. Судно Слейпнир. Два крана вместе подняли пятнадцать тысяч триста тонн.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": [
+     0,
+     1,
+     0.3,
+     0.95
+    ],
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": false,
+    "orbit": "mid",
+    "rank": 3,
+    "rankTitle": "Судно-кран Sleipnir",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "два крана",
+      "t": "slCranes",
+      "dx": -40,
+      "dy": -220,
+      "at": 0.3,
+      "end": 0.65
+     },
+     {
+      "s": "15 300 т",
+      "t": "slLoad",
+      "dx": 60,
+      "dy": -240,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ship horn",
+      "at": 0.12,
+      "len": 2.5,
+      "volume": 0.22
+     },
+     {
+      "q": "metal chain winch",
+      "at": 0.4,
+      "len": 3,
+      "volume": 0.1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 30.700000000000003,
+   "end": 35.42,
+   "say": "Второе. Козловой кран Тайсун в Китае — сто тридцать метров в высоту.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": 0,
+    "tsBarge": 0,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "midEnd",
+     "r2a"
+    ],
+    "camDur": 0.55,
+    "rank": 2,
+    "rankTitle": "Козловой кран Taisun, Китай",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "133 м",
+      "t": "ts",
+      "dx": -60,
+      "dy": -200,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 35.42,
+   "end": 40.120000000000005,
+   "say": "Двадцать тысяч сто тридцать три тонны — рекорд Гиннесса.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": [
+     0,
+     1,
+     0,
+     0.7
+    ],
+    "tsBarge": [
+     0,
+     1,
+     0.65,
+     1
+    ],
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "r2a",
+     "r2b"
+    ],
+    "banner": "рекорд Гиннесса, 2008",
+    "bannerAt": 0.55,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "20 133 т",
+      "t": "tsLoad",
+      "dx": -60,
+      "dy": -260,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal chain winch",
+      "at": 0.05,
+      "len": 3,
+      "volume": 0.1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 40.120000000000005,
+   "end": 44.72,
+   "say": "Первое. «Пайониринг Спирит» — катамаран почти в четыреста метров.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": 1,
+    "tsBarge": 1,
+    "ps": 0,
+    "bal": 0,
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "r2b",
+     "r1a"
+    ],
+    "camDur": 0.5,
+    "rank": 1,
+    "rankTitle": "Pioneering Spirit",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "tags": [
+     {
+      "s": "382 м",
+      "t": "ps",
+      "dx": -40,
+      "dy": 240,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "ship horn",
+      "at": 0.1,
+      "len": 2.5,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 44.72,
+   "end": 49.24,
+   "say": "Он набирает воду, садится ниже и заходит щелью под платформу.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": 1,
+    "tsBarge": 1,
+    "ps": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "bal": [
+     0,
+     1,
+     0,
+     0.35
+    ],
+    "lift": 0,
+    "cont": true,
+    "cam": [
+     "r1a",
+     "r1b"
+    ],
+    "tags": [
+     {
+      "s": "принял воду —\nсел ниже",
+      "t": "ps",
+      "dx": -40,
+      "dy": -260,
+      "at": 0.1,
+      "end": 0.4
+     },
+     {
+      "s": "щель",
+      "t": "slot",
+      "dx": 60,
+      "dy": 220,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water pump",
+      "at": 0.05,
+      "len": 3,
+      "volume": 0.08
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 49.24,
+   "end": 53.06,
+   "say": "Балки подхватывают верх — и гидравлика отрывает его от опор.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": 1,
+    "tsBarge": 1,
+    "ps": 1,
+    "bal": 1,
+    "lift": [
+     0,
+     1,
+     0.25,
+     0.95
+    ],
+    "cont": true,
+    "cam": [
+     "r1b",
+     "r1c"
+    ],
+    "tags": [
+     {
+      "s": "балки",
+      "t": "beams",
+      "dx": 60,
+      "dy": 220,
+      "at": 0.1,
+      "end": 0.5
+     },
+     {
+      "s": "верх платформы",
+      "t": "top",
+      "dx": -60,
+      "dy": -260,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "hydraulic press",
+      "at": 0.4,
+      "len": 2.5,
+      "volume": 0.12
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 53.06,
+   "end": 58.64,
+   "say": "Двадцать четыре тысячи двести тонн. Больше двух Эйфелевых башен.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": 1,
+    "tsBarge": 1,
+    "ps": 1,
+    "bal": 1,
+    "lift": 1,
+    "cont": true,
+    "cam": [
+     "r1c",
+     "r1d"
+    ],
+    "banner": "24 200 т —\nбольше двух Эйфелевых башен",
+    "bannerAt": 0.1,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 58.64,
+   "end": 64.10000000000001,
+   "say": "А кто тут настоящий силач: корабль на гидравлике или кран на тросах? Пишите.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": 1,
+    "tsBarge": 1,
+    "ps": 1,
+    "bal": 1,
+    "lift": 1,
+    "cont": true,
+    "cam": [
+     "r1d",
+     "qa"
+    ],
+    "camDur": 0.45,
+    "tags": [
+     {
+      "s": "корабль на гидравлике?",
+      "t": "top",
+      "dx": -20,
+      "dy": -260,
+      "at": 0.35,
+      "end": 1
+     },
+     {
+      "s": "кран на тросах?",
+      "t": "slCranes",
+      "dx": -80,
+      "dy": -220,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 64.10000000000001,
+   "end": 70.32000000000001,
+   "say": "Подпишись. А корабль снова поднимает двадцать четыре тысячи тонн.",
+   "props": {
+    "world": "silachi",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "tele": 1,
+    "ltmUp": 1,
+    "carl": 1,
+    "carlUp": 1,
+    "sl": 1,
+    "ts": 1,
+    "tsBarge": 1,
+    "ps": 1,
+    "bal": 1,
+    "lift": [
+     0,
+     0.5,
+     0.25,
+     1
+    ],
+    "cont": false,
+    "orbit": "fin",
+    "sounds": [
+     {
+      "q": "hydraulic press",
+      "at": 0.45,
+      "len": 2,
+      "volume": 0.1
+     }
+    ],
+    "events": {}
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 0.02,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 3.17,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 4.93,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 24.040000000000003,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 23.870000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 64.12,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 63.95000000000001,
+   "volume": 0.22
+  },
+  {
+   "file": "snd/sfx_a9491fb21d.wav",
+   "at": 0.332,
+   "volume": 0.12,
+   "len": 2
+  },
+  {
+   "file": "snd/sfx_671c4c8d88.wav",
+   "at": 5.749,
+   "volume": 0.25,
+   "len": 2.5
+  },
+  {
+   "file": "snd/sfx_2fd2d5ac89.wav",
+   "at": 13.628,
+   "volume": 0.1,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_64fa305cb2.wav",
+   "at": 18.896,
+   "volume": 0.1,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_671c4c8d88.wav",
+   "at": 24.821600000000004,
+   "volume": 0.22,
+   "len": 2.5
+  },
+  {
+   "file": "snd/sfx_671c4c8d88.wav",
+   "at": 40.580000000000005,
+   "volume": 0.25,
+   "len": 2.5
+  },
+  {
+   "file": "snd/sfx_b4e8e846ba.wav",
+   "at": 44.946,
+   "volume": 0.08,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_a9491fb21d.wav",
+   "at": 50.768,
+   "volume": 0.12,
+   "len": 2.5
+  },
+  {
+   "file": "snd/sfx_a9491fb21d.wav",
+   "at": 66.899,
+   "volume": 0.1,
+   "len": 2
+  }
+ ],
+ "music": null,
+ "accent": "#FF3D8B",
+ "keys": [],
+ "palette": null,
+ "ambience": [
+  {
+   "file": "snd/amb_76f726e376.wav",
+   "from": 0,
+   "to": 70.32000000000001,
+   "volume": 0.035
+  }
+ ],
+ "captionStyle": "word",
+ "wide": false,
+ "brand": true
+}
