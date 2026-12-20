@@ -446,13 +446,13 @@
     "fins": 0,
     "hl": 1,
     "cam": [
-     "egg",
-     "up"
+     "rays",
+     "rays2"
     ],
     "banner": "в 15 раз больше излучения",
     "bannerAt": 0.45,
     "bannerY": 250,
-    "cont": true,
+    "cont": false,
     "world": "rayon",
     "tod": "day"
    }
@@ -477,7 +477,7 @@
      0
     ],
     "cam": [
-     "up",
+     "rays2",
      "fins"
     ],
     "tags": [

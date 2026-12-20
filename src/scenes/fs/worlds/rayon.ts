@@ -32,6 +32,7 @@ export const CAMS = {
   face: {pos: [24, 62, 150], look: [0, 84, 12], fov: 42},
   sun: {pos: [-70, 24, 130], look: [0, 88, 14], fov: 42},
   rays: {pos: [80, 36, 120], look: [4, 40, 24], fov: 42},
+  rays2: {pos: [56, 20, 165], look: [4, 40, 24], fov: 42},
   street: {pos: [-16, 6, 54], look: [6, 1.2, 32], fov: 40},
   car: {pos: [8.4, 1.75, 36.4], look: [6.2, 1.1, 33.7], fov: 38},
   badge: {pos: [10.8, 1.7, 35.0], look: [7.7, 0.9, 32.6], fov: 38},
@@ -173,6 +174,7 @@ export function build(scene, sky) {
     if (Math.abs(x) < 52 && z > -60 && z < 130) continue; // площадка у башни и улица
     if (z > 20 && z < 52) continue; if (Math.abs(x + 70) < 20 || Math.abs(x - 80) < 20) continue;
     if (z > 95) continue; // набережная и Темза
+    if (x < -105 && z > 20) continue; // коридор камер side/side2
     const far = Math.hypot(x, z); const h = 14 + r1() * 16 + (far > 120 ? r1() * 30 : 0);
     bld(x, z, 22 + r1() * 6, 20 + r1() * 6, h, bx * 7 + bz * 3 + 20);
   }
