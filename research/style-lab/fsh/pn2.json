@@ -1,0 +1,8 @@
+[{"cam":["ride0","ride1"],"p":0.3,"tod":["day"],"q":{"fan":1,"air":1,"car":0.3},"t":29},
+{"cam":["ride1","ride0"],"p":0.5,"tod":["day"],"q":{"fan":1,"air":-1,"car":0.5},"t":33},
+{"cam":["dig1"],"tod":["dusk"],"q":{"dig":0.5,"cv":0},"t":15},
+{"cam":["dig2"],"tod":["morning"],"q":{"dig":1,"cv":0},"t":19},
+{"cam":["hall2"],"tod":["day"],"q":{"car":0},"t":40},
+{"cam":["cover"],"tod":["day"],"q":{"car":0.5,"air":1,"fan":1},"t":3},
+{"cam":["_"],"pc":{"pos":[-22.5,-2.6,7.2],"look":[-28.6,-4.9,-1.5],"fov":42},"tod":["day"],"q":{"fan":1,"air":0.6,"car":0},"t":26},
+{"cam":["brk"],"tod":["dusk"],"q":{"dark":1,"brk":1,"nw":1,"car":0},"t":53}]

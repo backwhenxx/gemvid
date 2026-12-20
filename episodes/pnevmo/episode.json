@@ -1,0 +1,520 @@
+{
+ "title": "Первое метро Нью-Йорка толкал вентилятор",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "city street ambience 1900",
+   "from": 0,
+   "to": 10,
+   "volume": 0.01
+  },
+  {
+   "q": "underground tunnel ambience",
+   "from": 10,
+   "to": 62,
+   "volume": 0.01
+  }
+ ],
+ "cover": {
+  "lines": [
+   "метро",
+   "толкал",
+   "*вентилятор*"
+  ],
+  "sub": "Нью-Йорк, 1870",
+  "fs": {
+   "world": "pnevmo",
+   "tod": "day",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "t": 3,
+   "car": 0.5,
+   "air": 1,
+   "fan": 1,
+   "mail": 1,
+   "dig": 1,
+   "cv": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот вагон метро толкал вентилятор.",
+   "props": {
+    "world": "pnevmo",
+    "tod": "day",
+    "cont": false,
+    "orbit": "hook",
+    "car": [
+     0.42,
+     0.58
+    ],
+    "air": 1,
+    "fan": 1,
+    "mail": 1,
+    "dig": 1,
+    "cv": 1,
+    "hook": {
+     "lines": [
+      "ЭТОТ ВАГОН",
+      "ТОЛКАЛ",
+      "*ВЕНТИЛЯТОР*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 100
+    },
+    "sounds": [
+     {
+      "q": "air whoosh",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Нью-Йорк, тысяча восемьсот семидесятый. Шесть метров под Бродвеем.",
+   "props": {
+    "world": "pnevmo",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "city",
+     "depth"
+    ],
+    "mail": 0,
+    "dig": 0,
+    "cv": 0,
+    "banner": "Нью-Йорк, 1870",
+    "bannerAt": 0.05,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "Бродвей",
+      "t": "broadway",
+      "dx": -120,
+      "dy": -200,
+      "at": 0.15,
+      "end": 0.6
+     },
+     {
+      "s": "6 м под улицей",
+      "t": "depth",
+      "dx": 150,
+      "dy": -200,
+      "at": 0.6,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Разрешение дали только на маленькие почтовые трубы.",
+   "props": {
+    "world": "pnevmo",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "depth",
+     "mail"
+    ],
+    "mail": [
+     0,
+     1,
+     0.2,
+     0.9
+    ],
+    "dig": 0,
+    "cv": 0,
+    "tags": [
+     {
+      "s": "почтовые трубы",
+      "t": "mail",
+      "dx": -60,
+      "dy": -230,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "banner": "разрешили только почту",
+    "bannerAt": 0.1,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А под ними тайно, по ночам, из подвала магазина рыли большую.",
+   "props": {
+    "world": "pnevmo",
+    "tod": [
+     "day",
+     "dusk"
+    ],
+    "cont": true,
+    "cam": [
+     "mail",
+     "dig1"
+    ],
+    "mail": 1,
+    "dig": [
+     0,
+     0.5,
+     0.1,
+     1
+    ],
+    "cv": 0,
+    "banner": "тайно, по ночам",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "проходческий щит",
+      "t": "shield",
+      "dx": -160,
+      "dy": -230,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "shovel digging dirt",
+      "at": 0.2,
+      "volume": 0.04,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Меньше чем за два месяца — целый квартал кирпичной трубы.",
+   "props": {
+    "world": "pnevmo",
+    "tod": [
+     "dusk",
+     "morning"
+    ],
+    "cont": true,
+    "cam": [
+     "dig1",
+     "dig2"
+    ],
+    "mail": 1,
+    "dig": [
+     0.5,
+     1,
+     0,
+     0.85
+    ],
+    "cv": 0,
+    "banner": "квартал трубы за 2 месяца",
+    "bannerAt": 0.1,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А как ехал вагон? В конце станции — огромный вентилятор на паровой машине.",
+   "props": {
+    "world": "pnevmo",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "dig2",
+     "fan"
+    ],
+    "mail": 1,
+    "dig": 1,
+    "cv": 1,
+    "fan": [
+     0,
+     1,
+     0.6,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "паровая машина",
+      "t": "engine",
+      "dx": 150,
+      "dy": -260,
+      "at": 0.72,
+      "end": 1
+     },
+     {
+      "s": "вентилятор",
+      "t": "fan",
+      "dx": 120,
+      "dy": 230,
+      "at": 0.82,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "steam engine",
+      "at": 0.62,
+      "volume": 0.04,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Его прозвали «Торнадо».",
+   "props": {
+    "world": "pnevmo",
+    "tod": "day",
+    "cont": false,
+    "orbit": "mid",
+    "mail": 1,
+    "dig": 1,
+    "cv": 1,
+    "fan": 1,
+    "air": 0.6,
+    "banner": "«Торнадо»",
+    "bannerAt": 0.1,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Он дул в трубу — и вагон летел вперёд, как пробка из бутылки.",
+   "props": {
+    "world": "pnevmo",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "ride0",
+     "ride1"
+    ],
+    "mail": 1,
+    "dig": 1,
+    "cv": 1,
+    "fan": 1,
+    "air": 1,
+    "car": [
+     0,
+     1
+    ],
+    "banner": "воздух толкает вагон",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "air whoosh",
+      "at": 0.15,
+      "volume": 0.05,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Обратно вентилятор переключали — и он всасывал вагон назад.",
+   "props": {
+    "world": "pnevmo",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "ride1",
+     "ride0"
+    ],
+    "mail": 1,
+    "dig": 1,
+    "cv": 1,
+    "fan": 1,
+    "air": -1,
+    "car": [
+     1,
+     0
+    ],
+    "banner": "обратно — всасывает",
+    "bannerAt": 0.1,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Билет — двадцать пять центов. На станции — рояль, люстры и фонтан с золотыми рыбками.",
+   "props": {
+    "world": "pnevmo",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "ride0",
+     "hall2"
+    ],
+    "mail": 1,
+    "dig": 1,
+    "cv": 1,
+    "fan": [
+     1,
+     0.3,
+     0,
+     0.4
+    ],
+    "air": [
+     0,
+     0
+    ],
+    "car": 0,
+    "banner": "билет — 25 центов",
+    "bannerAt": 0.05,
+    "bannerEnd": 0.45,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "рояль",
+      "t": "piano",
+      "dx": -110,
+      "dy": -230,
+      "at": 0.5,
+      "end": 1
+     },
+     {
+      "s": "фонтан с рыбками",
+      "t": "fountain",
+      "dx": 120,
+      "dy": -280,
+      "at": 0.65,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "fountain water trickle",
+      "at": 0.55,
+      "volume": 0.03,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но продлить линию власти не дали, а после кризиса семьдесят третьего станцию закрыли.",
+   "props": {
+    "world": "pnevmo",
+    "tod": [
+     "day",
+     "dusk"
+    ],
+    "cont": true,
+    "cam": [
+     "hall2",
+     "dark"
+    ],
+    "mail": 1,
+    "dig": 1,
+    "cv": 1,
+    "fan": [
+     0.3,
+     0,
+     0,
+     0.3
+    ],
+    "car": 0,
+    "dark": [
+     0,
+     1,
+     0.45,
+     0.85
+    ],
+    "banner": "1873 — кризис, закрыли",
+    "bannerAt": 0.45,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В тысяча девятьсот двенадцатом рабочие нового метро пробили стену — и нашли тот самый тоннель.",
+   "props": {
+    "world": "pnevmo",
+    "tod": "dusk",
+    "cont": true,
+    "cam": [
+     "dark",
+     "brk"
+    ],
+    "mail": 1,
+    "dig": 1,
+    "cv": 1,
+    "car": 0,
+    "dark": 1,
+    "brk": [
+     0,
+     1,
+     0.45,
+     0.72
+    ],
+    "nw": [
+     0,
+     1,
+     0.6,
+     0.85
+    ],
+    "banner": "1912 — новое метро",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "новый тоннель",
+      "t": "newt",
+      "dx": -140,
+      "dy": -240,
+      "at": 0.82,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "brick wall collapse",
+      "at": 0.47,
+      "volume": 0.05,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Метро на воздухе — гениально или тупик? Подпишись.",
+   "props": {
+    "world": "pnevmo",
+    "tod": "day",
+    "cont": false,
+    "orbit": "fin",
+    "mail": 1,
+    "dig": 1,
+    "cv": 1,
+    "fan": 1,
+    "air": 1,
+    "car": [
+     0.42,
+     0.58
+    ],
+    "brk": 1,
+    "nw": 1,
+    "dark": 0,
+    "banner": "гениально или тупик?",
+    "bannerAt": 0.1,
+    "bannerY": 250
+   }
+  }
+ ]
+}
