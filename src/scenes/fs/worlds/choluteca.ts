@@ -53,7 +53,7 @@ export const ORBITS = {
 
 const C3 = (h) => new THREE.Color(h);
 export function build(scene, sky) {
-  const Kt = makeKit(scene, {concrete: '#e4ded2', stone: '#c9c1b2', leafDark: '#2f7a52', leaf: '#5fa058', earth: '#9a7454', stormC: '#7f8792', logW: '#7a5a3e', sand: '#ead7a4'});
+  const Kt = makeKit(scene, {concrete: '#e4ded2', stone: '#c9c1b2', leafDark: '#2f7a52', leaf: '#5fa058', earth: '#b38d63', stormC: '#7f8792', logW: '#7a5a3e', sand: '#ead7a4'});
   const {add, box, cyl, blob, cloud, M} = Kt;
   const VM = new THREE.MeshStandardMaterial({vertexColors: true, flatShading: true, roughness: 1});
   const tmp = new THREE.Color();
@@ -106,7 +106,7 @@ export function build(scene, sky) {
     const st = 0.5, nX = Math.round((2 * half) / st), nZ = Math.round(-NZ0 / st);
     const g = new THREE.BufferGeometry(), I = [], P = new Float32Array((nX + 1) * (nZ + 1) * 3), Cl = [];
     for (let j = 0; j <= nZ; j++) for (let i = 0; i <= nX; i++) { const z = -j * st, x = xc(z) - half + i * st; P.set([x, 0, z], (j * (nX + 1) + i) * 3); const c = col(x, z); Cl.push(c.r, c.g, c.b); }
-    for (let j = 0; j < nZ; j++) for (let i = 0; i < nX; i++) { const a = j * (nX + 1) + i, b = a + 1, c = a + nX + 1, d = c + 1; I.push(a, c, b, b, c, d); }
+    for (let j = 0; j < nZ; j++) for (let i = 0; i < nX; i++) { const a = j * (nX + 1) + i, b = a + 1, c = a + nX + 1, d = c + 1; I.push(a, b, c, b, d, c); }
     g.setAttribute('position', new THREE.BufferAttribute(P, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(Cl, 3)); g.setIndex(I);
     const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({vertexColors: true, flatShading: true, roughness: 1})); m.receiveShadow = true; scene.add(m);
     const fg = new THREE.BufferGeometry(); fg.setAttribute('position', new THREE.BufferAttribute(new Float32Array(nX * 18), 3));
@@ -139,9 +139,9 @@ export function build(scene, sky) {
     for (const x of PIERS) { const y0 = Math.min(S(x, BZ - 0.6), S(x, BZ + 0.6)) - 0.6, h = DECK - 0.34 - y0; box(0.42, h, 1.0, 'concrete', x, y0 + h / 2, BZ, {r: 0.04}); box(0.7, 0.18, 1.3, 'concrete', x, DECK - 0.43, BZ, {r: 0.03}); }
     for (const s of [-1, 1]) { const x = s * (BX - 0.45), y0 = -0.6, h = DECK - 0.34 - y0; box(0.9, h, 1.6, 'concrete', x, y0 + h / 2, BZ, {r: 0.04}); }
     // сваи на срезе (под каждой опорой и устоем) — до скалы
-    const pileM = new THREE.MeshStandardMaterial({color: '#cfc9bd', roughness: 1});
+    const pileM = new THREE.MeshStandardMaterial({color: '#eeeae2', roughness: 1});
     const pl = (w, h, x, y) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), pileM); m.position.set(x, y, 0.06); m.renderOrder = 4; scene.add(m); };
-    for (const x of [...PIERS, -(BX - 0.45), BX - 0.45]) { const top = S(x, 0) - 0.15, bot = -6.2; pl(0.8, 0.28, x, top - 0.14); for (const dx of [-0.24, 0, 0.24]) pl(0.1, top - 0.28 - bot, x + dx, (top - 0.28 + bot) / 2); }
+    for (const x of [...PIERS, -(BX - 0.45), BX - 0.45]) { const top = S(x, 0) - 0.15, bot = -6.2; pl(0.8, 0.28, x, top - 0.14); for (const dx of [-0.26, 0, 0.26]) pl(0.16, top - 0.28 - bot, x + dx, (top - 0.28 + bot) / 2); }
   }
 
   // ── насыпи дорог: куски-трапеции (смываются по wash), асфальт, разметка-бордюры
@@ -193,10 +193,10 @@ export function build(scene, sky) {
   }
 
   // ── вода: сетка с уровнем по руслам + грань на срезе
-  const WM = M('water', {water: 1, opacity: 0.9, smooth: true}), WF = M('water', {water: 1, opacity: 0.92, smooth: true, side: THREE.DoubleSide});
+  const WM = M('water', {water: 1, opacity: 0.9, smooth: true, side: THREE.DoubleSide}), WF = M('water', {water: 1, opacity: 0.92, smooth: true, side: THREE.DoubleSide});
   const WX0 = -52, WX1 = 52, WNX = 104, WZ0 = -86, WNZ = 86;
   const wG = new THREE.BufferGeometry(); { const P = [], I = []; for (let j = 0; j <= WNZ; j++) for (let i = 0; i <= WNX; i++) P.push(lerp(WX0, WX1, i / WNX), 0, lerp(0, WZ0, j / WNZ));
-    for (let j = 0; j < WNZ; j++) for (let i = 0; i < WNX; i++) { const p = j * (WNX + 1) + i; I.push(p, p + WNX + 1, p + 1, p + 1, p + WNX + 1, p + WNX + 2); }
+    for (let j = 0; j < WNZ; j++) for (let i = 0; i < WNX; i++) { const p = j * (WNX + 1) + i; I.push(p, p + 1, p + WNX + 1, p + 1, p + WNX + 2, p + WNX + 1); }
     wG.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); wG.setIndex(I); }
   const water = new THREE.Mesh(wG, WM); water.renderOrder = 5; water.receiveShadow = true; scene.add(water);
   const FX = 208, fG = new THREE.BufferGeometry(); fG.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(FX * 18), 3));
