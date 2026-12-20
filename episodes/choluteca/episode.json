@@ -1,0 +1,701 @@
+{
+ "title": "Мост пережил ураган. А река ушла из-под него",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "river flowing water",
+   "from": 0,
+   "to": 70,
+   "volume": 0.012
+  },
+  {
+   "q": "heavy rain thunderstorm",
+   "from": 15,
+   "to": 38,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "МОСТ ЦЕЛ,",
+   "А РЕКА *УШЛА*"
+  ],
+  "sub": "ураган Митч, Гондурас, 1998",
+  "fs": {
+   "L": 0,
+   "mud": 0,
+   "nf": 1,
+   "os": 1,
+   "dry": 1,
+   "rain": 0,
+   "storm": 0,
+   "wash": 1,
+   "logs": 0,
+   "tape": 0,
+   "world": "choluteca",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "tod": "day",
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Мост пережил ураган —",
+   "props": {
+    "L": 0,
+    "mud": 0,
+    "nf": 1,
+    "os": 1,
+    "dry": 1,
+    "rain": 0,
+    "storm": 0,
+    "wash": 1,
+    "logs": 0,
+    "tape": 0,
+    "cont": false,
+    "orbit": "hook",
+    "hook": {
+     "lines": [
+      "МОСТ ЦЕЛ,",
+      "А РЕКА *УШЛА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "world": "choluteca",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "а река из-под него ушла.",
+   "props": {
+    "L": 0,
+    "mud": 0,
+    "nf": 1,
+    "os": 1,
+    "dry": 1,
+    "rain": 0,
+    "storm": 0,
+    "wash": 1,
+    "logs": 0,
+    "tape": 0,
+    "cont": false,
+    "cam": [
+     "dry2",
+     "dry"
+    ],
+    "tags": [
+     {
+      "s": "сухое русло",
+      "t": "sand",
+      "dx": -120,
+      "dy": -220,
+      "at": 0.15,
+      "end": 0.98
+     }
+    ],
+    "sounds": [
+     {
+      "q": "river flowing water",
+      "at": 0.05,
+      "volume": 0.03,
+      "len": 2
+     }
+    ],
+    "world": "choluteca",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Гондурас, река Чолутека.",
+   "props": {
+    "L": 0,
+    "mud": 0,
+    "nf": 0,
+    "os": 0,
+    "dry": 0,
+    "rain": 0,
+    "storm": 0,
+    "wash": 0,
+    "logs": 0,
+    "tape": 0,
+    "cont": false,
+    "cam": [
+     "wide",
+     "wide"
+    ],
+    "banner": "Гондурас · 1996–1998",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "река Чолутека",
+      "t": "river",
+      "dx": -140,
+      "dy": -240,
+      "at": 0.25,
+      "end": 0.98
+     }
+    ],
+    "world": "choluteca",
+    "tod": "day"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Японские инженеры строят мост почти на полкилометра.",
+   "props": {
+    "L": 0,
+    "mud": 0,
+    "nf": 0,
+    "os": 0,
+    "dry": 0,
+    "rain": 0,
+    "storm": 0,
+    "wash": 0,
+    "logs": 0,
+    "tape": [
+     0,
+     1,
+     0.2,
+     0.9
+    ],
+    "cam": [
+     "wide",
+     "bridge"
+    ],
+    "banner": "длина 484 метра",
+    "bannerAt": 0.45,
+    "bannerY": 250,
+    "world": "choluteca",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Его строили с запасом: опоры на сваях, глубоко в грунте.",
+   "props": {
+    "L": 0,
+    "mud": 0,
+    "nf": 0,
+    "os": 0,
+    "dry": 0,
+    "rain": 0,
+    "storm": 0,
+    "wash": 0,
+    "logs": 0,
+    "tape": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "cam": [
+     "bridge",
+     "piles"
+    ],
+    "tags": [
+     {
+      "s": "сваи",
+      "t": "piles",
+      "dx": 170,
+      "dy": 200,
+      "at": 0.45,
+      "end": 0.98
+     }
+    ],
+    "world": "choluteca",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Девяносто восьмой год. Мост только открыли — и пришёл ураган Митч.",
+   "props": {
+    "L": 0,
+    "mud": 0,
+    "nf": 0,
+    "os": 0,
+    "dry": 0,
+    "rain": [
+     0,
+     0.6,
+     0.6,
+     1
+    ],
+    "storm": [
+     0,
+     1,
+     0.35,
+     1
+    ],
+    "wash": 0,
+    "logs": 0,
+    "tape": 0,
+    "cam": [
+     "piles",
+     "storm"
+    ],
+    "tod": [
+     "day",
+     "storm"
+    ],
+    "banner": "октябрь 1998 · ураган Митч",
+    "bannerAt": 0.5,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "thunder clap",
+      "at": 0.62,
+      "volume": 0.06,
+      "len": 2.5
+     }
+    ],
+    "world": "choluteca",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "За четыре дня выпало столько дождя, сколько обычно за полгода.",
+   "props": {
+    "L": [
+     0,
+     0.45
+    ],
+    "mud": [
+     0,
+     0.7
+    ],
+    "nf": 0,
+    "os": 0,
+    "dry": 0,
+    "rain": [
+     0.6,
+     1
+    ],
+    "storm": 1,
+    "wash": 0,
+    "logs": 0,
+    "tape": 0,
+    "cam": [
+     "storm",
+     "rain"
+    ],
+    "tod": "storm",
+    "banner": "4 дня = полгода дождей",
+    "bannerAt": 0.25,
+    "bannerY": 250,
+    "world": "choluteca",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Река разлилась на всю долину.",
+   "props": {
+    "L": [
+     0.45,
+     1
+    ],
+    "mud": 1,
+    "nf": 0,
+    "os": 0,
+    "dry": 0,
+    "rain": 1,
+    "storm": 1,
+    "wash": 0,
+    "logs": 0,
+    "tape": 0,
+    "cont": false,
+    "orbit": "mid",
+    "tod": "storm",
+    "sounds": [
+     {
+      "q": "flood water rushing",
+      "at": 0.05,
+      "volume": 0.05,
+      "len": 2.5
+     }
+    ],
+    "world": "choluteca"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода несла песок, камни и целые деревья.",
+   "props": {
+    "L": 1,
+    "mud": 1,
+    "nf": 0,
+    "os": 0,
+    "dry": 0,
+    "rain": 1,
+    "storm": 1,
+    "wash": 0,
+    "logs": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "tape": 0,
+    "cam": [
+     "midEnd",
+     "logs"
+    ],
+    "tod": "storm",
+    "world": "choluteca",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дороги к мосту шли по насыпям из земли.",
+   "props": {
+    "L": 1,
+    "mud": 1,
+    "nf": 0,
+    "os": 0,
+    "dry": 0,
+    "rain": [
+     1,
+     0.7
+    ],
+    "storm": 1,
+    "wash": 0,
+    "logs": 1,
+    "tape": 0,
+    "cam": [
+     "logs",
+     "road"
+    ],
+    "tod": "storm",
+    "tags": [
+     {
+      "s": "насыпь из земли",
+      "t": "road",
+      "dx": -150,
+      "dy": -220,
+      "at": 0.35,
+      "end": 0.98
+     }
+    ],
+    "world": "choluteca",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Их размыло за часы.",
+   "props": {
+    "L": 1,
+    "mud": 1,
+    "nf": 0,
+    "os": 0,
+    "dry": 0,
+    "rain": 0.7,
+    "storm": 1,
+    "wash": [
+     0,
+     1,
+     0.05,
+     0.95
+    ],
+    "logs": 1,
+    "tape": 0,
+    "cam": [
+     "road",
+     "road"
+    ],
+    "tod": "storm",
+    "banner": "дороги смыло",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "mud landslide",
+      "at": 0.1,
+      "volume": 0.05,
+      "len": 1.5
+     }
+    ],
+    "world": "choluteca",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А мост стоял.",
+   "props": {
+    "L": 1,
+    "mud": 1,
+    "nf": 0,
+    "os": 0,
+    "dry": 0,
+    "rain": [
+     0.7,
+     0.4
+    ],
+    "storm": [
+     1,
+     0.7
+    ],
+    "wash": 1,
+    "logs": 1,
+    "tape": 0,
+    "cam": [
+     "road",
+     "stood"
+    ],
+    "tod": "storm",
+    "banner": "мост цел",
+    "bannerAt": 0.2,
+    "bannerY": 250,
+    "world": "choluteca",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но в паводок вода режет мягкий берег, а старое русло заносит песком.",
+   "props": {
+    "L": [
+     1,
+     0.6
+    ],
+    "mud": 1,
+    "nf": [
+     0,
+     0.7,
+     0.25,
+     1
+    ],
+    "os": [
+     0,
+     0.6,
+     0.45,
+     1
+    ],
+    "dry": 0,
+    "rain": [
+     0.4,
+     0
+    ],
+    "storm": [
+     0.7,
+     0.2
+    ],
+    "wash": 1,
+    "logs": 0,
+    "tape": 0,
+    "cam": [
+     "stood",
+     "top"
+    ],
+    "tod": [
+     "storm",
+     "day"
+    ],
+    "tags": [
+     {
+      "s": "новое русло",
+      "t": "newriver",
+      "dx": 150,
+      "dy": -220,
+      "at": 0.45,
+      "end": 0.98
+     }
+    ],
+    "world": "choluteca",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так реки и меняют русло.",
+   "props": {
+    "L": [
+     0.6,
+     0.25
+    ],
+    "mud": [
+     1,
+     0.7
+    ],
+    "nf": [
+     0.7,
+     1
+    ],
+    "os": [
+     0.6,
+     1
+    ],
+    "dry": 0,
+    "rain": 0,
+    "storm": [
+     0.2,
+     0
+    ],
+    "wash": 1,
+    "logs": 0,
+    "tape": 0,
+    "cam": [
+     "top",
+     "top2"
+    ],
+    "world": "choluteca",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Чолутека прорыла новое — рядом с мостом.",
+   "props": {
+    "L": [
+     0.25,
+     0
+    ],
+    "mud": [
+     0.7,
+     0
+    ],
+    "nf": 1,
+    "os": 1,
+    "dry": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "rain": 0,
+    "storm": 0,
+    "wash": 1,
+    "logs": 0,
+    "tape": 0,
+    "cam": [
+     "top2",
+     "newr"
+    ],
+    "tags": [
+     {
+      "s": "новое русло",
+      "t": "newriver",
+      "dx": 120,
+      "dy": -240,
+      "at": 0.3,
+      "end": 0.98
+     }
+    ],
+    "world": "choluteca",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Мост цел. Под ним — сухой песок. Его прозвали мостом в никуда.",
+   "props": {
+    "L": 0,
+    "mud": 0,
+    "nf": 1,
+    "os": 1,
+    "dry": 1,
+    "rain": 0,
+    "storm": 0,
+    "wash": 1,
+    "logs": 0,
+    "tape": 0,
+    "cam": [
+     "newr",
+     "dry"
+    ],
+    "banner": "«мост в никуда»",
+    "bannerAt": 0.6,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "сухой песок",
+      "t": "sand",
+      "dx": -130,
+      "dy": -220,
+      "at": 0.3,
+      "end": 0.98
+     }
+    ],
+    "world": "choluteca",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Что бы вы сделали: вернули реку экскаваторами, удлинили мост — или построили новый?",
+   "props": {
+    "L": 0,
+    "mud": 0,
+    "nf": 1,
+    "os": 1,
+    "dry": 1,
+    "rain": 0,
+    "storm": 0,
+    "wash": 1,
+    "logs": 0,
+    "tape": 0,
+    "cam": [
+     "dry",
+     "end"
+    ],
+    "banner": "вернуть реку · удлинить · новый мост?",
+    "bannerAt": 0.15,
+    "bannerY": 250,
+    "world": "choluteca",
+    "tod": "day",
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись — и смотри, как река снова уходит из-под моста.",
+   "props": {
+    "L": 0,
+    "mud": 0,
+    "nf": 1,
+    "os": 1,
+    "dry": 1,
+    "rain": 0,
+    "storm": 0,
+    "wash": 1,
+    "logs": 0,
+    "tape": 0,
+    "cont": false,
+    "orbit": "fin",
+    "sounds": [
+     {
+      "q": "river flowing water",
+      "at": 0.3,
+      "volume": 0.03,
+      "len": 2.5
+     }
+    ],
+    "world": "choluteca",
+    "tod": "day"
+   }
+  }
+ ]
+}
