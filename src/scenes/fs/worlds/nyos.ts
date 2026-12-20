@@ -52,8 +52,8 @@ export const CAMS = {
   gas: {pos: [-4, 19, 28], look: [16, -3, -20], fov: 40},
   village: {pos: [12, 20, 0], look: [23, -5, -25], fov: 40},
   village2: {pos: [15, 16, -6], look: [24, -6, -27], fov: 40},
-  rust: {pos: [2, 44, 6], look: [0, 0, -9], fov: 40},
-  rust2: {pos: [6, 38, 2], look: [1, 0, -9], fov: 40},
+  rust: {pos: [0, 34, 6], look: [0, 0, -14], fov: 40},
+  rust2: {pos: [2, 30, 3], look: [1, 0, -14], fov: 40},
   cut: {pos: [0, -16, 80], look: [0, -20, 0], fov: 40},
   deep: {pos: [0, -12, 50], look: [0, -12, 0], fov: 40},
   deep2: {pos: [-3, -12, 40], look: [-3, -11, 0], fov: 40},
@@ -209,13 +209,13 @@ export function build(scene, sky) {
   }
   const clouds = [cloud(sky, -18, 26, -60, 3.0, 61), cloud(sky, 14, 30, -80, 3.6, 62), cloud(sky, 34, 22, -50, 2.2, 63), cloud(sky, -40, 28, -90, 3.8, 64)];
 
-  const cW = new THREE.Color('#4f9fd4'), cRust = new THREE.Color('#c4622a'), cFoam = new THREE.Color('#eef6fb'), tw = new THREE.Color(), tb = new THREE.Color();
+  const cW = new THREE.Color('#4f9fd4'), cRust = new THREE.Color('#b85a26'), cMud = new THREE.Color('#7f8a5c'), cFoam = new THREE.Color('#eef6fb'), tw = new THREE.Color(), tb = new THREE.Color();
   const upC = new THREE.Color('#5aa6d6'), loC = new THREE.Color('#1f5a80'), rustUp = new THREE.Color('#a8683e'), rustLo = new THREE.Color('#6e3e24');
   const surf = (x, z, e, t) => { const d = Math.hypot(x, z + 4); return e * (1.4 * Math.exp(-d * d / 18) + 0.35 * Math.sin(d * 0.9 - t * 4) * Math.exp(-d / 9)); };
   const animate = (q) => {
     const t = q.t, e = q.erupt ?? 0, rust = q.rust ?? 0, boil = q.boil ?? 0;
     clouds.forEach((g, i) => { g.userData.x0 ??= g.position.x; g.position.x = g.userData.x0 + t * (0.25 + 0.06 * i); });
-    tw.copy(cW).lerp(cRust, rust);
+    tw.copy(cW).lerp(cMud, Math.min(1, rust * 2)).lerp(cRust, Math.max(0, rust * 2 - 1));
     for (let i = 0; i <= NR; i++) for (let j = 0; j <= NA; j++) {
       const rho = (i / NR) ** 1.2, th = Math.PI + Math.PI * j / NA, x = Math.cos(th) * A * 1.07 * rho, z = Math.min(0, Math.sin(th) * B * 1.07 * rho), k = (i * (NA + 1) + j) * 3;
       wP[k] = x; wP[k + 1] = surf(x, z, e, t); wP[k + 2] = z;
