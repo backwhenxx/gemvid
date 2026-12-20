@@ -23,27 +23,27 @@ export const T = {
   eiffel: [PS.x, 6, PZ],
 };
 export const ORBITS = {
-  hook: {c: [PS.x, 3, PZ - 6], r: [44, 36], h: [12, 9], a: [-62, 36], fov: 42},
+  hook: {c: [PS.x, 3, PZ - 6], r: [56, 46], h: [16, 12], a: [-62, 36], fov: 42},
   mid: {c: [SL[0], 6, SL[1] + 12], r: [44, 38], h: [15, 11], a: [70, -10], fov: 42},
-  fin: {c: [PS.x, 3, PZ - 6], r: [36, 44], h: [9, 12], a: [36, -62], fov: 42},
+  fin: {c: [PS.x, 3, PZ - 6], r: [46, 56], h: [12, 16], a: [36, -62], fov: 42},
 };
 const oEnd = (o) => { const a = o.a[1] * Math.PI / 180; return {pos: [o.c[0] + o.r[1] * Math.sin(a), o.c[1] + o.h[1], o.c[2] + o.r[1] * Math.cos(a)], look: [...o.c], fov: o.fov}; };
 const oStart = (o) => { const a = o.a[0] * Math.PI / 180; return {pos: [o.c[0] + o.r[0] * Math.sin(a), o.c[1] + o.h[0], o.c[2] + o.r[0] * Math.cos(a)], look: [...o.c], fov: o.fov}; };
 export const CAMS = {
   hookEnd: oEnd(ORBITS.hook), midStart: oStart(ORBITS.mid), midEnd: oEnd(ORBITS.mid), finStart: oStart(ORBITS.fin),
-  wide: {pos: [-2, 30, 52], look: [-22, 2, -22], fov: 42},
-  wideB: {pos: [8, 24, 46], look: [10, 3, -6], fov: 42},
+  wide: {pos: [-26, 24, 34], look: [-56, 2, -24], fov: 42},
+  wideB: {pos: [-12, 20, 40], look: [6, 3, 0], fov: 42},
   r5a: {pos: [LTM[0] + 11, 4.5, LTM[1] + 11], look: [LTM[0] + 0.5, 2.6, LTM[1] - 1], fov: 42},
   r5b: {pos: [LTM[0] + 15, 7, LTM[1] + 13], look: [LTM[0] + 0.5, 4.8, LTM[1] - 1.5], fov: 42},
   r4a: {pos: [CARL[0] + 20, 9, CARL[1] + 24], look: [CARL[0] - 2, 6, CARL[1]], fov: 42},
   r4b: {pos: [CARL[0] + 14, 13, CARL[1] + 30], look: [CARL[0] - 3, 8, CARL[1] - 1], fov: 42},
   r2a: {pos: [TS[0] + 18, 9, TS[1] + 30], look: [TS[0], 6.5, TS[1]], fov: 42},
   r2b: {pos: [TS[0] + 12, 8, TS[1] + 26], look: [TS[0] - 0.5, 7, TS[1]], fov: 42},
-  r1a: {pos: [PS.x + 34, 16, ZS + 62], look: [PS.x, 1.5, ZS + 12], fov: 42},
-  r1b: {pos: [PS.x + 24, 10, PZ + 26], look: [PS.x, 2.0, PZ - 4], fov: 42},
-  r1c: {pos: [PS.x + 15, 6.5, PZ + 16], look: [PS.x, 2.6, PZ - 1], fov: 42},
-  r1d: {pos: [PS.x + 22, 11, PZ + 24], look: [PS.x, 3.2, PZ - 3], fov: 42},
-  qa: {pos: [-4, 32, 46], look: [-24, 2, -26], fov: 42},
+  r1a: {pos: [PS.x + 28, 15, ZS + 32], look: [PS.x, 1.5, ZS - 12], fov: 42},
+  r1b: {pos: [PS.x + 28, 12, PZ + 30], look: [PS.x, 2.0, PZ - 4], fov: 42},
+  r1c: {pos: [PS.x + 21, 8.5, PZ + 23], look: [PS.x, 2.6, PZ - 1], fov: 42},
+  r1d: {pos: [PS.x + 28, 13, PZ + 31], look: [PS.x, 3.2, PZ - 3], fov: 42},
+  qa: {pos: [-16, 26, 34], look: [-44, 3, -32], fov: 42},
   cover: {pos: [PS.x + 30, 12, PZ + 30], look: [PS.x, 3, PZ - 6], fov: 42},
 };
 
