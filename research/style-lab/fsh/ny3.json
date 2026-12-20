@@ -1,0 +1,6 @@
+[{"cam":["hookA"],"tod":["dusk"],"q":{"erupt":0.9,"gas":0.2,"sat":1},"t":1},
+{"cam":["hookB"],"tod":["dusk"],"q":{"erupt":1,"gas":0.3,"sat":0.8},"t":2},
+{"cam":["village"],"tod":["dusk"],"q":{"gas":0.6,"dark":0},"t":14},
+{"cam":["village2"],"tod":["dusk"],"q":{"gas":1,"dark":1},"t":14},
+{"cam":["rust"],"tod":["morning"],"q":{"rust":0.5},"t":18},
+{"cam":["fount"],"tod":["golden"],"q":{"pipe":1,"flow":1,"fount":1,"sat":0.4},"t":46}]

@@ -1,0 +1,5 @@
+[{"cam":["village"],"tod":["dusk"],"q":{"gas":0.0},"t":14},
+{"cam":["village"],"tod":["dusk"],"q":{"gas":0.7},"t":14},
+{"cam":["village2"],"tod":["dusk"],"q":{"gas":1,"dark":1},"t":14},
+{"cam":["gas"],"tod":["dusk"],"q":{"gas":0.5},"t":14},
+{"cam":["rust"],"tod":["day"],"q":{"rust":1},"t":18}]
