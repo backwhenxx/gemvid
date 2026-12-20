@@ -19,10 +19,10 @@
    "volume": 0.03
   },
   {
-   "q": "desert wind",
+   "q": "cold winter wind",
    "from": 24,
    "to": 41,
-   "volume": 0.03
+   "volume": 0.025
   },
   {
    "q": "cold winter wind",
@@ -471,12 +471,11 @@
      "a1b",
      "a2"
     ],
-    "sounds": [
+    "sfx": [
      {
-      "q": "rock crash",
-      "at": 0.85,
-      "len": 2,
-      "volume": 0.22
+      "file": "hit",
+      "at": 0.88,
+      "volume": 0.45
      }
     ]
    }
@@ -705,14 +704,6 @@
       "dy": 260,
       "at": 0.55,
       "end": 1
-     }
-    ],
-    "sounds": [
-     {
-      "q": "metal balls rolling",
-      "at": 0.55,
-      "len": 2.5,
-      "volume": 0.12
      }
     ]
    }
