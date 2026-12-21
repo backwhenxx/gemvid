@@ -1,0 +1,1001 @@
+{
+ "title": "Город упал на 12 метров, потому что пил воду. Топ-5",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "sea waves gentle",
+   "from": 3,
+   "to": 8,
+   "volume": 0.03
+  },
+  {
+   "q": "cold winter wind",
+   "from": 9,
+   "to": 15,
+   "volume": 0.03
+  },
+  {
+   "q": "city traffic",
+   "from": 16,
+   "to": 26,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Город упал",
+   "на *12 метров*"
+  ],
+  "sub": "Топ-5: где земля ушла вниз",
+  "fs": {
+   "world": "prosadka",
+   "tod": "golden",
+   "post": {
+    "bloom": 0.15
+   },
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "pl": 1,
+   "d": 12,
+   "dry": 0.6,
+   "pump": 1,
+   "rel": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот город опустился на двенадцать метров.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "golden",
+    "cont": false,
+    "pl": 1,
+    "d": [
+     1.5,
+     12
+    ],
+    "dry": [
+     0.2,
+     1
+    ],
+    "pump": 1,
+    "orbit": {
+     "c": [
+      0,
+      2,
+      -17
+     ],
+     "r": [
+      82,
+      72
+     ],
+     "h": [
+      24,
+      10
+     ],
+     "a": [
+      -52,
+      24
+     ],
+     "fov": 50
+    },
+    "hook": {
+     "lines": [
+      "ГОРОД УПАЛ",
+      "НА *12 МЕТРОВ*"
+     ],
+     "y": 300
+    },
+    "sounds": [
+     {
+      "q": "heavy stone sliding",
+      "at": 0.25,
+      "len": 2.2,
+      "volume": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Потому что пил воду из-под себя.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "golden",
+    "cont": false,
+    "pl": 1,
+    "d": [
+     5,
+     12
+    ],
+    "dry": [
+     0,
+     1
+    ],
+    "pump": 1,
+    "cam": [
+     "m2",
+     "m3"
+    ],
+    "tags": [
+     {
+      "s": "улица была здесь",
+      "t": "street",
+      "dx": -40,
+      "dy": -190,
+      "at": 0.05,
+      "end": 1
+     },
+     {
+      "s": "воду выкачали",
+      "t": "clay",
+      "dx": -60,
+      "dy": 170,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water pump",
+      "at": 0.05,
+      "len": 2,
+      "volume": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пять мест, где земля ушла вниз.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "day",
+    "cont": false,
+    "pl": 3,
+    "d": [
+     0,
+     8.8
+    ],
+    "dry": [
+     0,
+     1
+    ],
+    "pump": 1,
+    "inj": 0,
+    "cam": [
+     "l1",
+     "l2"
+    ],
+    "banner": "топ-5\nгде земля ушла вниз",
+    "bannerAt": 0.02,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пятое. Венеция:",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "morning",
+    "cont": false,
+    "pl": 5,
+    "fl": 0,
+    "cam": [
+     "v1",
+     "v2"
+    ],
+    "rank": 5,
+    "rankTitle": "Венеция, Италия",
+    "rankAt": 0.03,
+    "rankOut": true,
+    "sounds": [
+     {
+      "q": "sea waves gentle",
+      "at": 0,
+      "len": 3,
+      "volume": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "всего двенадцать сантиметров,",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "morning",
+    "cont": true,
+    "pl": 5,
+    "fl": [
+     0,
+     0.35
+    ],
+    "cam": [
+     "v2",
+     "v3"
+    ],
+    "tags": [
+     {
+      "s": "минус 12 см",
+      "t": "sq",
+      "dx": 40,
+      "dy": -330,
+      "at": 0.05,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "— а площадь заливает чаще.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "morning",
+    "cont": true,
+    "pl": 5,
+    "fl": [
+     0.35,
+     1
+    ],
+    "cam": [
+     "v3",
+     "v4"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Четвёртое. Джакарта:",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "day",
+    "cont": false,
+    "pl": 4,
+    "d": [
+     0,
+     1
+    ],
+    "dry": [
+     0,
+     0.2
+    ],
+    "pump": 1,
+    "wall": 0,
+    "cam": [
+     "j1",
+     "j2"
+    ],
+    "rank": 4,
+    "rankTitle": "Джакарта, Индонезия",
+    "rankAt": 0.03,
+    "rankOut": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "минус четыре метра.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "day",
+    "cont": true,
+    "pl": 4,
+    "d": [
+     1,
+     4
+    ],
+    "dry": [
+     0.2,
+     1
+    ],
+    "pump": 1,
+    "wall": 0,
+    "cam": [
+     "j2",
+     "j2b"
+    ],
+    "tags": [
+     {
+      "s": "улица была здесь",
+      "t": "j0",
+      "dx": 90,
+      "dy": -260,
+      "at": 0.25,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Море уже выше улиц, его держит стена.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "day",
+    "cont": true,
+    "pl": 4,
+    "d": 4,
+    "dry": 1,
+    "pump": 1,
+    "wall": [
+     0,
+     1,
+     0.35,
+     0.85
+    ],
+    "cam": [
+     "j2b",
+     "j3"
+    ],
+    "tags": [
+     {
+      "s": "уровень моря",
+      "t": "sea",
+      "dx": 40,
+      "dy": -250,
+      "at": 0.05,
+      "end": 0.5
+     },
+     {
+      "s": "стена",
+      "t": "wall",
+      "dx": 120,
+      "dy": -230,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "sea waves gentle",
+      "at": 0,
+      "len": 3,
+      "volume": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Третье. Лонг-Бич, Калифорния:",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "day",
+    "cont": false,
+    "pl": 3,
+    "d": 0,
+    "dry": 0,
+    "pump": 1,
+    "inj": 0,
+    "cam": [
+     "l1",
+     "l1b"
+    ],
+    "rank": 3,
+    "rankTitle": "Лонг-Бич, Калифорния",
+    "rankAt": 0.03,
+    "rankOut": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "почти девять метров.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "day",
+    "cont": true,
+    "pl": 3,
+    "d": [
+     0,
+     5
+    ],
+    "dry": [
+     0,
+     0.5
+    ],
+    "pump": 1,
+    "inj": 0,
+    "cam": [
+     "l1b",
+     "l2"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тут выкачали нефть.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "day",
+    "cont": true,
+    "pl": 3,
+    "d": [
+     5,
+     8.8
+    ],
+    "dry": [
+     0.5,
+     1
+    ],
+    "pump": 1,
+    "inj": 0,
+    "cam": [
+     "l2",
+     "l3"
+    ],
+    "tags": [
+     {
+      "s": "нефть",
+      "t": "oil",
+      "dx": -90,
+      "dy": 190,
+      "at": 0.05,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water pump",
+      "at": 0,
+      "len": 1.5,
+      "volume": 0.08
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Остановили просто: закачали вниз воду.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "day",
+    "cont": true,
+    "pl": 3,
+    "d": 8.8,
+    "dry": 1,
+    "pump": 0,
+    "inj": [
+     0,
+     1,
+     0.2,
+     0.95
+    ],
+    "cam": [
+     "l3",
+     "l4"
+    ],
+    "tags": [
+     {
+      "s": "вода вместо нефти",
+      "t": "inj",
+      "dx": -120,
+      "dy": 250,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water hose spray",
+      "at": 0.4,
+      "len": 2,
+      "volume": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Второе. Долина Сан-Хоакин:",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "day",
+    "cont": false,
+    "pl": 2,
+    "d": [
+     0,
+     1.5,
+     0.4,
+     1
+    ],
+    "dry": [
+     0,
+     0.2
+    ],
+    "pump": 1,
+    "cam": [
+     "s1",
+     "s1b"
+    ],
+    "rank": 2,
+    "rankTitle": "Долина Сан-Хоакин, США",
+    "rankAt": 0.03,
+    "rankOut": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "девять метров.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "day",
+    "cont": true,
+    "pl": 2,
+    "d": [
+     1.5,
+     9
+    ],
+    "dry": [
+     0.2,
+     1
+    ],
+    "pump": 1,
+    "cam": [
+     "s1b",
+     "s2"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В двадцать пятом году поле было вот здесь, на верхушке столба.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "day",
+    "cont": false,
+    "pl": 2,
+    "d": 9,
+    "dry": 1,
+    "pump": 1,
+    "gh": 1,
+    "orbit": {
+     "c": [
+      1,
+      -4.5,
+      -3
+     ],
+     "r": [
+      27,
+      23
+     ],
+     "h": [
+      7,
+      3.5
+     ],
+     "a": [
+      -38,
+      26
+     ],
+     "fov": 50
+    },
+    "tags": [
+     {
+      "s": "поле в 1925 году",
+      "t": "p25",
+      "dx": 120,
+      "dy": -200,
+      "at": 0.3,
+      "end": 1
+     },
+     {
+      "s": "поле в 1977-м",
+      "t": "p77",
+      "dx": -150,
+      "dy": 190,
+      "at": 0.62,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И первое — Мехико.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "golden",
+    "cont": false,
+    "pl": 1,
+    "d": 0,
+    "dry": 0,
+    "pump": 0,
+    "rel": 0,
+    "cam": [
+     "m6",
+     "m7"
+    ],
+    "rank": 1,
+    "rankTitle": "Мехико, Мексика",
+    "rankAt": 0.03,
+    "rankOut": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Он стоит на дне древнего озера.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "golden",
+    "cont": true,
+    "pl": 1,
+    "d": 0,
+    "dry": 0,
+    "pump": 0,
+    "rel": 0,
+    "cam": [
+     "m7",
+     "m8"
+    ],
+    "tags": [
+     {
+      "s": "дно озера",
+      "t": "clay0",
+      "dx": 60,
+      "dy": -300,
+      "at": 0.35,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Глина под ним — как мокрая губка.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "golden",
+    "cont": true,
+    "pl": 1,
+    "d": 0,
+    "dry": 0,
+    "pump": 0,
+    "rel": 0,
+    "cam": [
+     "m8",
+     "m9"
+    ],
+    "tags": [
+     {
+      "s": "мокрая глина",
+      "t": "clay0",
+      "dx": 60,
+      "dy": 230,
+      "at": 0.05,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Воду выпили, губка сжалась.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "golden",
+    "cont": true,
+    "pl": 1,
+    "d": [
+     0,
+     12,
+     0.1,
+     1
+    ],
+    "dry": [
+     0,
+     1,
+     0,
+     0.85
+    ],
+    "pump": 1,
+    "rel": 0,
+    "cam": [
+     "m9",
+     "m2"
+    ],
+    "sounds": [
+     {
+      "q": "water pump",
+      "at": 0,
+      "len": 2,
+      "volume": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Навсегда.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "golden",
+    "cont": true,
+    "pl": 1,
+    "d": 12,
+    "dry": 1,
+    "pump": 0,
+    "rel": 0,
+    "cam": [
+     "m2",
+     "m3"
+    ],
+    "banner": "минус 12 метров",
+    "bannerAt": 0.02,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Колонна Ангела просела меньше,",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "golden",
+    "cont": false,
+    "pl": 1,
+    "d": [
+     9,
+     12
+    ],
+    "dry": 1,
+    "pump": 1,
+    "rel": [
+     0,
+     1
+    ],
+    "gh": 0,
+    "cam": [
+     "m4",
+     "m4b"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и к ней достроили четырнадцать ступеней.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "golden",
+    "cont": true,
+    "pl": 1,
+    "d": 12,
+    "dry": 1,
+    "pump": 1,
+    "rel": 1,
+    "gh": 0,
+    "cam": [
+     "m4b",
+     "m5"
+    ],
+    "tags": [
+     {
+      "s": "+14 ступеней",
+      "t": "steps",
+      "dx": 60,
+      "dy": 230,
+      "at": 0.25,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А город тонет дальше: до двадцати пяти сантиметров в год.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "golden",
+    "cont": false,
+    "pl": 1,
+    "d": [
+     12,
+     12.8
+    ],
+    "dry": 1,
+    "pump": 1,
+    "rel": 1,
+    "gh": 1,
+    "cam": [
+     "m10",
+     "m11"
+    ],
+    "banner": "до 25 см в год",
+    "bannerAt": 0.35,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Закрыть скважины — миллионы людей без воды.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "golden",
+    "cont": true,
+    "pl": 1,
+    "d": 12.8,
+    "dry": 1,
+    "pump": {
+     "k": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "at": [
+      0,
+      0.2,
+      0.21,
+      1
+     ]
+    },
+    "rel": 1,
+    "cam": [
+     "m11",
+     "m12"
+    ],
+    "tags": [
+     {
+      "s": "скважина",
+      "t": "well",
+      "dx": 120,
+      "dy": -250,
+      "at": 0.05,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Качать — уйти ещё глубже.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "golden",
+    "cont": true,
+    "pl": 1,
+    "d": [
+     12.8,
+     16
+    ],
+    "dry": 1,
+    "pump": 1,
+    "rel": 1,
+    "cam": [
+     "m12",
+     "m3b"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Что бы выбрали вы? Подпишись.",
+   "props": {
+    "world": "prosadka",
+    "post": {
+     "bloom": 0.15
+    },
+    "tod": "golden",
+    "cont": false,
+    "pl": 1,
+    "d": [
+     13,
+     12
+    ],
+    "dry": 1,
+    "pump": 1,
+    "rel": 1,
+    "orbit": {
+     "c": [
+      0,
+      2,
+      -17
+     ],
+     "r": [
+      70,
+      82
+     ],
+     "h": [
+      8,
+      24
+     ],
+     "a": [
+      30,
+      -52
+     ],
+     "fov": 50
+    },
+    "banner": "закрыть\nили качать?",
+    "bannerAt": 0.02,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  }
+ ]
+}
