@@ -1,5 +1,23 @@
 [
  {
+  "file": "snd/amb_4047aac6ac.wav",
+  "q": "river flowing water",
+  "title": "waterfall - river - flowing water heavy.wav",
+  "creator": "Allirog",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Allirog/sounds/456822"
+ },
+ {
+  "file": "snd/amb_1fde59d7ec.wav",
+  "q": "storm wind howling",
+  "title": "wind_howl2_stereo.wav",
+  "creator": "swiftoid",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/swiftoid/sounds/117611"
+ },
+ {
   "file": "snd/sfx_571fff038e.wav",
   "q": "rushing water river rapids",
   "title": "Rapidly Flowing Water (loopable).wav",
@@ -7,6 +25,15 @@
   "license": "cc0",
   "source": "freesound",
   "landing": "https://freesound.org/people/Osiruswaltz/sounds/530168"
+ },
+ {
+  "file": "snd/sfx_fe1eef757e.wav",
+  "q": "storm wind howling",
+  "title": "Howling Wind",
+  "creator": "Kodack",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Kodack/sounds/256862"
  },
  {
   "file": "snd/sfx_77592039a4.wav",

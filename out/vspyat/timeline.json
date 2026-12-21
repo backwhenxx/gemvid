@@ -12,26 +12,26 @@
   {
    "text": "раньше",
    "start": 0.8,
-   "end": 1.1
+   "end": 1.12
   },
   {
    "text": "текла",
-   "start": 1.1,
-   "end": 1.42
+   "start": 1.12,
+   "end": 1.44
   },
   {
    "text": "в",
-   "start": 1.42,
+   "start": 1.44,
    "end": 1.66
   },
   {
    "text": "обратную",
    "start": 1.66,
-   "end": 2.1
+   "end": 2.12
   },
   {
    "text": "сторону.",
-   "start": 2.1,
+   "start": 2.12,
    "end": 2.64
   },
   {
@@ -77,11 +77,11 @@
   {
    "text": "до",
    "start": 6.72,
-   "end": 7.1
+   "end": 7.12
   },
   {
    "text": "миллионов",
-   "start": 7.1,
+   "start": 7.12,
    "end": 7.66
   },
   {
@@ -91,7 +91,7 @@
   },
   {
    "text": "Пятое.",
-   "start": 8.4,
+   "start": 8.38,
    "end": 8.96
   },
   {
@@ -106,7 +106,7 @@
   },
   {
    "text": "Дважды",
-   "start": 10.9,
+   "start": 10.92,
    "end": 11.32
   },
   {
@@ -122,11 +122,11 @@
   {
    "text": "прилив",
    "start": 11.64,
-   "end": 12.1
+   "end": 12.08
   },
   {
    "text": "поднимает",
-   "start": 12.1,
+   "start": 12.08,
    "end": 12.68
   },
   {
@@ -147,16 +147,16 @@
   {
    "text": "—",
    "start": 13.94,
-   "end": 14.08
+   "end": 14.1
   },
   {
    "text": "и",
-   "start": 14.08,
-   "end": 14.3
+   "start": 14.1,
+   "end": 14.32
   },
   {
    "text": "пороги",
-   "start": 14.3,
+   "start": 14.32,
    "end": 14.86
   },
   {
@@ -167,7 +167,7 @@
   {
    "text": "назад.",
    "start": 15.3,
-   "end": 15.74
+   "end": 15.72
   },
   {
    "text": "Четвёртое.",
@@ -177,11 +177,11 @@
   {
    "text": "Миссисипи,",
    "start": 17.08,
-   "end": 17.78
+   "end": 17.8
   },
   {
    "text": "ураган",
-   "start": 17.9,
+   "start": 17.96,
    "end": 18.5
   },
   {
@@ -191,7 +191,7 @@
   },
   {
    "text": "Он",
-   "start": 19.22,
+   "start": 19.2,
    "end": 19.48
   },
   {
@@ -232,11 +232,11 @@
   {
    "text": "почти",
    "start": 21.18,
-   "end": 21.68
+   "end": 21.66
   },
   {
    "text": "сутки",
-   "start": 21.68,
+   "start": 21.66,
    "end": 22.06
   },
   {
@@ -247,17 +247,17 @@
   {
    "text": "вверх.",
    "start": 22.46,
-   "end": 23.04
+   "end": 22.94
   },
   {
    "text": "Третье.",
-   "start": 23.12,
+   "start": 23.16,
    "end": 23.74
   },
   {
    "text": "Тонлесап,",
    "start": 24.08,
-   "end": 24.52
+   "end": 24.54
   },
   {
    "text": "Камбоджа.",
@@ -287,11 +287,11 @@
   {
    "text": "Меконг",
    "start": 27.34,
-   "end": 27.74
+   "end": 27.78
   },
   {
    "text": "толкает",
-   "start": 27.74,
+   "start": 27.78,
    "end": 28.16
   },
   {
@@ -307,16 +307,16 @@
   {
    "text": "и",
    "start": 29.36,
-   "end": 29.46
+   "end": 29.48
   },
   {
    "text": "озеро",
-   "start": 29.46,
-   "end": 29.84
+   "start": 29.48,
+   "end": 29.82
   },
   {
    "text": "вырастает",
-   "start": 29.84,
+   "start": 29.82,
    "end": 30.44
   },
   {
@@ -327,11 +327,11 @@
   {
    "text": "пять",
    "start": 30.68,
-   "end": 30.9
+   "end": 30.88
   },
   {
    "text": "раз!",
-   "start": 30.9,
+   "start": 30.88,
    "end": 31.34
   },
   {
@@ -412,21 +412,21 @@
   {
    "text": "канал",
    "start": 38.3,
-   "end": 38.64
+   "end": 38.66
   },
   {
    "text": "глубже",
-   "start": 38.64,
+   "start": 38.66,
    "end": 39.14
   },
   {
    "text": "реки",
    "start": 39.14,
-   "end": 39.56
+   "end": 39.58
   },
   {
    "text": "—",
-   "start": 39.56,
+   "start": 39.58,
    "end": 39.72
   },
   {
@@ -492,11 +492,11 @@
   {
    "text": "Миллионы",
    "start": 45.22,
-   "end": 45.68
+   "end": 45.66
   },
   {
    "text": "лет",
-   "start": 45.68,
+   "start": 45.66,
    "end": 45.96
   },
   {
@@ -507,11 +507,11 @@
   {
    "text": "здесь",
    "start": 46.38,
-   "end": 46.62
+   "end": 46.66
   },
   {
    "text": "шла",
-   "start": 46.62,
+   "start": 46.66,
    "end": 46.9
   },
   {
@@ -541,7 +541,7 @@
   },
   {
    "text": "засыпали",
-   "start": 49.34,
+   "start": 49.32,
    "end": 49.72
   },
   {
@@ -790,7 +790,7 @@
   {
    "type": "fs",
    "start": 5.72,
-   "end": 8.32,
+   "end": 8.3,
    "say": "от пары часов до миллионов лет.",
    "props": {
     "world": "vspyat",
@@ -811,13 +811,21 @@
     "bannerAt": 0.05,
     "bannerEnd": 1,
     "bannerY": 230,
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.1
+     }
+    ],
     "events": {}
    }
   },
   {
    "type": "fs",
-   "start": 8.32,
-   "end": 10.82,
+   "start": 8.3,
+   "end": 10.84,
    "say": "Пятое. Сент-Джон, Канада.",
    "props": {
     "world": "vspyat",
@@ -850,7 +858,7 @@
   },
   {
    "type": "fs",
-   "start": 10.82,
+   "start": 10.84,
    "end": 13.86,
    "say": "Дважды в день прилив поднимает океан выше реки",
    "props": {
@@ -887,6 +895,14 @@
       "end": 1
      }
     ],
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.1
+     }
+    ],
     "events": {}
    }
   },
@@ -919,13 +935,21 @@
       "end": 1
      }
     ],
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.1
+     }
+    ],
     "events": {}
    }
   },
   {
    "type": "fs",
    "start": 16.020000000000003,
-   "end": 19.14,
+   "end": 19.12,
    "say": "Четвёртое. Миссисипи, ураган Айзек.",
    "props": {
     "world": "vspyat",
@@ -962,7 +986,7 @@
   },
   {
    "type": "fs",
-   "start": 19.14,
+   "start": 19.12,
    "end": 20.64,
    "say": "Он загнал в реку море",
    "props": {
@@ -990,10 +1014,10 @@
     ],
     "sounds": [
      {
-      "q": "ocean storm waves",
+      "q": "rushing water river rapids",
       "at": 0,
-      "len": 2.5,
-      "volume": 0.12
+      "len": 3,
+      "volume": 0.13
      }
     ],
     "events": {}
@@ -1002,7 +1026,7 @@
   {
    "type": "fs",
    "start": 20.64,
-   "end": 23.040000000000003,
+   "end": 23.080000000000002,
    "say": "— и она почти сутки текла вверх.",
    "props": {
     "world": "vspyat",
@@ -1030,12 +1054,20 @@
     "bannerAt": 0.15,
     "bannerEnd": 1,
     "bannerY": 230,
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.13
+     }
+    ],
     "events": {}
    }
   },
   {
    "type": "fs",
-   "start": 23.040000000000003,
+   "start": 23.080000000000002,
    "end": 25.46,
    "say": "Третье. Тонлесап, Камбоджа.",
    "props": {
@@ -1056,6 +1088,14 @@
     "rankTitle": "Тонлесап, Камбоджа",
     "rankAt": 0.05,
     "rankOut": true,
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
+     }
+    ],
     "events": {}
    }
   },
@@ -1090,6 +1130,14 @@
     "bannerAt": 0.05,
     "bannerEnd": 1,
     "bannerY": 230,
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
+     }
+    ],
     "events": {}
    }
   },
@@ -1119,10 +1167,10 @@
     "d": -1,
     "sounds": [
      {
-      "q": "water rising waves",
+      "q": "rushing water river rapids",
       "at": 0,
-      "len": 2,
-      "volume": 0.1
+      "len": 3,
+      "volume": 0.06
      }
     ],
     "banner": "озеро ×5",
@@ -1204,13 +1252,21 @@
       "end": 1
      }
     ],
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
+     }
+    ],
     "events": {}
    }
   },
   {
    "type": "fs",
    "start": 36.620000000000005,
-   "end": 39.480000000000004,
+   "end": 39.5,
    "say": "В тысяча девятисотом прорыли канал глубже реки",
    "props": {
     "world": "vspyat",
@@ -1267,7 +1323,7 @@
   },
   {
    "type": "fs",
-   "start": 39.480000000000004,
+   "start": 39.5,
    "end": 41.2,
    "say": "— и она потекла прочь.",
    "props": {
@@ -1295,6 +1351,14 @@
      -1,
      0.05,
      0.8
+    ],
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
+     }
     ],
     "events": {}
    }
@@ -1392,13 +1456,21 @@
       "end": 1
      }
     ],
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
+     }
+    ],
     "events": {}
    }
   },
   {
    "type": "fs",
    "start": 47.58,
-   "end": 49.260000000000005,
+   "end": 49.24,
    "say": "Потом выросли Анды,",
    "props": {
     "world": "vspyat",
@@ -1433,9 +1505,9 @@
      {
       "s": "Анды",
       "t": "andes",
-      "dx": 40,
-      "dy": -200,
-      "at": 0.45,
+      "dx": -60,
+      "dy": -190,
+      "at": 0.5,
       "end": 1
      }
     ],
@@ -1444,7 +1516,7 @@
   },
   {
    "type": "fs",
-   "start": 49.260000000000005,
+   "start": 49.24,
    "end": 51.04,
    "say": "засыпали низину песком и глиной",
    "props": {
@@ -1516,6 +1588,14 @@
      0.1,
      0.85
     ],
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
+     }
+    ],
     "events": {}
    }
   },
@@ -1584,6 +1664,14 @@
     "bannerAt": 0.35,
     "bannerEnd": 1,
     "bannerY": 230,
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
+     }
+    ],
     "events": {}
    }
   },
@@ -1634,6 +1722,14 @@
     "up": 1,
     "tl": 1,
     "d": 1,
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
+     }
+    ],
     "events": {}
    }
   }
@@ -1656,7 +1752,7 @@
   },
   {
    "file": "sfx/whoosh.wav",
-   "at": 8.17,
+   "at": 8.15,
    "volume": 0.22
   },
   {
@@ -1666,12 +1762,12 @@
   },
   {
    "file": "sfx/whoosh.wav",
-   "at": 18.990000000000002,
+   "at": 18.970000000000002,
    "volume": 0.22
   },
   {
    "file": "sfx/whoosh.wav",
-   "at": 22.890000000000004,
+   "at": 22.930000000000003,
    "volume": 0.22
   },
   {
@@ -1686,12 +1782,12 @@
   },
   {
    "file": "sfx/hit.wav",
-   "at": 36.906000000000006,
+   "at": 36.908,
    "volume": 0.25
   },
   {
    "file": "sfx/whoosh.wav",
-   "at": 39.330000000000005,
+   "at": 39.35,
    "volume": 0.22
   },
   {
@@ -1706,7 +1802,7 @@
   },
   {
    "file": "sfx/hit.wav",
-   "at": 47.664,
+   "at": 47.663,
    "volume": 0.35
   },
   {
@@ -1732,20 +1828,110 @@
   },
   {
    "file": "snd/sfx_571fff038e.wav",
-   "at": 8.32,
+   "at": 5.72,
+   "volume": 0.1,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 8.3,
    "volume": 0.12,
    "len": 3
   },
   {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 10.84,
+   "volume": 0.1,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 13.86,
+   "volume": 0.1,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_fe1eef757e.wav",
+   "at": 16.020000000000003,
+   "volume": 0.1,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 19.12,
+   "volume": 0.13,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 20.64,
+   "volume": 0.13,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 23.080000000000002,
+   "volume": 0.06,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 25.46,
+   "volume": 0.06,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 29.28,
+   "volume": 0.06,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 33.260000000000005,
+   "volume": 0.06,
+   "len": 3
+  },
+  {
    "file": "snd/sfx_77592039a4.wav",
-   "at": 36.906000000000006,
+   "at": 36.908,
    "volume": 0.14,
    "len": 2.5
   },
   {
    "file": "snd/sfx_571fff038e.wav",
+   "at": 39.5,
+   "volume": 0.06,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 45.14,
+   "volume": 0.06,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 51.04,
+   "volume": 0.06,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
    "at": 52.980000000000004,
    "volume": 0.12,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 55.64,
+   "volume": 0.06,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 60.660000000000004,
+   "volume": 0.06,
    "len": 3
   }
  ],
@@ -1753,7 +1939,26 @@
  "accent": "#FF3D8B",
  "keys": [],
  "palette": null,
- "ambience": [],
+ "ambience": [
+  {
+   "file": "snd/amb_4047aac6ac.wav",
+   "from": 0,
+   "to": 16.020000000000003,
+   "volume": 0.035
+  },
+  {
+   "file": "snd/amb_1fde59d7ec.wav",
+   "from": 16.020000000000003,
+   "to": 23.080000000000002,
+   "volume": 0.04
+  },
+  {
+   "file": "snd/amb_4047aac6ac.wav",
+   "from": 23.080000000000002,
+   "to": 63.524331000000004,
+   "volume": 0.03
+  }
+ ],
  "captionStyle": "word",
  "wide": false,
  "brand": true
