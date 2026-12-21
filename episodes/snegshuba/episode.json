@@ -1,0 +1,641 @@
+{
+ "title": "Сверху −30, а под снегом −5. Снег греет землю",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "winter wind light",
+   "from": 0,
+   "to": 15,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "снег",
+   "*греет* землю"
+  ],
+  "sub": "сверху −30, под снегом −5",
+  "fs": {
+   "world": "snegshuba",
+   "tod": "day",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "t": 3,
+   "therm": 1,
+   "tAir": -30,
+   "tSnow": -5,
+   "tPath": -22,
+   "frost": 1,
+   "deep": 1,
+   "pipe": 1,
+   "flow": 1,
+   "ice": 1,
+   "heat": 0,
+   "cold": 0,
+   "lens": 0
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Минус тридцать.",
+   "props": {
+    "world": "snegshuba",
+    "tod": "day",
+    "cont": false,
+    "orbit": "hook",
+    "therm": 1,
+    "tAir": -30,
+    "tSnow": -5,
+    "tPath": -22,
+    "frost": 1,
+    "deep": 1,
+    "pipe": 1,
+    "flow": 1,
+    "ice": 1,
+    "heat": 0,
+    "cold": 0,
+    "lens": 0,
+    "hook": {
+     "lines": [
+      "СВЕРХУ *−30*",
+      "ПОД СНЕГОМ *−5*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 100
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А земля под этим сугробом — не холоднее минус пяти.",
+   "props": {
+    "world": "snegshuba",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "cover",
+     "cutHi"
+    ],
+    "therm": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "tAir": -30,
+    "tSnow": [
+     -30,
+     -5,
+     0.35,
+     0.95
+    ],
+    "tPath": -30,
+    "frost": 0,
+    "deep": 0,
+    "pipe": 0,
+    "flow": 0,
+    "ice": 0,
+    "heat": 0,
+    "cold": 0,
+    "lens": 0,
+    "tags": [
+     {
+      "s": "сугроб",
+      "t": "snow",
+      "dx": -150,
+      "dy": -230,
+      "at": 0.05,
+      "end": 0.5
+     },
+     {
+      "s": "земля",
+      "t": "ground",
+      "dx": -170,
+      "dy": 230,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "banner": "сверху −30 °C",
+    "bannerAt": 0.05,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Рядом расчищенная дорожка. Под ней — почти как в воздухе.",
+   "props": {
+    "world": "snegshuba",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "cutHi",
+     "path"
+    ],
+    "therm": 1,
+    "tAir": -30,
+    "tSnow": -5,
+    "tPath": [
+     -5,
+     -22,
+     0.4,
+     0.9
+    ],
+    "frost": 0,
+    "deep": 0,
+    "pipe": 0,
+    "flow": 0,
+    "ice": 0,
+    "heat": 0,
+    "cold": 0,
+    "lens": 0,
+    "tags": [
+     {
+      "s": "дорожка",
+      "t": "path",
+      "dx": 170,
+      "dy": -230,
+      "at": 0.05,
+      "end": 0.6
+     }
+    ],
+    "banner": "под снегом −5, под дорожкой −22",
+    "bannerAt": 0.55,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Выходит, снег греет? Он же сам ледяной!",
+   "props": {
+    "world": "snegshuba",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "path",
+     "cutHi"
+    ],
+    "therm": 1,
+    "tAir": -30,
+    "tSnow": -5,
+    "tPath": -22,
+    "frost": 0,
+    "deep": 0,
+    "pipe": 0,
+    "flow": 0,
+    "ice": 0,
+    "heat": 0,
+    "cold": [
+     0,
+     1,
+     0.15,
+     0.8
+    ],
+    "lens": 0,
+    "banner": "снег греет?",
+    "bannerAt": 0.3,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Секрет: свежий снег — это примерно на девяносто процентов воздух.",
+   "props": {
+    "world": "snegshuba",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "cutHi",
+     "lens"
+    ],
+    "therm": 1,
+    "tAir": -30,
+    "tSnow": -5,
+    "tPath": -22,
+    "frost": 0,
+    "deep": 0,
+    "pipe": 0,
+    "flow": 0,
+    "ice": 0,
+    "heat": 0,
+    "cold": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "lens": [
+     0,
+     1,
+     0.35,
+     0.7
+    ],
+    "post": {
+     "dof": 1.5
+    },
+    "banner": "свежий снег — около 90 % воздуха",
+    "bannerAt": 0.6,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Воздух, запертый между снежинками, почти не пропускает тепло.",
+   "props": {
+    "world": "snegshuba",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "lens",
+     "cutHi"
+    ],
+    "therm": 1,
+    "tAir": -30,
+    "tSnow": -5,
+    "tPath": -22,
+    "frost": 0,
+    "deep": 0,
+    "pipe": 0,
+    "flow": 0,
+    "ice": 0,
+    "heat": 0,
+    "cold": 0,
+    "lens": [
+     1,
+     0,
+     0.55,
+     0.9
+    ],
+    "banner": "воздух почти не проводит тепло",
+    "bannerAt": 0.2,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А снизу земля тёплая: в глубине до весны хранится тепло лета.",
+   "props": {
+    "world": "snegshuba",
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": false,
+    "orbit": "mid",
+    "therm": 1,
+    "tAir": -30,
+    "tSnow": -5,
+    "tPath": -22,
+    "frost": 0,
+    "deep": 0,
+    "pipe": 0,
+    "flow": 0,
+    "ice": 0,
+    "heat": [
+     0,
+     1,
+     0.25,
+     0.85
+    ],
+    "cold": 0,
+    "lens": 0,
+    "tags": [
+     {
+      "s": "тепло лета",
+      "t": "deepWarm",
+      "dx": 170,
+      "dy": 200,
+      "at": 0.55,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сугроб, как шуба, держит это тепло у земли.",
+   "props": {
+    "world": "snegshuba",
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "cutHi",
+     "deep"
+    ],
+    "therm": 1,
+    "tAir": -30,
+    "tSnow": -5,
+    "tPath": -22,
+    "frost": 0,
+    "deep": 0,
+    "pipe": 0,
+    "flow": 0,
+    "ice": 0,
+    "heat": 1,
+    "cold": 0,
+    "lens": 0,
+    "tags": [
+     {
+      "s": "шуба",
+      "t": "snow",
+      "dx": -160,
+      "dy": -230,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "banner": "снег — шуба для земли",
+    "bannerAt": 0.35,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Над дорожкой шубы нет. Тепло уходит, и мороз ползёт вниз.",
+   "props": {
+    "world": "snegshuba",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "deep",
+     "deep"
+    ],
+    "therm": 1,
+    "tAir": -30,
+    "tSnow": -5,
+    "tPath": -22,
+    "frost": [
+     0,
+     1,
+     0.05,
+     0.35
+    ],
+    "deep": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "pipe": 0,
+    "flow": 0,
+    "ice": 0,
+    "heat": 1,
+    "cold": 0,
+    "lens": 0,
+    "tags": [
+     {
+      "s": "мёрзлая земля",
+      "t": "frost",
+      "dx": -160,
+      "dy": 230,
+      "at": 0.3,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Под сугробом земля промерзает примерно на полметра, под дорожкой — больше чем на метр.",
+   "props": {
+    "world": "snegshuba",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "deep",
+     "low"
+    ],
+    "therm": 1,
+    "tAir": -30,
+    "tSnow": -5,
+    "tPath": -22,
+    "frost": 1,
+    "deep": 1,
+    "pipe": 0,
+    "flow": 0,
+    "ice": 0,
+    "heat": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "cold": 0,
+    "lens": 0,
+    "tags": [
+     {
+      "s": "0,5 м",
+      "t": "frost",
+      "dx": -150,
+      "dy": -200,
+      "at": 0.1,
+      "end": 1
+     },
+     {
+      "s": "больше 1 м",
+      "t": "frostPath",
+      "dx": 160,
+      "dy": 200,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "banner": "промерзание: 0,5 м под снегом, больше 1 м под дорожкой",
+    "bannerAt": 0.4,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А теперь водопровод на глубине метра.",
+   "props": {
+    "world": "snegshuba",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "low",
+     "deep"
+    ],
+    "therm": 1,
+    "tAir": -30,
+    "tSnow": -5,
+    "tPath": -22,
+    "frost": 1,
+    "deep": 1,
+    "pipe": [
+     0,
+     1,
+     0.05,
+     0.75
+    ],
+    "flow": [
+     0,
+     1,
+     0.5,
+     0.9
+    ],
+    "ice": 0,
+    "heat": 0,
+    "cold": 0,
+    "lens": 0,
+    "tags": [
+     {
+      "s": "водопровод",
+      "t": "pipe",
+      "dx": -160,
+      "dy": 230,
+      "at": 0.4,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Под сугробом вода течёт. Под дорожкой — замёрзла.",
+   "props": {
+    "world": "snegshuba",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "deep",
+     "pipeL"
+    ],
+    "therm": 1,
+    "tAir": -30,
+    "tSnow": -5,
+    "tPath": -22,
+    "frost": 1,
+    "deep": 1,
+    "pipe": 1,
+    "flow": 1,
+    "ice": [
+     0,
+     1,
+     0.5,
+     0.85
+    ],
+    "heat": 0,
+    "cold": 0,
+    "lens": 0,
+    "tags": [
+     {
+      "s": "лёд",
+      "t": "ice",
+      "dx": 160,
+      "dy": -220,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "hit",
+      "at": 0.72,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому снег над трубой не чистят, а на клумбы его ещё и накидывают.",
+   "props": {
+    "world": "snegshuba",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "pipeL",
+     "bed"
+    ],
+    "therm": 1,
+    "tAir": -30,
+    "tSnow": -5,
+    "tPath": -22,
+    "frost": 1,
+    "deep": 1,
+    "pipe": 1,
+    "flow": 1,
+    "ice": 1,
+    "heat": 0,
+    "cold": 0,
+    "lens": 0,
+    "tags": [
+     {
+      "s": "клумба",
+      "t": "bed",
+      "dx": -160,
+      "dy": -230,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "banner": "снег над трубой не чистят",
+    "bannerAt": 0.15,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы — чистите двор до земли или оставляете снегу его шубу?",
+   "props": {
+    "world": "snegshuba",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "bed",
+     "ask"
+    ],
+    "therm": 1,
+    "tAir": -30,
+    "tSnow": -5,
+    "tPath": -22,
+    "frost": 1,
+    "deep": 1,
+    "pipe": 1,
+    "flow": 1,
+    "ice": 1,
+    "heat": 0,
+    "cold": 0,
+    "lens": 0,
+    "banner": "чистить до земли или оставить шубу?",
+    "bannerAt": 0.2,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. Сверху минус тридцать — а под снегом почти тепло.",
+   "props": {
+    "world": "snegshuba",
+    "tod": [
+     "golden",
+     "day"
+    ],
+    "cont": false,
+    "orbit": "fin",
+    "therm": 1,
+    "tAir": -30,
+    "tSnow": -5,
+    "tPath": -22,
+    "frost": 1,
+    "deep": 1,
+    "pipe": 1,
+    "flow": 1,
+    "ice": 1,
+    "heat": 0,
+    "cold": 0,
+    "lens": 0
+   }
+  }
+ ]
+}
