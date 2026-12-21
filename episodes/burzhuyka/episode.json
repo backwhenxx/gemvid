@@ -1,0 +1,568 @@
+{
+ "title": "Буржуйка греет дачу за полчаса — и остывает за час",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "cold winter wind",
+   "from": 0,
+   "to": 10,
+   "volume": 0.02
+  },
+  {
+   "q": "wood stove fire crackling",
+   "from": 0,
+   "to": 3,
+   "volume": 0.03
+  },
+  {
+   "q": "wood stove fire crackling",
+   "from": 6,
+   "to": 10,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "ЗА 30 МИНУТ",
+   "*и остывает*"
+  ],
+  "sub": "как устроена буржуйка",
+  "fs": {
+   "world": "burzhuyka",
+   "tod": "golden",
+   "post": {
+    "bloom": 0.2
+   },
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "fire": 1,
+   "heat": 0.9,
+   "kir": 1,
+   "tRoom": 22,
+   "warm": 1,
+   "air": 1,
+   "t": 3,
+   "cut": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Печь из бочки нагреет дачу за полчаса. Кирпичная — часа за три.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "c1",
+     "c1b"
+    ],
+    "fire": 1,
+    "heat": [
+     0,
+     0.3
+    ],
+    "tRoom": [
+     -8,
+     14
+    ],
+    "air": [
+     0,
+     1,
+     0.1,
+     0.6
+    ],
+    "warm": [
+     0.15,
+     0.7
+    ],
+    "kir": 1,
+    "kfire": 1,
+    "khot": [
+     0,
+     0.12
+    ],
+    "tags": [
+     {
+      "s": "30 минут",
+      "t": "stove",
+      "dx": -150,
+      "dy": -260,
+      "at": 0.05,
+      "end": 1
+     },
+     {
+      "s": "3 часа",
+      "t": "kir",
+      "dx": 130,
+      "dy": -300,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "world": "burzhuyka",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "cut": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это буржуйка: железная бочка, дверца и труба. Стенка — три миллиметра.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "c1b",
+     "stove"
+    ],
+    "fire": 1,
+    "heat": 0.3,
+    "tRoom": 14,
+    "air": 1,
+    "warm": 0.7,
+    "kir": 1,
+    "kfire": 1,
+    "khot": 0.12,
+    "tags": [
+     {
+      "s": "буржуйка",
+      "t": "stove",
+      "dx": 150,
+      "dy": -280,
+      "at": 0.05,
+      "end": 0.35
+     },
+     {
+      "s": "дверца",
+      "t": "door",
+      "dx": 160,
+      "dy": 200,
+      "at": 0.38,
+      "end": 0.65
+     },
+     {
+      "s": "труба",
+      "t": "flue",
+      "dx": 170,
+      "dy": -150,
+      "at": 0.55,
+      "end": 0.8
+     }
+    ],
+    "banner": "стенка 3 мм",
+    "bannerAt": 0.78,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "burzhuyka",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "cut": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Огонь раскаляет железо за минуты. Оно краснеет — это больше пятисот градусов, — и жар бьёт по всей комнате.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "stove",
+     "dial"
+    ],
+    "fire": 1,
+    "heat": [
+     0.3,
+     1,
+     0,
+     0.5
+    ],
+    "tRoom": [
+     14,
+     24,
+     0.4,
+     1
+    ],
+    "air": 1,
+    "warm": [
+     0.7,
+     1
+    ],
+    "kir": 1,
+    "kfire": 1,
+    "khot": 0.12,
+    "banner": "больше 500 °C",
+    "bannerAt": 0.3,
+    "bannerEnd": 0.75,
+    "bannerY": 250,
+    "world": "burzhuyka",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "cut": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но дрова прогорели — и через час снова холодно.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "dial",
+     "midStart"
+    ],
+    "fire": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "heat": [
+     1,
+     0,
+     0.1,
+     0.9
+    ],
+    "tRoom": [
+     24,
+     2,
+     0.15,
+     0.9
+    ],
+    "air": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "warm": [
+     1,
+     0.1
+    ],
+    "kir": 1,
+    "kfire": [
+     1,
+     0.6
+    ],
+    "khot": [
+     0.12,
+     0.3
+    ],
+    "banner": "через час",
+    "bannerAt": 0.35,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "burzhuyka",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "cut": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Почему? Буржуйка весит килограммов сорок, кирпичная печь — около тонны.",
+   "props": {
+    "cont": true,
+    "orbit": "mid",
+    "fire": 0,
+    "heat": 0,
+    "tRoom": 2,
+    "air": 0,
+    "warm": 0.1,
+    "kir": 1,
+    "kfire": 0.6,
+    "khot": [
+     0.3,
+     0.7
+    ],
+    "tags": [
+     {
+      "s": "40 кг",
+      "t": "stove",
+      "dx": -140,
+      "dy": -280,
+      "at": 0.25,
+      "end": 1
+     },
+     {
+      "s": "около тонны",
+      "t": "kir",
+      "dx": 130,
+      "dy": -300,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "world": "burzhuyka",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "cut": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Она копит раз в десять больше тепла и отдаёт его до суток.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "midEnd",
+     "kir"
+    ],
+    "fire": 0,
+    "heat": 0,
+    "tRoom": [
+     2,
+     9
+    ],
+    "air": 0,
+    "warm": [
+     0.1,
+     0.45
+    ],
+    "kir": 1,
+    "kfire": [
+     0.6,
+     0.2
+    ],
+    "khot": [
+     0.7,
+     1
+    ],
+    "tags": [
+     {
+      "s": "тепла ×10",
+      "t": "kir",
+      "dx": -170,
+      "dy": -320,
+      "at": 0.1,
+      "end": 1
+     }
+    ],
+    "banner": "тепло до суток",
+    "bannerAt": 0.55,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "burzhuyka",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "cut": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дачники хитрят. Обкладывают бочку кирпичом — экран копит жар и греет ещё несколько часов после топки.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "kir",
+     "screen"
+    ],
+    "fire": [
+     0,
+     1,
+     0.05,
+     0.3
+    ],
+    "heat": [
+     0,
+     0.9,
+     0.1,
+     0.6
+    ],
+    "brick": [
+     0,
+     1,
+     0.12,
+     0.6
+    ],
+    "bhot": [
+     0,
+     1,
+     0.55,
+     1
+    ],
+    "tRoom": [
+     9,
+     20,
+     0.3,
+     1
+    ],
+    "air": [
+     0,
+     1,
+     0.4,
+     0.8
+    ],
+    "warm": [
+     0.45,
+     1
+    ],
+    "kir": 1,
+    "kfire": 0.2,
+    "khot": [
+     1,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "кирпичный экран",
+      "t": "screen",
+      "dx": 150,
+      "dy": -300,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "banner": "+ несколько часов тепла",
+    "bannerAt": 0.72,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "burzhuyka",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "cut": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А трубу тянут через всю комнату: дым отдаёт тепло ей, а не небу.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "screen",
+     "pipe2"
+    ],
+    "fire": 1,
+    "heat": 0.9,
+    "brick": 1,
+    "bhot": 1,
+    "tRoom": [
+     20,
+     24
+    ],
+    "air": [
+     1,
+     0.4
+    ],
+    "warm": 1,
+    "kir": 1,
+    "kfire": 0.2,
+    "khot": 0.6,
+    "pipe": [
+     0,
+     1,
+     0.05,
+     0.6
+    ],
+    "pipeHot": [
+     0,
+     1,
+     0.4,
+     0.9
+    ],
+    "parr": [
+     0,
+     1,
+     0.6,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "труба через комнату",
+      "t": "pipe",
+      "dx": -60,
+      "dy": -260,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "world": "burzhuyka",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "cut": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так грелись в Гражданскую войну — тогда печку и прозвали буржуйкой.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "ext",
+     "finStart"
+    ],
+    "fire": 1,
+    "heat": 0.9,
+    "brick": 1,
+    "bhot": 1,
+    "tRoom": 24,
+    "air": 0.4,
+    "warm": 1,
+    "kir": 1,
+    "kfire": 0.2,
+    "khot": 0.6,
+    "pipe": 1,
+    "pipeHot": 1,
+    "parr": 1,
+    "banner": "Гражданская война",
+    "bannerAt": 0.1,
+    "bannerEnd": 0.95,
+    "bannerY": 250,
+    "world": "burzhuyka",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "cut": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Январь, минус двадцать пять. Что ставите на даче: буржуйку, кирпичную печь или обогреватель? Подпишись.",
+   "props": {
+    "cont": true,
+    "orbit": "fin",
+    "fire": 1,
+    "heat": 0.9,
+    "brick": 1,
+    "bhot": 1,
+    "tRoom": 24,
+    "air": 0.4,
+    "warm": 1,
+    "kir": 1,
+    "kfire": 0.2,
+    "khot": 0.6,
+    "pipe": 1,
+    "pipeHot": 1,
+    "parr": 1,
+    "banner": "буржуйка, печь или обогреватель?",
+    "bannerAt": 0.3,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "burzhuyka",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    },
+    "cut": 1
+   }
+  }
+ ]
+}
