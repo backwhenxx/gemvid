@@ -1,0 +1,962 @@
+{
+ "title": "Остров больше Петербурга сделали случайно. Топ-5",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "ocean waves gentle",
+   "from": 0,
+   "to": 38,
+   "volume": 0.03
+  },
+  {
+   "q": "cold winter wind",
+   "from": 38,
+   "to": 47,
+   "volume": 0.03
+  },
+  {
+   "q": "river water flowing",
+   "from": 47,
+   "to": 66,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "Остров",
+   "*случайно*"
+  ],
+  "sub": "Топ-5 рукотворных островов",
+  "fs": {
+   "world": "ostrova",
+   "tod": "day",
+   "post": {
+    "bloom": 0.15
+   },
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "pl": 1,
+   "hit": 1,
+   "hot": 0,
+   "dam": 1,
+   "w": 1,
+   "spb": 0,
+   "wood": 1,
+   "water": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот остров больше Петербурга.",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 1,
+    "hit": 1,
+    "hot": 0,
+    "dam": 1,
+    "w": [
+     0.45,
+     0.85
+    ],
+    "spb": [
+     0,
+     1,
+     0.3,
+     0.75
+    ],
+    "wood": 1,
+    "water": 1,
+    "tags": [
+     {
+      "s": "площадь Петербурга",
+      "t": "spb",
+      "dx": -40,
+      "dy": 230,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "river water flowing",
+      "at": 0.0,
+      "len": 2.5,
+      "volume": 0.1
+     }
+    ],
+    "cont": false,
+    "cam": [
+     "h1",
+     "h2"
+    ],
+    "banner": "2020 км²",
+    "bannerAt": 0.02,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И сделали его случайно.",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 1,
+    "hit": 1,
+    "hot": 0,
+    "dam": 1,
+    "w": [
+     0.85,
+     1
+    ],
+    "spb": [
+     1,
+     0,
+     0.55,
+     0.95
+    ],
+    "wood": 1,
+    "water": 1,
+    "cont": true,
+    "cam": [
+     "h2",
+     "hs"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пять рукотворных островов",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 5,
+    "palm": [
+     0.25,
+     1
+    ],
+    "town": 0,
+    "jet": 1,
+    "cont": false,
+    "cam": [
+     "p1",
+     "p1b"
+    ],
+    "banner": "топ-5\nрукотворных островов",
+    "bannerAt": 0.02,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "— и пять способов.",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 2,
+    "dike": 1,
+    "dry": [
+     0.1,
+     0.8
+    ],
+    "green": 0,
+    "cont": false,
+    "cam": [
+     "f1b",
+     "f1"
+    ],
+    "banner": "5 способов",
+    "bannerAt": 0.02,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пятое. Пальма в Дубае:",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 5,
+    "palm": [
+     0,
+     0.45
+    ],
+    "town": 0,
+    "jet": 1,
+    "cont": false,
+    "cam": [
+     "p1",
+     "p2"
+    ],
+    "rank": 5,
+    "rankTitle": "Палм-Джумейра, Дубай",
+    "rankAt": 0.03,
+    "rankOut": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "песок брали со дна моря и распыляли по спутнику.",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 5,
+    "palm": [
+     0.45,
+     0.95
+    ],
+    "town": 0,
+    "jet": 1,
+    "tags": [
+     {
+      "s": "песок со дна моря",
+      "t": "sand",
+      "dx": -150,
+      "dy": -190,
+      "at": 0.12,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water spray hose",
+      "at": 0.1,
+      "len": 3,
+      "volume": 0.1
+     }
+    ],
+    "cont": false,
+    "cam": [
+     "ps",
+     "ps2"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Песок пустыни не годится — слишком гладкий.",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 5,
+    "palm": [
+     0.95,
+     1
+    ],
+    "town": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "jet": 1,
+    "tags": [
+     {
+      "s": "песок пустыни — не держит",
+      "t": "shore",
+      "dx": -60,
+      "dy": -200,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "cam": [
+     "ps2",
+     "p1"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Четвёртое. Аэропорт Кансай.",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 4,
+    "sink": 0,
+    "fly": [
+     0.1,
+     0.72
+    ],
+    "sounds": [
+     {
+      "q": "airplane landing",
+      "at": 0.2,
+      "len": 2.5,
+      "volume": 0.1
+     }
+    ],
+    "cont": false,
+    "cam": [
+     "k4a",
+     "k4b"
+    ],
+    "rank": 4,
+    "rankTitle": "Аэропорт Кансай, Япония",
+    "rankAt": 0.03,
+    "rankOut": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "С начала стройки остров просел на тринадцать метров.",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 4,
+    "sink": [
+     0,
+     1,
+     0.1,
+     0.85
+    ],
+    "fly": [
+     0.72,
+     1
+    ],
+    "tags": [
+     {
+      "s": "мягкая глина",
+      "t": "clay",
+      "dx": -60,
+      "dy": 150,
+      "at": 0.1,
+      "end": 0.5
+     },
+     {
+      "s": "минус 13 м",
+      "t": "drop",
+      "dx": -30,
+      "dy": -260,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "cam": [
+     "k4b",
+     "k4c"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Третье. Джуронг, Сингапур:",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 3,
+    "merge": 0,
+    "tanks": 0,
+    "cont": false,
+    "cam": [
+     "j1",
+     "j2"
+    ],
+    "rank": 3,
+    "rankTitle": "Джуронг, Сингапур",
+    "rankAt": 0.03,
+    "rankOut": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "семь островов слепили в один.",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 3,
+    "merge": [
+     0,
+     1,
+     0,
+     0.7
+    ],
+    "tanks": [
+     0,
+     1,
+     0.5,
+     1
+    ],
+    "tags": [
+     {
+      "s": "32 км²",
+      "t": "tank",
+      "dx": 60,
+      "dy": -240,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "excavator working",
+      "at": 0.1,
+      "len": 2,
+      "volume": 0.08
+     }
+    ],
+    "cont": true,
+    "cam": [
+     "j2",
+     "j3"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Второе. Нидерланды, Флевополдер.",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 2,
+    "dike": [
+     0,
+     1,
+     0.1,
+     0.95
+    ],
+    "dry": 0,
+    "green": 0,
+    "cont": false,
+    "cam": [
+     "f1",
+     "f2"
+    ],
+    "rank": 2,
+    "rankTitle": "Флевополдер, Нидерланды",
+    "rankAt": 0.03,
+    "rankOut": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тут ничего не насыпали: море обнесли дамбой",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 2,
+    "dike": 1,
+    "dry": [
+     0,
+     0.4,
+     0.35,
+     1
+    ],
+    "green": 0,
+    "tags": [
+     {
+      "s": "насосы",
+      "t": "pump",
+      "dx": -120,
+      "dy": -190,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water pump running",
+      "at": 0.3,
+      "len": 2.5,
+      "volume": 0.1
+     }
+    ],
+    "cont": true,
+    "cam": [
+     "f2",
+     "f3"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "— и выкачали.",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 2,
+    "dike": 1,
+    "dry": [
+     0.4,
+     1
+    ],
+    "green": 0,
+    "cont": true,
+    "cam": [
+     "f3",
+     "f4"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Теперь на бывшем дне живут триста тысяч человек.",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 2,
+    "dike": 1,
+    "dry": 1,
+    "green": [
+     0,
+     1,
+     0,
+     0.7
+    ],
+    "tags": [
+     {
+      "s": "ниже уровня моря",
+      "t": "town",
+      "dx": 60,
+      "dy": -260,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "cam": [
+     "f4",
+     "f5"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И первое. Двести миллионов лет назад",
+   "props": {
+    "world": "ostrova",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 1,
+    "hit": [
+     0.15,
+     0.3
+    ],
+    "hot": 0,
+    "dam": 0,
+    "w": 0,
+    "spb": 0,
+    "wood": 0,
+    "water": 0,
+    "cont": false,
+    "cam": [
+     "c0",
+     "c0b"
+    ],
+    "rank": 1,
+    "rankTitle": "Рене-Левассёр, Канада",
+    "rankAt": 0.03,
+    "rankOut": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "в Канаду врезался астероид.",
+   "props": {
+    "world": "ostrova",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 1,
+    "hit": [
+     0.3,
+     1,
+     0,
+     0.95
+    ],
+    "hot": [
+     0,
+     1,
+     0.3,
+     0.7
+    ],
+    "dam": 0,
+    "w": 0,
+    "spb": 0,
+    "wood": 0,
+    "water": 0,
+    "sfx": [
+     {
+      "file": "hit",
+      "at": 0.25,
+      "volume": 0.6
+     }
+    ],
+    "cont": true,
+    "cam": [
+     "c0b",
+     "c1"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В середине кратера осталась гора.",
+   "props": {
+    "world": "ostrova",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 1,
+    "hit": 1,
+    "hot": [
+     1,
+     0
+    ],
+    "dam": 0,
+    "w": 0,
+    "spb": 0,
+    "wood": 0,
+    "water": 0,
+    "tags": [
+     {
+      "s": "гора в центре",
+      "t": "peak",
+      "dx": 90,
+      "dy": -170,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "cam": [
+     "c1",
+     "m1"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Потом реку перекрыли плотиной",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 1,
+    "hit": 1,
+    "hot": 0,
+    "dam": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "w": 0,
+    "spb": 0,
+    "wood": 1,
+    "water": 1,
+    "tags": [
+     {
+      "s": "плотина 214 м",
+      "t": "dam",
+      "dx": -60,
+      "dy": -230,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "cont": false,
+    "cam": [
+     "d0",
+     "d1"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "— ради электричества.",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 1,
+    "hit": 1,
+    "hot": 0,
+    "dam": 1,
+    "w": [
+     0,
+     0.3
+    ],
+    "spb": 0,
+    "wood": 1,
+    "water": 1,
+    "cont": true,
+    "cam": [
+     "d1",
+     "d2"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода поднялась, обошла гору кругом",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 1,
+    "hit": 1,
+    "hot": 0,
+    "dam": 1,
+    "w": [
+     0.1,
+     0.72
+    ],
+    "spb": 0,
+    "wood": 1,
+    "water": 1,
+    "tags": [
+     {
+      "s": "вода растёт",
+      "t": "lakeE",
+      "dx": -40,
+      "dy": 260,
+      "at": 0.15,
+      "end": 0.8
+     }
+    ],
+    "sounds": [
+     {
+      "q": "river water flowing",
+      "at": 0.0,
+      "len": 3,
+      "volume": 0.12
+     }
+    ],
+    "cont": false,
+    "cam": [
+     "w1",
+     "w2"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "— и замкнула кольцо.",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 1,
+    "hit": 1,
+    "hot": 0,
+    "dam": 1,
+    "w": [
+     0.72,
+     1,
+     0,
+     0.7
+    ],
+    "spb": 0,
+    "wood": 1,
+    "water": 1,
+    "tags": [
+     {
+      "s": "кольцо замкнулось",
+      "t": "close",
+      "dx": 60,
+      "dy": -120,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "cam": [
+     "w2",
+     "k1"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Две тысячи квадратных километров!",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 1,
+    "hit": 1,
+    "hot": 0,
+    "dam": 1,
+    "w": 1,
+    "spb": 0,
+    "wood": 1,
+    "water": 1,
+    "cont": true,
+    "cam": [
+     "k1",
+     "k2"
+    ],
+    "banner": "2020 км²",
+    "bannerAt": 0.05,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Остров больше озера, в котором стоит.",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 1,
+    "hit": 1,
+    "hot": 0,
+    "dam": 1,
+    "w": 1,
+    "spb": 0,
+    "wood": 1,
+    "water": 1,
+    "tags": [
+     {
+      "s": "остров 2020 км²",
+      "t": "isl",
+      "dx": -60,
+      "dy": -300,
+      "at": 0.1,
+      "end": 1
+     },
+     {
+      "s": "озеро 1942 км²",
+      "t": "lake",
+      "dx": -60,
+      "dy": 250,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "cam": [
+     "k2",
+     "q1"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так это честный рекорд — или острову просто повезло?",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 1,
+    "hit": 1,
+    "hot": 0,
+    "dam": 1,
+    "w": 1,
+    "spb": 0,
+    "wood": 1,
+    "water": 1,
+    "cont": true,
+    "cam": [
+     "q1",
+     "q2"
+    ],
+    "banner": "честный рекорд\nили повезло?",
+    "bannerAt": 0.08,
+    "bannerEnd": 1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пишите. Подписывайтесь.",
+   "props": {
+    "world": "ostrova",
+    "tod": "day",
+    "post": {
+     "bloom": 0.15
+    },
+    "pl": 1,
+    "hit": 1,
+    "hot": 0,
+    "dam": 1,
+    "w": 1,
+    "spb": 0,
+    "wood": 1,
+    "water": 1,
+    "cont": true,
+    "cam": [
+     "q2",
+     "h1"
+    ]
+   }
+  }
+ ]
+}
