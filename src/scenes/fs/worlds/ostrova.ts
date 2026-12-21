@@ -50,8 +50,8 @@ export const CAMS = {
   p1: {pos: [34, 110, 120], look: [0, 0, -6], fov: 50}, p2: {pos: [16, 120, 108], look: [0, 0, -8], fov: 50}, ps: {pos: [4, 16, 48], look: [29, 3, 7], fov: 50}, ps2: {pos: [4, 24, 54], look: [25, 2, 4], fov: 50},
   k4a: {pos: [38, 36, 100], look: [0, 1, -8], fov: 50}, k4b: {pos: [22, 16, 100], look: [2, 2, -4], fov: 50}, k4c: {pos: [28, 12, 80], look: [7, 1, -2], fov: 50},
   j1: {pos: [36, 86, 104], look: [0, 0, -2], fov: 50}, j2: {pos: [18, 90, 100], look: [0, 0, -2], fov: 50}, j3: {pos: [-18, 66, 92], look: [0, 0, -2], fov: 50},
-  f1: {pos: [50, 90, 110], look: [0, -1, 0], fov: 50}, f2: {pos: [36, 95, 108], look: [0, -1, 0], fov: 50}, f3: {pos: [58, 50, 90], look: [10, -1, 4], fov: 50}, f4: {pos: [10, 70, 105], look: [0, -2, 0], fov: 50}, f5: {pos: [-14, 44, 80], look: [0, -2, 0], fov: 50},
-  p1b: {pos: [30, 112, 117], look: [0, 0, -6], fov: 50}, f1b: {pos: [56, 88, 112], look: [0, -1, 0], fov: 50}, c0b: {pos: [76, 74, 186], look: [10, 28, 0], fov: 55}, d2: {pos: [-4, 34, 160], look: [2, 0, 84], fov: 50}, q2: {pos: [10, 150, 175], look: [0, 0, 8], fov: 55},
+  f1: {pos: [46, 76, 94], look: [0, -1, -4], fov: 50}, f2: {pos: [32, 80, 92], look: [0, -1, -4], fov: 50}, f3: {pos: [46, 46, 82], look: [8, -1, 0], fov: 50}, f4: {pos: [10, 62, 94], look: [0, -2, -3], fov: 50}, f5: {pos: [-14, 42, 76], look: [0, -2, -3], fov: 50},
+  p1b: {pos: [30, 112, 117], look: [0, 0, -6], fov: 50}, f1b: {pos: [50, 74, 96], look: [0, -1, -4], fov: 50}, c0b: {pos: [76, 74, 186], look: [10, 28, 0], fov: 55}, d2: {pos: [-4, 34, 160], look: [2, 0, 84], fov: 50}, q2: {pos: [10, 150, 175], look: [0, 0, 8], fov: 55},
   cover: {pos: [50, 140, 165], look: [0, 0, 0], fov: 52},
 };
 
@@ -139,6 +139,12 @@ export function build(scene, sky) {
   const gh = new THREE.Group(); P4.add(gh); for (let i = 0; i < 30; i++) box(1.1, 0.22, 0.22, 'yell', -27.5 + i * 1.9, 2.6, 0.35, {parent: gh, cast: false, mat: {emissive: 1, ei: 0.45}});
   const arr = []; for (const x of [-16, 0, 16]) { const g = new THREE.Group(); g.position.set(x, 0, 0.5); P4.add(g); box(0.7, 2.4, 0.3, 'red', 0, 1.6, 0, {parent: g, cast: false}); const c = add(new THREE.ConeGeometry(1.1, 1.5, 4), 'red', 0, -0.2, 0, {parent: g, rot: [Math.PI, 0, 0], cast: false}); c.scale.z = 0.35; arr.push(g); }
 
+  // материк на заднем плане: берег, деревья, дома (чтобы не было пустого моря)
+  const coast = (parent, z, role, tw, seed) => { const s = new THREE.Shape(); s.moveTo(-320, -z + 440); s.lineTo(-320, -z); for (let i = -40; i <= 40; i++) s.lineTo(i * 8, -z + 5 * Math.sin(i * 0.7 + seed) + 3 * Math.sin(i * 1.9)); s.lineTo(320, -z + 440); s.closePath(); const g = new THREE.ExtrudeGeometry(s, {depth: 1.4, bevelEnabled: false}); g.rotateX(-Math.PI / 2); add(g, role, 0, -0.3, 0, {parent, cast: false});
+    const r = rnd(seed + 60), A = [], B = [], H = []; for (let i = 0; i < 330; i++) { const x = (r() - 0.5) * 230, zz = z - 11 - r() * r() * 110; if (r() < 0.6) A.push([x, 1.0, zz, 1.2 + r() * 1.3, r() * 3]); else if (r() < tw) B.push([x, 1.05, zz, [2.6 + r() * 2, 5 + r() * 12, 2.6 + r() * 2], r()]); else H.push([x, 1.05, zz, 2 + r(), r() * 3]); }
+    inst(parent, crownG, 'leaf', A); inst(parent, wallG, 'white', H); inst(parent, roofG, 'tile', H); if (B.length) inst(parent, boxG, 'white', B, {material: towerM}); };
+  coast(PL[3], -52, 'grass', 0.75, 3); coast(PL[2], -56, 'grass', 0.08, 7);
+
   // ═════ №3 Джуронг
   const P3 = PL[3];
   sea(P3, (x, z) => { let f = 0; for (const [a, b, r] of ISL) f += Math.exp(-((x - a) ** 2 + (z - b) ** 2) / (r * r * 1.7)); return sm((f - 0.12) / 0.5) * 0.9; });
@@ -179,6 +185,7 @@ export function build(scene, sky) {
   { const [x, z] = out2(0.95); T.pump = [x, 4, z]; }
   const h2 = [], t2 = [], tl = []; { const r = rnd(21); for (const [cx, cz, n, R] of [[-20, 6, 46, 7], [14, -8, 26, 5], [2, 13, 18, 4], [22, 6, 16, 4]]) for (let i = 0; i < n; i++) { const a = r() * 6.28, d = R * Math.sqrt(r()), x = cx + d * Math.cos(a), z = cz + d * Math.sin(a) * 0.8; if (inR(x, z) > 0.88) continue; (r() < 0.75 ? h2 : t2).push([x, -3.97, z, 0.95 + r() * 0.4, r() < 0.5 ? 0 : 1.57, r()]); } for (const [x, z, h] of [[-22, 5, 6], [-19, 8, 4.5], [-17, 4, 5.2], [-24, 8, 3.6], [15, -9, 3.6]]) tl.push([x, -3.97, z, [1.5, h, 1.5], 0, 0.5]); }
   const hW = inst(P2, wallG, 'white', h2), hR = inst(P2, roofG, 'tile', h2), tI = inst(P2, crownG, 'leaf', t2), tlI = inst(P2, boxG, 'white', tl, {material: towerM});
+  const s2a = shipOf(P2, 12, 'hull'), s2b = shipOf(P2, 9, 'pipe');
   const mills = []; for (let i = 0; i < 7; i++) { const [x, z] = out2(1.5 + i * 0.27), g = new THREE.Group(); g.position.set(x * 0.88, -4, z * 0.88); P2.add(g); cyl(0.16, 0.32, 9.5, 'white', 0, 4.75, 0, {parent: g}); const h = new THREE.Group(); h.position.set(0, 9.5, 0.5); g.add(h); for (let b = 0; b < 3; b++) { const e = box(0.36, 4, 0.12, 'white', 2 * Math.sin(b * 2.094), 2 * Math.cos(b * 2.094), 0, {parent: h, r: 0.03}); e.rotation.z = -b * 2.094; } mills.push({g, h, i}); }
 
   // ═════ №1 Рене-Левассёр
@@ -240,7 +247,7 @@ export function build(scene, sky) {
     } else if (pn === 2) {
       const dk = nrm(q.dike), dy = nrm(q.dry), gn = nrm(q.green), on = dy > 0.02 && dy < 0.98;
       seg2.forEach((g, i) => { const u = sm((dk * 1.12 - ((i + 40) % 120) / 120) / 0.1); g.position.y = lerp(-6.5, 0, u); g.visible = u > 0.01; });
-      inW.position.y = lerp(0, -4.6, dy); inW.visible = dy < 0.995; upd2(gn);
+      s2a.position.set(-46 + ((t * 2) % 110), 0.1, 45); s2b.position.set(40 - ((t * 1.7) % 100), 0.1, -46); s2b.rotation.y = Math.PI; inW.position.y = lerp(0, -4.6, dy); inW.visible = dy < 0.995; upd2(gn);
       growInst(hW, gn); growInst(hR, gn); growInst(tI, gn); growInst(tlI, gn);
       pumps.forEach((p) => { p.g.visible = dk > 0.98; p.js.forEach((j) => { j.visible = on; }); });
       mills.forEach((m) => { const u = sm((gn * 1.6 - m.i * 0.1) / 0.5); m.g.scale.setScalar(Math.max(0.001, u)); m.g.visible = u > 0.01; m.h.rotation.z = -t * 1.1 + m.i; });
