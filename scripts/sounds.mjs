@@ -17,7 +17,14 @@ const hash = (s) => crypto.createHash('sha1').update(s).digest('hex').slice(0, 1
 
 const search = async (q, {minDur, maxDur}) => {
   const url = `${API}?q=${encodeURIComponent(q)}&license=cc0,pdm&page_size=20`;
-  const r = await fetch(url, {headers: {'User-Agent': UA}});
+  let r = await fetch(url, {headers: {'User-Agent': UA}});
+  // 429 — лимит запросов: ждём столько, сколько просит сервер (не дольше минуты), до 3 раз
+  for (let k = 0; r.status === 429 && k < 3; k++) {
+    const wait = Number(r.headers.get('retry-after')) || 20;
+    if (wait > 60) throw new Error(`Openverse 429, ждать ${wait} с`);
+    await new Promise((ok) => setTimeout(ok, wait * 1000));
+    r = await fetch(url, {headers: {'User-Agent': UA}});
+  }
   if (!r.ok) throw new Error(`Openverse ${r.status} на «${q}»`);
   const j = await r.json();
   const ok = (j.results ?? []).filter((x) => {

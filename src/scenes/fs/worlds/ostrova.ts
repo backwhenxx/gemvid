@@ -37,7 +37,7 @@ export const T = {
   shore: [0, 3, 44], peak: [-3, 24, -2], spb: [25, 21, 25], dam: [vx(DAMZ), 6, DAMZ], lakeW: [-48, -5, 4], lakeE: [48, -5, 4], close: [2, 2.4, -48],
   crater: [46, 6, 26], river: [vx(74), -5, 74], isl: [-12, 12, 18], lake: [47, 2.4, 12],
   palmTip: [-18, 1.5, -16], ship: [35, 3, 22], sand: [27, 7.5, 13], cres: [0, 1.4, -45], trunk: [0, 1.5, 12],
-  term: [-6, 6, -13], clay: [8, -12, 0.1], ghost: [22, 2.8, 0.4], runway: [14, 3.2, -4], drop: [12, 0.5, 0.4],
+  term: [-6, 6, -13], clay: [8, -12, 0.1], ghost: [22, 2.8, 0.4], runway: [14, 3.2, -4], drop: [12, 2.2, 0.4],
   jur: [-9, 3, -17], jgap: [-6, 1, -6], tank: [8, 4, -3],
   dike: [30, 2, 14], bed: [4, -3, 6], pump: [30, 4, 18], town: [-20, 1, 6], mill: [30, 5, -8],
 };
@@ -115,9 +115,9 @@ export function build(scene, sky) {
 
   // ═════ №4 Кансай: срез по z=0. 1 ед. ≈ 40 м, просадка показана крупнее
   const P4 = PL[4];
-  sea(P4, (x, z) => sm((5 - Math.max(Math.abs(x) - 26, Math.abs(z + 9) - 9)) / 5) * 0.6, 0);
+  sea(P4, (x, z) => sm((5 - Math.max(Math.abs(x) - 26, Math.abs(z + 9) - 9)) / 5) * 0.6, -0.3);
   const isl4 = new THREE.Group(); P4.add(isl4);
-  box(52, 9.6, 17.9, 'fill', 0, -2.4, -9.1, {parent: isl4, r: 0.05}); box(52.6, 0.7, 18.2, 'conc', 0, 2.1, -9.1, {parent: isl4, r: 0.05});
+  box(52, 14, 17.9, 'fill', 0, -4.6, -9.1, {parent: isl4, r: 0.05}); box(52.6, 0.7, 18.2, 'conc', 0, 2.1, -9.1, {parent: isl4, r: 0.05});
   { const g = new THREE.Group(); isl4.add(g); g.position.y = 2.46;
     box(50, 0.12, 2.6, 'asphalt', 0, 0.08, -3.2, {parent: g, cast: false}); for (let i = -11; i <= 11; i++) box(1.2, 0.05, 0.16, 'white', i * 2.1, 0.2, -3.2, {parent: g, cast: false, r: 0.01});
     box(50, 0.1, 9, 'grass', 0, 0.06, -11, {parent: g, cast: false});
@@ -127,16 +127,16 @@ export function build(scene, sky) {
   const planeOf = (parent, s) => { const g = new THREE.Group(); g.scale.setScalar(s); parent.add(g); const b = new THREE.CapsuleGeometry(0.34, 4.2, 4, 10); b.rotateZ(Math.PI / 2); add(b, 'white', 0, 0.75, 0, {parent: g, mat: {smooth: true}}); const w = new THREE.Shape(); w.moveTo(0.7, 0); w.lineTo(-0.9, 2.7); w.lineTo(-1.4, 2.7); w.lineTo(-0.6, 0); w.lineTo(-1.4, -2.7); w.lineTo(-0.9, -2.7); w.closePath(); const wg = new THREE.ExtrudeGeometry(w, {depth: 0.1, bevelEnabled: false}); wg.rotateX(-Math.PI / 2); add(wg, 'white', 0.3, 0.6, 0, {parent: g}); add(wg.clone().scale(0.42, 1, 0.42), 'white', -1.9, 0.85, 0, {parent: g}); const f = new THREE.Shape(); f.moveTo(0, 0); f.lineTo(-1, 0); f.lineTo(-1.1, 1.3); f.lineTo(-0.7, 1.3); f.closePath(); add(new THREE.ExtrudeGeometry(f, {depth: 0.1, bevelEnabled: false}), 'pipe', -1.6, 0.95, -0.05, {parent: g}); for (const e of [-1, 1]) cyl(0.17, 0.17, 0.7, 'metal', 0.2, 0.42, e * 1.1, {parent: g, rot: [0, 0, Math.PI / 2]}); return g; };
   for (let i = 0; i < 5; i++) { const p = planeOf(isl4, 0.72); p.position.set(-14 + i * 6.6, 2.55, -7.2); p.rotation.y = Math.PI / 2; }
   const jetP = planeOf(P4, 1.1);
-  box(120, 0.5, 1.6, 'conc', 86, 3.2, -12, {parent: P4}); for (let i = 0; i < 15; i++) box(0.7, 6, 1.2, 'conc', 30 + i * 7, 0.2, -12, {parent: P4});
+  box(120, 0.5, 1.6, 'conc', 86, 4.6, -12, {parent: P4}); for (let i = 0; i < 15; i++) box(0.7, 8, 1.2, 'conc', 30 + i * 7, 0.6, -12, {parent: P4});
   const wfM = new THREE.MeshStandardMaterial({color: '#4f9fc8', transparent: true, opacity: 0.62, depthWrite: false, roughness: 0.5});
   for (const s of [-1, 1]) { const m = new THREE.Mesh(new THREE.PlaneGeometry(220, 7), wfM); m.position.set(s * 136, -3.5, 0.06); m.renderOrder = 5; P4.add(m); }
-  { const bk = new THREE.Mesh(new THREE.PlaneGeometry(520, 8), M('clayS', {smooth: true})); bk.position.set(0, -4, -18.6); P4.add(bk); const fl = new THREE.Mesh(new THREE.PlaneGeometry(520, 19).rotateX(-Math.PI / 2), M('clayS', {smooth: true})); fl.position.set(0, -7.1, -9.4); P4.add(fl); }
+  { const bk = new THREE.Mesh(new THREE.PlaneGeometry(520, 8), M('clayS', {smooth: true})); bk.position.set(0, -4, -18.6); P4.add(bk); const fl = new THREE.Mesh(new THREE.PlaneGeometry(520, 18.6).rotateX(-Math.PI / 2), M('clayS', {smooth: true})); fl.position.set(0, -7.1, -9.6); P4.add(fl); }
   const NC = 160, stripOf = (role) => { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(NC * 18), 3)); const nn = new Float32Array(NC * 18); for (let i = 2; i < nn.length; i += 3) nn[i] = 1; g.setAttribute('normal', new THREE.BufferAttribute(nn, 3)); const m = new THREE.Mesh(g, M(role, {smooth: true})); m.frustumCulled = false; P4.add(m); return m; };
   const xs4 = []; for (let i = 0; i <= NC; i++) { const u = i / NC * 2 - 1; xs4.push(70 * u + 160 * Math.pow(u, 5)); }
   const strips = [['clayS', 0], ['clayD', 1], ['clayS', 2], ['clayD', 3], ['rock', 4], ['clayD', 5], ['deep', 6]].map(([r, k]) => ({m: stripOf(r), k}));
   const bnd = (k, x, d) => { const load = sm((30 - Math.abs(x)) / 6); return [-7, -10.2, -13.4, -16.6, -19.8, -27, -36, -90][k] - load * d * [1, 0.75, 0.5, 0.25, 0, 0, 0, 0][k] + (k ? 0.25 * Math.sin(x * 0.15 + k) : 0); };
   { const L = []; for (let i = 0; i < 26; i++) L.push([-25 + i * 2, -19.4, 0.12, [0.1, 7.4, 0.1]]); inst(P4, boxG, 'sandW', L, {cast: false}); }
-  const gh = new THREE.Group(); P4.add(gh); for (let i = 0; i < 30; i++) box(1.1, 0.22, 0.22, 'yell', -27.5 + i * 1.9, 2.6, 0.35, {parent: gh, cast: false, mat: {emissive: 1, ei: 0.45}});
+  const gh = new THREE.Group(); P4.add(gh); for (let i = 0; i < 30; i++) box(1.1, 0.22, 0.22, 'yell', -27.5 + i * 1.9, 6.1, 0.35, {parent: gh, cast: false, mat: {emissive: 1, ei: 0.45}});
   const arr = []; for (const x of [-16, 0, 16]) { const g = new THREE.Group(); g.position.set(x, 0, 0.5); P4.add(g); box(0.7, 2.4, 0.3, 'red', 0, 1.6, 0, {parent: g, cast: false}); const c = add(new THREE.ConeGeometry(1.1, 1.5, 4), 'red', 0, -0.2, 0, {parent: g, rot: [Math.PI, 0, 0], cast: false}); c.scale.z = 0.35; arr.push(g); }
 
   // материк на заднем плане: берег, деревья, дома (чтобы не было пустого моря)
@@ -209,6 +209,9 @@ export function build(scene, sky) {
   const firG = new THREE.LatheGeometry([[0.001, 0], [0.14, 0], [0.14, 0.4], [0.95, 0.4], [0.4, 1.4], [0.7, 1.4], [0.001, 3]].map(([a, b]) => new THREE.Vector2(a, b)), 6);
   const FL = []; { const r = rnd(33); for (let i = 0; i < 14000 && FL.length < 3600; i++) { const x = (r() - 0.5) * 240, z = lerp(-110, 150, r()), y = H1(x, z); if (y < WL1 + 1.3 || (y > 15 && Math.hypot(x, z) < 40)) continue; if (vnoise(x * 0.07 + 50, 6, z * 0.07 + 50) < 0.36) continue; if (z > DAMZ - 6 && Math.abs(x - vx(z)) < 24 && z < DAMZ + 40) continue; FL.push([x, y - 0.15, z, 0.85 + 0.6 * r(), r() * 3, r()]); } }
   const firI = inst(P1, firG, 'leafDark', FL);
+  // древний лес до удара
+  const AL = []; { const r = rnd(71); for (let i = 0; i < 900; i++) { const x = (r() - 0.5) * 260, z = lerp(-130, 165, r()); if (vnoise(x * 0.05 + 50, 9, z * 0.05 + 50) < 0.42) continue; AL.push([x, 7.4, z, 1.2 + r(), r() * 3]); } }
+  const oldF = inst(P1, crownG, 'leafDark', AL);
   // плотина: ряд арок между контрфорсами (Даниэль-Джонсон)
   const DM = new THREE.Group(); P1.add(DM); DM.position.set(vx(DAMZ), 0, DAMZ);
   { const top = 5.2; for (let i = -5; i <= 5; i++) { const x = i * 4, b = Math.max(-8.5, H1(x + vx(DAMZ), DAMZ) - 2.5); if (b > top - 1) continue; const h = top - b;
@@ -238,9 +241,9 @@ export function build(scene, sky) {
       const ax = T.ship[0] - 5, az = T.ship[2] - 6, bx = 20, bz = 3;
       for (let i = 0; i < 260; i++) { const u = ((t * 0.55 + i / 260) % 1 + 1) % 1, sp = 0.3 + 1.5 * u; o4.compose(v3.set(lerp(ax, bx, u) + (hash3(i, 1, 1) - 0.5) * sp * 1.6, lerp(2.4, 0.7, u) + 23 * u * (1 - u) + (hash3(i, 2, 1) - 0.5) * sp, lerp(az, bz, u) + (hash3(i, 3, 1) - 0.5) * sp * 1.6), qz.setFromAxisAngle(UP, i), s3.setScalar(0.45 + 0.55 * u)); jetIm.setMatrixAt(i, o4); } jetIm.instanceMatrix.needsUpdate = true;
     } else if (pn === 4) {
-      const d = 4.2 * (q.sink ?? 0), u = q.fly ?? 0.5; isl4.position.y = -d; gh.visible = d > 0.05; arr.forEach((g) => { g.visible = d > 0.05 && d < 4.15; g.position.y = 5.4 - d; });
+      const d = 4.2 * (q.sink ?? 0), u = q.fly ?? 0.5; isl4.position.y = 3.6 - d; gh.visible = d > 0.05; arr.forEach((g) => { g.visible = d > 0.05 && d < 4.15; g.position.y = 9 - d; });
       for (const {m, k} of strips) { const p = m.geometry.attributes.position; for (let i = 0; i < NC; i++) { const x0 = xs4[i], x1 = xs4[i + 1], a0 = bnd(k + 1, x0, d), a1 = bnd(k + 1, x1, d), b0 = bnd(k, x0, d), b1 = bnd(k, x1, d); [[x0, a0], [x1, a1], [x1, b1], [x0, a0], [x1, b1], [x0, b0]].forEach(([x, y], j) => p.setXYZ(i * 6 + j, x, y, 0)); } p.needsUpdate = true; }
-      jetP.position.set(lerp(58, -30, u), 2.6 - d + 22 * Math.pow(1 - cl(u * 1.25), 1.4), -3.2); jetP.rotation.set(0, Math.PI, -0.12 * (1 - cl((u - 0.6) / 0.15)));
+      jetP.position.set(lerp(58, -30, u), 6.2 - d + 22 * Math.pow(1 - cl(u * 1.25), 1.4), -3.2); jetP.rotation.set(0, Math.PI, -0.12 * (1 - cl((u - 0.6) / 0.15)));
     } else if (pn === 3) {
       const tn = nrm(q.tanks); upd3(nrm(q.merge)); growInst(tkI, tn); growInst(tkR, tn); growInst(ppI, tn);
       s3a.position.set(-50 + ((t * 2.2) % 100), 0.1, 31); s3b.position.set(46, 0.1, 30 - ((t * 1.8) % 80)); s3b.rotation.y = Math.PI / 2;
@@ -255,6 +258,7 @@ export function build(scene, sky) {
       const h = q.hit ?? 1, fl = cl(h / 0.4), kr = cl((h - 0.4) / 0.6), dm = nrm(q.dam), s = q.spb ?? 0;
       upd1(kr, q.hot ?? 0); firI.visible = (q.wood ?? 1) > 0.5;
       ast.visible = h < 0.42; ast.position.set(lerp(62, 0, fl * fl), lerp(92, 6, fl * fl), lerp(-38, 0, fl * fl));
+      oldF.visible = h < 0.4;
       deb.forEach((e) => { const u = kr; e.m.visible = kr > 0.01 && kr < 0.98; e.m.position.set(Math.sin(e.a) * e.v * (0.25 + u), 8 + e.h * 4 * u * (1 - u) - 6 * u * u, Math.cos(e.a) * e.v * (0.25 + u)); e.m.rotation.set(u * 6 + e.a, u * 5, 0); });
       wat.position.y = lerp(WL0, WL1, q.w ?? 1); wat.visible = (q.water ?? 1) > 0.5 && kr > 0.99;
       DM.position.y = lerp(-15, 0, sm(dm)); DM.visible = dm > 0.005; sta.visible = dm > 0.6; sta.position.y = lerp(-14, -9, sm((dm - 0.6) / 0.4));

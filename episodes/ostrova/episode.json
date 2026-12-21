@@ -7,7 +7,7 @@
  "stillPairs": false,
  "ambience": [
   {
-   "q": "ocean waves gentle",
+   "q": "sea waves gentle",
    "from": 0,
    "to": 38,
    "volume": 0.03
@@ -19,7 +19,7 @@
    "volume": 0.03
   },
   {
-   "q": "river water flowing",
+   "q": "river stream",
    "from": 47,
    "to": 66,
    "volume": 0.03
@@ -89,7 +89,7 @@
     ],
     "sounds": [
      {
-      "q": "river water flowing",
+      "q": "river stream",
       "at": 0.0,
       "len": 2.5,
       "volume": 0.1
@@ -247,7 +247,7 @@
     ],
     "sounds": [
      {
-      "q": "water spray hose",
+      "q": "water hose spray",
       "at": 0.1,
       "len": 3,
       "volume": 0.1
@@ -315,7 +315,7 @@
     ],
     "sounds": [
      {
-      "q": "airplane landing",
+      "q": "airplane flyby",
       "at": 0.2,
       "len": 2.5,
       "volume": 0.1
@@ -434,7 +434,7 @@
     ],
     "sounds": [
      {
-      "q": "excavator working",
+      "q": "excavator digging",
       "at": 0.1,
       "len": 2,
       "volume": 0.08
@@ -506,7 +506,7 @@
     ],
     "sounds": [
      {
-      "q": "water pump running",
+      "q": "water hose spray",
       "at": 0.3,
       "len": 2.5,
       "volume": 0.1
@@ -784,7 +784,7 @@
     ],
     "sounds": [
      {
-      "q": "river water flowing",
+      "q": "river stream",
       "at": 0.0,
       "len": 3,
       "volume": 0.12
