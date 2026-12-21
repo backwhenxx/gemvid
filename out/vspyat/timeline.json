@@ -1,0 +1,1760 @@
+{
+ "fps": 30,
+ "durationInFrames": 1906,
+ "base": "ep/vspyat",
+ "voice": "voice.mp3",
+ "words": [
+  {
+   "text": "Амазонка",
+   "start": 0,
+   "end": 0.8
+  },
+  {
+   "text": "раньше",
+   "start": 0.8,
+   "end": 1.1
+  },
+  {
+   "text": "текла",
+   "start": 1.1,
+   "end": 1.42
+  },
+  {
+   "text": "в",
+   "start": 1.42,
+   "end": 1.66
+  },
+  {
+   "text": "обратную",
+   "start": 1.66,
+   "end": 2.1
+  },
+  {
+   "text": "сторону.",
+   "start": 2.1,
+   "end": 2.64
+  },
+  {
+   "text": "Топ-пять",
+   "start": 2.64,
+   "end": 3.64
+  },
+  {
+   "text": "рек,",
+   "start": 3.64,
+   "end": 3.92
+  },
+  {
+   "text": "которые",
+   "start": 4.14,
+   "end": 4.42
+  },
+  {
+   "text": "повернули",
+   "start": 4.42,
+   "end": 5
+  },
+  {
+   "text": "вспять:",
+   "start": 5,
+   "end": 5.52
+  },
+  {
+   "text": "от",
+   "start": 5.8,
+   "end": 5.96
+  },
+  {
+   "text": "пары",
+   "start": 5.96,
+   "end": 6.32
+  },
+  {
+   "text": "часов",
+   "start": 6.32,
+   "end": 6.72
+  },
+  {
+   "text": "до",
+   "start": 6.72,
+   "end": 7.1
+  },
+  {
+   "text": "миллионов",
+   "start": 7.1,
+   "end": 7.66
+  },
+  {
+   "text": "лет.",
+   "start": 7.66,
+   "end": 8
+  },
+  {
+   "text": "Пятое.",
+   "start": 8.4,
+   "end": 8.96
+  },
+  {
+   "text": "Сент-Джон,",
+   "start": 8.96,
+   "end": 9.98
+  },
+  {
+   "text": "Канада.",
+   "start": 9.98,
+   "end": 10.56
+  },
+  {
+   "text": "Дважды",
+   "start": 10.9,
+   "end": 11.32
+  },
+  {
+   "text": "в",
+   "start": 11.32,
+   "end": 11.5
+  },
+  {
+   "text": "день",
+   "start": 11.5,
+   "end": 11.64
+  },
+  {
+   "text": "прилив",
+   "start": 11.64,
+   "end": 12.1
+  },
+  {
+   "text": "поднимает",
+   "start": 12.1,
+   "end": 12.68
+  },
+  {
+   "text": "океан",
+   "start": 12.68,
+   "end": 13.12
+  },
+  {
+   "text": "выше",
+   "start": 13.12,
+   "end": 13.38
+  },
+  {
+   "text": "реки",
+   "start": 13.38,
+   "end": 13.94
+  },
+  {
+   "text": "—",
+   "start": 13.94,
+   "end": 14.08
+  },
+  {
+   "text": "и",
+   "start": 14.08,
+   "end": 14.3
+  },
+  {
+   "text": "пороги",
+   "start": 14.3,
+   "end": 14.86
+  },
+  {
+   "text": "бегут",
+   "start": 14.86,
+   "end": 15.3
+  },
+  {
+   "text": "назад.",
+   "start": 15.3,
+   "end": 15.74
+  },
+  {
+   "text": "Четвёртое.",
+   "start": 16.1,
+   "end": 16.84
+  },
+  {
+   "text": "Миссисипи,",
+   "start": 17.08,
+   "end": 17.78
+  },
+  {
+   "text": "ураган",
+   "start": 17.9,
+   "end": 18.5
+  },
+  {
+   "text": "Айзек.",
+   "start": 18.5,
+   "end": 18.94
+  },
+  {
+   "text": "Он",
+   "start": 19.22,
+   "end": 19.48
+  },
+  {
+   "text": "загнал",
+   "start": 19.48,
+   "end": 19.82
+  },
+  {
+   "text": "в",
+   "start": 19.82,
+   "end": 19.98
+  },
+  {
+   "text": "реку",
+   "start": 19.98,
+   "end": 20.3
+  },
+  {
+   "text": "море",
+   "start": 20.3,
+   "end": 20.72
+  },
+  {
+   "text": "—",
+   "start": 20.72,
+   "end": 20.78
+  },
+  {
+   "text": "и",
+   "start": 20.78,
+   "end": 20.96
+  },
+  {
+   "text": "она",
+   "start": 20.96,
+   "end": 21.18
+  },
+  {
+   "text": "почти",
+   "start": 21.18,
+   "end": 21.68
+  },
+  {
+   "text": "сутки",
+   "start": 21.68,
+   "end": 22.06
+  },
+  {
+   "text": "текла",
+   "start": 22.06,
+   "end": 22.46
+  },
+  {
+   "text": "вверх.",
+   "start": 22.46,
+   "end": 23.04
+  },
+  {
+   "text": "Третье.",
+   "start": 23.12,
+   "end": 23.74
+  },
+  {
+   "text": "Тонлесап,",
+   "start": 24.08,
+   "end": 24.52
+  },
+  {
+   "text": "Камбоджа.",
+   "start": 24.66,
+   "end": 25.4
+  },
+  {
+   "text": "Каждый",
+   "start": 25.54,
+   "end": 25.94
+  },
+  {
+   "text": "сезон",
+   "start": 25.94,
+   "end": 26.3
+  },
+  {
+   "text": "дождей",
+   "start": 26.3,
+   "end": 26.84
+  },
+  {
+   "text": "соседний",
+   "start": 26.84,
+   "end": 27.34
+  },
+  {
+   "text": "Меконг",
+   "start": 27.34,
+   "end": 27.74
+  },
+  {
+   "text": "толкает",
+   "start": 27.74,
+   "end": 28.16
+  },
+  {
+   "text": "её",
+   "start": 28.16,
+   "end": 28.46
+  },
+  {
+   "text": "обратно,",
+   "start": 28.46,
+   "end": 29.18
+  },
+  {
+   "text": "и",
+   "start": 29.36,
+   "end": 29.46
+  },
+  {
+   "text": "озеро",
+   "start": 29.46,
+   "end": 29.84
+  },
+  {
+   "text": "вырастает",
+   "start": 29.84,
+   "end": 30.44
+  },
+  {
+   "text": "в",
+   "start": 30.44,
+   "end": 30.68
+  },
+  {
+   "text": "пять",
+   "start": 30.68,
+   "end": 30.9
+  },
+  {
+   "text": "раз!",
+   "start": 30.9,
+   "end": 31.34
+  },
+  {
+   "text": "Второе.",
+   "start": 31.62,
+   "end": 32.3
+  },
+  {
+   "text": "Чикаго.",
+   "start": 32.44,
+   "end": 33.08
+  },
+  {
+   "text": "Река",
+   "start": 33.34,
+   "end": 33.6
+  },
+  {
+   "text": "несла",
+   "start": 33.6,
+   "end": 34.14
+  },
+  {
+   "text": "стоки",
+   "start": 34.14,
+   "end": 34.52
+  },
+  {
+   "text": "в",
+   "start": 34.52,
+   "end": 34.72
+  },
+  {
+   "text": "озеро,",
+   "start": 34.72,
+   "end": 35.02
+  },
+  {
+   "text": "из",
+   "start": 35.28,
+   "end": 35.28
+  },
+  {
+   "text": "которого",
+   "start": 35.28,
+   "end": 35.66
+  },
+  {
+   "text": "город",
+   "start": 35.66,
+   "end": 36.06
+  },
+  {
+   "text": "пил.",
+   "start": 36.06,
+   "end": 36.42
+  },
+  {
+   "text": "В",
+   "start": 36.7,
+   "end": 36.84
+  },
+  {
+   "text": "тысяча",
+   "start": 36.84,
+   "end": 37.35
+  },
+  {
+   "text": "девятисотом",
+   "start": 37.35,
+   "end": 37.86
+  },
+  {
+   "text": "прорыли",
+   "start": 37.86,
+   "end": 38.3
+  },
+  {
+   "text": "канал",
+   "start": 38.3,
+   "end": 38.64
+  },
+  {
+   "text": "глубже",
+   "start": 38.64,
+   "end": 39.14
+  },
+  {
+   "text": "реки",
+   "start": 39.14,
+   "end": 39.56
+  },
+  {
+   "text": "—",
+   "start": 39.56,
+   "end": 39.72
+  },
+  {
+   "text": "и",
+   "start": 39.72,
+   "end": 39.8
+  },
+  {
+   "text": "она",
+   "start": 39.8,
+   "end": 40.1
+  },
+  {
+   "text": "потекла",
+   "start": 40.1,
+   "end": 40.72
+  },
+  {
+   "text": "прочь.",
+   "start": 40.72,
+   "end": 41.24
+  },
+  {
+   "text": "Течёт",
+   "start": 41.28,
+   "end": 41.72
+  },
+  {
+   "text": "так",
+   "start": 41.72,
+   "end": 42
+  },
+  {
+   "text": "до",
+   "start": 42,
+   "end": 42.24
+  },
+  {
+   "text": "сих",
+   "start": 42.24,
+   "end": 42.52
+  },
+  {
+   "text": "пор.",
+   "start": 42.52,
+   "end": 42.78
+  },
+  {
+   "text": "И",
+   "start": 43.02,
+   "end": 43.38
+  },
+  {
+   "text": "первое.",
+   "start": 43.38,
+   "end": 43.9
+  },
+  {
+   "text": "Амазонка.",
+   "start": 44.14,
+   "end": 44.82
+  },
+  {
+   "text": "Миллионы",
+   "start": 45.22,
+   "end": 45.68
+  },
+  {
+   "text": "лет",
+   "start": 45.68,
+   "end": 45.96
+  },
+  {
+   "text": "вода",
+   "start": 45.96,
+   "end": 46.38
+  },
+  {
+   "text": "здесь",
+   "start": 46.38,
+   "end": 46.62
+  },
+  {
+   "text": "шла",
+   "start": 46.62,
+   "end": 46.9
+  },
+  {
+   "text": "на",
+   "start": 46.9,
+   "end": 47.12
+  },
+  {
+   "text": "запад.",
+   "start": 47.12,
+   "end": 47.46
+  },
+  {
+   "text": "Потом",
+   "start": 47.66,
+   "end": 48
+  },
+  {
+   "text": "выросли",
+   "start": 48,
+   "end": 48.6
+  },
+  {
+   "text": "Анды,",
+   "start": 48.6,
+   "end": 49.02
+  },
+  {
+   "text": "засыпали",
+   "start": 49.34,
+   "end": 49.72
+  },
+  {
+   "text": "низину",
+   "start": 49.72,
+   "end": 50.12
+  },
+  {
+   "text": "песком",
+   "start": 50.12,
+   "end": 50.54
+  },
+  {
+   "text": "и",
+   "start": 50.54,
+   "end": 50.78
+  },
+  {
+   "text": "глиной",
+   "start": 50.78,
+   "end": 51.12
+  },
+  {
+   "text": "—",
+   "start": 51.12,
+   "end": 51.4
+  },
+  {
+   "text": "и",
+   "start": 51.4,
+   "end": 51.62
+  },
+  {
+   "text": "уклон",
+   "start": 51.62,
+   "end": 51.94
+  },
+  {
+   "text": "перевернулся.",
+   "start": 51.94,
+   "end": 52.82
+  },
+  {
+   "text": "Огромная",
+   "start": 53.06,
+   "end": 53.74
+  },
+  {
+   "text": "река",
+   "start": 53.74,
+   "end": 54.24
+  },
+  {
+   "text": "развернулась",
+   "start": 54.24,
+   "end": 54.96
+  },
+  {
+   "text": "к",
+   "start": 54.96,
+   "end": 55.12
+  },
+  {
+   "text": "Атлантике!",
+   "start": 55.12,
+   "end": 55.72
+  },
+  {
+   "text": "Что",
+   "start": 55.72,
+   "end": 56.32
+  },
+  {
+   "text": "безумнее:",
+   "start": 56.32,
+   "end": 57.02
+  },
+  {
+   "text": "горы",
+   "start": 57.38,
+   "end": 57.56
+  },
+  {
+   "text": "развернули",
+   "start": 57.56,
+   "end": 58.12
+  },
+  {
+   "text": "Амазонку",
+   "start": 58.12,
+   "end": 58.74
+  },
+  {
+   "text": "—",
+   "start": 58.74,
+   "end": 58.74
+  },
+  {
+   "text": "или",
+   "start": 58.74,
+   "end": 59.1
+  },
+  {
+   "text": "люди",
+   "start": 59.1,
+   "end": 59.48
+  },
+  {
+   "text": "реку",
+   "start": 59.48,
+   "end": 59.76
+  },
+  {
+   "text": "в",
+   "start": 59.76,
+   "end": 59.92
+  },
+  {
+   "text": "Чикаго?",
+   "start": 59.92,
+   "end": 60.32
+  },
+  {
+   "text": "Пишите.",
+   "start": 60.74,
+   "end": 61.16
+  },
+  {
+   "text": "Подписывайтесь!",
+   "start": 61.46,
+   "end": 62.1
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fs",
+   "start": 0,
+   "end": 2.56,
+   "say": "Амазонка раньше текла в обратную сторону.",
+   "props": {
+    "world": "vspyat",
+    "pl": 1,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "a0",
+     "a1"
+    ],
+    "up": [
+     1,
+     0,
+     0.12,
+     0.9
+    ],
+    "tl": [
+     1,
+     0,
+     0.12,
+     0.9
+    ],
+    "d": [
+     1,
+     -1,
+     0.08,
+     0.7
+    ],
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.12
+     }
+    ],
+    "banner": "Амазонка текла\nнаоборот",
+    "bannerAt": 0.02,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 2.56,
+   "end": 4.06,
+   "say": "Топ-пять рек,",
+   "props": {
+    "world": "vspyat",
+    "pl": 4,
+    "tod": "storm",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "ms",
+     "ms2"
+    ],
+    "hur": 0.8,
+    "su": 0,
+    "d": 1,
+    "banner": "топ-5 рек",
+    "bannerAt": 0.05,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 4.06,
+   "end": 5.72,
+   "say": "которые повернули вспять:",
+   "props": {
+    "world": "vspyat",
+    "pl": 5,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "j0",
+     "j0b"
+    ],
+    "ti": [
+     0,
+     0.5
+    ],
+    "d": [
+     1,
+     -1,
+     0.1,
+     0.85
+    ],
+    "banner": "которые повернули\nвспять",
+    "bannerAt": 0.02,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 5.72,
+   "end": 8.32,
+   "say": "от пары часов до миллионов лет.",
+   "props": {
+    "world": "vspyat",
+    "pl": 1,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "aw",
+     "awb"
+    ],
+    "up": 0,
+    "tl": 0,
+    "d": -1,
+    "banner": "от пары часов\nдо миллионов лет",
+    "bannerAt": 0.05,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 8.32,
+   "end": 10.82,
+   "say": "Пятое. Сент-Джон, Канада.",
+   "props": {
+    "world": "vspyat",
+    "pl": 5,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "j0",
+     "j0b"
+    ],
+    "ti": 0,
+    "d": 1,
+    "rank": 5,
+    "rankTitle": "Сент-Джон, Канада",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.12
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 10.82,
+   "end": 13.86,
+   "say": "Дважды в день прилив поднимает океан выше реки",
+   "props": {
+    "world": "vspyat",
+    "pl": 5,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "j0b",
+     "j1"
+    ],
+    "ti": [
+     0,
+     1,
+     0,
+     0.85
+    ],
+    "d": [
+     1,
+     -1,
+     0.5,
+     1
+    ],
+    "tags": [
+     {
+      "s": "прилив: 2 раза в день",
+      "t": "tide",
+      "dx": -60,
+      "dy": 330,
+      "at": 0.15,
+      "end": 1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 13.86,
+   "end": 16.020000000000003,
+   "say": "— и пороги бегут назад.",
+   "props": {
+    "world": "vspyat",
+    "pl": 5,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "j1",
+     "j2"
+    ],
+    "ti": 1,
+    "d": -1,
+    "tags": [
+     {
+      "s": "пороги",
+      "t": "sill",
+      "dx": -120,
+      "dy": -300,
+      "at": 0.1,
+      "end": 1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 16.020000000000003,
+   "end": 19.14,
+   "say": "Четвёртое. Миссисипи, ураган Айзек.",
+   "props": {
+    "world": "vspyat",
+    "pl": 4,
+    "tod": "storm",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "ms",
+     "ms2"
+    ],
+    "hur": [
+     0.6,
+     1
+    ],
+    "su": 0,
+    "d": 1,
+    "rank": 4,
+    "rankTitle": "Миссисипи, 2012",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "sounds": [
+     {
+      "q": "storm wind howling",
+      "at": 0,
+      "len": 3,
+      "volume": 0.1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 19.14,
+   "end": 20.64,
+   "say": "Он загнал в реку море",
+   "props": {
+    "world": "vspyat",
+    "pl": 4,
+    "tod": "storm",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "m0",
+     "m1"
+    ],
+    "hur": 1,
+    "su": [
+     0,
+     0.52
+    ],
+    "d": [
+     1,
+     -1,
+     0.3,
+     1
+    ],
+    "sounds": [
+     {
+      "q": "ocean storm waves",
+      "at": 0,
+      "len": 2.5,
+      "volume": 0.12
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 20.64,
+   "end": 23.040000000000003,
+   "say": "— и она почти сутки текла вверх.",
+   "props": {
+    "world": "vspyat",
+    "pl": 4,
+    "tod": "storm",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "m1",
+     "m2"
+    ],
+    "hur": 1,
+    "su": [
+     0.52,
+     1
+    ],
+    "d": -1,
+    "shx": [
+     0,
+     -7
+    ],
+    "banner": "почти 24 часа\nвверх по течению",
+    "bannerAt": 0.15,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 23.040000000000003,
+   "end": 25.46,
+   "say": "Третье. Тонлесап, Камбоджа.",
+   "props": {
+    "world": "vspyat",
+    "pl": 3,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "t0",
+     "t1"
+    ],
+    "lk": 0,
+    "d": 1,
+    "rank": 3,
+    "rankTitle": "Тонлесап, Камбоджа",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 25.46,
+   "end": 29.28,
+   "say": "Каждый сезон дождей соседний Меконг толкает её обратно,",
+   "props": {
+    "world": "vspyat",
+    "pl": 3,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "t1",
+     "t1b"
+    ],
+    "lk": [
+     0,
+     0.3
+    ],
+    "d": [
+     1,
+     -1,
+     0.3,
+     0.85
+    ],
+    "banner": "сезон дождей",
+    "bannerAt": 0.05,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 29.28,
+   "end": 31.540000000000003,
+   "say": "и озеро вырастает в пять раз!",
+   "props": {
+    "world": "vspyat",
+    "pl": 3,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "t1b",
+     "t2"
+    ],
+    "lk": [
+     0.3,
+     1,
+     0,
+     0.9
+    ],
+    "d": -1,
+    "sounds": [
+     {
+      "q": "water rising waves",
+      "at": 0,
+      "len": 2,
+      "volume": 0.1
+     }
+    ],
+    "banner": "озеро ×5",
+    "bannerAt": 0.3,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 31.540000000000003,
+   "end": 33.260000000000005,
+   "say": "Второе. Чикаго.",
+   "props": {
+    "world": "vspyat",
+    "pl": 2,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "g0",
+     "g5"
+    ],
+    "dg": 0,
+    "pol": [
+     0.1,
+     0.3
+    ],
+    "d": 1,
+    "rank": 2,
+    "rankTitle": "Река Чикаго",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 33.260000000000005,
+   "end": 36.620000000000005,
+   "say": "Река несла стоки в озеро, из которого город пил.",
+   "props": {
+    "world": "vspyat",
+    "pl": 2,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "g5",
+     "g1"
+    ],
+    "dg": 0,
+    "pol": [
+     0.3,
+     1
+    ],
+    "d": 1,
+    "camDur": 0.75,
+    "tags": [
+     {
+      "s": "стоки",
+      "t": "sew",
+      "dx": -160,
+      "dy": -230,
+      "at": 0.2,
+      "end": 1
+     },
+     {
+      "s": "вода для города",
+      "t": "crib",
+      "dx": -60,
+      "dy": 260,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 36.620000000000005,
+   "end": 39.480000000000004,
+   "say": "В тысяча девятисотом прорыли канал глубже реки",
+   "props": {
+    "world": "vspyat",
+    "pl": 2,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "g2",
+     "g3"
+    ],
+    "cut": 1,
+    "dg": [
+     0,
+     0.62,
+     0.05,
+     0.95
+    ],
+    "pol": 1,
+    "d": 1,
+    "sfx": [
+     {
+      "file": "hit",
+      "at": 0.1,
+      "volume": 0.25
+     }
+    ],
+    "sounds": [
+     {
+      "q": "shovel digging dirt",
+      "at": 0.1,
+      "len": 2.5,
+      "volume": 0.14
+     }
+    ],
+    "banner": "1900 год",
+    "bannerAt": 0.05,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "tags": [
+     {
+      "s": "канал",
+      "t": "canal",
+      "dx": -40,
+      "dy": -260,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 39.480000000000004,
+   "end": 41.2,
+   "say": "— и она потекла прочь.",
+   "props": {
+    "world": "vspyat",
+    "pl": 2,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "g4",
+     "g4b"
+    ],
+    "dg": [
+     0.62,
+     1
+    ],
+    "pol": [
+     1,
+     0.35
+    ],
+    "d": [
+     1,
+     -1,
+     0.05,
+     0.8
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 41.2,
+   "end": 42.940000000000005,
+   "say": "Течёт так до сих пор.",
+   "props": {
+    "world": "vspyat",
+    "pl": 2,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "g4b",
+     "g5"
+    ],
+    "dg": 1,
+    "pol": [
+     0.35,
+     0
+    ],
+    "d": -1,
+    "tags": [
+     {
+      "s": "уже 126 лет",
+      "t": "riv2",
+      "dx": -60,
+      "dy": 260,
+      "at": 0.1,
+      "end": 1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 42.940000000000005,
+   "end": 45.14,
+   "say": "И первое. Амазонка.",
+   "props": {
+    "world": "vspyat",
+    "pl": 1,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "aw",
+     "awb"
+    ],
+    "up": 0,
+    "tl": 0,
+    "d": -1,
+    "rank": 1,
+    "rankTitle": "Амазонка",
+    "rankAt": 0.05,
+    "rankOut": true,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 45.14,
+   "end": 47.58,
+   "say": "Миллионы лет вода здесь шла на запад.",
+   "props": {
+    "world": "vspyat",
+    "pl": 1,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "awb",
+     "awc"
+    ],
+    "up": 0,
+    "tl": 0,
+    "d": -1,
+    "tags": [
+     {
+      "s": "древнее озеро",
+      "t": "pebas",
+      "dx": 40,
+      "dy": -260,
+      "at": 0.15,
+      "end": 1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 47.58,
+   "end": 49.260000000000005,
+   "say": "Потом выросли Анды,",
+   "props": {
+    "world": "vspyat",
+    "pl": 1,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "c0",
+     "c0b"
+    ],
+    "cut": 1,
+    "up": [
+     0,
+     0.8,
+     0,
+     0.95
+    ],
+    "tl": 0,
+    "fill": 0,
+    "d": -1,
+    "sfx": [
+     {
+      "file": "hit",
+      "at": 0.05,
+      "volume": 0.35
+     }
+    ],
+    "tags": [
+     {
+      "s": "Анды",
+      "t": "andes",
+      "dx": 40,
+      "dy": -200,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 49.260000000000005,
+   "end": 51.04,
+   "say": "засыпали низину песком и глиной",
+   "props": {
+    "world": "vspyat",
+    "pl": 1,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "c0b",
+     "c1"
+    ],
+    "cut": 1,
+    "up": [
+     0.8,
+     1
+    ],
+    "tl": [
+     0,
+     0.45
+    ],
+    "fill": [
+     0,
+     1
+    ],
+    "d": -1,
+    "tags": [
+     {
+      "s": "песок и глина",
+      "t": "sed",
+      "dx": -20,
+      "dy": 230,
+      "at": 0.25,
+      "end": 1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 51.04,
+   "end": 52.980000000000004,
+   "say": "— и уклон перевернулся.",
+   "props": {
+    "world": "vspyat",
+    "pl": 1,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "c1",
+     "c2"
+    ],
+    "cut": 1,
+    "up": 1,
+    "tl": [
+     0.45,
+     1
+    ],
+    "fill": 1,
+    "d": [
+     -1,
+     1,
+     0.1,
+     0.85
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 52.980000000000004,
+   "end": 55.64,
+   "say": "Огромная река развернулась к Атлантике!",
+   "props": {
+    "world": "vspyat",
+    "pl": 1,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "o0",
+     "aw"
+    ],
+    "up": 1,
+    "tl": 1,
+    "d": 1,
+    "tags": [
+     {
+      "s": "Атлантика",
+      "t": "atl",
+      "dx": -40,
+      "dy": 250,
+      "at": 0.1,
+      "end": 0.7
+     }
+    ],
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.12
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 55.64,
+   "end": 58.660000000000004,
+   "say": "Что безумнее: горы развернули Амазонку",
+   "props": {
+    "world": "vspyat",
+    "pl": 1,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "aw",
+     "awb"
+    ],
+    "up": 1,
+    "tl": 1,
+    "d": 1,
+    "banner": "горы повернули\nАмазонку",
+    "bannerAt": 0.35,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 58.660000000000004,
+   "end": 60.660000000000004,
+   "say": "— или люди реку в Чикаго?",
+   "props": {
+    "world": "vspyat",
+    "pl": 2,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "g4b",
+     "g5"
+    ],
+    "dg": 1,
+    "pol": 0,
+    "d": -1,
+    "banner": "или люди —\nреку в Чикаго?",
+    "bannerAt": 0.1,
+    "bannerEnd": 1,
+    "bannerY": 230,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 60.660000000000004,
+   "end": 63.524331000000004,
+   "say": "Пишите. Подписывайтесь!",
+   "props": {
+    "world": "vspyat",
+    "pl": 1,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "a0b",
+     "a0"
+    ],
+    "up": 1,
+    "tl": 1,
+    "d": 1,
+    "events": {}
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 2.41,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 3.9099999999999997,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 5.569999999999999,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 8.17,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 15.870000000000003,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 18.990000000000002,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 22.890000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 31.390000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 36.470000000000006,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/hit.wav",
+   "at": 36.906000000000006,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 39.330000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 42.790000000000006,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 47.43,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/hit.wav",
+   "at": 47.664,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 52.830000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 58.510000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 60.510000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 0,
+   "volume": 0.12,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 8.32,
+   "volume": 0.12,
+   "len": 3
+  },
+  {
+   "file": "snd/sfx_77592039a4.wav",
+   "at": 36.906000000000006,
+   "volume": 0.14,
+   "len": 2.5
+  },
+  {
+   "file": "snd/sfx_571fff038e.wav",
+   "at": 52.980000000000004,
+   "volume": 0.12,
+   "len": 3
+  }
+ ],
+ "music": null,
+ "accent": "#FF3D8B",
+ "keys": [],
+ "palette": null,
+ "ambience": [],
+ "captionStyle": "word",
+ "wide": false,
+ "brand": true
+}
