@@ -163,7 +163,15 @@
     "banner": "от пары часов\nдо миллионов лет",
     "bannerAt": 0.05,
     "bannerEnd": 1,
-    "bannerY": 230
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.1
+     }
+    ]
    }
   },
   {
@@ -233,6 +241,14 @@
       "at": 0.15,
       "end": 1
      }
+    ],
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.1
+     }
     ]
    }
   },
@@ -261,6 +277,14 @@
       "dy": -300,
       "at": 0.1,
       "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.1
      }
     ]
    }
@@ -328,10 +352,10 @@
     ],
     "sounds": [
      {
-      "q": "ocean storm waves",
+      "q": "rushing water river rapids",
       "at": 0,
-      "len": 2.5,
-      "volume": 0.12
+      "len": 3,
+      "volume": 0.13
      }
     ]
    }
@@ -364,7 +388,15 @@
     "banner": "почти 24 часа\nвверх по течению",
     "bannerAt": 0.15,
     "bannerEnd": 1,
-    "bannerY": 230
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.13
+     }
+    ]
    }
   },
   {
@@ -387,7 +419,15 @@
     "rank": 3,
     "rankTitle": "Тонлесап, Камбоджа",
     "rankAt": 0.05,
-    "rankOut": true
+    "rankOut": true,
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
+     }
+    ]
    }
   },
   {
@@ -418,7 +458,15 @@
     "banner": "сезон дождей",
     "bannerAt": 0.05,
     "bannerEnd": 1,
-    "bannerY": 230
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
+     }
+    ]
    }
   },
   {
@@ -445,10 +493,10 @@
     "d": -1,
     "sounds": [
      {
-      "q": "water rising waves",
+      "q": "rushing water river rapids",
       "at": 0,
-      "len": 2,
-      "volume": 0.1
+      "len": 3,
+      "volume": 0.06
      }
     ],
     "banner": "озеро ×5",
@@ -522,6 +570,14 @@
       "dy": 260,
       "at": 0.6,
       "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
      }
     ]
    }
@@ -609,6 +665,14 @@
      -1,
      0.05,
      0.8
+    ],
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
+     }
     ]
    }
   },
@@ -696,6 +760,14 @@
       "at": 0.15,
       "end": 1
      }
+    ],
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
+     }
     ]
    }
   },
@@ -735,9 +807,9 @@
      {
       "s": "Анды",
       "t": "andes",
-      "dx": 40,
-      "dy": -200,
-      "at": 0.45,
+      "dx": -60,
+      "dy": -190,
+      "at": 0.5,
       "end": 1
      }
     ]
@@ -811,6 +883,14 @@
      1,
      0.1,
      0.85
+    ],
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
+     }
     ]
    }
   },
@@ -873,7 +953,15 @@
     "banner": "горы повернули\nАмазонку",
     "bannerAt": 0.35,
     "bannerEnd": 1,
-    "bannerY": 230
+    "bannerY": 230,
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
+     }
+    ]
    }
   },
   {
@@ -917,7 +1005,15 @@
     ],
     "up": 1,
     "tl": 1,
-    "d": 1
+    "d": 1,
+    "sounds": [
+     {
+      "q": "rushing water river rapids",
+      "at": 0,
+      "len": 3,
+      "volume": 0.06
+     }
+    ]
    }
   }
  ]

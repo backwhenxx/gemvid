@@ -64,7 +64,7 @@ export const T = {
   steam: [-2, 6, -4], hur: [60, 32, -18], levee: [4, 3.6, -20], sea4: [44, 2, 0],
   mek: [46, 2.2, -6], lake3: [-40, 1.5, -8], stilt: [-19, 3.6, -20], ch3: [6, 1, -1],
   city: [-6, 16, -20], riv2: [0, 0, -1],  crib: [40, 5, -10], canal: [-46, -2.4, 0], bed2: [-38, -6.4, 0.1], sew: [16, 0.4, 0], lake2: [42, 0.4, 2],
-  andes: [-72, 26, -14], pebas: [-48, -3.6, -8], atl: [56, -3.6, -6], sed: [-34, -0.5, 0.2], am: [10, -0.6, 0], east: [44, 5, -12], sed0: [-30, -5.4, 0.2],
+  andes: [-74, 17, -34], pebas: [-48, -3.6, -8], atl: [56, -3.6, -6], sed: [-34, -0.5, 0.2], am: [10, -0.6, 0], east: [44, 5, -12], sed0: [-30, -5.4, 0.2],
 };
 export const CAMS = {
   // Амазонка
@@ -167,7 +167,7 @@ export function build(scene, sky) {
   const arrG = (() => { const s = new THREE.Shape(); [[-3.6, -0.85], [0.7, -0.85], [0.7, -2.1], [3.9, 0], [0.7, 2.1], [0.7, 0.85], [-3.6, 0.85]].forEach(([a, b], i) => (i ? s.lineTo(a, b) : s.moveTo(a, b))); s.closePath(); const g = new THREE.ExtrudeGeometry(s, {depth: 0.6, bevelEnabled: false}); g.rotateX(-Math.PI / 2); return g; })();
   const cA = C('#fff6e0'), cB = C('#f0782c');
   const arrows = (pl, list, sc = 1) => { const L = list.map((e) => { const m = new THREE.Mesh(arrG, new THREE.MeshStandardMaterial({color: '#fff', flatShading: true, roughness: 0.9, emissive: '#fff', emissiveIntensity: 0.18})); m.castShadow = true; PL[pl].add(m); return {m, x: e[0], z: e[1]}; });
-    return (st, d, ar, t) => { const u = (1 - d) / 2, n = L.length; L.forEach((a, i) => { const o = i / n, v = sm((u * 1.5 - o * 0.5)), s = Math.max(0.001, sm(ar * 1.6 - o * 0.6)) * sc; a.m.visible = s > 0.01; a.m.scale.setScalar(s);
+    return (st, d, ar, t) => { const u = (1 - d) / 2, n = L.length; L.forEach((a, i) => { const o = i / n, v = sm((u * 1.5 - o * 0.5)), s = Math.max(0.001, sm(ar * 1.6 - o * 0.6) * sm((F[pl].H(a.x, st) - F[pl].S(a.x, 0, st) - 0.6) / 1.2)) * sc; a.m.visible = s > 0.01; a.m.scale.setScalar(s);
       a.m.rotation.y = Math.PI * v; a.m.position.set(a.x + 0.5 * Math.sin(t * 2.2 - i * 0.7), F[pl].H(a.x, st) + 0.55 + 0.6 * Math.sin(Math.PI * v), a.z); a.m.material.color.copy(cA).lerp(cB, v); a.m.material.emissive.copy(a.m.material.color); }); }; };
 
   // ── заготовки
@@ -229,7 +229,7 @@ export function build(scene, sky) {
   const W2 = water(2, (c, x, z, st) => { const lakeC = sm((x - 14) / 14), pl = st.pol * (1 - sm((Math.hypot((x - 16) * 0.75, z) - 22 * st.pol) / 14)); c.set('#4f93a8').lerp(tc2('#3f9ad0'), lakeC); { const v = x < 16 ? Math.max(pl, st.pol) : pl; if (v > 0) { c.lerp(tc2('#66753f'), Math.min(1, v * 1.7)); c.lerp(tc2('#75562e'), 0.92 * cl(v * 1.7 - 0.7)); } } }, {sw: 7});
   const A2 = arrows(2, [[26, -1.6], [14, -1.6], [2, -1.6], [-10, -1.6], [-22, -1.6], [-34, -1.6], [-46, -1.6]], 0.95);
   const winT = (seed, base, dark) => { const cv = document.createElement('canvas'); cv.width = 64; cv.height = 128; const g = cv.getContext('2d'); g.fillStyle = base; g.fillRect(0, 0, 64, 128); for (let j = 0; j < 8; j++) for (let i = 0; i < 4; i++) { g.fillStyle = hash3(i, j, seed) > 0.72 ? '#ffd98a' : dark; g.fillRect(4 + i * 16, 4 + j * 16, 9, 10); } const t = new THREE.CanvasTexture(cv); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 8; return t; };
-  const tower = (x, z, w, h, d, k) => { const base = ['#d8c4a4', '#9fb2c2', '#c48a68', '#e6ddcc', '#6f8496'][k % 5], dark = ['#6b5f52', '#3f5a72', '#5d3e34', '#7a746a', '#2f4356'][k % 5]; const t = winT(k, base, dark); t.repeat.set(Math.max(1, Math.round(w / 3.4)), Math.max(1, Math.round(h / 7)));
+  const tower = (x, z, w, h, d, k) => { const base = ['#d8c4a4', '#9fb2c2', '#c48a68', '#e6ddcc', '#6f8496'][k % 5], dark = ['#6b5f52', '#3f5a72', '#5d3e34', '#7a746a', '#2f4356'][k % 5]; const t = winT(k, base, dark); t.repeat.set(Math.max(1, Math.round(w / 5)), Math.max(1, Math.round(h / 10)));
     const side = new THREE.MeshStandardMaterial({map: t, roughness: 1}), top = new THREE.MeshStandardMaterial({color: base, roughness: 1}); const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), [side, side, top, top, side, side]); const y = 2.2; b.position.set(x, y + h / 2, z); b.castShadow = b.receiveShadow = true; PL[2].add(b); box(w + 0.5, 0.5, d + 0.5, 'stone', x, y + h + 0.25, z, {parent: PL[2], r: 0.04});
     if (k % 3 === 0) { box(w * 0.55, 3, d * 0.55, 'stone', x, y + h + 2, z, {parent: PL[2]}); cyl(0.1, 0.3, 6, 'white', x, y + h + 6.4, z, {parent: PL[2], seg: 6}); } };
   [[10, -15, 6, 14, 6, 0], [2, -15.5, 6.5, 21, 6.5, 1], [-6, -15, 6, 16, 6, 2], [-14, -15.5, 6.5, 26, 6.5, 3], [-22.5, -15, 6.5, 13, 6, 4], [7, -25, 7, 30, 7, 4], [-2, -26, 7, 25, 7, 0], [-11, -26, 7.5, 36, 7.5, 1], [-20, -25, 7, 22, 7, 2], [-29, -26, 7, 15, 7, 3], [3, -38, 8, 38, 8, 3], [-8, -39, 8, 30, 8, 2], [-19, -38, 8, 33, 8, 6], [13, -36, 7, 20, 7, 5]].forEach((e) => tower(...e));
