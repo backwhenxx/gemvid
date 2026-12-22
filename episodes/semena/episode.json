@@ -1,0 +1,598 @@
+{
+ "title": "Морозилка всех семян Земли работает даже без тока",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "cold winter wind",
+   "from": 0,
+   "to": 15,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "−18 °C",
+   "*без тока*"
+  ],
+  "sub": "морозилка всех семян Земли",
+  "fs": {
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "cartX": -30,
+   "load": 1,
+   "door": 0.3,
+   "fill": 1,
+   "t": 3,
+   "world": "semena",
+   "tod": "day",
+   "post": {
+    "bloom": 0.25
+   }
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Это морозилка для всех семян планеты — и ей не нужен ток.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "c1",
+     "c1b"
+    ],
+    "cartX": [
+     -22.5,
+     -16,
+     0.15,
+     1
+    ],
+    "door": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "load": 1,
+    "lit": 1,
+    "fill": 0.85,
+    "banner": "−18 °C",
+    "bannerAt": 0.05,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Шпицберген, далеко за Полярным кругом.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "c1b",
+     "wide"
+    ],
+    "cartX": -16,
+    "door": [
+     1,
+     0,
+     0.2,
+     0.8
+    ],
+    "fill": 0.85,
+    "tags": [
+     {
+      "s": "город Лонгйир",
+      "t": "town",
+      "dx": -60,
+      "dy": -220,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Из горы торчит бетонный клин — это вход.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "wide",
+     "wedgeV"
+    ],
+    "cartX": -16,
+    "door": 0,
+    "fill": 0.85,
+    "tags": [
+     {
+      "s": "вход",
+      "t": "portal",
+      "dx": 120,
+      "dy": -220,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "За дверью тоннель: больше ста метров прямо в скалу.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "wedgeV",
+     "tunB"
+    ],
+    "cartX": [
+     -6.5,
+     31
+    ],
+    "lit": [
+     0,
+     1
+    ],
+    "fill": 0.85,
+    "banner": "больше 100 м",
+    "bannerAt": 0.3,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В конце три зала. Занят пока один.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "tunB",
+     "hallsW"
+    ],
+    "cartX": [
+     31,
+     43.5,
+     0,
+     0.7
+    ],
+    "fill": 0.85,
+    "tags": [
+     {
+      "s": "зал 1",
+      "t": "hall1",
+      "dx": -40,
+      "dy": -200,
+      "at": 0.05,
+      "end": 1
+     },
+     {
+      "s": "зал 2",
+      "t": "hall2",
+      "dx": 0,
+      "dy": -260,
+      "at": 0.2,
+      "end": 1
+     },
+     {
+      "s": "зал 3",
+      "t": "hall3",
+      "dx": 40,
+      "dy": -200,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "banner": "занят 1 из 3",
+    "bannerAt": 0.6,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "На полках ящики, в них пакеты из фольги.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "hallsW",
+     "shelf"
+    ],
+    "cartX": 43.5,
+    "load": [
+     1,
+     0,
+     0.2,
+     0.9
+    ],
+    "fill": [
+     0.85,
+     1,
+     0.2,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "ящики",
+      "t": "boxes",
+      "dx": -120,
+      "dy": -260,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В каждом около пятисот семян: пшеница, рис, фасоль.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "shelf",
+     "lens"
+    ],
+    "cartX": 43.5,
+    "load": 0,
+    "lens": [
+     0,
+     1,
+     0,
+     0.25
+    ],
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    },
+    "fill": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тут уже миллион четыреста тысяч образцов. А мест хватит на четыре с половиной миллиона.",
+   "props": {
+    "cont": false,
+    "orbit": "mid",
+    "cartX": 43.5,
+    "load": 0,
+    "tags": [
+     {
+      "s": "1,4 млн",
+      "t": "hall2",
+      "dx": 0,
+      "dy": -280,
+      "at": 0.1,
+      "end": 1
+     },
+     {
+      "s": "свободно",
+      "t": "hall1",
+      "dx": -60,
+      "dy": -200,
+      "at": 0.5,
+      "end": 1
+     },
+     {
+      "s": "свободно",
+      "t": "hall3",
+      "dx": 60,
+      "dy": -200,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "banner": "мест — на 4,5 млн",
+    "bannerAt": 0.5,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    },
+    "fill": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Машины держат минус восемнадцать.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "cold",
+     "coldB"
+    ],
+    "cartX": 43.5,
+    "load": 0,
+    "tIn": -18,
+    "tags": [
+     {
+      "s": "холодильная машина",
+      "t": "machine",
+      "dx": 60,
+      "dy": -300,
+      "at": 0.1,
+      "end": 1
+     }
+    ],
+    "banner": "−18 °C",
+    "bannerAt": 0.4,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    },
+    "fill": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А если пропадёт ток? Машины встанут.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "coldB",
+     "permW"
+    ],
+    "cartX": 43.5,
+    "load": 0,
+    "pw": [
+     1,
+     0,
+     0.45,
+     0.7
+    ],
+    "fs": 37.0,
+    "banner": "ток пропал",
+    "bannerAt": 0.5,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    },
+    "fill": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но вокруг вечная мерзлота.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "permW",
+     "permW2"
+    ],
+    "cartX": 43.5,
+    "load": 0,
+    "pw": 0,
+    "fs": 37.0,
+    "perm": [
+     0,
+     1,
+     0,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "вечная мерзлота",
+      "t": "perm",
+      "dx": -80,
+      "dy": -240,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    },
+    "fill": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Скала сама держит около минус четырёх — семена переживут и это.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "permW2",
+     "thermo"
+    ],
+    "cartX": 43.5,
+    "load": 0,
+    "pw": 0,
+    "fs": 37.0,
+    "perm": 1,
+    "tIn": [
+     -18,
+     -4,
+     0.25,
+     0.85
+    ],
+    "banner": "около −4 °C без тока",
+    "bannerAt": 0.6,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    },
+    "fill": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Склад уже открывали. В две тысячи пятнадцатом Сирия забрала свои семена:",
+   "props": {
+    "cont": true,
+    "cam": [
+     "thermo",
+     "shelf2"
+    ],
+    "cartX": 43.5,
+    "pw": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "fs": 37.0,
+    "perm": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "tIn": [
+     -4,
+     -18,
+     0,
+     0.4
+    ],
+    "load": [
+     0,
+     1,
+     0.4,
+     0.85
+    ],
+    "take": [
+     0,
+     1,
+     0.4,
+     0.85
+    ],
+    "banner": "2015: Сирия",
+    "bannerAt": 0.35,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    },
+    "fill": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "её банк под Алеппо оказался на войне.",
+   "props": {
+    "cont": true,
+    "cam": [
+     "shelf2",
+     "tunA"
+    ],
+    "cartX": [
+     43.5,
+     -2
+    ],
+    "load": 1,
+    "take": 1,
+    "fs": 37.0,
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    },
+    "fill": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Их вырастили заново — и вернули сюда.",
+   "props": {
+    "cont": false,
+    "cam": [
+     "gate",
+     "gate2"
+    ],
+    "cartX": [
+     -30,
+     -17.5,
+     0,
+     0.95
+    ],
+    "door": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "load": 1,
+    "take": 1,
+    "fs": 37.0,
+    "banner": "семена вернули",
+    "bannerAt": 0.45,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    },
+    "fill": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Если бы в мире остался один ящик — что в нём должно быть: пшеница, рис или фасоль? Подпишись.",
+   "props": {
+    "cont": false,
+    "orbit": "fin",
+    "cartX": -22.5,
+    "load": 1,
+    "door": 0,
+    "banner": "пшеница, рис или фасоль?",
+    "bannerAt": 0.3,
+    "bannerEnd": 0.92,
+    "bannerY": 250,
+    "world": "semena",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    },
+    "fill": 1
+   }
+  }
+ ]
+}
