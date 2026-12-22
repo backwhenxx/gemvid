@@ -1,0 +1,29 @@
+[
+ {
+  "file": "snd/sfx_738dc0fdc9.wav",
+  "q": "fire crackling",
+  "title": "Fire Crackling",
+  "creator": "AntumDeluge",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/AntumDeluge/sounds/188038"
+ },
+ {
+  "file": "snd/sfx_f0d8539885.wav",
+  "q": "wind gust",
+  "title": "Wind Gust",
+  "creator": "crashoverride6",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/crashoverride6/sounds/146932"
+ },
+ {
+  "file": "snd/sfx_a4b078f0a5.wav",
+  "q": "electric hum",
+  "title": "electric humming heavy.mp3",
+  "creator": "Mikes-MultiMedia",
+  "license": "cc0",
+  "source": "freesound",
+  "landing": "https://freesound.org/people/Mikes-MultiMedia/sounds/349696"
+ }
+]
