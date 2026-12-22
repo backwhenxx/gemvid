@@ -722,14 +722,6 @@
     "bannerAt": 0.04,
     "bannerEnd": 0.55,
     "bannerY": 250,
-    "sounds": [
-     {
-      "q": "ocean waves crashing",
-      "at": 0.05,
-      "volume": 0.04,
-      "len": 3
-     }
-    ],
     "world": "mose",
     "tod": "day",
     "post": {
@@ -932,7 +924,7 @@
    "props": {
     "cam": [
      "boat",
-     "pipe"
+     "midStart"
     ],
     "ang": 0,
     "air": 0,
@@ -959,8 +951,8 @@
      {
       "s": "сжатый воздух",
       "t": "pipe",
-      "dx": -160,
-      "dy": -220,
+      "dx": 120,
+      "dy": -200,
       "at": 0.6,
       "end": 1
      }
@@ -1163,7 +1155,7 @@
    "props": {
     "cam": [
      "wide",
-     "port"
+     "finStart"
     ],
     "ang": [
      0,
@@ -1265,12 +1257,6 @@
    "file": "sfx/whoosh.wav",
    "at": 55.82000000000001,
    "volume": 0.32
-  },
-  {
-   "file": "snd/sfx_9419fcea53.wav",
-   "at": 0.3375,
-   "volume": 0.04,
-   "len": 3
   },
   {
    "file": "snd/sfx_38028c150d.wav",
