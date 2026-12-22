@@ -1,0 +1,506 @@
+{
+ "title": "Этот бак с песком греет целый город",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "winter wind ambience",
+   "from": 0,
+   "to": 70,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "бак с *песком*",
+   "греет город"
+  ],
+  "sub": "песочная батарея на 600 °C",
+  "fs": {
+   "world": "pesok",
+   "tod": "day",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "t": 3,
+   "heat": 0.85,
+   "air": 1,
+   "pow": 1,
+   "elec": 1,
+   "wind": 1,
+   "dh": 1,
+   "smk": 0
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот бак с песком греет целый город.",
+   "props": {
+    "world": "pesok",
+    "tod": "day",
+    "cont": false,
+    "orbit": "hook",
+    "heat": 0.85,
+    "air": 1,
+    "pow": 1,
+    "elec": 1,
+    "wind": 1,
+    "dh": 1,
+    "smk": 0,
+    "hook": {
+     "lines": [
+      "БАК С *ПЕСКОМ*",
+      "ГРЕЕТ ГОРОД"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 100
+    },
+    "sounds": [
+     {
+      "q": "fire crackling",
+      "at": 0.3,
+      "volume": 0.03,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Финляндия, городок Порнайнен.",
+   "props": {
+    "world": "pesok",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "town",
+     "wide"
+    ],
+    "heat": 0.12,
+    "air": 0,
+    "pow": 0,
+    "elec": 0,
+    "wind": 0.35,
+    "dh": 0,
+    "smk": 1,
+    "banner": "Финляндия, Порнайнен",
+    "bannerAt": 0.15,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Башня в тринадцать метров, а внутри — две тысячи тонн каменной крошки.",
+   "props": {
+    "world": "pesok",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "wide",
+     "cut"
+    ],
+    "heat": 0.12,
+    "air": 0,
+    "pow": 0,
+    "elec": 0,
+    "wind": 0.35,
+    "dh": 0,
+    "smk": 1,
+    "dim": [
+     0,
+     1,
+     0.1,
+     0.45
+    ],
+    "tags": [
+     {
+      "s": "13 м",
+      "t": "dim",
+      "dx": -120,
+      "dy": -260,
+      "at": 0.3,
+      "end": 0.75
+     },
+     {
+      "s": "2000 т крошки",
+      "t": "sand",
+      "dx": 140,
+      "dy": 230,
+      "at": 0.55,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дует ветер — ток дешевеет, и бак заряжают.",
+   "props": {
+    "world": "pesok",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "cut",
+     "wind"
+    ],
+    "heat": 0.12,
+    "air": 0,
+    "pow": 0,
+    "elec": [
+     0,
+     1,
+     0.35,
+     0.9
+    ],
+    "wind": [
+     0.35,
+     1,
+     0,
+     0.5
+    ],
+    "dh": 0,
+    "smk": 1,
+    "dim": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "tags": [
+     {
+      "s": "ветер = дешёвый ток",
+      "t": "turbine",
+      "dx": -60,
+      "dy": 260,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "wind gust",
+      "at": 0.1,
+      "volume": 0.03,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ток раскаляет спираль, а вентилятор гонит жар в трубы.",
+   "props": {
+    "world": "pesok",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "wind",
+     "unit"
+    ],
+    "heat": 0.12,
+    "air": [
+     0,
+     1,
+     0.5,
+     0.9
+    ],
+    "pow": [
+     0,
+     1,
+     0.15,
+     0.55
+    ],
+    "elec": 1,
+    "wind": 1,
+    "dh": 0,
+    "smk": 1,
+    "tags": [
+     {
+      "s": "спираль",
+      "t": "coil",
+      "dx": -120,
+      "dy": -250,
+      "at": 0.45,
+      "end": 1
+     },
+     {
+      "s": "вентилятор",
+      "t": "fan",
+      "dx": 110,
+      "dy": 250,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "electric hum",
+      "at": 0.4,
+      "volume": 0.025,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Крошка греется до шестисот градусов — вдвое горячее духовки.",
+   "props": {
+    "world": "pesok",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "unit",
+     "cut"
+    ],
+    "heat": [
+     0.12,
+     0.85,
+     0.25,
+     0.95
+    ],
+    "air": 1,
+    "pow": 1,
+    "elec": 1,
+    "wind": 1,
+    "dh": 0,
+    "smk": 1,
+    "banner": "до 600 °C — вдвое горячее духовки",
+    "bannerAt": 0.45,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И почти не остывает: вокруг толстый утеплитель.",
+   "props": {
+    "world": "pesok",
+    "tod": "day",
+    "cont": false,
+    "orbit": "mid",
+    "heat": 0.85,
+    "air": 1,
+    "pow": 1,
+    "elec": 1,
+    "wind": 1,
+    "dh": 0,
+    "smk": 1,
+    "ins": [
+     0,
+     1,
+     0.25,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "утеплитель",
+      "t": "insul",
+      "dx": -90,
+      "dy": -250,
+      "at": 0.4,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Нужно тепло — горячий воздух греет воду, и она бежит по трубам в дома.",
+   "props": {
+    "world": "pesok",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "trench",
+     "town"
+    ],
+    "heat": 0.85,
+    "air": 1,
+    "pow": 1,
+    "elec": 1,
+    "wind": 1,
+    "dh": [
+     0,
+     1,
+     0.1,
+     0.5
+    ],
+    "smk": 1,
+    "tags": [
+     {
+      "s": "горячая вода",
+      "t": "trench",
+      "dx": -80,
+      "dy": 250,
+      "at": 0.3,
+      "end": 0.8
+     },
+     {
+      "s": "в дома",
+      "t": "houses",
+      "dx": 90,
+      "dy": -240,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water flowing pipe",
+      "at": 0.2,
+      "volume": 0.025,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Запаса хватает на неделю зимы.",
+   "props": {
+    "world": "pesok",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "town",
+     "cut"
+    ],
+    "heat": [
+     0.85,
+     0.55
+    ],
+    "air": 1,
+    "pow": 1,
+    "elec": 1,
+    "wind": 1,
+    "dh": 1,
+    "smk": 1,
+    "banner": "100 МВт·ч — неделя зимы",
+    "bannerAt": 0.3,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Котельную на мазуте выключили, а выбросы упали на семьдесят процентов.",
+   "props": {
+    "world": "pesok",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "cut",
+     "boiler"
+    ],
+    "heat": 0.55,
+    "air": 1,
+    "pow": 1,
+    "elec": 1,
+    "wind": 1,
+    "dh": 1,
+    "smk": [
+     1,
+     0,
+     0.45,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "котельная на мазуте",
+      "t": "boiler",
+      "dx": -60,
+      "dy": -250,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "banner": "выбросы −70 %",
+    "bannerAt": 0.6,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А крошка — отходы завода каминов: камень, который любит тепло.",
+   "props": {
+    "world": "pesok",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "sand",
+     "sand"
+    ],
+    "fovK": [
+     1,
+     0.85
+    ],
+    "heat": 0.6,
+    "air": 1,
+    "pow": 1,
+    "elec": 1,
+    "wind": 1,
+    "dh": 1,
+    "smk": 0,
+    "tags": [
+     {
+      "s": "отходы завода каминов",
+      "t": "sand",
+      "dx": 100,
+      "dy": -240,
+      "at": 0.3,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы что поставили себе: песочный бак, газовый котёл или дрова?",
+   "props": {
+    "world": "pesok",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "sand",
+     "choice"
+    ],
+    "heat": [
+     0.6,
+     0.85
+    ],
+    "air": 1,
+    "pow": 1,
+    "elec": 1,
+    "wind": 1,
+    "dh": 1,
+    "smk": 0,
+    "banner": "бак, газ или дрова?",
+    "bannerAt": 0.45,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. Этот бак с песком греет целый город.",
+   "props": {
+    "world": "pesok",
+    "tod": "day",
+    "cont": false,
+    "orbit": "fin",
+    "heat": 0.85,
+    "air": 1,
+    "pow": 1,
+    "elec": 1,
+    "wind": 1,
+    "dh": 1,
+    "smk": 0
+   }
+  }
+ ]
+}
