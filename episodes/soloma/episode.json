@@ -1,0 +1,967 @@
+{
+ "title": "Дом из соломы теплее кирпичного в 6 раз",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "winter wind light",
+   "from": 0,
+   "to": 9,
+   "volume": 0.02
+  },
+  {
+   "q": "wood stove fire crackling",
+   "from": 9,
+   "to": 14,
+   "volume": 0.03
+  }
+ ],
+ "cover": {
+  "lines": [
+   "в 6 раз",
+   "*теплее*"
+  ],
+  "sub": "дом из соломы против кирпича",
+  "fs": {
+   "world": "soloma",
+   "tod": "day",
+   "cam": [
+    "front",
+    "front"
+   ],
+   "t": 3,
+   "plaster": 1,
+   "therm": 1,
+   "tOut": -20,
+   "tIn": 20,
+   "leak": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Дом из соломы теплее кирпичного.",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "orbit": "hook",
+    "plaster": 1,
+    "therm": 0,
+    "tOut": -20,
+    "tIn": 20,
+    "leak": 0,
+    "lens": 0,
+    "brick": 0,
+    "bw": 0,
+    "heap": 0,
+    "flame": 0,
+    "spot": 0,
+    "clock": 0,
+    "edge": 0,
+    "wet": 0,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И это не сказка про трёх поросят:",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "front",
+     "front"
+    ],
+    "plaster": 1,
+    "therm": 0,
+    "tOut": -20,
+    "tIn": 20,
+    "leak": [
+     0,
+     1,
+     0.2,
+     0.9
+    ],
+    "lens": 0,
+    "brick": 0,
+    "bw": 0,
+    "heap": 0,
+    "flame": 0,
+    "spot": 0,
+    "clock": 0,
+    "edge": 0,
+    "wet": 0,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "tags": [
+     {
+      "s": "солома",
+      "t": "wallL",
+      "dx": -150,
+      "dy": -260,
+      "at": 0.1,
+      "end": 1
+     },
+     {
+      "s": "солома",
+      "t": "wallR",
+      "dx": 150,
+      "dy": -260,
+      "at": 0.3,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "такой дом во Франции стоит с тысяча девятьсот двадцатого года.",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "front",
+     "wide"
+    ],
+    "plaster": 1,
+    "therm": 0,
+    "tOut": -20,
+    "tIn": 20,
+    "leak": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "lens": 0,
+    "brick": 0,
+    "bw": 0,
+    "heap": 0,
+    "flame": 0,
+    "spot": 0,
+    "clock": 0,
+    "edge": 0,
+    "wet": 0,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "banner": "Франция, 1920 — стоит до сих пор",
+    "bannerAt": 0.35,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Стены — из тюков прессованной соломы, толщиной сорок пять сантиметров.",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "wide",
+     "wallL"
+    ],
+    "plaster": [
+     1,
+     0,
+     0.15,
+     0.55
+    ],
+    "therm": 0,
+    "tOut": -20,
+    "tIn": 20,
+    "leak": 0,
+    "lens": 0,
+    "brick": 0,
+    "bw": 0,
+    "heap": 0,
+    "flame": 0,
+    "spot": 0,
+    "clock": 0,
+    "edge": 0,
+    "wet": 0,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "tags": [
+     {
+      "s": "тюк соломы",
+      "t": "bale",
+      "dx": 160,
+      "dy": -240,
+      "at": 0.5,
+      "end": 0.8
+     },
+     {
+      "s": "45 см",
+      "t": "wallL",
+      "dx": -140,
+      "dy": -220,
+      "at": 0.78,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Снаружи и внутри — толстая штукатурка.",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "wallL",
+     "wallL"
+    ],
+    "plaster": [
+     0,
+     1,
+     0.1,
+     0.8
+    ],
+    "therm": 0,
+    "tOut": -20,
+    "tIn": 20,
+    "leak": 0,
+    "lens": 0,
+    "brick": 0,
+    "bw": 0,
+    "heap": 0,
+    "flame": 0,
+    "spot": 0,
+    "clock": 0,
+    "edge": 0,
+    "wet": 0,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "tags": [
+     {
+      "s": "штукатурка",
+      "t": "plaster",
+      "dx": -150,
+      "dy": 230,
+      "at": 0.45,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "На улице минус двадцать. А в доме плюс двадцать, и тепло почти не уходит.",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "wallL",
+     "therm"
+    ],
+    "plaster": 1,
+    "therm": [
+     0,
+     1,
+     0,
+     0.25
+    ],
+    "tOut": -20,
+    "tIn": [
+     -20,
+     20,
+     0.3,
+     0.7
+    ],
+    "leak": [
+     0,
+     1,
+     0.65,
+     0.95
+    ],
+    "lens": 0,
+    "brick": 0,
+    "bw": 0,
+    "heap": 0,
+    "flame": 0,
+    "spot": 0,
+    "clock": 0,
+    "edge": 0,
+    "wet": 0,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "tags": [
+     {
+      "s": "на улице",
+      "t": "tOut",
+      "dx": -130,
+      "dy": -250,
+      "at": 0.1,
+      "end": 1
+     },
+     {
+      "s": "в доме",
+      "t": "tIn",
+      "dx": 150,
+      "dy": -250,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "banner": "−20 снаружи, +20 внутри",
+    "bannerAt": 0.45,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Секрет — воздух. Он заперт между соломинками и не может гулять.",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "therm",
+     "lens"
+    ],
+    "plaster": 1,
+    "therm": 1,
+    "tOut": -20,
+    "tIn": 20,
+    "leak": 1,
+    "lens": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "brick": 0,
+    "bw": 0,
+    "heap": 0,
+    "flame": 0,
+    "spot": 0,
+    "clock": 0,
+    "edge": 0,
+    "wet": 0,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "banner": "секрет — воздух",
+    "bannerAt": 0.1,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Такая стена примерно в шесть раз теплее кирпичной в два кирпича.",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "lens",
+     "cmp"
+    ],
+    "plaster": 1,
+    "therm": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "tOut": -20,
+    "tIn": 20,
+    "leak": 1,
+    "lens": [
+     1,
+     0,
+     0,
+     0.2
+    ],
+    "brick": [
+     0,
+     1,
+     0.4,
+     0.85
+    ],
+    "bw": 0,
+    "heap": 0,
+    "flame": 0,
+    "spot": 0,
+    "clock": 0,
+    "edge": 0,
+    "wet": 0,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "tags": [
+     {
+      "s": "2 кирпича · 51 см",
+      "t": "brick",
+      "dx": -60,
+      "dy": -300,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "banner": "солома теплее в 6 раз",
+    "bannerAt": 0.45,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Чтобы сравняться, кирпичу нужна толщина около трёх метров!",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "cmp",
+     "cmp2"
+    ],
+    "plaster": 1,
+    "therm": 0,
+    "tOut": -20,
+    "tIn": 20,
+    "leak": 1,
+    "lens": 0,
+    "brick": 1,
+    "bw": [
+     0,
+     1,
+     0.15,
+     0.85
+    ],
+    "heap": 0,
+    "flame": 0,
+    "spot": 0,
+    "clock": 0,
+    "edge": 0,
+    "wet": 0,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "tags": [
+     {
+      "s": "45 см",
+      "t": "wallR",
+      "dx": -120,
+      "dy": -260,
+      "at": 0.05,
+      "end": 1
+     },
+     {
+      "s": "3 метра",
+      "t": "brick3",
+      "dx": 60,
+      "dy": -280,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "banner": "кирпичу нужно около 3 м",
+    "bannerAt": 0.35,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Хорошо, а если пожар?",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "orbit": "mid",
+    "plaster": 1,
+    "therm": 0,
+    "tOut": -20,
+    "tIn": 20,
+    "leak": 0,
+    "lens": 0,
+    "brick": 1,
+    "bw": 1,
+    "heap": 0,
+    "flame": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "spot": 0,
+    "clock": 0,
+    "edge": 0,
+    "wet": 0,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Рыхлая солома вспыхивает за секунды.",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "cam": [
+     "heap",
+     "heap2"
+    ],
+    "plaster": 1,
+    "therm": 0,
+    "tOut": -20,
+    "tIn": 20,
+    "leak": 0,
+    "lens": 0,
+    "brick": 1,
+    "bw": 1,
+    "heap": [
+     0,
+     1,
+     0.1,
+     1
+    ],
+    "flame": 1,
+    "spot": 0,
+    "clock": 0,
+    "edge": 0,
+    "wet": 0,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "tags": [
+     {
+      "s": "рыхлая солома",
+      "t": "heap",
+      "dx": 150,
+      "dy": -300,
+      "at": 0.05,
+      "end": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А тюк сжат так плотно, что воздуха внутри мало.",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "heap2",
+     "charCut"
+    ],
+    "plaster": 1,
+    "therm": 0,
+    "tOut": -20,
+    "tIn": 20,
+    "leak": 0,
+    "lens": 0,
+    "brick": 1,
+    "bw": 1,
+    "heap": 1,
+    "flame": 1,
+    "spot": 0,
+    "clock": 0,
+    "edge": 0,
+    "wet": 0,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "tags": [
+     {
+      "s": "плотный тюк",
+      "t": "bale",
+      "dx": 160,
+      "dy": -230,
+      "at": 0.55,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Как закрытая книга: обугливается только край.",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "charCut",
+     "charCut2"
+    ],
+    "plaster": 1,
+    "therm": 0,
+    "tOut": -20,
+    "tIn": 20,
+    "leak": 0,
+    "lens": 0,
+    "brick": 1,
+    "bw": 1,
+    "heap": 1,
+    "flame": 1,
+    "spot": 0,
+    "clock": 0,
+    "edge": [
+     0,
+     1,
+     0.3,
+     0.75
+    ],
+    "wet": 0,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "tags": [
+     {
+      "s": "только край",
+      "t": "edge",
+      "dx": -150,
+      "dy": -230,
+      "at": 0.6,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "На испытаниях оштукатуренная стена выдержала огонь два часа.",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "charCut2",
+     "burn"
+    ],
+    "plaster": 1,
+    "therm": 0,
+    "tOut": -20,
+    "tIn": 20,
+    "leak": 0,
+    "lens": 0,
+    "brick": 1,
+    "bw": 1,
+    "heap": 1,
+    "flame": 1,
+    "spot": [
+     0,
+     1,
+     0.2,
+     0.9
+    ],
+    "clock": [
+     0,
+     120,
+     0.2,
+     0.95
+    ],
+    "edge": 1,
+    "wet": 0,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "banner": "огонь 2 часа — стена цела",
+    "bannerAt": 0.6,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Главный враг такого дома — не огонь, а сырость: мокрая солома гниёт.",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "burn",
+     "wet"
+    ],
+    "plaster": 1,
+    "therm": 0,
+    "tOut": -20,
+    "tIn": 20,
+    "leak": 0,
+    "lens": 0,
+    "brick": 1,
+    "bw": 1,
+    "heap": 1,
+    "flame": [
+     1,
+     0,
+     0,
+     0.2
+    ],
+    "spot": 1,
+    "clock": 120,
+    "edge": 1,
+    "wet": [
+     0,
+     1,
+     0.4,
+     0.9
+    ],
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "tags": [
+     {
+      "s": "сырость",
+      "t": "wetOut",
+      "dx": -140,
+      "dy": -240,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "banner": "главный враг — сырость",
+    "bannerAt": 0.3,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы построили дачу из соломы — или только кирпич?",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "cam": [
+     "wet",
+     "ask"
+    ],
+    "plaster": 1,
+    "therm": 0,
+    "tOut": -20,
+    "tIn": 20,
+    "leak": 0,
+    "lens": 0,
+    "brick": 1,
+    "bw": 1,
+    "heap": 1,
+    "flame": 0,
+    "spot": 1,
+    "clock": 120,
+    "edge": 1,
+    "wet": 1,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    },
+    "banner": "дача из соломы или кирпич?",
+    "bannerAt": 0.2,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. Дом из соломы — теплее кирпичного.",
+   "props": {
+    "world": "soloma",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": false,
+    "orbit": "fin",
+    "plaster": 1,
+    "therm": 0,
+    "tOut": -20,
+    "tIn": 20,
+    "leak": 0,
+    "lens": 0,
+    "brick": 0,
+    "bw": 0,
+    "heap": 0,
+    "flame": 0,
+    "spot": 0,
+    "clock": 0,
+    "edge": 0,
+    "wet": 0,
+    "hook": {
+     "lines": [
+      "ДОМ ИЗ *СОЛОМЫ*",
+      "ТЕПЛЕЕ *КИРПИЧА*"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 96
+    }
+   }
+  }
+ ]
+}
