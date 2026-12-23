@@ -1,0 +1,647 @@
+{
+ "title": "Этот корабль тонет нарочно — и встаёт стоймя",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "ocean waves open sea",
+   "from": 0,
+   "to": 14,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "КОРАБЛЬ",
+   "*ТОНЕТ*",
+   "НАРОЧНО"
+  ],
+  "sub": "и встаёт стоймя",
+  "fs": {
+   "world": "flip",
+   "tod": "day",
+   "post": {
+    "bloom": 0.18
+   },
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "rot": 0.7,
+   "fill": 0.8,
+   "ruler": 0,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот корабль тонет нарочно.",
+   "props": {
+    "world": "flip",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "rot": [
+     0.42,
+     0.6
+    ],
+    "fill": 0.6,
+    "xray": 0,
+    "air": 0,
+    "wave": 0.15,
+    "orb": 0,
+    "boom": 0,
+    "ruler": 0,
+    "boat": 0,
+    "tug": 0,
+    "cont": false,
+    "orbit": "hook",
+    "hook": {
+     "lines": [
+      "ЭТОТ КОРАБЛЬ",
+      "*ТОНЕТ*",
+      "НАРОЧНО"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 100
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сто восемь метров стали, без мотора — его тянет буксир.",
+   "props": {
+    "world": "flip",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "rot": 0,
+    "fill": 0,
+    "xray": 0,
+    "air": 0,
+    "wave": 0.15,
+    "orb": 0,
+    "boom": 0,
+    "ruler": 0,
+    "boat": 0,
+    "tug": 1,
+    "cont": false,
+    "cam": [
+     "horiz",
+     "horiz2"
+    ],
+    "banner": "108 м · без мотора",
+    "bannerAt": 0.05,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "буксир",
+      "t": "tug",
+      "dx": -60,
+      "dy": -150,
+      "at": 0.6,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В открытом океане он сам заливает воду себе в корму.",
+   "props": {
+    "world": "flip",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "rot": 0,
+    "fill": [
+     0,
+     0.3,
+     0.25,
+     1
+    ],
+    "xray": 1,
+    "air": 0,
+    "wave": 0.15,
+    "orb": 0,
+    "boom": 0,
+    "ruler": 0,
+    "boat": 0,
+    "tug": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "cont": true,
+    "cam": [
+     "horiz2",
+     "xray"
+    ],
+    "tags": [
+     {
+      "s": "вода в цистерны",
+      "t": "htail",
+      "dx": 40,
+      "dy": -170,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water pouring into tank",
+      "at": 0.3,
+      "volume": 0.03,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Хвост тяжелеет, нос задирается — и меньше чем за полчаса корабль встаёт стоймя.",
+   "props": {
+    "world": "flip",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "rot": [
+     0,
+     1,
+     0.1,
+     0.95
+    ],
+    "fill": [
+     0.3,
+     1,
+     0,
+     0.7
+    ],
+    "xray": 1,
+    "air": 0,
+    "wave": 0.15,
+    "orb": 0,
+    "boom": 0,
+    "ruler": 0,
+    "boat": 0,
+    "tug": 0,
+    "cont": true,
+    "cam": [
+     "xray",
+     "vert"
+    ],
+    "banner": "меньше 30 минут",
+    "bannerAt": 0.55,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "ship hull metal creak",
+      "at": 0.3,
+      "volume": 0.03,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Девяносто один метр — под водой. Над волнами торчит только нос: семнадцать метров.",
+   "props": {
+    "world": "flip",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "rot": 1,
+    "fill": 1,
+    "xray": 0,
+    "air": 0,
+    "wave": 0.15,
+    "orb": 0,
+    "boom": 0,
+    "ruler": [
+     0,
+     1,
+     0.05,
+     0.5
+    ],
+    "boat": 0,
+    "tug": 0,
+    "cont": true,
+    "cam": [
+     "vert",
+     "rulerC"
+    ],
+    "tags": [
+     {
+      "s": "91 м под водой",
+      "t": "tail",
+      "dx": 150,
+      "dy": -60,
+      "at": 0.15,
+      "end": 1
+     },
+     {
+      "s": "17 м над водой",
+      "t": "top",
+      "dx": 140,
+      "dy": -80,
+      "at": 0.62,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Из носа выдвигаются стрелы с приборами — это плавучая лаборатория.",
+   "props": {
+    "world": "flip",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "rot": 1,
+    "fill": 1,
+    "xray": 0,
+    "air": 0,
+    "wave": 0.15,
+    "orb": 0,
+    "boom": [
+     0,
+     1,
+     0.1,
+     0.6
+    ],
+    "ruler": 1,
+    "boat": 0,
+    "tug": 0,
+    "cont": true,
+    "cam": [
+     "rulerC",
+     "midStart"
+    ],
+    "tags": [
+     {
+      "s": "стрелы с приборами",
+      "t": "boom",
+      "dx": 60,
+      "dy": -160,
+      "at": 0.35,
+      "end": 0.85
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Зачем всё это? Ради шторма.",
+   "props": {
+    "world": "flip",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "rot": 1,
+    "fill": 1,
+    "xray": 0,
+    "air": 0,
+    "wave": [
+     0.15,
+     1,
+     0.2,
+     1
+    ],
+    "orb": 0,
+    "boom": 1,
+    "ruler": 1,
+    "boat": 0,
+    "tug": 0,
+    "cont": true,
+    "orbit": "mid"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Волны в десять метров швыряют обычное судно, как щепку.",
+   "props": {
+    "world": "flip",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "rot": 1,
+    "fill": 1,
+    "xray": 0,
+    "air": 0,
+    "wave": 1,
+    "orb": 0,
+    "boom": 1,
+    "ruler": 1,
+    "boat": [
+     0,
+     1,
+     0,
+     0.45
+    ],
+    "tug": 0,
+    "cont": true,
+    "cam": [
+     "midEnd",
+     "storm"
+    ],
+    "banner": "волны 10 м",
+    "bannerAt": 0.1,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "ocean storm waves crashing",
+      "at": 0.05,
+      "volume": 0.035,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но волны качают только верхний слой моря. Чем глубже, тем тише.",
+   "props": {
+    "world": "flip",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "rot": 1,
+    "fill": 1,
+    "xray": 0,
+    "air": 0,
+    "wave": 1,
+    "orb": [
+     0,
+     1,
+     0.05,
+     0.4
+    ],
+    "boom": 1,
+    "ruler": 1,
+    "boat": 1,
+    "tug": 0,
+    "cont": true,
+    "cam": [
+     "storm",
+     "orbC"
+    ],
+    "tags": [
+     {
+      "s": "качает",
+      "t": "surf",
+      "dx": 60,
+      "dy": -140,
+      "at": 0.3,
+      "end": 0.7
+     },
+     {
+      "s": "тихо",
+      "t": "deep",
+      "dx": 60,
+      "dy": -140,
+      "at": 0.7,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А почти весь Флип — внизу. В таком шторме он ходит вверх-вниз меньше чем на метр.",
+   "props": {
+    "world": "flip",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "rot": 1,
+    "fill": 1,
+    "xray": 0,
+    "air": 0,
+    "wave": 1,
+    "orb": 1,
+    "boom": 1,
+    "ruler": 1,
+    "boat": 1,
+    "tug": 0,
+    "cont": true,
+    "cam": [
+     "orbC",
+     "deepC"
+    ],
+    "banner": "волна 10 м → Флип меньше 1 м",
+    "bannerAt": 0.45,
+    "bannerEnd": 1,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Чтобы лечь обратно, сжатый воздух выдувает воду из хвоста.",
+   "props": {
+    "world": "flip",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "rot": [
+     1,
+     0,
+     0.25,
+     0.98
+    ],
+    "fill": [
+     1,
+     0,
+     0.15,
+     0.75
+    ],
+    "xray": 1,
+    "air": [
+     0,
+     1,
+     0,
+     0.15
+    ],
+    "wave": [
+     1,
+     0.15,
+     0,
+     0.6
+    ],
+    "orb": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "boom": [
+     1,
+     0,
+     0.2,
+     0.6
+    ],
+    "ruler": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "boat": [
+     1,
+     0,
+     0,
+     0.6
+    ],
+    "tug": 0,
+    "cont": true,
+    "cam": [
+     "deepC",
+     "back"
+    ],
+    "tags": [
+     {
+      "s": "сжатый воздух",
+      "t": "htail",
+      "dx": 40,
+      "dy": -170,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "compressed air hiss",
+      "at": 0.2,
+      "volume": 0.03,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В двадцать третьем году его списали, но не разрезали — сейчас его переделывают во Франции.",
+   "props": {
+    "world": "flip",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "rot": 0,
+    "fill": 0,
+    "xray": 0,
+    "air": 0,
+    "wave": 0.15,
+    "orb": 0,
+    "boom": 0,
+    "ruler": 0,
+    "boat": 0,
+    "tug": [
+     0,
+     1,
+     0.1,
+     0.7
+    ],
+    "cont": true,
+    "cam": [
+     "back",
+     "sideH"
+    ],
+    "banner": "1962–2023",
+    "bannerAt": 0.05,
+    "bannerEnd": 1,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Неделю жить на нём стоймя посреди океана — согласились бы?",
+   "props": {
+    "world": "flip",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "rot": 0,
+    "fill": 0,
+    "xray": 0,
+    "air": 0,
+    "wave": 0.15,
+    "orb": 0,
+    "boom": 0,
+    "ruler": 0,
+    "boat": 0,
+    "tug": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "cont": true,
+    "cam": [
+     "sideH",
+     "finStart"
+    ],
+    "banner": "да · нет · только за двойную зарплату",
+    "bannerAt": 0.15,
+    "bannerEnd": 1,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись — и посмотри, как он тонет ещё раз.",
+   "props": {
+    "world": "flip",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "rot": [
+     0,
+     0.42,
+     0.1,
+     1
+    ],
+    "fill": [
+     0,
+     0.6,
+     0,
+     0.9
+    ],
+    "xray": 0,
+    "air": 0,
+    "wave": 0.15,
+    "orb": 0,
+    "boom": 0,
+    "ruler": 0,
+    "boat": 0,
+    "tug": 0,
+    "cont": true,
+    "orbit": "fin"
+   }
+  }
+ ]
+}
