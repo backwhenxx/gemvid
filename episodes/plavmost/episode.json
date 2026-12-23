@@ -1,0 +1,521 @@
+{
+ "title": "Этот мост длиной 2,3 км плавает",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [
+  {
+   "q": "lake water lapping shore",
+   "from": 0,
+   "to": 13,
+   "volume": 0.02
+  }
+ ],
+ "cover": {
+  "lines": [
+   "МОСТ 2,3 КМ",
+   "*плавает*"
+  ],
+  "sub": "и держится на 58 якорях",
+  "fs": {
+   "world": "plavmost",
+   "tod": "day",
+   "post": {
+    "bloom": 0.2
+   },
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "cab": 1,
+   "ruler": 1,
+   "sens": 1,
+   "boat": 0.3,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот мост длиной больше двух километров не стоит на опорах. Он плавает.",
+   "props": {
+    "cam": [
+     "start",
+     "start2"
+    ],
+    "ruler": 0,
+    "boat": [
+     0,
+     0.3
+    ],
+    "banner": "2350 м на воде",
+    "bannerAt": 0.03,
+    "bannerEnd": 0.95,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "Сиэтл",
+      "t": "city",
+      "dx": -90,
+      "dy": -160,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "cont": false,
+    "world": "plavmost",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Под ним озеро глубиной до шестидесяти пяти метров, а на дне — мягкий ил.",
+   "props": {
+    "cam": [
+     "start2",
+     "deep"
+    ],
+    "ruler": [
+     0,
+     1,
+     0.2,
+     0.8
+    ],
+    "boat": 0.3,
+    "tags": [
+     {
+      "s": "65 м",
+      "t": "depth",
+      "dx": 110,
+      "dy": -120,
+      "at": 0.6,
+      "end": 1
+     },
+     {
+      "s": "мягкий ил",
+      "t": "silt",
+      "dx": 60,
+      "dy": -160,
+      "at": 0.75,
+      "end": 1
+     }
+    ],
+    "world": "plavmost",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сваи там просто утонули бы.",
+   "props": {
+    "cam": [
+     "deep",
+     "pile"
+    ],
+    "pile": [
+     0,
+     1,
+     0.05,
+     1
+    ],
+    "boat": 0.3,
+    "tags": [
+     {
+      "s": "мягкий ил",
+      "t": "silt",
+      "dx": 60,
+      "dy": -160,
+      "at": 0,
+      "end": 0.9
+     }
+    ],
+    "world": "plavmost",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "ruler": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому мост лежит на семидесяти семи бетонных понтонах.",
+   "props": {
+    "cam": [
+     "pile",
+     "side"
+    ],
+    "pile": 1,
+    "pileA": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "hl": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "boat": 0.3,
+    "banner": "77 понтонов",
+    "bannerAt": 0.35,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "plavmost",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "ruler": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Главные — длиной с футбольное поле и весом по десять тысяч тонн.",
+   "props": {
+    "cam": [
+     "side",
+     "pont"
+    ],
+    "pile": 0,
+    "hl": [
+     1,
+     2,
+     0,
+     0.5
+    ],
+    "tape": [
+     0,
+     1,
+     0.3,
+     0.85
+    ],
+    "boat": 0.3,
+    "banner": "110 м · 10 000 т",
+    "bannerAt": 0.35,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "plavmost",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "ruler": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Бетон не тонет: внутри почти пусто, и коробка вытесняет больше воды, чем весит.",
+   "props": {
+    "cam": [
+     "pont",
+     "cells"
+    ],
+    "tape": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "up": [
+     0,
+     1,
+     0.35,
+     0.7
+    ],
+    "boat": 0.3,
+    "tags": [
+     {
+      "s": "пустые отсеки",
+      "t": "cells",
+      "dx": -40,
+      "dy": -260,
+      "at": 0.2,
+      "end": 0.75
+     }
+    ],
+    "world": "plavmost",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "ruler": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А от ветра мост держат пятьдесят восемь якорей на стальных тросах.",
+   "props": {
+    "cam": [
+     "cells",
+     "midStart"
+    ],
+    "up": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "cab": [
+     0,
+     1,
+     0.25,
+     1
+    ],
+    "boat": 0.3,
+    "banner": "58 якорей",
+    "bannerAt": 0.4,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "якорь",
+      "t": "anchor",
+      "dx": 70,
+      "dy": -150,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "world": "plavmost",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "ruler": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Озеро то поднимается, то опускается — и мост вместе с ним.",
+   "props": {
+    "orbit": "mid",
+    "cab": 1,
+    "lvl": [
+     0,
+     0.15,
+     0.2,
+     0.9
+    ],
+    "boat": 0.3,
+    "banner": "уровень ±60 см",
+    "bannerAt": 0.25,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "plavmost",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "ruler": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Понтоны поделены на отсеки, и в каждом — датчик течи.",
+   "props": {
+    "cam": [
+     "midEnd",
+     "pont"
+    ],
+    "cab": 1,
+    "lvl": [
+     0.15,
+     0,
+     0,
+     0.6
+    ],
+    "sens": [
+     0,
+     1,
+     0.55,
+     0.8
+    ],
+    "boat": 0.3,
+    "tags": [
+     {
+      "s": "датчик течи",
+      "t": "sensor",
+      "dx": -60,
+      "dy": -220,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "world": "plavmost",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "ruler": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Потому что в девяностом году соседний плавучий мост утонул.",
+   "props": {
+    "cam": [
+     "pont",
+     "pontW"
+    ],
+    "tod": [
+     "day",
+     "storm"
+    ],
+    "cab": 1,
+    "sens": 1,
+    "boat": 0.3,
+    "banner": "1990: мост I-90 утонул",
+    "bannerAt": 0.2,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "plavmost",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "ruler": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Рабочие сняли люки, шторм залил отсеки — и понтоны утянули друг друга на дно.",
+   "props": {
+    "cam": [
+     "pontW",
+     "pontW"
+    ],
+    "tod": "storm",
+    "cab": 1,
+    "sens": 1,
+    "alarm": 1,
+    "fill": [
+     0,
+     1,
+     0,
+     0.75
+    ],
+    "sink": [
+     0,
+     1,
+     0.25,
+     1
+    ],
+    "boat": 0.3,
+    "world": "plavmost",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "ruler": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Теперь датчик пищит от первой капли.",
+   "props": {
+    "cam": [
+     "pontW",
+     "cells"
+    ],
+    "tod": [
+     "storm",
+     "day"
+    ],
+    "cab": 1,
+    "sens": 1,
+    "alarm": 1,
+    "fill": [
+     1,
+     0,
+     0.15,
+     1
+    ],
+    "sink": [
+     1,
+     0,
+     0,
+     0.8
+    ],
+    "pump": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "boat": 0.3,
+    "world": "plavmost",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "ruler": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы что построили: плавучий мост, тоннель по дну или сваи в шестьдесят пять метров?",
+   "props": {
+    "cam": [
+     "cells",
+     "finStart"
+    ],
+    "cab": 1,
+    "sens": 1,
+    "pump": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "boat": 0.3,
+    "banner": "мост · тоннель · сваи?",
+    "bannerAt": 0.15,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "world": "plavmost",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "ruler": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись — и посмотри, как он плавает ещё раз.",
+   "props": {
+    "orbit": "fin",
+    "cab": 1,
+    "sens": 1,
+    "boat": 0.3,
+    "world": "plavmost",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "cont": true,
+    "ruler": 1
+   }
+  }
+ ]
+}
