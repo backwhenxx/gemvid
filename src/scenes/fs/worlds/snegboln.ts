@@ -72,7 +72,7 @@ function strip(scene, xs, z, material, ro = 0) {
 }
 // поверхность-сетка над чашей (обновляется каждый кадр)
 function field(scene, material, uvs = 0.08) {
-  const xs = [], zs = []; for (let x = -BX - 1; x <= BX + 1 + 1e-6; x += 1) xs.push(x); for (let z = 0; z >= -BZ - 1 - 1e-6; z -= 1) zs.push(z);
+  const xs = [], zs = []; for (let x = -BX; x <= BX + 1e-6; x += 1) xs.push(x); for (let z = 0; z >= -BZ - 1e-6; z -= 1) zs.push(z); // ровно по чаше: за краем — трава (иначе совпадение плоскостей, мерцание)
   const P = new Float32Array(xs.length * zs.length * 3), UV = new Float32Array(xs.length * zs.length * 2), I = [];
   for (let j = 0; j < zs.length; j++) for (let i = 0; i < xs.length; i++) UV.set([xs[i] * uvs, zs[j] * uvs], (j * xs.length + i) * 2);
   for (let j = 0; j < zs.length - 1; j++) for (let i = 0; i < xs.length - 1; i++) { const a = j * xs.length + i, b = a + 1, c = a + xs.length, d = c + 1; I.push(a, b, c, b, d, c); }
