@@ -77,8 +77,8 @@ export function build(scene, sky) {
   // шкаф-эталон с ручками рядом с насосами
   box(0.72, 1.24, 0.5, 'wood', PX - 2.3, BY + 0.72, 4.3, {r: 0.03}); box(0.02, 1.1, 0.02, 'woodDark', PX - 2.3, BY + 0.72, 4.56, {r: 0.004, cast: false}); for (const s of [-1, 1]) box(0.03, 0.14, 0.04, 'chrome', PX - 2.3 + s * 0.07, BY + 0.72, 4.57, {r: 0.01, cast: false});
   for (const x of [-2.2, 0, 1.6]) box(0.8, 0.05, 0.16, 'white', PX + x, BT - 0.2, 4.2, {r: 0.01, cast: false, mat: {emissive: 1, ei: 0.9}});
-  const shield = new THREE.Group(); scene.add(shield);
-  box(6.5, 2.0, 0.16, 'shield', PX, BY + 0.95, ZF + 0.16, {parent: shield, r: 0.02, cast: false}); for (let i = 0; i < 5; i++) box(6.5, 0.05, 0.08, 'steel', PX, BY + 0.2 + i * 0.38, ZF + 0.28, {parent: shield, r: 0.01, cast: false});
+  const shield = new THREE.Group(); shield.position.y = BY + 1.98; scene.add(shield);
+  box(6.5, 2.0, 0.16, 'shield', PX, -1.03, ZF + 0.16, {parent: shield, r: 0.02, cast: false}); for (let i = 0; i < 5; i++) box(6.5, 0.05, 0.08, 'steel', PX, -1.78 + i * 0.38, ZF + 0.28, {parent: shield, r: 0.01, cast: false});
 
   // ── башня
   const facT = (() => { const c = document.createElement('canvas'); c.width = 64; c.height = 64; const g = c.getContext('2d'); g.fillStyle = '#d5d2c8'; g.fillRect(0, 0, 64, 64); g.fillStyle = '#7f9db5'; g.fillRect(6, 14, 52, 38); const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4; return t; })();
@@ -92,10 +92,10 @@ export function build(scene, sky) {
   for (let i = 0; i <= N; i++) slabs.push([0, i * FH - 0.07, (ZF + ZB) / 2, 2 * W, 0.16, ZF - ZB, i === N ? '#b5b0a6' : '#e2dccf']);
   const xs = [-W + 0.1, -6.5, -4.2, -1.6]; // границы комнат слева (справа — зеркально)
   for (let i = 0; i < N; i++) for (const s of [-1, 1]) for (let k = 0; k < 3; k++) {
-    const a = xs[k], b = xs[k + 1], cx = s * (a + b) / 2, w = b - a, y = i * FH;
+    const a = xs[k], b = xs[k + 1], cx = -s * (a + b) / 2, w = b - a, y = i * FH;
     const bath = s > 0 && k === 0 && (i === N - 1 || i === 4);
     panels.push([cx, y + 0.55, ZB + 0.12, w, 1.05, 0.1, bath ? '#bcd9dd' : tones[Math.floor(r() * 5)]]); panF.push(i);
-    if (k < 2) parts.push([s * b, y + 0.55, (ZF + ZB) / 2 - 0.2, 0.1, 1.05, ZF - ZB - 0.5, '#d8d0c0']);
+    if (k < 2) parts.push([-s * b, y + 0.55, (ZF + ZB) / 2 - 0.2, 0.1, 1.05, ZF - ZB - 0.5, '#d8d0c0']);
     if (bath) continue;
     wnd.push([cx, y + 0.62, ZB + 0.22, w * 0.55, 0.6, 0.06, '#9fc6e2']); wndF.push(i);
     const c1 = ft[Math.floor(r() * 7)], c2 = ft[Math.floor(r() * 7)], x1 = cx + (r() - 0.5) * w * 0.35;
@@ -213,12 +213,12 @@ export function build(scene, sky) {
     panB.forEach((c, k) => { const [o, h] = fl[panF[k]]; panM.setColorAt(k, tmp.copy(c).lerp(cHot, h).lerp(cDark, o * 0.88)); }); panM.instanceColor.needsUpdate = true;
     furnB.forEach((c, k) => { const [o, h] = fl[furnF[k]]; furnM.setColorAt(k, tmp.copy(c).lerp(cHot, h * 0.5).lerp(cDark, o * 0.7)); }); furnM.instanceColor.needsUpdate = true;
     for (let k = 0; k < wndF.length; k++) { const [o, h] = fl[wndF[k]]; wndM.setColorAt(k, tmp.copy(wndB).lerp(cHot, h * 0.4).lerp(cDark, o * 0.7)); } wndM.instanceColor.needsUpdate = true;
-    cab.forEach((g, i) => { const y = liftY(t, i); g.position.y = bo > 0.5 ? (i ? 22 : 37) : y; ropes[i].scale.y = H - g.position.y - 0.6; ropes[i].position.y = (H + g.position.y + 0.4) / 2; });
+    cab.forEach((g, i) => { const y = liftY(t, i), hold = (q.hold ?? 0) > 0.5; g.position.y = hold ? (i ? 22 : 37) : y; ropes[i].scale.y = H - g.position.y - 0.6; ropes[i].position.y = (H + g.position.y + 0.4) / 2; });
     mark.scale.set(Math.max(0.001, sm(q.mark ?? 0)), 1, 1); mark.visible = (q.mark ?? 0) > 0.01;
     // бак: верх — обычная вода, низ — пожарный запас
     const up = Math.max(0, lv - RES) * (TKH - 0.3); wT.scale.y = Math.max(0.001, up); wT.visible = up > 0.02; resM.color.copy(cB).lerp(cDry, sm(q.resHl ?? 0)); if ((q.resHl ?? 0) < 0.01) resM.color.set('#4a9cec');
     rotor.rotation.y = q.fang ?? t * 7; steam(t, fan);
-    shield.position.y = (1 - sm(q.door ?? 1)) * 2.05; shield.visible = (q.door ?? 1) > 0.02; shield.scale.y = 1;
+    shield.scale.y = Math.max(0.03, sm(q.door ?? 1)); // рулонные ворота: сворачиваются под потолок
     lampOn[0].color.set(pump > 0.5 ? '#5cff86' : '#ff4a36'); lampOn[1].color.set((q.spare ?? 0) > 0.5 ? '#5cff86' : '#ffd54a');
     const tp = q.tap ?? 1; const sp = tp > 0.98 ? 1 : tp < 0.02 ? 0 : tp * (0.6 + 0.4 * Math.sin(t * 9)); streams[0].scale.set(Math.max(0.001, sp), 1, Math.max(0.001, sp)); streams[0].visible = sp > 0.02;
     jet.visible = (q.hyd ?? 1) > 0.5; bmats.forEach((m) => { if (bo > 0.02) m.emissiveIntensity *= 1 - bo; });

@@ -63,12 +63,11 @@
      "y": 300,
      "size": 112
     },
-    "sounds": [
+    "sfx": [
      {
-      "q": "switch click",
-      "at": 0.6,
-      "volume": 0.12,
-      "len": 1
+      "file": "nasos_click",
+      "at": 0.55,
+      "volume": 0.5
      }
     ]
    }
@@ -147,12 +146,11 @@
       "end": 1
      }
     ],
-    "sounds": [
+    "sfx": [
      {
-      "q": "water pipe flowing",
+      "file": "nasos_water",
       "at": 0.4,
-      "volume": 0.04,
-      "len": 2
+      "volume": 0.12
      }
     ]
    }
@@ -267,12 +265,16 @@
       "end": 1
      }
     ],
-    "sounds": [
+    "sfx": [
      {
-      "q": "industrial fan hum",
-      "at": 0.1,
-      "volume": 0.04,
-      "len": 3
+      "file": "nasos_fan",
+      "at": 0.05,
+      "volume": 0.14
+     },
+     {
+      "file": "nasos_water",
+      "at": 0.5,
+      "volume": 0.08
      }
     ]
    }
@@ -374,12 +376,11 @@
       "end": 1
      }
     ],
-    "sounds": [
+    "sfx": [
      {
-      "q": "faucet sputtering",
-      "at": 0.1,
-      "volume": 0.12,
-      "len": 2
+      "file": "nasos_spit",
+      "at": 0.08,
+      "volume": 0.3
      }
     ]
    }
@@ -430,14 +431,6 @@
       "dy": 330,
       "at": 0.35,
       "end": 1
-     }
-    ],
-    "sounds": [
-     {
-      "q": "fire alarm bell",
-      "at": 0.3,
-      "volume": 0.04,
-      "len": 1.5
      }
     ]
    }
@@ -519,14 +512,19 @@
     "banner": "Нью-Йорк, 2012",
     "bannerAt": 0.1,
     "bannerY": 250,
-    "sounds": [
+    "sfx": [
      {
-      "q": "wind howling",
+      "file": "nasos_wind",
       "at": 0.0,
-      "volume": 0.06,
-      "len": 3
+      "volume": 0.2
+     },
+     {
+      "file": "nasos_wind",
+      "at": 0.5,
+      "volume": 0.2
      }
-    ]
+    ],
+    "hold": 1
    }
   },
   {
@@ -562,14 +560,14 @@
       "end": 1
      }
     ],
-    "sounds": [
+    "sfx": [
      {
-      "q": "water pouring bucket",
-      "at": 0.1,
-      "volume": 0.1,
-      "len": 2.5
+      "file": "nasos_water",
+      "at": 0.05,
+      "volume": 0.25
      }
-    ]
+    ],
+    "hold": 1
    }
   },
   {
@@ -608,6 +606,13 @@
       "dy": -330,
       "at": 0.02,
       "end": 0.4
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_water",
+      "at": 0.0,
+      "volume": 0.15
      }
     ]
    }
@@ -660,14 +665,6 @@
       "at": 0.78,
       "end": 1
      }
-    ],
-    "sounds": [
-     {
-      "q": "metal shutter opening",
-      "at": 0.3,
-      "volume": 0.08,
-      "len": 2
-     }
     ]
    }
   },
@@ -710,12 +707,11 @@
       "end": 1
      }
     ],
-    "sounds": [
+    "sfx": [
      {
-      "q": "electric motor start",
-      "at": 0.3,
-      "volume": 0.06,
-      "len": 2
+      "file": "nasos_motor",
+      "at": 0.28,
+      "volume": 0.2
      }
     ]
    }
