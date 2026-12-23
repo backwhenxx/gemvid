@@ -174,11 +174,12 @@ import * as soloma from './worlds/soloma';
 import * as burzhuyka from './worlds/burzhuyka';
 import * as semena from './worlds/semena';
 import * as prosadka from './worlds/prosadka';
+import * as nasos from './worlds/nasos';
 
 const {fontFamily: ROUND} = loadFont('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: SERIF} = loadSerif('italic', {weights: ['400'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: HOOK} = loadHook('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
-const WORLDS: Record<string, any> = {flip, plavmost, snegboln, mose, pesok, soloma, lopnula, semena, burzhuyka, snegshuba, prosadka, vspyat, ostrova, stuk, parabola, shirdi, ondol, gazgolder, lednik, vodovorot, volny, prilivy, livni, teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, fontany, funikuler, polder, dok, razvod, akveduk, kolokola, kolesa, peshchery, meteority, kesson, snegpushka, gaes, paternoster, avsezd, seysmo, taran, kran, gorki, kanatka, nizina, kruche, skaly, holod, dyry, kyariz, neftbak, solbash, zimnik, kopenhill, gigant, podlodki, dyuny, izverzh, gory, vodmost, avtobashnya, batiskaf, kering, pilatus, vint, angary, geyzery, flagi, sneg, drevnie, patoka, centralia, zanzibar, tulpan, svinvoyna, lestnicy, pereezd, poezda, zhara, shiplift, zir, fan, kompost, solnduh, banya, peigneur, pivo, takoma, muka, vajont, grad, smerchi, holodilnik, tuman, badgir, samovar, teplica, sietl, smrad, citicorp, salton, kuron, molnii, veter, pustyni, skachki, piza, nyos, choluteca, rayon, pnevmo, silachi, kamni};
+const WORLDS: Record<string, any> = {nasos, flip, plavmost, snegboln, mose, pesok, soloma, lopnula, semena, burzhuyka, snegshuba, prosadka, vspyat, ostrova, stuk, parabola, shirdi, ondol, gazgolder, lednik, vodovorot, volny, prilivy, livni, teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, fontany, funikuler, polder, dok, razvod, akveduk, kolokola, kolesa, peshchery, meteority, kesson, snegpushka, gaes, paternoster, avsezd, seysmo, taran, kran, gorki, kanatka, nizina, kruche, skaly, holod, dyry, kyariz, neftbak, solbash, zimnik, kopenhill, gigant, podlodki, dyuny, izverzh, gory, vodmost, avtobashnya, batiskaf, kering, pilatus, vint, angary, geyzery, flagi, sneg, drevnie, patoka, centralia, zanzibar, tulpan, svinvoyna, lestnicy, pereezd, poezda, zhara, shiplift, zir, fan, kompost, solnduh, banya, peigneur, pivo, takoma, muka, vajont, grad, smerchi, holodilnik, tuman, badgir, samovar, teplica, sietl, smrad, citicorp, salton, kuron, molnii, veter, pustyni, skachki, piza, nyos, choluteca, rayon, pnevmo, silachi, kamni};
 // размер кадра берётся из композиции: Short 1080×1920, Long 1920×1080
 const SS = 2;
 const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
@@ -186,7 +187,7 @@ const ease = (x: number) => x * x * (3 - 2 * x);
 // число или [от, до] или [от, до, p0, p1] — меняется на участке сцены p0..p1
 const range = (v: any, p: number, d = 0) => (Array.isArray(v) ? v[0] + (v[1] - v[0]) * ease(clamp01(v.length > 2 ? (p - v[2]) / Math.max(1e-6, v[3] - v[2]) : p)) : v ?? d);
 // всё числовое в props (кроме служебного) уходит в мир как параметр кадра
-const RESERVED = new Set(['orbit', 'hook', 'fovK', 'camDur', 'bannerAt', 'bannerEnd', 'bannerY', 'bannerSize', 'rank', 'rankAt', 'rankKeep', 'rankOut', 'rankY', 'rankSize', 'meterIn', 'meterOut', 'meterY']);
+const RESERVED = new Set(['orbit', 'hook', 'fovK', 'camDur', 'bannerAt', 'bannerEnd', 'bannerY', 'bannerSize', 'rank', 'rankAt', 'rankKeep', 'rankOut', 'rankY', 'rankSize', 'meterIn', 'meterOut', 'meterY', 'clock']);
 const isNum = (v: any) => typeof v === 'number' || (Array.isArray(v) && v.length > 0 && v.every((x) => typeof x === 'number'));
 
 // камера мира может быть функцией глобального времени t (едет вместе с движущимся предметом)
@@ -409,6 +410,15 @@ export const FsScene: React.FC<SceneProps> = ({scene, durationInFrames, life: li
         // длинный ролик: глубина в правом верхнем углу (бумажный ярлык)
         <div style={{position: 'absolute', right: 56, top: P.meterY ?? 48, opacity: (P.meterIn ? clamp01(frame / 8) : 1) * (P.meterOut ? 1 - clamp01((frame - life + 8) / 8) : 1), background: '#f6ecd2', border: '4px solid #3b2a1c', boxShadow: '6px 7px 0 rgba(59,42,28,0.35)', padding: '8px 22px', fontFamily: ROUND, fontWeight: 700, fontSize: 54, lineHeight: 1.1, color: '#c8483a'}}>
           {P.meter}
+        </div>
+      ) : null}
+      {Array.isArray(P.clock) ? (
+        // бегущие часы (Ф4 «выключи это»): clock: [минуты от, до] — сколько прошло после выключения
+        <div style={{position: 'absolute', left: 48, top: 60, background: '#23272f', border: '5px solid #f6ecd2', borderRadius: 14, boxShadow: '6px 7px 0 rgba(59,42,28,0.35)', padding: '6px 24px 10px', color: '#FFD54A', fontFamily: HOOK, fontWeight: 700, lineHeight: 1.05, textAlign: 'center'}}>
+          <div style={{fontSize: 26, color: '#f6ecd2', letterSpacing: 2}}>ПРОШЛО</div>
+          <div style={{fontSize: 78, fontVariantNumeric: 'tabular-nums', letterSpacing: 2}}>
+            {(() => { const m = Math.floor(P.clock[0] + (P.clock[1] - P.clock[0]) * clamp01(frame / life) + 1e-6); return `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`; })()}
+          </div>
         </div>
       ) : null}
       {P.hook ? <HookTitle H={P.hook} life={life} /> : null}

@@ -1,0 +1,768 @@
+{
+ "title": "Выключи эту деталь — и в небоскрёбе нельзя жить",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "выключи",
+   "*одну* деталь"
+  ],
+  "sub": "и небоскрёб останется без воды",
+  "fs": {
+   "world": "nasos",
+   "tod": "day",
+   "cam": [
+    "full",
+    "full"
+   ],
+   "t": 3,
+   "pump": 0,
+   "wl": 6,
+   "level": 0.26,
+   "fan": 0,
+   "fang": 0.6,
+   "heat": 1,
+   "empty": 0,
+   "door": 1,
+   "mark": 1
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Выключаем в небоскрёбе одну деталь.",
+   "props": {
+    "world": "nasos",
+    "tod": "day",
+    "pump": [
+     1,
+     0,
+     0.55,
+     0.85
+    ],
+    "wl": 50,
+    "level": 1,
+    "fan": 1,
+    "heat": 0,
+    "empty": 0,
+    "door": 1,
+    "tap": 1,
+    "cont": false,
+    "orbit": "hook",
+    "hook": {
+     "lines": [
+      "ВЫКЛЮЧАЕМ",
+      "*ОДНУ* ДЕТАЛЬ"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 300,
+     "size": 112
+    },
+    "sounds": [
+     {
+      "q": "switch click",
+      "at": 0.6,
+      "volume": 0.12,
+      "len": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Свет горит, лифты ездят — никто ничего не заметил.",
+   "props": {
+    "world": "nasos",
+    "tod": "day",
+    "pump": 0,
+    "wl": 50,
+    "level": 1,
+    "fan": 1,
+    "heat": 0,
+    "empty": 0,
+    "door": 1,
+    "tap": 1,
+    "cont": false,
+    "cam": [
+     "lifts",
+     "lifts2"
+    ],
+    "clock": [
+     0,
+     4
+    ],
+    "tags": [
+     {
+      "s": "лифты ездят",
+      "t": "lift",
+      "dx": 190,
+      "dy": -330,
+      "at": 0.35,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но город поднимает воду только до шестого этажа.",
+   "props": {
+    "world": "nasos",
+    "tod": "day",
+    "pump": 0,
+    "wl": 50,
+    "level": 1,
+    "fan": 1,
+    "heat": 0,
+    "empty": 0,
+    "door": 1,
+    "tap": 1,
+    "cont": true,
+    "cam": [
+     "lifts2",
+     "low"
+    ],
+    "clock": [
+     4,
+     10
+    ],
+    "mark": [
+     0,
+     1,
+     0.45,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "6-й этаж",
+      "t": "six",
+      "dx": -60,
+      "dy": -230,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water pipe flowing",
+      "at": 0.4,
+      "volume": 0.04,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А в башне их пятьдесят.",
+   "props": {
+    "world": "nasos",
+    "tod": "day",
+    "pump": 0,
+    "wl": 50,
+    "level": 1,
+    "fan": 1,
+    "heat": 0,
+    "empty": 0,
+    "door": 1,
+    "tap": 1,
+    "mark": 1,
+    "cont": true,
+    "cam": [
+     "low",
+     "full"
+    ],
+    "clock": [
+     10,
+     20
+    ],
+    "banner": "50 этажей",
+    "bannerAt": 0.45,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Выше людей выручает бак на крыше. Его хватит часов на шесть, может, на двенадцать.",
+   "props": {
+    "world": "nasos",
+    "tod": "day",
+    "pump": 0,
+    "wl": 50,
+    "level": [
+     1,
+     0.78,
+     0.3,
+     1
+    ],
+    "fan": 1,
+    "heat": 0,
+    "empty": 0,
+    "door": 1,
+    "tap": 1,
+    "mark": 1,
+    "cont": true,
+    "cam": [
+     "full",
+     "tank"
+    ],
+    "clock": [
+     20,
+     120
+    ],
+    "tags": [
+     {
+      "s": "бак на крыше",
+      "t": "tank",
+      "dx": 80,
+      "dy": -300,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "banner": "запас на 6–12 часов",
+    "bannerAt": 0.62,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но из него же пьёт градирня: она испаряет воду и охлаждает этажи.",
+   "props": {
+    "world": "nasos",
+    "tod": "day",
+    "pump": 0,
+    "wl": 50,
+    "level": [
+     0.78,
+     0.5
+    ],
+    "fan": 1,
+    "heat": 0,
+    "empty": 0,
+    "door": 1,
+    "tap": 1,
+    "mark": 1,
+    "cont": true,
+    "cam": [
+     "tank",
+     "cool"
+    ],
+    "clock": [
+     120,
+     300
+    ],
+    "tags": [
+     {
+      "s": "градирня",
+      "t": "cool",
+      "dx": -80,
+      "dy": 320,
+      "at": 0.25,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "industrial fan hum",
+      "at": 0.1,
+      "volume": 0.04,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Бак пуст — градирня встаёт, и башня начинает греться.",
+   "props": {
+    "world": "nasos",
+    "tod": "day",
+    "pump": 0,
+    "wl": [
+     50,
+     30,
+     0.3,
+     1
+    ],
+    "level": [
+     0.5,
+     0.26,
+     0,
+     0.4
+    ],
+    "fan": [
+     1,
+     0,
+     0.2,
+     0.6
+    ],
+    "heat": [
+     0,
+     1,
+     0.35,
+     1
+    ],
+    "empty": 0,
+    "door": 1,
+    "tap": 1,
+    "mark": 1,
+    "cont": false,
+    "orbit": "mid",
+    "clock": [
+     300,
+     480
+    ],
+    "fang": [
+     0,
+     16,
+     0,
+     0.65
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "На пятидесятом этаже кран шипит, а туалет больше не смывает.",
+   "props": {
+    "world": "nasos",
+    "tod": "day",
+    "pump": 0,
+    "wl": 30,
+    "level": 0.26,
+    "fan": 0,
+    "heat": 1,
+    "empty": 0,
+    "door": 1,
+    "tap": [
+     1,
+     0,
+     0.15,
+     0.6
+    ],
+    "mark": 1,
+    "fang": 16,
+    "cont": false,
+    "cam": [
+     "bath",
+     "bath2"
+    ],
+    "clock": [
+     480,
+     500
+    ],
+    "tags": [
+     {
+      "s": "50-й этаж",
+      "t": "tap",
+      "dx": -150,
+      "dy": -330,
+      "at": 0.05,
+      "end": 1
+     },
+     {
+      "s": "не смывает",
+      "t": "wc",
+      "dx": 30,
+      "dy": 330,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "faucet sputtering",
+      "at": 0.1,
+      "volume": 0.12,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но хуже другое: пожарный запас нечем пополнить.",
+   "props": {
+    "world": "nasos",
+    "tod": "day",
+    "pump": 0,
+    "wl": [
+     30,
+     20
+    ],
+    "level": 0.26,
+    "fan": 0,
+    "heat": 1,
+    "empty": 0,
+    "door": 1,
+    "tap": 0,
+    "mark": 1,
+    "fang": 16,
+    "cont": false,
+    "cam": [
+     "tankf",
+     "tankf"
+    ],
+    "fovK": [
+     1,
+     0.9
+    ],
+    "clock": [
+     500,
+     600
+    ],
+    "resHl": [
+     0,
+     1,
+     0.2,
+     0.55
+    ],
+    "tags": [
+     {
+      "s": "пожарный запас",
+      "t": "res",
+      "dx": 60,
+      "dy": 330,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "fire alarm bell",
+      "at": 0.3,
+      "volume": 0.04,
+      "len": 1.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Десять часов без пожарной воды — и по американским нормам людей выводят или ставят дежурных.",
+   "props": {
+    "world": "nasos",
+    "tod": [
+     "day",
+     "dusk"
+    ],
+    "pump": 0,
+    "wl": [
+     20,
+     6
+    ],
+    "level": 0.26,
+    "fan": 0,
+    "heat": 1,
+    "empty": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "door": 1,
+    "tap": 0,
+    "mark": 1,
+    "fang": 16,
+    "resHl": 1,
+    "cont": true,
+    "cam": [
+     "tankf",
+     "full2"
+    ],
+    "fovK": [
+     0.9,
+     1
+    ],
+    "clock": [
+     600,
+     1200
+    ],
+    "banner": "10 часов — и на выход",
+    "bannerAt": 0.4,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так уже было: в две тысячи двенадцатом ураган «Сэнди» обесточил башни Нью-Йорка,",
+   "props": {
+    "world": "nasos",
+    "tod": "night",
+    "pump": 0,
+    "wl": 6,
+    "level": 0.26,
+    "fan": 0,
+    "heat": 0,
+    "empty": 0,
+    "door": 1,
+    "tap": 0,
+    "mark": 0,
+    "fang": 16,
+    "resHl": 1,
+    "cont": false,
+    "cam": [
+     "storm",
+     "storm2"
+    ],
+    "blackout": [
+     0,
+     1,
+     0.45,
+     0.75
+    ],
+    "banner": "Нью-Йорк, 2012",
+    "bannerAt": 0.1,
+    "bannerY": 250,
+    "sounds": [
+     {
+      "q": "wind howling",
+      "at": 0.0,
+      "volume": 0.06,
+      "len": 3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и воду носили вёдрами от гидранта.",
+   "props": {
+    "world": "nasos",
+    "tod": "morning",
+    "pump": 0,
+    "wl": 6,
+    "level": 0.26,
+    "fan": 0,
+    "heat": 0,
+    "empty": 0,
+    "door": 1,
+    "tap": 0,
+    "mark": 0,
+    "fang": 16,
+    "resHl": 1,
+    "blackout": 1,
+    "cont": false,
+    "cam": [
+     "hyd",
+     "hyd2"
+    ],
+    "tags": [
+     {
+      "s": "гидрант",
+      "t": "hydr",
+      "dx": -20,
+      "dy": -330,
+      "at": 0.15,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "water pouring bucket",
+      "at": 0.1,
+      "volume": 0.1,
+      "len": 2.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А до шестого этажа вода всё это время шла сама.",
+   "props": {
+    "world": "nasos",
+    "tod": "dusk",
+    "pump": 0,
+    "wl": 6,
+    "level": 0.26,
+    "fan": 0,
+    "heat": 1,
+    "empty": 1,
+    "door": 1,
+    "tap": 0,
+    "mark": 1,
+    "fang": 16,
+    "resHl": 1,
+    "blackout": 0,
+    "cont": false,
+    "cam": [
+     "bathL",
+     "lowN"
+    ],
+    "camDur": 1,
+    "clock": [
+     1200,
+     1440
+    ],
+    "tags": [
+     {
+      "s": "5-й этаж",
+      "t": "lowtap",
+      "dx": -140,
+      "dy": -330,
+      "at": 0.02,
+      "end": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И вот она, наша деталь: насос в подвале, размером со шкаф.",
+   "props": {
+    "world": "nasos",
+    "tod": "dusk",
+    "pump": 0,
+    "wl": 6,
+    "level": 0.26,
+    "fan": 0,
+    "heat": 1,
+    "empty": 1,
+    "door": [
+     1,
+     0,
+     0.3,
+     0.7
+    ],
+    "tap": 0,
+    "mark": 1,
+    "fang": 16,
+    "resHl": 1,
+    "blackout": 0,
+    "cont": true,
+    "cam": [
+     "lowN",
+     "pump"
+    ],
+    "tags": [
+     {
+      "s": "насос",
+      "t": "pump",
+      "dx": -40,
+      "dy": -330,
+      "at": 0.68,
+      "end": 1
+     },
+     {
+      "s": "шкаф",
+      "t": "cab",
+      "dx": 20,
+      "dy": -250,
+      "at": 0.78,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "metal shutter opening",
+      "at": 0.3,
+      "volume": 0.08,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому рядом обычно стоит запасной.",
+   "props": {
+    "world": "nasos",
+    "tod": "dusk",
+    "pump": 0,
+    "wl": 6,
+    "level": 0.26,
+    "fan": 0,
+    "heat": 1,
+    "empty": 1,
+    "door": 0,
+    "tap": 0,
+    "mark": 1,
+    "fang": 16,
+    "resHl": 1,
+    "blackout": 0,
+    "cont": true,
+    "cam": [
+     "pump",
+     "pump2"
+    ],
+    "spare": [
+     0,
+     1,
+     0.3,
+     0.31
+    ],
+    "tags": [
+     {
+      "s": "запасной",
+      "t": "spare",
+      "dx": 60,
+      "dy": -330,
+      "at": 0.25,
+      "end": 1
+     }
+    ],
+    "sounds": [
+     {
+      "q": "electric motor start",
+      "at": 0.3,
+      "volume": 0.06,
+      "len": 2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Остались бы на пятидесятом этаже без воды — или ушли сразу?",
+   "props": {
+    "world": "nasos",
+    "tod": "dusk",
+    "pump": 0,
+    "wl": 6,
+    "level": 0.26,
+    "fan": 0,
+    "heat": 1,
+    "empty": 1,
+    "door": 0,
+    "tap": 0,
+    "mark": 1,
+    "fang": 16,
+    "resHl": 1,
+    "blackout": 0,
+    "spare": 1,
+    "cont": true,
+    "cam": [
+     "pump2",
+     "full"
+    ],
+    "banner": "остались бы\nили ушли?",
+    "bannerAt": 0.45,
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. А теперь ещё раз: выключаем в небоскрёбе одну деталь.",
+   "props": {
+    "world": "nasos",
+    "tod": "day",
+    "pump": 1,
+    "wl": 50,
+    "level": 1,
+    "fan": 1,
+    "heat": 0,
+    "empty": 0,
+    "door": 1,
+    "tap": 1,
+    "cont": false,
+    "orbit": "fin"
+   }
+  }
+ ]
+}
