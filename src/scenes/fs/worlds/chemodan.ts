@@ -13,19 +13,19 @@ export const SKYFOLLOW = true;
 export const base = (s) => posAt(s);
 // планы относительно чемодана
 export const FOL = {
-  start: {pos: [-5.2, 2.0, 7.2], look: [2.4, 0.5, -0.6], fov: 42}, start2: {pos: [-1.5, 2.6, 9.5], look: [1.6, -0.2, -0.4], fov: 42},
+  start: {pos: [-5.4, 2.0, 7.6], look: [2.2, -0.25, -0.6], fov: 44}, start2: {pos: [0.8, 2.4, 9.5], look: [0.8, -0.7, -0.4], fov: 42},
   deep: {pos: [5, 9, 37], look: [5, -2.5, -4], fov: 44}, deep2: {pos: [7, 6, 26], look: [5, -2.0, -4], fov: 44},
-  scan: {pos: [3.4, 1.8, 7.6], look: [0.5, 0.1, -0.2], fov: 42}, scan2: {pos: [2.0, 1.0, 5.4], look: [0.2, 0.0, 0], fov: 42},
-  div: {pos: [2.5, 6.5, 14], look: [5.2, -1.6, -3.4], fov: 42},
-  xr: {pos: [-1.6, 1.7, 10], look: [0.8, 0.1, -0.2], fov: 42}, xr2: {pos: [0.8, 1.0, 7.2], look: [0.1, 0.1, 0], fov: 42},
-  tray: {pos: [3.8, 2.9, 9], look: [0.5, -0.5, 0], fov: 42}, tray2: {pos: [5.5, 2.2, 8.5], look: [0.2, -0.5, 0], fov: 42},
+  scan: {pos: [3.0, 1.8, 7.8], look: [0.4, -0.65, -0.2], fov: 42}, scan2: {pos: [2.0, 1.0, 5.4], look: [0.2, 0.0, 0], fov: 42},
+  div: {pos: [1.0, 7.5, 17], look: [3.0, -2.2, -3.0], fov: 44},
+  xr: {pos: [-1.6, 1.7, 10], look: [0.8, 0.1, -0.2], fov: 42}, xr2: {pos: [0.6, 1.2, 11.5], look: [0.3, -0.95, 0], fov: 44},
+  tray: {pos: [3.8, 2.9, 9], look: [0.5, -0.9, 0], fov: 42}, tray2: {pos: [5.5, 2.2, 8.5], look: [0.2, -0.5, 0], fov: 42},
   fast: {pos: [7.0, 2.4, 9.5], look: [-0.8, -0.6, -1], fov: 46}, fast2: {pos: [-4.5, 3.6, 13.5], look: [3.0, -1, -1.5], fov: 48},
   rack0: {pos: [-3, 2.5, 18], look: [1, -0.5, -2], fov: 46}, rack: {pos: [-3, 0.5, 38], look: [0, -4.0, -4], fov: 46},
-  chute0: {pos: [8, 5.5, 12.5], look: [0.2, -1.8, -2.5], fov: 44}, chute1: {pos: [7.5, 4.6, 11.5], look: [0.8, -0.6, -1], fov: 44},
-  box: {pos: [3, 3.0, 12.5], look: [0.9, 0.4, 0], fov: 44},
+  chute0: {pos: [7, 8.5, 12.5], look: [0.2, -1.6, -1.5], fov: 44}, chute1: {pos: [6, 8.6, 11.0], look: [0.2, -0.9, -0.6], fov: 44},
+  box: {pos: [3, 3.0, 12.5], look: [0.9, -0.5, 0], fov: 44},
   load: {pos: [9, 1.5, 25], look: [-1, 2.2, -8], fov: 48}, load2: {pos: [7, 1.5, 22], look: [0, 1.4, -4], fov: 48},
-  left: {pos: [-6.5, 1.6, 9.5], look: [4.5, 1.7, -5], fov: 46}, left2: {pos: [-3.6, 1.0, 7.2], look: [1.8, 1.1, -2.5], fov: 46},
-  out: {pos: [-7.5, 2.0, 7.6], look: [1.8, 0.2, -0.6], fov: 42}, out2: {pos: [-5.2, 2.0, 7.2], look: [2.4, 0.5, -0.6], fov: 42},
+  left: {pos: [-10, 1.7, 3.2], look: [6, 2.3, -1.4], fov: 48}, left2: {pos: [-7.2, 1.5, 2.6], look: [4, 1.9, -0.8], fov: 48},
+  out: {pos: [-7.5, 2.2, 8.0], look: [1.8, -0.3, -0.6], fov: 44}, out2: {pos: [-5.4, 2.0, 7.6], look: [2.2, -0.25, -0.6], fov: 44},
   cover: {pos: [4.5, 2.2, 7.5], look: [0, 0.2, 0], fov: 42},
 };
 export const CAMS = {far: {pos: [20, 5, 60], look: [20, -8, -5], fov: 44}};
@@ -37,13 +37,13 @@ export const T = {
   curtain: [3, 3.6, 0], scanner: [55, -9.8, 0], manual: [72, -12.8, -8], xray: [85, -9.6, 1], rack: [176, -10, -3.4], lift: [184, -3, 0],
   chute: [222, -19.6, -4], cont: [234, -17.4, -7.3], hold: [340, 10, -9], plane: [352, 14, -11], floors: [58, -22, -16],
 };
-const COL = {sandA: '#e3c48c', sandB: '#cfa86c', sandC: '#b98f5e', rockA: '#96765a', wallB: '#7f93a6', wallC: '#6d8196', colm: '#a9b6c0', floorB: '#8d99a4',
-  belt: '#30353f', beltS: '#59606d', rail: '#b9c3cc', steelB: '#5c7389', trayY: '#f4b92e', trayD: '#c98f1a', caseR: '#e2452f', caseD: '#a92c1e', cream: '#fbf3e2',
+const COL = {sandA: '#e3c48c', sandB: '#cfa86c', sandC: '#b98f5e', rockA: '#96765a', wallB: '#8fc0dd', wallC: '#74a9cb', colm: '#cfe0ea', floorB: '#a9c6d6',
+  belt: '#30353f', beltS: '#59606d', rail: '#b9c3cc', steelB: '#5b88ad', trayY: '#f4b92e', trayD: '#c98f1a', caseR: '#e2452f', caseD: '#a92c1e', cream: '#fbf3e2',
   blue: '#2f7fc0', teal: '#1f8f8c', hall: '#efe7da', hallF: '#d8cfc2', counter: '#3a6f8f', rubber: '#23262d', lampW: '#fff1c8', laser: '#ff2a1c', green: '#43c26a',
   apron: '#b9b3a8', plane: '#fbf8f2', livery: '#1f8f8c', engine: '#5d6b78', tower: '#c9d2da', glassB: '#7fb3cf', palm: '#5c9a55', cont: '#c7d0d8', dark: '#2a2f3a', rackB: '#3f77a8', rackO: '#e8842c'};
 
 export function build(scene, sky) {
-  if (scene.fog) { scene.fog.near = 90; scene.fog.far = 420; }
+  if (scene.fog) { scene.fog.near = 110; scene.fog.far = 620; }
   let sun = null; scene.traverse((o) => { if (o.isDirectionalLight && o.castShadow) { sun = o; const c = o.shadow.camera; c.left = -32; c.right = 32; c.top = 32; c.bottom = -32; c.far = 140; c.updateProjectionMatrix(); } });
   const K = makeKit(scene, COL), {add, box, cyl, blob, cloud, rbox} = K;
   const nb = (w, h, d, role, x, y, z, o = {}) => box(w, h, d, role, x, y, z, {r: 0.02, cast: false, ...o});
@@ -71,8 +71,10 @@ export function build(scene, sky) {
   for (let x = 20; x < 250; x += 14) { nb(1.3, 27, 1.3, 'colm', x, -14.5, -20.6); for (const y of [-5.6, -11.2, -16.8, -22.4]) nb(9, 0.35, 0.18, 'lampW', x + 7, y + 3.6, -21.85, {mat: {emissive: 1, ei: 0.75}}); }
   for (const y of [-5.6, -11.2, -16.8, -22.4]) { nb(236, 0.4, 4.2, 'colm', 131, y, -19.8); for (const h of [0.9, 1.7]) nb(236, 0.12, 0.12, 'trayY', 131, y + h, -17.8); for (let x = 16; x < 250; x += 6) nb(0.14, 1.8, 0.14, 'trayY', x, y + 0.9, -17.8); }
   for (let i = 1; i <= 5; i++) sign('−' + i, 3.2, 2.4, 27, -5.6 * i + 3.3, -19.5, '#f4b92e', '#23262d', {bare: true});
+  for (const z of [1.4, -15.6]) nb(238, 0.1, 0.35, 'trayY', 130, -27.95, z); for (let x = 14; x < 246; x += 8) nb(4, 0.1, 0.3, 'cream', x, -27.95, -0.9);
+  for (let i = 0; i < 6; i++) { const x = 196 + i * 8.4; nb(5.4, 4.4, 4.2, i % 2 ? 'cont' : 'cream', x, -25.8, -15.5); nb(5.5, 0.6, 0.2, 'blue', x, -24.6, -13.35); }
   // фоновые пути: лотки навстречу и попутно
-  const TR = [{y: -9.6, z: -7, v: 9}, {y: -13.2, z: -11, v: -11}, {y: -20.6, z: -5.5, v: -13}, {y: -23.6, z: -10, v: 8}, {y: -5.2, z: -13.5, v: 10}, {y: -17.4, z: -14.5, v: -8}];
+  const TR = [{y: -9.6, z: -7, v: 9}, {y: -13.2, z: -11, v: -11}, {y: -20.6, z: -5.5, v: -13}, {y: -23.6, z: -10, v: 8}, {y: -5.2, z: -13.5, v: 10}, {y: -17.4, z: -14.5, v: -8}, {y: -24.8, z: -3.2, v: 11}];
   const TX0 = 48, TX1 = 160, TL = TX1 - TX0;
   for (const r of TR) { for (const s of [-0.75, 0.75]) nb(TL, 0.22, 0.2, 'rail', (TX0 + TX1) / 2, r.y - 0.2, r.z + s); nb(TL, 0.18, 1.1, 'steelB', (TX0 + TX1) / 2, r.y - 0.45, r.z);
     for (let x = TX0 + 4; x < TX1; x += 14) nb(0.3, 28 + r.y - 0.5, 0.3, 'steelB', x + (r.z % 3), (-28 + r.y - 0.5) / 2, r.z); }
@@ -146,12 +148,13 @@ export function build(scene, sky) {
   for (const X of [336.6, 343.4]) for (const Z of [1.1, -3.9]) cyl(0.75, 0.75, 0.6, 'dark', X, 0.75, Z, {parent: lift, seg: 12, rot: [Math.PI / 2, 0, 0], cast: false});
   const sci = []; for (const Z of [0.7, -3.5]) for (const s of [-1, 1]) sci.push([nb(1, 0.3, 0.25, 'rail', 340, 2, Z + s * 0.14, {parent: lift}), s]);
   // тележка, на которой чемодан остался
-  { box(4.6, 0.4, 2.6, 'steelB', 323, 1.95, -3, {r: 0.05}); for (const X of [321.2, 324.8]) for (const Z of [-1.8, -4.2]) cyl(0.6, 0.6, 0.4, 'dark', X, 0.62, Z, {seg: 12, rot: [Math.PI / 2, 0, 0]}); nb(0.18, 1.9, 2.5, 'trayY', 320.8, 3.0, -3); nb(4.2, 0.9, 0.2, 'steelB', 323, 1.3, -3); }
+  { box(4.6, 0.4, 2.6, 'steelB', 323, 1.95, -3, {r: 0.05}); for (const X of [321.2, 324.8]) for (const Z of [-1.8, -4.2]) cyl(0.6, 0.6, 0.4, 'dark', X, 0.62, Z, {seg: 12, rot: [Math.PI / 2, 0, 0]}); nb(4.2, 0.9, 0.2, 'steelB', 323, 1.3, -3); }
   for (const [x, z] of [[300, -6], [308, 2]]) { add(new THREE.ConeGeometry(0.5, 1.5, 8), 'rackO', x, 0.6, z); }
   // башня, город
   cyl(2.2, 3, 44, 'tower', 92, 22, -96, {seg: 12, cast: false}); cyl(6, 3.6, 5, 'glassB', 92, 46, -96, {seg: 12, cast: false}); cyl(6.6, 6.2, 1.2, 'tower', 92, 49, -96, {seg: 12, cast: false});
   { const r = rnd(8); for (let i = 0; i < 70; i++) { const x = lerp(-260, 700, (i + r()) / 70), h = 22 + r() * 46 * (0.4 + r()), w = 9 + r() * 9; nb(w, h, w, r() > 0.5 ? 'tower' : 'glassB', x, h / 2 - 1, -290 - r() * 40, {}); }
     for (const [cx, k] of [[60, 1], [470, 1]]) [[15, 60], [11, 95], [7, 125], [3.4, 150], [0.9, 178]].forEach(([w, h]) => cyl(w * 0.86, w, h, 'tower', cx, h / 2, -270, {seg: 6, cast: false})); }
+  { const r = rnd(18); for (let i = 0; i < 26; i++) { const h = 20 + r() * 50, w = 10 + r() * 9; nb(w, h, w, r() > 0.5 ? 'tower' : 'glassB', 730 + r() * 50, h / 2 - 1, -190 + i * 11, {}); } [[13, 60], [9, 95], [5, 125], [1.2, 155]].forEach(([w, h]) => cyl(w * 0.86, w, h, 'tower', 740, h / 2, -110, {seg: 6, cast: false})); }
   const palm = (x, z, h) => { cyl(0.28, 0.42, h, 'trunk', x, h / 2, z, {seg: 7, cast: false}); for (let i = 0; i < 9; i++) { const a = i / 9 * 6.283, m = add(new THREE.ConeGeometry(0.55, 4.6, 4), 'palm', x + Math.cos(a) * 2.0, h - 0.35, z + Math.sin(a) * 2.0, {cast: false}); m.rotation.order = 'YXZ'; m.rotation.set(0, -a, -Math.PI / 2 - 0.35); m.scale.z = 0.35; } };
   for (let x = 74; x < 285; x += 17) palm(x + 3 * hash3(x, 1, 1), -8 - 6 * hash3(x, 2, 1), 8 + 3 * hash3(x, 3, 1));
 
@@ -185,7 +188,7 @@ export function build(scene, sky) {
 
   // ── желоба к рейсам
   const ANG = Math.atan2(5, 6.5), CH = [[206, 'ТОКИО'], [214, 'ПАРИЖ'], [222, 'НЬЮ-ЙОРК']];
-  for (const [x, name] of CH) { const g = new THREE.Group(); g.position.set(x, -18.6, -3.7); g.rotation.x = -ANG; scene.add(g); nb(2.6, 0.2, 7.4, 'cont', 0, 0, 0, {parent: g}); for (const s of [-1.35, 1.35]) nb(0.2, 0.9, 7.4, 'blue', s, 0.35, 0, {parent: g});
+  for (const [x, name] of CH) { const g = new THREE.Group(); g.position.set(x, -18.6, -3.7); g.rotation.x = -ANG; scene.add(g); nb(2.6, 0.2, 7.4, 'cont', 0, 0, 0, {parent: g}); for (const s of [-1.35, 1.35]) nb(0.2, 0.5, 7.4, 'blue', s, 0.15, 0, {parent: g});
     sign(name, 5.6, 1.3, x, -15.0, -11.4, x === 222 ? '#f4b92e' : '#14202a', x === 222 ? '#23262d' : '#fbf3e2'); for (const s of [-2, 2]) nb(0.16, 13, 0.16, 'steelB', x + s, -21.8, -11.7); legs(x, -18.6, -2.6, 0.6); }
   nb(40, 0.3, 2.2, 'belt', 212, -21.15, -9); for (const s of [-1.2, 1.2]) nb(40, 0.5, 0.2, 'rail', 212, -21.05, -9 + s); for (let x = 194; x < 232; x += 6) nb(0.4, 6.6, 1.8, 'steelB', x, -24.7, -9);
   nb(9, 0.5, 7, 'colm', 236.6, -21.55, -9); for (const s of [-3.6, 3.6]) nb(0.6, 6, 5, 'steelB', 236.6 + s, -24.8, -9);
@@ -204,12 +207,13 @@ export function build(scene, sky) {
     box(0.1, 1.06, 0.12, 'x', 0.72, 0.02, 0, p(mB)); for (const s of [-1, 1]) for (const x of [-0.62, 0.62]) cyl(0.09, 0.09, 0.1, 'x', x, -0.5, s * 0.2, {parent: g, material: mB, seg: 10, rot: [Math.PI / 2, 0, 0]});
     add(new THREE.TorusGeometry(0.2, 0.045, 6, 14, Math.PI), 'x', 0.1, 0.53, 0, {parent: g, material: mB});
     cyl(0.17, 0.17, 0.02, 'x', -0.42, 0.22, 0.36, {parent: g, material: mY, seg: 16, rot: [Math.PI / 2, 0, 0], cast: false}); return g; };
+  const tagM = new THREE.MeshBasicMaterial({transparent: true, side: THREE.DoubleSide});
   const hero = makeCase();
   // ярлык со штрихкодом (на ручке, свисает спереди)
   { const cv = document.createElement('canvas'); cv.width = 96; cv.height = 224; const c = cv.getContext('2d'); c.fillStyle = '#fffdf6'; c.fillRect(0, 0, 96, 224); c.fillStyle = '#1b1b1f'; c.font = 'bold 40px sans-serif'; c.textAlign = 'center'; c.fillText('JFK', 48, 48);
     let y = 66; const r = rnd(12); while (y < 206) { const h = 3 + Math.floor(r() * 3) * 3; c.fillRect(12, y, 72, h); y += h + 4 + Math.floor(r() * 2) * 3; }
-    const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 4; const m = new THREE.Mesh(new THREE.PlaneGeometry(0.36, 0.84), new THREE.MeshBasicMaterial({map: tx, side: THREE.DoubleSide})); m.position.set(0.14, 0.12, 0.42); m.rotation.z = 0.06; hero.add(m); }
-  const inside = new THREE.Group(); hero.add(inside); { const xm = (c) => new THREE.MeshStandardMaterial({color: c, emissive: c, emissiveIntensity: 0.55, flatShading: true}), I = (geo, c, x, y, z, r = [0, 0, 0]) => { const m = new THREE.Mesh(geo, xm(c)); m.position.set(x, y, z); m.rotation.set(...r); inside.add(m); return m; };
+    const tx = new THREE.CanvasTexture(cv); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 4; tagM.map = tx; const m = new THREE.Mesh(new THREE.PlaneGeometry(0.36, 0.84), tagM); m.position.set(0.14, 0.12, 0.42); m.rotation.z = 0.06; hero.add(m); }
+  const inside = new THREE.Group(); hero.add(inside); { const xm = (c) => new THREE.MeshStandardMaterial({color: c, emissive: c, emissiveIntensity: 0.85, flatShading: true}), I = (geo, c, x, y, z, r = [0, 0, 0]) => { const m = new THREE.Mesh(geo, xm(c)); m.position.set(x, y, z); m.rotation.set(...r); inside.add(m); return m; };
     I(rbox(0.52, 0.16, 0.18, 0.06), '#f08a2a', -0.42, -0.34, 0.08); I(rbox(0.22, 0.26, 0.16, 0.05), '#f08a2a', -0.26, -0.22, 0.08); I(rbox(0.5, 0.15, 0.16, 0.06), '#d9701c', -0.4, -0.34, -0.14);
     I(rbox(0.36, 0.26, 0.16, 0.04), '#1f6fc8', 0.12, -0.28, 0.05); I(new THREE.CylinderGeometry(0.1, 0.1, 0.16, 14), '#123f86', 0.12, -0.28, 0.16, [Math.PI / 2, 0, 0]); I(new THREE.CylinderGeometry(0.09, 0.09, 0.5, 12), '#2aa36b', 0.5, -0.14, 0.05); I(new THREE.CylinderGeometry(0.04, 0.05, 0.16, 10), '#2aa36b', 0.5, 0.18, 0.05);
     for (let i = 0; i < 3; i++) I(rbox(0.62, 0.11, 0.36, 0.05), ['#7cc4d8', '#f0b25a', '#9ad0a8'][i], -0.36, 0.04 + i * 0.125, 0); I(new THREE.TorusGeometry(0.13, 0.03, 6, 16), '#1f6fc8', 0.06, 0.2, 0.08); I(new THREE.TorusGeometry(0.13, 0.03, 6, 16), '#1f6fc8', 0.3, 0.2, 0.08); }
@@ -230,7 +234,7 @@ export function build(scene, sky) {
     hero.rotation.set(-ANG * off, 0, slope(s));
     if (s >= 3000) hero.rotation.y = 0;
     // рентген: корпус просвечивает внутри машины
-    const xr = s < 900 ? sm((B[0] - 80.6) / 1.4) * sm((90.2 - B[0]) / 1.4) : 0; shell.forEach((m) => { m.opacity = 1 - 0.74 * xr; m.color.copy(m.userData.c0).lerp(cR, xr); }); inside.visible = xr > 0.02;
+    const xr = s < 900 ? sm((B[0] - 80.6) / 1.4) * sm((90.2 - B[0]) / 1.4) : 0; shell.forEach((m) => { m.opacity = 1 - 0.84 * xr; m.color.copy(m.userData.c0).lerp(cR, xr); }); tagM.opacity = 1 - 0.65 * xr; inside.visible = xr > 0.02;
     // лоток
     const st = Math.min(SCHUTE, Math.max(STRAY, s)), Tp = posAt(st); tray.position.set(...Tp); tray.rotation.set(s < 900 && s >= SCHUTE - 0.01 ? -ANG * tl * 0.75 : 0, 0, slope(st)); tray.visible = s < 900;
     if (s > SCHUTE - 0.01 && s < SCHUTE + 0.02) hero.rotation.x = -ANG * tl * 0.75;
@@ -240,7 +244,7 @@ export function build(scene, sky) {
     const u0 = s < 900 ? s : s >= 3000 ? 40 - (s - 3000) : 0; for (let i = 0; i < NS; i++) { const c0 = Math.min(u0, SB - 40), k = Math.floor((c0 - 48) / 1.8) + i, si = k * 1.8 + (((u0 % 1.8) + 1.8) % 1.8); if (si < 0.2 || si > SB - 0.2) put(stripe, i, 0, -50, 0); else { const p = posAt(si); put(stripe, i, p[0], p[1] - 0.565, 0, 0, 0, slope(si)); } } stripe.instanceMatrix.needsUpdate = true;
     // шторка
     const dir = s >= 3000 ? -1 : 1, d = (B[0] - 3.1) * dir + 0.8, near = s < 900 || s >= 3000;
-    strips.forEach((g, i) => { const dd = d - 0.03 * Math.abs(i - 3); let a = 0; if (near && dd > 0) a = dd < 2.0 ? 0.98 * sm(dd / 1.0) : 0.98 * Math.exp(-(dd - 2.0) * 0.55) * Math.cos((dd - 2.0) * 1.6 + 0.15 * i * Math.min(1, dd - 2)); g.rotation.z = a * dir; });
+    strips.forEach((g, i) => { const dd = d - 0.03 * Math.abs(i - 3); let a = 0; if (near && dd > 0) a = dd < 2.0 ? 0.98 * sm(dd / 1.0) : 0.98 * Math.exp(-(dd - 2.0) * 0.8) * Math.cos((dd - 2.0) * 1.6 + 0.15 * i * Math.min(1, dd - 2)); g.rotation.z = a * dir; });
     // фоновые лотки
     let k = 0; TR.forEach((r, j) => { for (let i = 0; i < NB; i++, k++) { const x = TX0 + ((((i + 0.6 * hash3(i, j, 1)) * TL / NB + t * r.v) % TL) + TL) % TL, e = Math.min(1, (x - TX0) / 2, (TX1 - x) / 2), sc = new THREE.Vector3(1, 1, 1).multiplyScalar(Math.max(1e-3, e)); put(trayI, k, x, r.y + 0.05, r.z, 0, 0, 0, sc); put(bagI, k, x, r.y + 0.65, r.z, 0, 0, 0, hash3(i, j, 7) > 0.15 ? sc : zero); } }); trayI.instanceMatrix.needsUpdate = true; bagI.instanceMatrix.needsUpdate = true;
     // сканер
@@ -252,7 +256,7 @@ export function build(scene, sky) {
     // контейнер, погрузчик, самолёт
     if (s < 1000) cont.position.set(233, -20.4, -9); else if (s < 2000) cont.position.set(...B); else cont.position.set(340, -60, 0);
     const py = s >= 1000 && s < 2000 ? B[1] - 1.08 : 1.52; plat.position.y = py; sci.forEach(([m, sg]) => { const h = Math.max(0.1, py - 1.6), a = Math.asin(Math.min(0.95, h / 6.4)); m.scale.x = 6.2; m.position.y = 1.5 + h / 2; m.rotation.z = a * sg; });
-    const f = q.fly ?? 0; PL.position.set(366 + 250 * f * f, 46 * sm((f - 0.45) / 0.55) * f, -16); PL.rotation.z = 0.2 * sm((f - 0.38) / 0.3); door.visible = s < 2000; lift.visible = s < 2000;
+    const f = q.fly ?? 0; PL.position.set(366 + 210 * f * f, 42 * sm((f - 0.45) / 0.55) * f, -16); PL.rotation.z = 0.2 * sm((f - 0.38) / 0.3); door.visible = s < 2000; lift.visible = s < 2000;
     hero.visible = !(s >= 1000 && s < 2000 && B[2] < -9.6); cont.visible = !(s >= 1000 && s < 2000 && B[2] < -11.8);
   };
   animate({t: 0, s: 2});

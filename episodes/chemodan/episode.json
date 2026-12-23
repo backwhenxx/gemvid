@@ -14,7 +14,7 @@
   "sub": "27 км/ч под аэропортом",
   "fs": {
    "world": "chemodan",
-   "tod": "golden",
+   "tod": "day",
    "fol": [
     "tray",
     "tray"
@@ -91,10 +91,7 @@
      ]
     },
     "cont": true,
-    "tod": [
-     "day",
-     "golden"
-    ],
+    "tod": "day",
     "sfx": [
      {
       "file": "chemodan_belt",
@@ -104,12 +101,12 @@
     ],
     "tags": [
      {
-      "s": "5 этажей",
+      "s": "−5 этажей",
       "t": "floors",
       "dx": 60,
       "dy": -120,
       "at": 0.42,
-      "end": 1
+      "end": 0.7
      }
     ],
     "banner": "140 км лент",
@@ -144,7 +141,7 @@
      ]
     },
     "cont": true,
-    "tod": "golden",
+    "tod": "day",
     "sfx": [
      {
       "file": "chemodan_belt",
@@ -195,7 +192,7 @@
      ]
     },
     "cont": true,
-    "tod": "golden",
+    "tod": "day",
     "sfx": [
      {
       "file": "chemodan_belt",
@@ -250,7 +247,7 @@
      ]
     },
     "cont": true,
-    "tod": "golden",
+    "tod": "day",
     "sfx": [
      {
       "file": "chemodan_belt",
@@ -286,7 +283,7 @@
      ]
     },
     "cont": true,
-    "tod": "golden",
+    "tod": "day",
     "sfx": [
      {
       "file": "chemodan_belt",
@@ -336,7 +333,7 @@
      ]
     },
     "cont": true,
-    "tod": "golden",
+    "tod": "day",
     "sfx": [
      {
       "file": "chemodan_run",
@@ -375,7 +372,7 @@
      ]
     },
     "cont": true,
-    "tod": "golden",
+    "tod": "day",
     "post": {
      "bloom": 0.2
     }
@@ -428,7 +425,7 @@
      ]
     },
     "cont": true,
-    "tod": "golden",
+    "tod": "day",
     "sfx": [
      {
       "file": "chemodan_lift",
@@ -494,7 +491,7 @@
      0.44
     ],
     "cont": false,
-    "tod": "golden",
+    "tod": "day",
     "sfx": [
      {
       "file": "chemodan_lift",
@@ -535,7 +532,7 @@
     },
     "tilt": 1,
     "cont": true,
-    "tod": "golden",
+    "tod": "day",
     "sfx": [
      {
       "file": "chemodan_thud",
@@ -578,7 +575,7 @@
      ]
     },
     "cont": false,
-    "tod": "golden",
+    "tod": "day",
     "sfx": [
      {
       "file": "chemodan_lift",
