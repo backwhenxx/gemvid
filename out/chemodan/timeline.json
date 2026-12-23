@@ -1,0 +1,1518 @@
+{
+ "fps": 30,
+ "durationInFrames": 1714,
+ "base": "ep/chemodan",
+ "voice": "voice.mp3",
+ "words": [
+  {
+   "text": "За",
+   "start": 0,
+   "end": 0.36
+  },
+  {
+   "text": "этой",
+   "start": 0.36,
+   "end": 0.6
+  },
+  {
+   "text": "шторкой",
+   "start": 0.6,
+   "end": 1.14
+  },
+  {
+   "text": "твой",
+   "start": 1.14,
+   "end": 1.42
+  },
+  {
+   "text": "чемодан",
+   "start": 1.42,
+   "end": 1.88
+  },
+  {
+   "text": "разгонится",
+   "start": 1.88,
+   "end": 2.46
+  },
+  {
+   "text": "быстрее,",
+   "start": 2.46,
+   "end": 3.08
+  },
+  {
+   "text": "чем",
+   "start": 3.14,
+   "end": 3.26
+  },
+  {
+   "text": "ты",
+   "start": 3.26,
+   "end": 3.46
+  },
+  {
+   "text": "бежишь.",
+   "start": 3.46,
+   "end": 4.14
+  },
+  {
+   "text": "Под",
+   "start": 4.32,
+   "end": 4.48
+  },
+  {
+   "text": "аэропортом",
+   "start": 4.48,
+   "end": 5.08
+  },
+  {
+   "text": "Дубая",
+   "start": 5.08,
+   "end": 5.76
+  },
+  {
+   "text": "—",
+   "start": 5.76,
+   "end": 5.9399999999999995
+  },
+  {
+   "text": "пять",
+   "start": 5.9399999999999995,
+   "end": 6.12
+  },
+  {
+   "text": "этажей",
+   "start": 6.12,
+   "end": 6.58
+  },
+  {
+   "text": "вниз",
+   "start": 6.58,
+   "end": 6.9
+  },
+  {
+   "text": "и",
+   "start": 6.9,
+   "end": 7.36
+  },
+  {
+   "text": "сто",
+   "start": 7.36,
+   "end": 7.61
+  },
+  {
+   "text": "сорок",
+   "start": 7.61,
+   "end": 7.86
+  },
+  {
+   "text": "километров",
+   "start": 7.86,
+   "end": 8.6
+  },
+  {
+   "text": "лент.",
+   "start": 8.6,
+   "end": 9
+  },
+  {
+   "text": "Но",
+   "start": 9.34,
+   "end": 9.54
+  },
+  {
+   "text": "лента",
+   "start": 9.54,
+   "end": 9.82
+  },
+  {
+   "text": "не",
+   "start": 9.82,
+   "end": 10.16
+  },
+  {
+   "text": "знает,",
+   "start": 10.16,
+   "end": 10.36
+  },
+  {
+   "text": "куда",
+   "start": 10.44,
+   "end": 10.64
+  },
+  {
+   "text": "он",
+   "start": 10.64,
+   "end": 10.9
+  },
+  {
+   "text": "летит.",
+   "start": 10.9,
+   "end": 11.42
+  },
+  {
+   "text": "Поэтому",
+   "start": 11.6,
+   "end": 12.04
+  },
+  {
+   "text": "лазеры",
+   "start": 12.04,
+   "end": 12.54
+  },
+  {
+   "text": "ищут",
+   "start": 12.54,
+   "end": 12.98
+  },
+  {
+   "text": "на",
+   "start": 12.98,
+   "end": 13.14
+  },
+  {
+   "text": "ручке",
+   "start": 13.14,
+   "end": 13.48
+  },
+  {
+   "text": "штрихкод.",
+   "start": 13.48,
+   "end": 13.84
+  },
+  {
+   "text": "Ярлык",
+   "start": 14.54,
+   "end": 14.92
+  },
+  {
+   "text": "оторвался?",
+   "start": 14.92,
+   "end": 15.52
+  },
+  {
+   "text": "Чемодан",
+   "start": 15.76,
+   "end": 16.24
+  },
+  {
+   "text": "свернёт",
+   "start": 16.24,
+   "end": 16.64
+  },
+  {
+   "text": "на",
+   "start": 16.64,
+   "end": 16.8
+  },
+  {
+   "text": "ручной",
+   "start": 16.8,
+   "end": 17.18
+  },
+  {
+   "text": "разбор",
+   "start": 17.18,
+   "end": 17.66
+  },
+  {
+   "text": "—",
+   "start": 17.66,
+   "end": 17.66
+  },
+  {
+   "text": "и",
+   "start": 17.66,
+   "end": 17.96
+  },
+  {
+   "text": "может",
+   "start": 17.96,
+   "end": 18.22
+  },
+  {
+   "text": "опоздать",
+   "start": 18.22,
+   "end": 18.72
+  },
+  {
+   "text": "на",
+   "start": 18.72,
+   "end": 18.88
+  },
+  {
+   "text": "рейс.",
+   "start": 18.88,
+   "end": 19.44
+  },
+  {
+   "text": "Наш",
+   "start": 19.62,
+   "end": 19.98
+  },
+  {
+   "text": "цел.",
+   "start": 19.98,
+   "end": 20.2
+  },
+  {
+   "text": "Теперь",
+   "start": 20.56,
+   "end": 20.98
+  },
+  {
+   "text": "рентген:",
+   "start": 20.98,
+   "end": 21.68
+  },
+  {
+   "text": "его",
+   "start": 21.88,
+   "end": 22.14
+  },
+  {
+   "text": "просвечивают",
+   "start": 22.14,
+   "end": 22.9
+  },
+  {
+   "text": "насквозь.",
+   "start": 22.9,
+   "end": 23.56
+  },
+  {
+   "text": "Но",
+   "start": 23.64,
+   "end": 23.86
+  },
+  {
+   "text": "на",
+   "start": 23.86,
+   "end": 24.04
+  },
+  {
+   "text": "ленте",
+   "start": 24.04,
+   "end": 24.46
+  },
+  {
+   "text": "колёса",
+   "start": 24.46,
+   "end": 24.98
+  },
+  {
+   "text": "и",
+   "start": 24.98,
+   "end": 25.06
+  },
+  {
+   "text": "ремни",
+   "start": 25.06,
+   "end": 25.4
+  },
+  {
+   "text": "цепляются.",
+   "start": 25.4,
+   "end": 26.02
+  },
+  {
+   "text": "Поэтому",
+   "start": 26.42,
+   "end": 26.74
+  },
+  {
+   "text": "он",
+   "start": 26.74,
+   "end": 26.92
+  },
+  {
+   "text": "падает",
+   "start": 26.92,
+   "end": 27.32
+  },
+  {
+   "text": "в",
+   "start": 27.32,
+   "end": 27.52
+  },
+  {
+   "text": "личный",
+   "start": 27.52,
+   "end": 27.88
+  },
+  {
+   "text": "жёлтый",
+   "start": 27.88,
+   "end": 28.3
+  },
+  {
+   "text": "лоток.",
+   "start": 28.3,
+   "end": 28.74
+  },
+  {
+   "text": "И",
+   "start": 28.74,
+   "end": 29.32
+  },
+  {
+   "text": "вот",
+   "start": 29.32,
+   "end": 29.58
+  },
+  {
+   "text": "он,",
+   "start": 29.58,
+   "end": 29.88
+  },
+  {
+   "text": "разгон:",
+   "start": 30.08,
+   "end": 30.66
+  },
+  {
+   "text": "двадцать",
+   "start": 30.66,
+   "end": 31.119999999999997
+  },
+  {
+   "text": "семь",
+   "start": 31.119999999999997,
+   "end": 31.58
+  },
+  {
+   "text": "километров",
+   "start": 31.58,
+   "end": 32.26
+  },
+  {
+   "text": "в",
+   "start": 32.26,
+   "end": 32.48
+  },
+  {
+   "text": "час!",
+   "start": 32.48,
+   "end": 32.7
+  },
+  {
+   "text": "Но",
+   "start": 33.16,
+   "end": 33.38
+  },
+  {
+   "text": "рейс",
+   "start": 33.38,
+   "end": 33.7
+  },
+  {
+   "text": "только",
+   "start": 33.7,
+   "end": 33.96
+  },
+  {
+   "text": "вечером.",
+   "start": 33.96,
+   "end": 34.44
+  },
+  {
+   "text": "Поэтому",
+   "start": 34.76,
+   "end": 35.1
+  },
+  {
+   "text": "лифт",
+   "start": 35.1,
+   "end": 35.5
+  },
+  {
+   "text": "ставит",
+   "start": 35.5,
+   "end": 35.82
+  },
+  {
+   "text": "его",
+   "start": 35.82,
+   "end": 36.06
+  },
+  {
+   "text": "на",
+   "start": 36.06,
+   "end": 36.26
+  },
+  {
+   "text": "стеллаж:",
+   "start": 36.26,
+   "end": 36.76
+  },
+  {
+   "text": "здесь",
+   "start": 37.08,
+   "end": 37.46
+  },
+  {
+   "text": "четыре",
+   "start": 37.46,
+   "end": 37.84
+  },
+  {
+   "text": "с",
+   "start": 37.84,
+   "end": 38.22
+  },
+  {
+   "text": "половиной",
+   "start": 38.22,
+   "end": 38.6
+  },
+  {
+   "text": "тысячи",
+   "start": 38.6,
+   "end": 39.14
+  },
+  {
+   "text": "мест.",
+   "start": 39.14,
+   "end": 39.42
+  },
+  {
+   "text": "Пора!",
+   "start": 39.76,
+   "end": 39.98
+  },
+  {
+   "text": "Лоток",
+   "start": 40.32,
+   "end": 40.7
+  },
+  {
+   "text": "наклоняется",
+   "start": 40.7,
+   "end": 41.44
+  },
+  {
+   "text": "—",
+   "start": 41.44,
+   "end": 41.74
+  },
+  {
+   "text": "и",
+   "start": 41.74,
+   "end": 41.9
+  },
+  {
+   "text": "чемодан",
+   "start": 41.9,
+   "end": 42.32
+  },
+  {
+   "text": "съезжает",
+   "start": 42.32,
+   "end": 42.92
+  },
+  {
+   "text": "к",
+   "start": 42.92,
+   "end": 43.14
+  },
+  {
+   "text": "своему",
+   "start": 43.14,
+   "end": 43.4
+  },
+  {
+   "text": "рейсу.",
+   "start": 43.4,
+   "end": 44.04
+  },
+  {
+   "text": "Дальше",
+   "start": 44.18,
+   "end": 44.5
+  },
+  {
+   "text": "контейнер,",
+   "start": 44.5,
+   "end": 45.26
+  },
+  {
+   "text": "подъёмник,",
+   "start": 45.4,
+   "end": 46.08
+  },
+  {
+   "text": "трюм.",
+   "start": 46.38,
+   "end": 46.64
+  },
+  {
+   "text": "А",
+   "start": 46.64,
+   "end": 46.98
+  },
+  {
+   "text": "теряют",
+   "start": 46.98,
+   "end": 47.46
+  },
+  {
+   "text": "чемоданы",
+   "start": 47.46,
+   "end": 48.04
+  },
+  {
+   "text": "чаще",
+   "start": 48.04,
+   "end": 48.48
+  },
+  {
+   "text": "всего",
+   "start": 48.48,
+   "end": 48.7
+  },
+  {
+   "text": "на",
+   "start": 48.7,
+   "end": 48.88
+  },
+  {
+   "text": "пересадке.",
+   "start": 48.88,
+   "end": 49.5
+  },
+  {
+   "text": "У",
+   "start": 49.8,
+   "end": 49.94
+  },
+  {
+   "text": "тебя",
+   "start": 49.94,
+   "end": 50.28
+  },
+  {
+   "text": "один",
+   "start": 50.28,
+   "end": 50.68
+  },
+  {
+   "text": "час:",
+   "start": 50.68,
+   "end": 51.06
+  },
+  {
+   "text": "ты",
+   "start": 51.26,
+   "end": 51.46
+  },
+  {
+   "text": "успеешь.",
+   "start": 51.46,
+   "end": 52.06
+  },
+  {
+   "text": "А",
+   "start": 52.28,
+   "end": 52.46
+  },
+  {
+   "text": "он?",
+   "start": 52.46,
+   "end": 52.7
+  },
+  {
+   "text": "Подпишись",
+   "start": 53.06,
+   "end": 53.7
+  },
+  {
+   "text": "—",
+   "start": 53.7,
+   "end": 53.88
+  },
+  {
+   "text": "и",
+   "start": 53.88,
+   "end": 53.98
+  },
+  {
+   "text": "он",
+   "start": 53.98,
+   "end": 54.22
+  },
+  {
+   "text": "выедет",
+   "start": 54.22,
+   "end": 54.64
+  },
+  {
+   "text": "из",
+   "start": 54.64,
+   "end": 54.92
+  },
+  {
+   "text": "такой",
+   "start": 54.92,
+   "end": 55.14
+  },
+  {
+   "text": "же",
+   "start": 55.14,
+   "end": 55.38
+  },
+  {
+   "text": "шторки.",
+   "start": 55.38,
+   "end": 55.74
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fs",
+   "start": 0,
+   "end": 4.24,
+   "say": "За этой шторкой твой чемодан разгонится быстрее, чем ты бежишь.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "start",
+     "start2"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       2.5,
+       15,
+       2.6,
+       3.5
+      ]
+     ]
+    },
+    "cont": false,
+    "tod": "day",
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.22
+     },
+     {
+      "file": "chemodan_flap",
+      "at": 0.5,
+      "volume": 0.3
+     }
+    ],
+    "banner": "за шторкой — 27 км/ч",
+    "bannerAt": 0.04,
+    "bannerEnd": 0.62,
+    "bannerY": 250,
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 4.24,
+   "end": 9.26,
+   "say": "Под аэропортом Дубая — пять этажей вниз и сто сорок километров лент.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "start2",
+     "deep"
+    ],
+    "camDur": 0.62,
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       15,
+       38,
+       3.5,
+       5.5
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": "day",
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.2
+     }
+    ],
+    "tags": [
+     {
+      "s": "−5 этажей",
+      "t": "floors",
+      "dx": 60,
+      "dy": -120,
+      "at": 0.42,
+      "end": 0.7
+     }
+    ],
+    "banner": "140 км лент",
+    "bannerAt": 0.66,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 9.26,
+   "end": 14.459999999999999,
+   "say": "Но лента не знает, куда он летит. Поэтому лазеры ищут на ручке штрихкод.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "deep",
+     "scan"
+    ],
+    "camDur": 0.8,
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       38,
+       69,
+       5.5,
+       3.2
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": "day",
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.2
+     },
+     {
+      "file": "chemodan_beep",
+      "at": 0.88,
+      "volume": 0.35
+     }
+    ],
+    "tags": [
+     {
+      "s": "штрихкод",
+      "t": "@tag",
+      "dx": -150,
+      "dy": 260,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 14.459999999999999,
+   "end": 19.540000000000003,
+   "say": "Ярлык оторвался? Чемодан свернёт на ручной разбор — и может опоздать на рейс.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "scan",
+     "div"
+    ],
+    "camDur": 0.42,
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       69,
+       83,
+       3.2,
+       3.6
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": "day",
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.2
+     },
+     {
+      "file": "chemodan_thud",
+      "at": 0.24,
+      "volume": 0.3
+     }
+    ],
+    "tags": [
+     {
+      "s": "без ярлыка",
+      "t": [
+       72,
+       -13,
+       -7
+      ],
+      "dx": 110,
+      "dy": 330,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 19.540000000000003,
+   "end": 23.560000000000002,
+   "say": "Наш цел. Теперь рентген: его просвечивают насквозь.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "div",
+     "xr2"
+    ],
+    "camDur": 0.75,
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       83,
+       99.5,
+       3.6,
+       4.2
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": "day",
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.2
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 23.560000000000002,
+   "end": 28.66,
+   "say": "Но на ленте колёса и ремни цепляются. Поэтому он падает в личный жёлтый лоток.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "xr2",
+     "tray"
+    ],
+    "camDur": 0.7,
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       99.5,
+       117,
+       4.2,
+       5
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": "day",
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.2
+     },
+     {
+      "file": "chemodan_thud",
+      "at": 0.76,
+      "volume": 0.5
+     }
+    ],
+    "tags": [
+     {
+      "s": "лоток с чипом",
+      "t": "@tray",
+      "dx": -100,
+      "dy": 300,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 28.66,
+   "end": 33.08,
+   "say": "И вот он, разгон: двадцать семь километров в час!",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "tray",
+     "fast2"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       117,
+       160,
+       5,
+       14
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": "day",
+    "sfx": [
+     {
+      "file": "chemodan_run",
+      "at": 0,
+      "volume": 0.4
+     }
+    ],
+    "banner": "27 км/ч",
+    "bannerAt": 0.42,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 33.08,
+   "end": 34.68,
+   "say": "Но рейс только вечером.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "fast2",
+     "rack0"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       160,
+       178,
+       14,
+       11
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 34.68,
+   "end": 39.68,
+   "say": "Поэтому лифт ставит его на стеллаж: здесь четыре с половиной тысячи мест.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "rack0",
+     "rack"
+    ],
+    "camDur": 0.8,
+    "s": {
+     "h": [
+      [
+       0,
+       0.34,
+       178,
+       195.65,
+       11,
+       0
+      ],
+      [
+       0.34,
+       0.36,
+       195.65,
+       195.65,
+       0,
+       0
+      ],
+      [
+       0.36,
+       0.64,
+       195.65,
+       203.05,
+       0,
+       0
+      ],
+      [
+       0.66,
+       0.86,
+       203.05,
+       207.65,
+       0,
+       0
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": "day",
+    "sfx": [
+     {
+      "file": "chemodan_lift",
+      "at": 0.36,
+      "volume": 0.3
+     },
+     {
+      "file": "chemodan_thud",
+      "at": 0.86,
+      "volume": 0.3
+     }
+    ],
+    "banner": "4500 мест",
+    "bannerAt": 0.6,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 39.68,
+   "end": 44.1,
+   "say": "Пора! Лоток наклоняется — и чемодан съезжает к своему рейсу.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "chute0",
+     "chute1"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       0.2,
+       250.64999999999998,
+       257.65,
+       9,
+       0
+      ],
+      [
+       0.2,
+       0.47,
+       257.65,
+       257.65,
+       0,
+       0
+      ],
+      [
+       0.47,
+       1,
+       257.65,
+       274,
+       0,
+       4
+      ]
+     ]
+    },
+    "tilt": [
+     0,
+     1,
+     0.22,
+     0.44
+    ],
+    "cont": false,
+    "tod": "day",
+    "sfx": [
+     {
+      "file": "chemodan_lift",
+      "at": 0.2,
+      "volume": 0.25
+     },
+     {
+      "file": "chemodan_slide",
+      "at": 0.48,
+      "volume": 0.4
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 44.1,
+   "end": 45.32,
+   "say": "Дальше контейнер,",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "chute1",
+     "box"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       0.85,
+       274,
+       278.77,
+       4,
+       0
+      ]
+     ]
+    },
+    "tilt": 1,
+    "cont": true,
+    "tod": "day",
+    "sfx": [
+     {
+      "file": "chemodan_thud",
+      "at": 0.8,
+      "volume": 0.45
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 45.32,
+   "end": 46.56,
+   "say": "подъёмник, трюм.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "load",
+     "load2"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       0.45,
+       1000,
+       1004.8,
+       3,
+       0
+      ],
+      [
+       0.45,
+       1,
+       1004.8,
+       1016.5,
+       0,
+       9
+      ]
+     ]
+    },
+    "cont": false,
+    "tod": "day",
+    "sfx": [
+     {
+      "file": "chemodan_lift",
+      "at": 0,
+      "volume": 0.3
+     }
+    ],
+    "tags": [
+     {
+      "s": "трюм",
+      "t": "hold",
+      "dx": 60,
+      "dy": -260,
+      "at": 0.1,
+      "end": 1
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 46.56,
+   "end": 49.72,
+   "say": "А теряют чемоданы чаще всего на пересадке.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "left",
+     "left"
+    ],
+    "s": 2004.8,
+    "fly": [
+     0,
+     0.36
+    ],
+    "cont": false,
+    "tod": "golden",
+    "sfx": [
+     {
+      "file": "chemodan_jet",
+      "at": 0.1,
+      "volume": 0.3
+     }
+    ],
+    "banner": "39 % потерь — пересадка",
+    "bannerAt": 0.3,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 49.72,
+   "end": 52.980000000000004,
+   "say": "У тебя один час: ты успеешь. А он?",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "left",
+     "left2"
+    ],
+    "s": 2004.8,
+    "fly": [
+     0.36,
+     1
+    ],
+    "cont": true,
+    "tod": "golden",
+    "sfx": [
+     {
+      "file": "chemodan_jet",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "banner": "час на пересадку: успеет?",
+    "bannerAt": 0.3,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 52.980000000000004,
+   "end": 57.120000000000005,
+   "say": "Подпишись — и он выедет из такой же шторки.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "out",
+     "out2"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       3000.5,
+       3014.8,
+       3,
+       2.5
+      ]
+     ]
+    },
+    "cont": false,
+    "tod": "day",
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.22
+     },
+     {
+      "file": "chemodan_flap",
+      "at": 0.36,
+      "volume": 0.3
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/chemodan_belt.wav",
+   "at": 4.24,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/chemodan_belt.wav",
+   "at": 9.26,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/chemodan_beep.wav",
+   "at": 13.835999999999999,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/chemodan_belt.wav",
+   "at": 14.459999999999999,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/chemodan_thud.wav",
+   "at": 15.6792,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/chemodan_belt.wav",
+   "at": 19.540000000000003,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/chemodan_belt.wav",
+   "at": 23.560000000000002,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/chemodan_thud.wav",
+   "at": 27.436,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/chemodan_run.wav",
+   "at": 28.66,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/chemodan_lift.wav",
+   "at": 36.48,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/chemodan_thud.wav",
+   "at": 38.98,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 39.53,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/chemodan_lift.wav",
+   "at": 40.564,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/chemodan_slide.wav",
+   "at": 41.8016,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/chemodan_thud.wav",
+   "at": 45.076,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 45.17,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/chemodan_lift.wav",
+   "at": 45.32,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 46.410000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/chemodan_jet.wav",
+   "at": 46.876000000000005,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/chemodan_jet.wav",
+   "at": 49.72,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 52.830000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/chemodan_belt.wav",
+   "at": 52.980000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/chemodan_flap.wav",
+   "at": 54.470400000000005,
+   "volume": 0.3
+  }
+ ],
+ "music": null,
+ "accent": "#FF3D8B",
+ "keys": [],
+ "palette": null,
+ "ambience": [],
+ "captionStyle": "word",
+ "wide": false,
+ "brand": true
+}
