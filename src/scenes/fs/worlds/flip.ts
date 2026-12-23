@@ -16,7 +16,7 @@ const WAVE = (A, x, z, t) => A * (0.62 * Math.sin(KW * x - 1.0 * t) + 0.38 * Mat
 
 export const T = {
   ship: [3, 1.5, ZS + 2.6], bow: [5, 6, ZS + 2.6], tail: [-1, -26, ZS], stern: [-1, -42, ZS], top: [0, 8.6, ZS], deep: [-18, -38, 0.2],
-  surf: [-18, -2.5, 0.2], tug: [24, 2.5, -6], boat: [24, 1.5, -6], boom: [-10, 7.8, ZS], hstern: [-38, 0.2, ZS + 1.6], htail: [-20, 0.2, ZS + 1.6],
+  surf: [-18, -2.5, 0.2], tug: [17, 2.5, -6], boat: [24, 1.5, -6], boom: [-10, 7.8, ZS], hstern: [-38, 0.2, ZS + 1.6], htail: [-20, 0.2, ZS + 1.6],
 };
 export const CAMS = {
   horiz: {pos: [10, 7, 30], look: [16, 0, -4], fov: 50},
@@ -74,8 +74,7 @@ export function build(scene, sky) {
   for (let i = 0; i < 22; i++) { const x = 40 + hr() * 130, h = 2 + hr() * 7; box(3 + hr() * 3, h, 3, i % 3 ? 'white' : 'towerB', x, h / 2, -418 - hr() * 8, {r: 0.05, cast: false}); }
   // ── корабль: группа ship (поворот), всё в локальных координатах вдоль x
   const ship = new THREE.Group(); scene.add(ship);
-    const xrM = new THREE.MeshStandardMaterial({color: '#f2efe6', transparent: true, opacity: 0.28, depthWrite: false, flatShading: true});
-  const tailParts = [];
+      const tailParts = [];
   // хвост: труба, к корме толще (балластные цистерны)
   const seg = (x0, x1, r0, r1, role) => { const L = x1 - x0; const g = new THREE.CylinderGeometry(r1, r0, L, 16, 1); g.rotateZ(-Math.PI / 2); g.translate((x0 + x1) / 2, 0, 0); const m = add(g, role, 0, 0, 0, {parent: ship}); m.userData.mat0 = m.material; tailParts.push(m); return m; };
   seg(STERN, -36, 2.0, 2.0, 'hullR'); seg(-36, -30, 2.0, 1.55, 'hullR'); seg(-30, -2.5, 1.55, 1.55, 'hullW'); seg(-2.5, 0.5, 1.55, 2.1, 'hullW');
@@ -137,9 +136,10 @@ export function build(scene, sky) {
     ship.position.set(0, lerp(-0.6, 0, rot) + heave, ZS);
     ship.rotation.set(lerp(0.05 * Math.sin(t * 0.9) * (0.4 + A), 0, rot), 0, rot * Math.PI / 2 + lerp(0.25 * slope, 0.004 * Math.sin(t * 0.6), rot));
     // рентген хвоста и балласт
-    const xr = cl(q.xray ?? 0); tailParts.forEach((m) => { m.material = xr > 0.5 && !m.userData.keep ? xrM : m.userData.mat0; }); xrM.opacity = 0.4;
-    const f = cl(q.fill ?? 0); bal.visible = xr > 0.5 && f > 0.01; bal.scale.set(Math.max(0.01, BALL * f), 1.25, 1.25);
-    const ar = sm(q.air ?? 0); airA.forEach((g, i) => { g.visible = ar > 0.01 && xr > 0.5; g.scale.setScalar(Math.max(0.01, ar)); g.position.x = -6 - i * 11 - 2.5 * ((t * 0.8 + i * 0.3) % 1); });
+    const xr = cl(q.xray ?? 0); tailParts.forEach((m) => { if (m.userData.keep) return; if (!m.userData.matX) { const c = m.userData.mat0.clone(); c.transparent = true; c.depthWrite = false; m.userData.matX = c; }
+      m.material = xr > 0.004 ? m.userData.matX : m.userData.mat0; m.userData.matX.opacity = 1 - 0.6 * sm(xr); });
+    const f = cl(q.fill ?? 0); bal.visible = xr > 0.004 && f > 0.01; bal.scale.set(Math.max(0.01, BALL * f), 1.25, 1.25);
+    const ar = sm(q.air ?? 0); airA.forEach((g, i) => { g.visible = ar > 0.01 && xr > 0.3; g.scale.setScalar(Math.max(0.01, ar)); g.position.x = -6 - i * 11 - 2.5 * ((t * 0.8 + i * 0.3) % 1); });
     // стрелы
     const bm = sm(q.boom ?? 0); booms.forEach((g, i) => { g.rotation.z = -bm * Math.PI / 2 * (i ? 0.92 : 1); });
     // рейка
@@ -156,7 +156,7 @@ export function build(scene, sky) {
     if (boat.visible) { const y = WAVE(A, bx, bz, t), s = A * (0.62 * KW * Math.cos(KW * bx - t) + 0.38 * 0.11 * Math.cos(0.11 * bx + KZ * bz - 0.75 * t + 1.3)); boat.position.set(bx, y + 0.1, bz); boat.rotation.set(0.12 * Math.sin(t * 1.3) * (A / 2.5), 0, Math.atan(s)); }
     // буксир
     const tv = sm(q.tug ?? 0); tug.visible = rope.visible = tv > 0.005;
-    if (tug.visible) { const tx = lerp(70, 24, tv), tz = -6, y = WAVE(A, tx, tz, t); tug.position.set(tx, y + 0.1, tz); tug.rotation.set(0, 0, 0.04 * Math.sin(t));
+    if (tug.visible) { const tx = lerp(70, 17, tv), tz = -6, y = WAVE(A, tx, tz, t); tug.position.set(tx, y + 0.1, tz); tug.rotation.set(0, 0, 0.04 * Math.sin(t));
       V.set(BOW + 2.2, 0.4, 0).applyMatrix4(ship.matrixWorld.compose(ship.position, ship.quaternion, ship.scale)); const ex = tx - 3, ey = y + 0.8, dx = ex - V.x, dy = ey - V.y, dz = tz - V.z;
       const LL = Math.hypot(dx, dy, dz); rope.scale.set(1, LL, 1); rope.position.set((V.x + ex) / 2, (V.y + ey) / 2, (V.z + tz) / 2);
       rope.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), new THREE.Vector3(dx / LL, dy / LL, dz / LL)); }
