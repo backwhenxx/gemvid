@@ -35,8 +35,8 @@ export const CAMS = {
   hosp: {pos: [2, 9, 30], look: [0, 14, -66], fov: 46},
   bowl: {pos: [0, 4, 46], look: [0, -1.5, -10], fov: 46},
   bowl2: {pos: [10, 6, 42], look: [4, -1.5, -10], fov: 46},
-  truck: {pos: [40, 8, 12], look: [17, 1, -15], fov: 46},
-  gun: {pos: [38, 9, 0], look: [14, 2, -22], fov: 46},
+  truck: {pos: [-10, 15, 22], look: [15, 1, -16], fov: 46},
+  gun: {pos: [-8, 16, 18], look: [13, 2.5, -23], fov: 46},
   chipsW: {pos: [8, 12, 40], look: [0, 5, -6], fov: 46},
   midS: {pos: [-34.857, 18, 44.675], look: [0, 4, -9], fov: 46},
   midE: {pos: [10.353, 10, 29.637], look: [0, 4, -9], fov: 46},
@@ -143,7 +143,7 @@ export function build(scene, sky) {
       ctx.fillStyle = '#2d3038'; for (let i = 0; i <= 5; i++) ctx.fillRect(68, 50 + i * 44, 14, 4);
       ctx.font = 'bold 66px sans-serif'; ctx.textAlign = 'center'; ctx.fillStyle = r >= 10 ? '#d0482e' : '#2f6fc4'; ctx.fillText((r > 0 ? '+' : '') + r + '°', 138, 190); t.needsUpdate = true; };
     return {g, draw}; };
-  const tW = thermo(-4.6, -4.4, 0.12, 2.6);
+  const tW = thermo(-4.2, -2.9, 0.12, 6);
 
   // ── стрелки солнца, пар, лупа щепы
   const cutG = new THREE.Group(); cutG.position.z = 0.15; scene.add(cutG);
@@ -252,7 +252,7 @@ export function build(scene, sky) {
     chipS.m.visible = ch > 0.01;
     watS.set((x) => tb(x, 0), (x) => tb(x, 0) + wth(x)); watS.m.visible = wt > 0.02 && sn > 0.05;
     const rl = sm(q.ruler ?? 0); ruler.visible = rl > 0.02; rulBar.scale.y = Math.max(0.01, 7 * rl); rulBar.position.y = 3.5 * rl; rulTicks.forEach((m, i) => (m.visible = rl * 7 >= i - 0.01));
-    const th = sm(q.therm ?? 0); tW.g.visible = th > 0.02; tW.g.scale.setScalar(Math.max(0.01, th) * 2.6); tW.draw(q.tW ?? 2);
+    const th = sm(q.therm ?? 0); tW.g.visible = th > 0.02; tW.g.scale.setScalar(Math.max(0.01, th) * 6); tW.draw(q.tW ?? 2);
     // солнце и пар
     const ht = cl(q.heat ?? 0); heatA.forEach(({m}, i) => { const v = sm(ht * 1.6 - i * 0.2); m.visible = v > 0.02; m.scale.set(Math.max(0.01, v), 1, 1); });
     const ev = cl(q.evap ?? 0); evA.forEach(({m, x, i}) => { const u = ((t * 0.35 + i * 0.27) % 1 + 1) % 1; m.visible = ev > 0.03; m.position.set(x, F(x, 0) + 0.6 + u * 3.2, 0); evM.opacity = 0.85 * ev; m.scale.setScalar(Math.max(0.01, ev) * (0.7 + 0.3 * Math.sin(u * Math.PI))); });

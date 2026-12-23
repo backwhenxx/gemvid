@@ -38,6 +38,8 @@ export const WordCaptions: React.FC<{words: Word[]; y?: number; size?: number}> 
           fontSize: size,
           color: '#ffffff',
           textShadow: '0 3px 10px rgba(0,0,0,0.55), 0 0 2px rgba(0,0,0,0.6)',
+          WebkitTextStroke: '7px rgba(24,28,36,0.88)', // контур: читается и на белом (снег, небо) — 23.12
+          paintOrder: 'stroke fill',
         }}
       >
         {text.charAt(0).toUpperCase() + text.slice(1)}
