@@ -1,0 +1,837 @@
+{
+ "title": "Летом эту больницу охлаждает зимний снег",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "cover": {
+  "lines": [
+   "+25 °C",
+   "*а тут снег*"
+  ],
+  "sub": "летом больницу охлаждает зимний снег",
+  "fs": {
+   "winter": 0,
+   "snow": 1,
+   "chips": 1,
+   "melt": 0.3,
+   "water": 1,
+   "flow": 1,
+   "ret": 1,
+   "spray": 1,
+   "drive": 0,
+   "tip": 0,
+   "gun": 0,
+   "ruler": 0,
+   "lens": 0,
+   "heat": 0,
+   "evap": 0,
+   "therm": 0,
+   "tW": 2,
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "t": 3,
+   "world": "snegboln",
+   "tod": "day",
+   "post": {
+    "bloom": 0.25
+   }
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Летом эту больницу охлаждает снег, который выпал зимой.",
+   "props": {
+    "winter": 0,
+    "snow": 1,
+    "chips": 1,
+    "melt": 0.3,
+    "water": 1,
+    "flow": 1,
+    "ret": 1,
+    "spray": 1,
+    "drive": 0,
+    "tip": 0,
+    "gun": 0,
+    "ruler": 0,
+    "lens": 0,
+    "heat": 0,
+    "evap": 0,
+    "therm": 0,
+    "tW": 2,
+    "cam": [
+     "c1",
+     "c1b"
+    ],
+    "banner": "+25 °C, а внутри снег",
+    "bannerAt": 0.02,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "снег",
+      "t": "snow",
+      "dx": -80,
+      "dy": 120,
+      "at": 0.25,
+      "end": 1
+     },
+     {
+      "s": "щепа",
+      "t": "chips",
+      "dx": -140,
+      "dy": -160,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "cont": false,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Швеция, город Сундсвалл.",
+   "props": {
+    "winter": 0,
+    "snow": 1,
+    "chips": 1,
+    "melt": 0.3,
+    "water": 1,
+    "flow": 1,
+    "ret": 1,
+    "spray": 1,
+    "drive": 0,
+    "tip": 0,
+    "gun": 0,
+    "ruler": 0,
+    "lens": 0,
+    "heat": 0,
+    "evap": 0,
+    "therm": 0,
+    "tW": 2,
+    "cam": [
+     "c1b",
+     "hosp"
+    ],
+    "tags": [
+     {
+      "s": "больница Сундсвалла",
+      "t": "hosp",
+      "dx": 0,
+      "dy": -260,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Рядом с больницей — чаша глубиной семь метров.",
+   "props": {
+    "winter": 1,
+    "snow": 0.04,
+    "chips": 0,
+    "melt": 0,
+    "water": 0,
+    "flow": 0,
+    "ret": 0,
+    "spray": 0,
+    "drive": 0,
+    "tip": 0,
+    "gun": 0,
+    "ruler": [
+     0,
+     1,
+     0.35,
+     0.8
+    ],
+    "lens": 0,
+    "heat": 0,
+    "evap": 0,
+    "therm": 0,
+    "tW": 2,
+    "cam": [
+     "bowl",
+     "bowl2"
+    ],
+    "tags": [
+     {
+      "s": "7 м",
+      "t": "ruler",
+      "dx": -120,
+      "dy": -140,
+      "at": 0.6,
+      "end": 1
+     },
+     {
+      "s": "асфальт",
+      "t": "asphalt",
+      "dx": -60,
+      "dy": 160,
+      "at": 0.25,
+      "end": 1
+     }
+    ],
+    "cont": false,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Зимой сюда свозят снег с улиц — сорок тысяч кубометров.",
+   "props": {
+    "winter": 1,
+    "snow": [
+     0.04,
+     0.55,
+     0.1,
+     1
+    ],
+    "chips": 0,
+    "melt": 0,
+    "water": 1,
+    "flow": 0,
+    "ret": 0,
+    "spray": 0,
+    "drive": [
+     0,
+     1,
+     0,
+     0.45
+    ],
+    "tip": [
+     0,
+     1,
+     0.5,
+     0.9
+    ],
+    "gun": 0,
+    "ruler": [
+     1,
+     0,
+     0,
+     0.2
+    ],
+    "lens": 0,
+    "heat": 0,
+    "evap": 0,
+    "therm": 0,
+    "tW": 2,
+    "cam": [
+     "bowl2",
+     "truck"
+    ],
+    "banner": "40 000 м³",
+    "bannerAt": 0.55,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "cont": true,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Мало снега — включают снежные пушки.",
+   "props": {
+    "winter": 1,
+    "snow": [
+     0.55,
+     0.8
+    ],
+    "chips": 0,
+    "melt": 0,
+    "water": 1,
+    "flow": 0,
+    "ret": 0,
+    "spray": 0,
+    "drive": 1,
+    "tip": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "gun": [
+     0,
+     1,
+     0.15,
+     0.4
+    ],
+    "ruler": 0,
+    "lens": 0,
+    "heat": 0,
+    "evap": 0,
+    "therm": 0,
+    "tW": 2,
+    "cam": [
+     "truck",
+     "gun"
+    ],
+    "tags": [
+     {
+      "s": "снежная пушка",
+      "t": "gun",
+      "dx": -60,
+      "dy": -240,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Весной гору укрывают щепой. Слой — всего двадцать сантиметров.",
+   "props": {
+    "winter": [
+     1,
+     0,
+     0,
+     0.6
+    ],
+    "snow": [
+     0.8,
+     1,
+     0,
+     0.4
+    ],
+    "chips": [
+     0,
+     1,
+     0.3,
+     0.85
+    ],
+    "melt": 0,
+    "water": 1,
+    "flow": 0,
+    "ret": 0,
+    "spray": 0,
+    "drive": 1,
+    "tip": 0,
+    "gun": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "ruler": 0,
+    "lens": 0,
+    "heat": 0,
+    "evap": 0,
+    "therm": 0,
+    "tW": 2,
+    "cam": [
+     "gun",
+     "chipsW"
+    ],
+    "banner": "20 см щепы",
+    "bannerAt": 0.6,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "cont": true,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И снег лежит всё лето. Почему он не тает?",
+   "props": {
+    "winter": 0,
+    "snow": 1,
+    "chips": 1,
+    "melt": [
+     0,
+     0.3
+    ],
+    "water": 1,
+    "flow": 0,
+    "ret": 0,
+    "spray": 0,
+    "drive": 0,
+    "tip": 0,
+    "gun": 0,
+    "ruler": 0,
+    "lens": 0,
+    "heat": 0,
+    "evap": 0,
+    "therm": 0,
+    "tW": 2,
+    "orbit": "mid",
+    "banner": "всё лето",
+    "bannerAt": 0.1,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "cont": false,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Щепа держит воздух, как шуба.",
+   "props": {
+    "winter": 0,
+    "snow": 1,
+    "chips": 1,
+    "melt": 0.3,
+    "water": 1,
+    "flow": 0,
+    "ret": 0,
+    "spray": 0,
+    "drive": 0,
+    "tip": 0,
+    "gun": 0,
+    "ruler": 0,
+    "lens": [
+     0,
+     1,
+     0.2,
+     0.6
+    ],
+    "heat": 0,
+    "evap": 0,
+    "therm": 0,
+    "tW": 2,
+    "cam": [
+     "midE",
+     "lens"
+    ],
+    "cont": true,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А мокрый нижний слой испаряет воду и забирает жар солнца.",
+   "props": {
+    "winter": 0,
+    "snow": 1,
+    "chips": 1,
+    "melt": 0.3,
+    "water": 1,
+    "flow": 0,
+    "ret": 0,
+    "spray": 0,
+    "drive": 0,
+    "tip": 0,
+    "gun": 0,
+    "ruler": 0,
+    "lens": [
+     1,
+     0,
+     0.1,
+     0.4
+    ],
+    "heat": [
+     0,
+     1,
+     0.3,
+     0.7
+    ],
+    "evap": [
+     0,
+     1,
+     0.5,
+     0.85
+    ],
+    "therm": 0,
+    "tW": 2,
+    "cam": [
+     "lens",
+     "heat"
+    ],
+    "tags": [
+     {
+      "s": "жар солнца",
+      "t": "top",
+      "dx": 160,
+      "dy": -330,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дно чаши — асфальт: талая вода не уходит в землю.",
+   "props": {
+    "winter": 0,
+    "snow": 1,
+    "chips": 1,
+    "melt": 0.3,
+    "water": [
+     0,
+     1,
+     0.3,
+     0.8
+    ],
+    "flow": 0,
+    "ret": 0,
+    "spray": 0,
+    "drive": 0,
+    "tip": 0,
+    "gun": 0,
+    "ruler": 0,
+    "lens": 0,
+    "heat": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "evap": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "therm": [
+     0,
+     1,
+     0.75,
+     0.95
+    ],
+    "tW": 2,
+    "cam": [
+     "heat",
+     "bottom"
+    ],
+    "tags": [
+     {
+      "s": "талая вода",
+      "t": "water",
+      "dx": 40,
+      "dy": -200,
+      "at": 0.6,
+      "end": 1
+     },
+     {
+      "s": "асфальт",
+      "t": "asphalt",
+      "dx": -80,
+      "dy": 170,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Эта вода — плюс два градуса. Насосы гонят её в больницу.",
+   "props": {
+    "winter": 0,
+    "snow": 1,
+    "chips": 1,
+    "melt": 0.3,
+    "water": 1,
+    "flow": [
+     0,
+     1,
+     0.45,
+     0.7
+    ],
+    "ret": 0,
+    "spray": 0,
+    "drive": 0,
+    "tip": 0,
+    "gun": 0,
+    "ruler": 0,
+    "lens": 0,
+    "heat": 0,
+    "evap": 0,
+    "therm": [
+     1,
+     0,
+     0.55,
+     0.8
+    ],
+    "tW": 2,
+    "cam": [
+     "bottom",
+     "pump"
+    ],
+    "tags": [
+     {
+      "s": "насосная",
+      "t": "pump",
+      "dx": -40,
+      "dy": -220,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Она остужает вентиляцию и аппараты — и сама нагревается.",
+   "props": {
+    "winter": 0,
+    "snow": 1,
+    "chips": 1,
+    "melt": 0.3,
+    "water": 1,
+    "flow": 1,
+    "ret": [
+     0,
+     1,
+     0.5,
+     0.8
+    ],
+    "spray": 0,
+    "drive": 0,
+    "tip": 0,
+    "gun": 0,
+    "ruler": 0,
+    "lens": 0,
+    "heat": 0,
+    "evap": 0,
+    "therm": 0,
+    "tW": 2,
+    "cam": [
+     "pump",
+     "roof"
+    ],
+    "tags": [
+     {
+      "s": "вентиляция",
+      "t": "roof",
+      "dx": -60,
+      "dy": -200,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тёплую воду льют обратно на снег.",
+   "props": {
+    "winter": 0,
+    "snow": 1,
+    "chips": 1,
+    "melt": 0.3,
+    "water": 1,
+    "flow": 1,
+    "ret": 1,
+    "spray": [
+     0,
+     1,
+     0.4,
+     0.7
+    ],
+    "drive": 0,
+    "tip": 0,
+    "gun": 0,
+    "ruler": 0,
+    "lens": 0,
+    "heat": 0,
+    "evap": 0,
+    "therm": 0,
+    "tW": 2,
+    "cam": [
+     "roof",
+     "spray"
+    ],
+    "tags": [
+     {
+      "s": "тёплая вода",
+      "t": "spray",
+      "dx": 0,
+      "dy": -220,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Электричества на холод — на девяносто процентов меньше.",
+   "props": {
+    "winter": 0,
+    "snow": 1,
+    "chips": 1,
+    "melt": 0.3,
+    "water": 1,
+    "flow": 1,
+    "ret": 1,
+    "spray": 1,
+    "drive": 0,
+    "tip": 0,
+    "gun": 0,
+    "ruler": 0,
+    "lens": 0,
+    "heat": 0,
+    "evap": 0,
+    "therm": 0,
+    "tW": 2,
+    "cam": [
+     "spray",
+     "wide"
+    ],
+    "banner": "−90 % электричества",
+    "bannerAt": 0.4,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "tags": [
+     {
+      "s": "900 → 65 МВт·ч в год",
+      "t": "hosp",
+      "dx": 0,
+      "dy": -200,
+      "at": 0.65,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А вы бы что выбрали: гору снега под окнами или кондиционер на крыше?",
+   "props": {
+    "winter": 0,
+    "snow": 1,
+    "chips": 1,
+    "melt": 0.3,
+    "water": 1,
+    "flow": 1,
+    "ret": 1,
+    "spray": 1,
+    "drive": 0,
+    "tip": 0,
+    "gun": 0,
+    "ruler": 0,
+    "lens": 0,
+    "heat": 0,
+    "evap": 0,
+    "therm": 0,
+    "tW": 2,
+    "orbit": "fin",
+    "banner": "снег или кондиционер?",
+    "bannerAt": 0.25,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "cont": false,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. А летом больницу снова охладит зимний снег.",
+   "props": {
+    "winter": 0,
+    "snow": 1,
+    "chips": 1,
+    "melt": 0.3,
+    "water": 1,
+    "flow": 1,
+    "ret": 1,
+    "spray": 1,
+    "drive": 0,
+    "tip": 0,
+    "gun": 0,
+    "ruler": 0,
+    "lens": 0,
+    "heat": 0,
+    "evap": 0,
+    "therm": 0,
+    "tW": 2,
+    "cam": [
+     "c1",
+     "c1"
+    ],
+    "cont": true,
+    "world": "snegboln",
+    "tod": "day",
+    "post": {
+     "bloom": 0.25
+    }
+   }
+  }
+ ]
+}
