@@ -102,7 +102,7 @@ export function build(scene, sky) {
   for (let x = 106; x < 180; x += 4) { const y = posAt(sAtX(x))[1]; nb(0.35, 0.2, 2.0, 'steelB', x, y - 1.28, 0); if (x % 8 === 2) legs(x, y - 1.4); }
   for (let x = 190; x < 222; x += 8) legs(x, -15.4 - 1.4);
   // рамы туннеля разгона
-  for (let x = 112; x < 160; x += 8) { const y = posAt(sAtX(x))[1]; for (const z of [-2.0, 2.0]) nb(0.45, 5.0, 0.45, 'trayD', x, y + 1.0, z); nb(0.45, 0.45, 4.45, 'trayY', x, y + 3.5, 0); nb(0.2, 0.18, 2.6, 'lampW', x, y + 3.2, 0, {mat: {emissive: 1, ei: 1.1}}); }
+  for (let x = 112; x < 160; x += 8) { const y = posAt(sAtX(x))[1]; nb(0.45, 5.0, 0.45, 'trayD', x, y + 1.0, -2.0); nb(0.45, 0.45, 4.45, 'trayY', x, y + 3.5, 0); nb(0.2, 0.18, 2.6, 'lampW', x, y + 3.2, 0, {mat: {emissive: 1, ei: 1.1}}); }
 
   // ── зал вылета: пол, стойка с весами, стена со шторкой
   nb(146, 0.6, 27, 'hallF', -67.5, -0.32, -10.6); nb(58, 0.5, 14, 'hallF', 36, 0.2, -17.6);
@@ -159,11 +159,11 @@ export function build(scene, sky) {
   for (let x = 74; x < 285; x += 17) palm(x + 3 * hash3(x, 1, 1), -8 - 6 * hash3(x, 2, 1), 8 + 3 * hash3(x, 3, 1));
 
   // ── сканер-арка
-  const arch = (x, y, role, w = 1.2) => { for (const z of [-2.4, 2.4]) nb(w, 6.4, 0.5, role, x, y + 0.6, z); nb(w, 0.7, 5.3, role, x, y + 3.9, 0); };
+  const arch = (x, y, role, w = 1.2) => { nb(w, 6.4, 0.5, role, x, y + 0.6, -2.4); nb(w, 0.7, 5.3, role, x, y + 3.9, 0); };
   arch(55, -13.4, 'blue'); const lampG = nb(0.5, 0.5, 1.6, 'green', 55, -8.95, 0, {mat: {emissive: 1, ei: 1.3}}); sign('СКАНЕР', 3.8, 1.0, 55, -7.9, 0.6, '#2f7fc0', '#ffffff');
   const lasM = new THREE.MeshBasicMaterial({color: COL.laser, transparent: true, opacity: 0.85, depthWrite: false}), lasers = [];
   for (let i = 0; i < 7; i++) { const m = new THREE.Mesh(new THREE.BoxGeometry(1, 0.05, 0.05), lasM); m.renderOrder = 8; m.userData.noLine = true; scene.add(m); lasers.push(m); }
-  const LP = [[55, -9.6, -1.8], [55, -9.6, -0.9], [55, -9.6, 0], [55, -9.6, 0.9], [55, -9.6, 1.8], [55, -11, 2.1], [55, -12.6, 2.1]];
+  const LP = [[55, -9.6, -1.8], [55, -9.6, -0.9], [55, -9.6, 0], [55, -9.6, 0.9], [55, -9.6, 1.8], [55, -9.6, 2.4], [55, -9.6, -2.2]];
   // ── ручной разбор: боковая лента в глубину, стол, табличка
   nb(2.0, 0.35, 8.6, 'belt', 72, -14.15, -5.2); for (const s of [-1.1, 1.1]) nb(0.2, 0.5, 8.6, 'rail', 72 + s, -14.05, -5.2); nb(5.5, 0.4, 3, 'cream', 72, -14.2, -11); for (const s of [-2.3, 2.3]) nb(0.3, 13.6, 0.3, 'steelB', 72 + s, -21.2, -11);
   sign('РУЧНОЙ РАЗБОР', 7.2, 1.35, 72, -9.7, -11.5, '#c8352b', '#ffffff'); nb(0.2, 3.4, 0.2, 'steelB', 69.2, -12.2, -11.7); nb(0.2, 3.4, 0.2, 'steelB', 74.8, -12.2, -11.7);
@@ -171,7 +171,7 @@ export function build(scene, sky) {
   { const g = new THREE.Group(); g.position.set(70.6, -12.9, -11); scene.add(g); box(1.4, 0.95, 0.7, 'wallC', 0, 0, 0, {parent: g, r: 0.12}); }
   // ── рентген: корпус с окном спереди
   nb(10, 0.9, 3.6, 'cream', 85, -15.1, 0); nb(10, 1.5, 3.6, 'cream', 85, -10.6, 0); nb(10, 3.0, 0.4, 'dark', 85, -12.9, -1.6);
-  for (const x of [79.7, 90.3]) { nb(0.7, 5.6, 0.6, 'blue', x, -12.7, 1.6); nb(0.7, 5.6, 0.6, 'blue', x, -12.7, -1.6); nb(0.7, 1.7, 3.8, 'blue', x, -10.6, 0); }
+  for (const x of [79.7, 90.3]) { nb(0.7, 5.6, 0.6, 'blue', x, -12.7, -1.6); nb(0.7, 1.7, 3.8, 'blue', x, -10.6, 0); }
   nb(10, 12.4, 2.6, 'steelB', 85, -21.8, 0); sign('РЕНТГЕН', 3.2, 0.8, 85, -10.85, 1.95, '#23262d', '#7fe0ff', {bare: true});
   const xGlow = nb(9.6, 0.22, 0.3, 'glassB', 85, -11.5, -1.2, {mat: {emissive: 1, ei: 1.4}});
 
@@ -193,7 +193,7 @@ export function build(scene, sky) {
   // наш жёлоб — вдоль среза, вправо; за ним короткая лента к контейнеру
   { const A2 = Math.atan2(5, 7), g = new THREE.Group(); g.position.set(225.6, -18.62, 0); g.rotation.z = -A2; scene.add(g); nb(7.6, 0.2, 2.4, 'cont', 0, 0, 0, {parent: g}); for (const s of [-1.25, 1.25]) nb(7.6, 0.5, 0.2, 'blue', 0, 0.15, s, {parent: g}); for (let i = 0; i < 4; i++) nb(0.2, 0.06, 2.0, 'trayY', -2.7 + i * 1.8, 0.13, 0, {parent: g});
     legs(225.6, -19.0, 0, 0.8); nb(9.4, 0.3, 1.9, 'belt', 233.9, -21.15, 0); for (const s of [-1.05, 1.05]) nb(9.4, 0.5, 0.2, 'rail', 233.9, -21.1, s); for (const x of [231, 236]) legs(x, -21.3);
-    sign('НЬЮ-ЙОРК', 5.6, 1.3, 230.5, -14.6, -3.2, '#f4b92e', '#23262d'); for (const s of [-2, 2]) nb(0.16, 12.6, 0.16, 'steelB', 230.5 + s, -7.7, -3.35); }
+    sign('НЬЮ-ЙОРК', 5.6, 1.3, 227, -14.4, -3.2, '#f4b92e', '#23262d'); for (const s of [-2, 2]) nb(0.16, 12.6, 0.16, 'steelB', 227 + s, -7.7, -3.35); }
   nb(40, 0.3, 2.2, 'belt', 212, -21.15, -9); for (const s of [-1.2, 1.2]) nb(40, 0.5, 0.2, 'rail', 212, -21.05, -9 + s); for (let x = 194; x < 232; x += 6) nb(0.4, 6.6, 1.8, 'steelB', x, -24.7, -9);
   nb(8.4, 0.5, 5.4, 'colm', 243.2, -21.5, -0.2); for (const s of [-3.2, 3.2]) nb(0.6, 6, 4, 'steelB', 243.2 + s, -24.8, -0.2);
   { const im = inst(rbox(1.5, 1.0, 0.75, 0.12), white, 7); for (let i = 0; i < 7; i++) { put(im, i, 195 + i * 3.1, -20.5, -9, 0, 0.25 * (hash3(i, 1, 4) - 0.5), 0); im.setColorAt(i, BC[(i * 3) % 8]); } }
