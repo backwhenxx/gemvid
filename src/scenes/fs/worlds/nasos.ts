@@ -12,28 +12,29 @@ const N = 50, FH = 1.2, W = 9, ZF = 6, ZB = 1.4, H = N * FH, RES = 0.26;
 const TKX = -4.2, TKY = H + 1.7, TKR = 2.5, TKH = 4.2, TKZ = 2.6; // бак
 const CTX = 4.6, CTY = H + 0.4; // градирня
 const PX = -4.4, BY = -3.0; // насосная: центр, пол
+const liftY = (t, i) => 0.55 + (0.5 - 0.5 * Math.cos(t * 0.16 + (i ? 3.99 : 0.85))) * (H - 1.3);
 export const T = {
   six: [6, 6 * FH + 0.1, ZF + 0.2], main: [-14, -2.2, ZF + 0.3], tank: [TKX, TKY + 2.6, TKZ + 0.6], res: [TKX + 0.6, TKY + 0.5, TKZ + 0.6], cool: [CTX, CTY + 2.2, 4.4],
-  tap: [6.35, H - 0.52, 4.4], wc: [7.7, H - 0.75, 4.4], room: [PX, BY + 0.9, ZF], pump: [PX - 0.85, BY + 0.62, 4.9], spare: [PX + 0.75, BY + 0.62, 4.9], cab: [PX + 2.0, BY + 0.7, 4.4],
-  top: [4, H - 8, ZF], hydr: [-13.4, 0.7, 3.4], bucket: [-12.6, 0.3, 4.2], lift: [0, 32, ZF - 1], lowtap: [6.35, 4 * FH + 0.68, 4.4],
+  tap: [6.35, H - 0.52, 4.4], wc: [7.7, H - 0.75, 4.4], room: [PX, BY + 0.9, ZF], pump: [PX - 0.85, BY + 0.62, 4.9], spare: [PX + 0.75, BY + 0.62, 4.9], cab: [PX - 2.3, BY + 0.7, 4.4],
+  top: [4, H - 8, ZF], hydr: [-13.4, 0.7, 3.4], bucket: [-12.6, 0.3, 4.2], lift: (t) => [-0.72, liftY(t, 0), 5.3], lowtap: [6.35, 4 * FH + 0.68, 4.4],
 };
 export const CAMS = {
   lifts: {pos: [7, 32, 30], look: [0, 30, 2], fov: 42}, lifts2: {pos: [3, 27, 27], look: [0, 26, 2], fov: 42},
   low: {pos: [-3, 7, 34], look: [-0.5, 5, 4], fov: 42},
   full: {pos: [14, 36, 104], look: [0, 31, 0], fov: 42}, full2: {pos: [-10, 35, 100], look: [0, 31, 0], fov: 42},
-  tank: {pos: [-1, H + 5.5, 24], look: [-1.6, H + 2.6, 2], fov: 42}, cool: {pos: [6, H + 6, 23], look: [2.2, H + 2.6, 2], fov: 42},
+  tank: {pos: [-1, H + 5.5, 24], look: [-1.6, H + 2.6, 2], fov: 42}, cool: {pos: [7.5, H + 6, 26], look: [3.4, H + 2.8, 2], fov: 42},
   tankf: {pos: [-3, H + 4.4, 16], look: [TKX + 0.4, H + 2.7, 2], fov: 42},
-  bath: {pos: [6.6, H - 0.35, 10.6], look: [6.9, H - 0.6, 3], fov: 40}, bath2: {pos: [6.9, H - 0.42, 9.6], look: [6.95, H - 0.6, 3], fov: 40},
+  bath: {pos: [7.3, H - 0.62, 9.2], look: [7.6, H - 0.72, 3.8], fov: 40}, bath2: {pos: [7.6, H - 0.62, 8.5], look: [7.72, H - 0.72, 3.8], fov: 40},
   storm: {pos: [-34, 40, 122], look: [0, 30, -20], fov: 42}, storm2: {pos: [-20, 38, 112], look: [0, 31, -10], fov: 42},
-  hyd: {pos: [-10.6, 2.0, 11.4], look: [-12.9, 0.55, 3.4], fov: 40}, hyd2: {pos: [-11.6, 1.6, 10.2], look: [-13.0, 0.55, 3.4], fov: 40},
-  bathL: {pos: [6.4, 4 * FH + 0.95, 12.5], look: [6.6, 4 * FH + 0.6, 3], fov: 40},
+  hyd: {pos: [-10.9, 1.9, 9.8], look: [-12.9, 0.55, 3.4], fov: 40}, hyd2: {pos: [-11.9, 1.5, 8.6], look: [-13.0, 0.55, 3.4], fov: 40},
+  bathL: {pos: [7.4, 4 * FH + 0.58, 8.8], look: [7.6, 4 * FH + 0.48, 3.8], fov: 40},
   lowN: {pos: [1, 6, 30], look: [0, 4, 4], fov: 42},
-  pump: {pos: [PX + 0.6, BY + 1.3, 12.4], look: [PX, BY + 0.72, 4.4], fov: 42}, pump2: {pos: [PX + 1.4, BY + 1.1, 10.8], look: [PX + 0.35, BY + 0.7, 4.4], fov: 42},
+  pump: {pos: [PX - 1.3, BY + 1.0, 11.0], look: [PX - 1.4, BY + 0.6, 4.5], fov: 42}, pump2: {pos: [PX + 0.4, BY + 1.0, 10.6], look: [PX - 0.05, BY + 0.6, 4.5], fov: 42},
 };
 export const ORBITS = {
-  hook: {c: [0, 30, 0], r: [92, 104], h: [-12, 4], a: [-58, 6], fov: 42},
-  mid: {c: [0, 31, 0], r: [104, 94], h: [-6, 6], a: [38, -22], fov: 42},
-  fin: {c: [0, 30, 0], r: [104, 92], h: [4, -12], a: [30, -58], fov: 42},
+  hook: {c: [0, 32, 0], r: [98, 108], h: [-12, 4], a: [-48, 6], fov: 42},
+  mid: {c: [0, 32.5, 0], r: [112, 104], h: [-6, 6], a: [36, -22], fov: 42},
+  fin: {c: [0, 32, 0], r: [108, 98], h: [4, -12], a: [30, -48], fov: 42},
 };
 
 export function build(scene, sky) {
@@ -74,7 +75,7 @@ export function build(scene, sky) {
   // коллекторы: снизу подвод, сверху отвод
   cyl(0.12, 0.12, 3.6, 'wmain', PX - 1.35, BY + 0.36, 4.6, {rot: [0, 0, Math.PI / 2], seg: 12, cast: false});
   // шкаф-эталон с ручками рядом с насосами
-  box(0.72, 1.24, 0.5, 'wood', PX + 2.1, BY + 0.72, 4.3, {r: 0.03}); box(0.02, 1.1, 0.02, 'woodDark', PX + 2.1, BY + 0.72, 4.56, {r: 0.004, cast: false}); for (const s of [-1, 1]) box(0.03, 0.14, 0.04, 'chrome', PX + 2.1 + s * 0.07, BY + 0.72, 4.57, {r: 0.01, cast: false});
+  box(0.72, 1.24, 0.5, 'wood', PX - 2.3, BY + 0.72, 4.3, {r: 0.03}); box(0.02, 1.1, 0.02, 'woodDark', PX - 2.3, BY + 0.72, 4.56, {r: 0.004, cast: false}); for (const s of [-1, 1]) box(0.03, 0.14, 0.04, 'chrome', PX - 2.3 + s * 0.07, BY + 0.72, 4.57, {r: 0.01, cast: false});
   for (const x of [-2.2, 0, 1.6]) box(0.8, 0.05, 0.16, 'white', PX + x, BT - 0.2, 4.2, {r: 0.01, cast: false, mat: {emissive: 1, ei: 0.9}});
   const shield = new THREE.Group(); scene.add(shield);
   box(6.5, 2.0, 0.16, 'shield', PX, BY + 0.95, ZF + 0.16, {parent: shield, r: 0.02, cast: false}); for (let i = 0; i < 5; i++) box(6.5, 0.05, 0.08, 'steel', PX, BY + 0.2 + i * 0.38, ZF + 0.28, {parent: shield, r: 0.01, cast: false});
@@ -121,14 +122,14 @@ export function build(scene, sky) {
   pipeV(XL, -2.2, 6 * FH - 0.2, colLow); pipeV(XU, BY + 0.36, TKY + 0.5, colUp);
   pipeV(XD, 0.6, H + 1.0, dryM, 0.22); const dn = pipeV(XD, 0.6, H + 1.0, colDn, 0.3);
   const hz = (x0, x1, y, m, z = ZF + 0.22, rr = 0.24) => { const o = new THREE.Mesh(new THREE.CylinderGeometry(rr, rr, Math.abs(x1 - x0), 12), m); o.rotation.z = Math.PI / 2; o.position.set((x0 + x1) / 2, y, z); scene.add(o); return o; };
-  hz(TKX + 1.5, XD, H + 1.0, colDn); // бак → спуск
+  hz(-1.95, XD, H + 1.0, colDn); // бак → спуск
   const beadG = new THREE.SphereGeometry(0.17, 8, 6), beadM = new THREE.MeshBasicMaterial({color: '#d8f0ff'});
   const beadsUp = Array.from({length: 22}, () => { const m = new THREE.Mesh(beadG, beadM); scene.add(m); return m; });
   const beadsLo = Array.from({length: 4}, () => { const m = new THREE.Mesh(beadG, beadM); scene.add(m); return m; });
   const beadsMn = Array.from({length: 10}, () => { const m = new THREE.Mesh(beadG, beadM); scene.add(m); return m; });
   // красная пожарная труба справа
   add(new THREE.CylinderGeometry(0.16, 0.16, H + 1.2, 10), 'red', W + 0.02, H / 2 + 0.6, ZF + 0.24, {cast: false});
-  add(new THREE.CylinderGeometry(0.16, 0.16, W - TKX - 1.4, 10), 'red', (W + TKX + 1.4) / 2, H + 0.5, ZF + 0.24, {cast: false, rot: [0, 0, Math.PI / 2]});
+  add(new THREE.CylinderGeometry(0.16, 0.16, W + 1.95, 10), 'red', (W - 1.95) / 2, H + 0.5, ZF + 0.24, {cast: false, rot: [0, 0, Math.PI / 2]});
   // линия 6-го этажа
   const mark = new THREE.Group(); scene.add(mark); for (let i = 0; i < 13; i++) { const m = new THREE.Mesh(unit, new THREE.MeshBasicMaterial({color: '#ffd54a'})); m.scale.set(1.0, 0.22, 0.2); m.position.set(-10.2 + i * 1.7, 6 * FH + 0.02, ZF + 0.62); mark.add(m); }
 
@@ -169,11 +170,12 @@ export function build(scene, sky) {
   cyl(0.08, 0.08, 0.16, 'yellow', HX + 0.2, 0.52, HZ, {seg: 12, rot: [0, 0, Math.PI / 2]}); cyl(0.07, 0.07, 0.1, 'red', HX, 0.52, HZ + 0.17, {seg: 12, rot: [Math.PI / 2, 0, 0]});
   const jetC = new THREE.CatmullRomCurve3([[0.27, 0.52], [0.42, 0.5], [0.56, 0.4], [0.64, 0.2]].map(([a, b]) => new THREE.Vector3(HX + a, b, HZ))); const jet = new THREE.Mesh(new THREE.TubeGeometry(jetC, 14, 0.045, 8), new THREE.MeshBasicMaterial({color: '#6fbdf6'})); scene.add(jet);
   const bucket = (x, z, role, full) => { cyl(0.2, 0.14, 0.32, role, x, 0.18, z, {seg: 16, open: true, mat: {side: THREE.DoubleSide}}); cyl(0.14, 0.14, 0.02, role, x, 0.04, z, {seg: 16}); if (full) cyl(0.18, 0.18, 0.02, 'wmain', x, 0.28, z, {seg: 16, cast: false}); add(new THREE.TorusGeometry(0.2, 0.012, 6, 16, Math.PI), 'chrome', x, 0.33, z, {cast: false, rot: [-0.5, 0, 0]}); };
-  bucket(HX + 0.66, HZ, 'motor', 1); bucket(HX + 1.25, HZ + 0.35, 'red', 1); bucket(HX + 1.75, HZ - 0.15, 'motor2', 1); bucket(HX + 0.85, HZ + 0.85, 'white', 1); bucket(HX - 0.7, HZ + 0.6, 'yellow', 0);
+  bucket(HX + 0.66, HZ, 'motor', 1); bucket(HX + 1.25, HZ + 0.35, 'red', 1); bucket(HX + 1.75, HZ - 0.15, 'motor2', 1); bucket(HX - 0.35, HZ + 1.0, 'white', 1); bucket(HX - 0.7, HZ + 0.6, 'yellow', 0);
   T.hydr = [HX, 0.7, HZ]; T.bucket = [HX + 1.25, 0.3, HZ + 0.35];
   box(400, 0.12, 5, 'asphalt', 0, 0.07, -12, {r: 0.02, cast: false}); box(5, 0.1, 300, 'asphalt', -20, 0.08, -154, {r: 0.02, cast: false}); box(5, 0.1, 300, 'asphalt', 20, 0.08, -154, {r: 0.02, cast: false});
   for (const x of [-16.5, -11, 11.5, 16]) tree(x, 0, -1.5, 1.5, 0.8, 100 + x);
 
+  { const r = rnd(8); for (let i = 0; i < 26; i++) box(0.12 + r() * 0.3, 0.1 + r() * 0.2, 0.2, i % 3 ? 'l3' : 'l1', PX - 4 + r() * 9, BY - 0.35 - r() * 2.4, ZF, {r: 0.05, cast: false, rot: [0, 0, r()]}); }
   // ── город за башней
   const cTex = (() => { const c = document.createElement('canvas'); c.width = 64; c.height = 64; const g = c.getContext('2d'); g.fillStyle = '#bdb6aa'; g.fillRect(0, 0, 64, 64); g.fillStyle = '#4c6680'; for (let x = 3; x < 64; x += 16) g.fillRect(x, 6, 12, 44); const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4; return t; })();
   const lit = (() => { const c = document.createElement('canvas'); c.width = 128; c.height = 128; const g = c.getContext('2d'); g.fillStyle = '#000'; g.fillRect(0, 0, 128, 128); const q = rnd(9); for (let y = 0; y < 2; y++) for (let x = 3; x < 128; x += 16) if (q() < 0.55) { g.fillStyle = '#ffcf80'; g.fillRect(x, y * 64 + 6, 12, 44); } const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(0.5, 0.5); return t; })();
@@ -211,7 +213,7 @@ export function build(scene, sky) {
     panB.forEach((c, k) => { const [o, h] = fl[panF[k]]; panM.setColorAt(k, tmp.copy(c).lerp(cHot, h).lerp(cDark, o * 0.88)); }); panM.instanceColor.needsUpdate = true;
     furnB.forEach((c, k) => { const [o, h] = fl[furnF[k]]; furnM.setColorAt(k, tmp.copy(c).lerp(cHot, h * 0.5).lerp(cDark, o * 0.7)); }); furnM.instanceColor.needsUpdate = true;
     for (let k = 0; k < wndF.length; k++) { const [o, h] = fl[wndF[k]]; wndM.setColorAt(k, tmp.copy(wndB).lerp(cHot, h * 0.4).lerp(cDark, o * 0.7)); } wndM.instanceColor.needsUpdate = true;
-    cab.forEach((g, i) => { const u = 0.5 - 0.5 * Math.cos((t * 0.36 + i * 2.2) * (1)); const y = 0.55 + u * (H - 1.3); g.position.y = bo > 0.5 ? (i ? 22 : 37) : y; ropes[i].scale.y = H - g.position.y - 0.6; ropes[i].position.y = (H + g.position.y + 0.4) / 2; });
+    cab.forEach((g, i) => { const y = liftY(t, i); g.position.y = bo > 0.5 ? (i ? 22 : 37) : y; ropes[i].scale.y = H - g.position.y - 0.6; ropes[i].position.y = (H + g.position.y + 0.4) / 2; });
     mark.scale.set(Math.max(0.001, sm(q.mark ?? 0)), 1, 1); mark.visible = (q.mark ?? 0) > 0.01;
     // бак: верх — обычная вода, низ — пожарный запас
     const up = Math.max(0, lv - RES) * (TKH - 0.3); wT.scale.y = Math.max(0.001, up); wT.visible = up > 0.02; resM.color.copy(cB).lerp(cDry, sm(q.resHl ?? 0)); if ((q.resHl ?? 0) < 0.01) resM.color.set('#4a9cec');
