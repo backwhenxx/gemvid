@@ -17,14 +17,14 @@ export const FOL = {
   deep: {pos: [5, 9, 37], look: [5, -2.5, -4], fov: 44}, deep2: {pos: [7, 6, 26], look: [5, -2.0, -4], fov: 44},
   scan: {pos: [3.0, 1.8, 7.8], look: [0.4, -0.65, -0.2], fov: 42}, scan2: {pos: [2.0, 1.0, 5.4], look: [0.2, 0.0, 0], fov: 42},
   div: {pos: [1.0, 7.5, 17], look: [3.0, -2.2, -3.0], fov: 44},
-  xr: {pos: [-1.6, 1.7, 10], look: [0.8, 0.1, -0.2], fov: 42}, xr2: {pos: [0.6, 1.2, 11.5], look: [0.3, -0.95, 0], fov: 44},
+  xr: {pos: [-1.6, 1.7, 10], look: [0.8, 0.1, -0.2], fov: 42}, xr2: {pos: [0.6, 1.1, 9.2], look: [0.2, -0.6, 0], fov: 44},
   tray: {pos: [3.8, 2.9, 9], look: [0.5, -0.9, 0], fov: 42}, tray2: {pos: [5.5, 2.2, 8.5], look: [0.2, -0.5, 0], fov: 42},
   fast: {pos: [7.0, 2.4, 9.5], look: [-0.8, -0.6, -1], fov: 46}, fast2: {pos: [-4.5, 3.6, 13.5], look: [3.0, -1, -1.5], fov: 48},
   rack0: {pos: [-3, 2.5, 18], look: [1, -0.5, -2], fov: 46}, rack: {pos: [-3, 0.5, 38], look: [0, -4.0, -4], fov: 46},
-  chute0: {pos: [7, 8.5, 12.5], look: [0.2, -1.6, -1.5], fov: 44}, chute1: {pos: [6, 8.6, 11.0], look: [0.2, -0.9, -0.6], fov: 44},
+  chute0: {pos: [4, 3.4, 15], look: [2.0, -1.9, -1], fov: 44}, chute1: {pos: [0.5, 3.0, 13], look: [1.0, -0.8, -0.5], fov: 44},
   box: {pos: [3, 3.0, 12.5], look: [0.9, -0.5, 0], fov: 44},
   load: {pos: [9, 1.5, 25], look: [-1, 2.2, -8], fov: 48}, load2: {pos: [7, 1.5, 22], look: [0, 1.4, -4], fov: 48},
-  left: {pos: [-10, 1.7, 3.2], look: [6, 2.3, -1.4], fov: 48}, left2: {pos: [-7.2, 1.5, 2.6], look: [4, 1.9, -0.8], fov: 48},
+  left: {pos: [-10, 1.7, 3.2], look: [6, 2.3, -1.4], fov: 48}, left2: {pos: [-7.2, 1.5, 2.4], look: [4, 1.9, -0.4], fov: 48},
   out: {pos: [-7.5, 2.2, 8.0], look: [1.8, -0.3, -0.6], fov: 44}, out2: {pos: [-5.4, 2.0, 7.6], look: [2.2, -0.25, -0.6], fov: 44},
   cover: {pos: [4.5, 2.2, 7.5], look: [0, 0.2, 0], fov: 42},
 };
@@ -35,7 +35,7 @@ export const FT = {
 };
 export const T = {
   curtain: [3, 3.6, 0], scanner: [55, -9.8, 0], manual: [72, -12.8, -8], xray: [85, -9.6, 1], rack: [176, -10, -3.4], lift: [184, -3, 0],
-  chute: [222, -19.6, -4], cont: [234, -17.4, -7.3], hold: [340, 10, -9], plane: [352, 14, -11], floors: [58, -22, -16],
+  chute: [222, -19.6, -4], cont: [242, -17.4, 1.7], hold: [340, 10, -9], plane: [352, 14, -11], floors: [58, -22, -16],
 };
 const COL = {sandA: '#e3c48c', sandB: '#cfa86c', sandC: '#b98f5e', rockA: '#96765a', wallB: '#8fc0dd', wallC: '#74a9cb', colm: '#cfe0ea', floorB: '#a9c6d6',
   belt: '#30353f', beltS: '#59606d', rail: '#b9c3cc', steelB: '#5b88ad', trayY: '#f4b92e', trayD: '#c98f1a', caseR: '#e2452f', caseD: '#a92c1e', cream: '#fbf3e2',
@@ -172,7 +172,7 @@ export function build(scene, sky) {
   // ── рентген: корпус с окном спереди
   nb(10, 0.9, 3.6, 'cream', 85, -15.1, 0); nb(10, 1.5, 3.6, 'cream', 85, -10.6, 0); nb(10, 3.0, 0.4, 'dark', 85, -12.9, -1.6);
   for (const x of [79.7, 90.3]) { nb(0.7, 5.6, 0.6, 'blue', x, -12.7, 1.6); nb(0.7, 5.6, 0.6, 'blue', x, -12.7, -1.6); nb(0.7, 1.7, 3.8, 'blue', x, -10.6, 0); }
-  nb(10, 12.4, 2.6, 'steelB', 85, -21.8, 0); sign('РЕНТГЕН', 4.6, 1.05, 85, -10.6, 1.95, '#23262d', '#7fe0ff', {bare: true});
+  nb(10, 12.4, 2.6, 'steelB', 85, -21.8, 0); sign('РЕНТГЕН', 3.2, 0.8, 85, -10.85, 1.95, '#23262d', '#7fe0ff', {bare: true});
   const xGlow = nb(9.6, 0.22, 0.3, 'glassB', 85, -11.5, -1.2, {mat: {emissive: 1, ei: 1.4}});
 
   // ── стеллаж: стойки, полки, лотки с чемоданами; пустая ячейка — наша
@@ -187,11 +187,15 @@ export function build(scene, sky) {
   const lp = new THREE.Group(); scene.add(lp); nb(2.9, 0.26, 2.0, 'steelB', 0, -0.98, 0, {parent: lp}); for (const s of [-1.55, 1.55]) nb(0.16, 1.0, 1.0, 'rackO', s, -0.6, 0.4, {parent: lp});
 
   // ── желоба к рейсам
-  const ANG = Math.atan2(5, 6.5), CH = [[206, 'ТОКИО'], [214, 'ПАРИЖ'], [222, 'НЬЮ-ЙОРК']];
+  const ANG = Math.atan2(5, 6.5), CH = [[206, 'ТОКИО'], [214, 'ПАРИЖ']];
   for (const [x, name] of CH) { const g = new THREE.Group(); g.position.set(x, -18.6, -3.7); g.rotation.x = -ANG; scene.add(g); nb(2.6, 0.2, 7.4, 'cont', 0, 0, 0, {parent: g}); for (const s of [-1.35, 1.35]) nb(0.2, 0.5, 7.4, 'blue', s, 0.15, 0, {parent: g});
-    sign(name, 5.6, 1.3, x, -15.0, -11.4, x === 222 ? '#f4b92e' : '#14202a', x === 222 ? '#23262d' : '#fbf3e2'); for (const s of [-2, 2]) nb(0.16, 13, 0.16, 'steelB', x + s, -21.8, -11.7); legs(x, -18.6, -2.6, 0.6); }
+    sign(name, 5.6, 1.3, x, -15.0, -11.4, '#14202a', '#fbf3e2'); for (const s of [-2, 2]) nb(0.16, 13, 0.16, 'steelB', x + s, -21.8, -11.7); legs(x, -18.6, -2.6, 0.6); }
+  // наш жёлоб — вдоль среза, вправо; за ним короткая лента к контейнеру
+  { const A2 = Math.atan2(5, 7), g = new THREE.Group(); g.position.set(225.6, -18.62, 0); g.rotation.z = -A2; scene.add(g); nb(7.6, 0.2, 2.4, 'cont', 0, 0, 0, {parent: g}); for (const s of [-1.25, 1.25]) nb(7.6, 0.5, 0.2, 'blue', 0, 0.15, s, {parent: g}); for (let i = 0; i < 4; i++) nb(0.2, 0.06, 2.0, 'trayY', -2.7 + i * 1.8, 0.13, 0, {parent: g});
+    legs(225.6, -19.0, 0, 0.8); nb(9.4, 0.3, 1.9, 'belt', 233.9, -21.15, 0); for (const s of [-1.05, 1.05]) nb(9.4, 0.5, 0.2, 'rail', 233.9, -21.1, s); for (const x of [231, 236]) legs(x, -21.3);
+    sign('НЬЮ-ЙОРК', 5.6, 1.3, 230.5, -14.6, -3.2, '#f4b92e', '#23262d'); for (const s of [-2, 2]) nb(0.16, 12.6, 0.16, 'steelB', 230.5 + s, -7.7, -3.35); }
   nb(40, 0.3, 2.2, 'belt', 212, -21.15, -9); for (const s of [-1.2, 1.2]) nb(40, 0.5, 0.2, 'rail', 212, -21.05, -9 + s); for (let x = 194; x < 232; x += 6) nb(0.4, 6.6, 1.8, 'steelB', x, -24.7, -9);
-  nb(9, 0.5, 7, 'colm', 236.6, -21.55, -9); for (const s of [-3.6, 3.6]) nb(0.6, 6, 5, 'steelB', 236.6 + s, -24.8, -9);
+  nb(8.4, 0.5, 5.4, 'colm', 243.2, -21.5, -0.2); for (const s of [-3.2, 3.2]) nb(0.6, 6, 4, 'steelB', 243.2 + s, -24.8, -0.2);
   { const im = inst(rbox(1.5, 1.0, 0.75, 0.12), white, 7); for (let i = 0; i < 7; i++) { put(im, i, 195 + i * 3.1, -20.5, -9, 0, 0.25 * (hash3(i, 1, 4) - 0.5), 0); im.setColorAt(i, BC[(i * 3) % 8]); } }
 
   // ── контейнер (начало координат = место чемодана внутри)
@@ -223,7 +227,7 @@ export function build(scene, sky) {
 
   const clouds = [cloud(sky, -90, 92, -260, 8, 1), cloud(sky, 30, 104, -280, 9, 2), cloud(sky, 130, 86, -260, 7, 3)];
   const slope = (s) => { if (s >= SLIFT - 0.8 || s > 900) return 0; const a = posAt(Math.max(0, s - 0.7)), b = posAt(s + 0.7); return Math.atan2(b[1] - a[1], b[0] - a[0]); };
-  const S72 = sAtX(72), cR = new THREE.Color('#9fdcf2');
+  const AZ = Math.atan2(5, 7), S72 = sAtX(72), cR = new THREE.Color('#9fdcf2');
 
   const animate = (q) => {
     const t = q.t ?? 0, s = q.s ?? 0, B = posAt(s);
@@ -231,13 +235,12 @@ export function build(scene, sky) {
     if (sun) { sun.position.x += B[0]; sun.position.y += B[1]; sun.position.z += B[2]; sun.target.position.set(B[0], B[1] - 2, B[2] - 2); }
     // чемодан
     const tl = q.tilt ?? 0; hero.position.set(...B); const off = s >= SCHUTE - 0.01 && s < 900 ? (s > SCHUTE + 0.02 ? sm((SCHUTE + 8.6 - s) / 1.4) : tl) : 0;
-    hero.rotation.set(-ANG * off, 0, slope(s));
+    hero.rotation.set(0, 0, s >= SCHUTE - 0.01 && s < 900 ? -AZ * off : slope(s));
     if (s >= 3000) hero.rotation.y = 0;
     // рентген: корпус просвечивает внутри машины
     const xr = s < 900 ? sm((B[0] - 80.6) / 1.4) * sm((90.2 - B[0]) / 1.4) : 0; shell.forEach((m) => { m.opacity = 1 - 0.84 * xr; m.color.copy(m.userData.c0).lerp(cR, xr); }); tagM.opacity = 1 - 0.65 * xr; inside.visible = xr > 0.02;
     // лоток
-    const st = Math.min(SCHUTE, Math.max(STRAY, s)), Tp = posAt(st); tray.position.set(...Tp); tray.rotation.set(s < 900 && s >= SCHUTE - 0.01 ? -ANG * tl * 0.75 : 0, 0, slope(st)); tray.visible = s < 900;
-    if (s > SCHUTE - 0.01 && s < SCHUTE + 0.02) hero.rotation.x = -ANG * tl * 0.75;
+    const st = Math.min(SCHUTE, Math.max(STRAY, s)), Tp = posAt(st); tray.position.set(...Tp); tray.rotation.set(0, 0, s < 900 && s >= SCHUTE - 0.01 ? -AZ * tl : slope(st)); tray.visible = s < 900;
     // лифт стеллажа
     const onL = s > SLIFT - 0.01 && s < SBACK; lp.position.set(CX, onL ? B[1] : -15.4, 0);
     // полосы на ленте едут вместе с чемоданом
@@ -254,7 +257,7 @@ export function build(scene, sky) {
     const gs = s + 10, gt = gs - S72; ghost.visible = s < 200 && s > 30; if (gt <= 0) { const p = posAt(gs); ghost.position.set(...p); ghost.rotation.set(0, 0, slope(gs)); } else { ghost.position.set(72, -13.45, -Math.min(9, gt * 1.15)); ghost.rotation.set(0, 0.5 * sm(gt / 2), 0); }
     const pk = sm((gt + 1.2) / 1.0) * sm((5 - gt) / 2); pusher.position.set(70.7 + 0.3 * pk, -13.4, 1.6 - 1.2 * pk);
     // контейнер, погрузчик, самолёт
-    if (s < 1000) cont.position.set(233, -20.4, -9); else if (s < 2000) cont.position.set(...B); else cont.position.set(340, -60, 0);
+    if (s < 1000) cont.position.set(241.5, -20.4, 0); else if (s < 2000) cont.position.set(...B); else cont.position.set(340, -60, 0);
     const py = s >= 1000 && s < 2000 ? B[1] - 1.08 : 1.52; plat.position.y = py; sci.forEach(([m, sg]) => { const h = Math.max(0.1, py - 1.6), a = Math.asin(Math.min(0.95, h / 6.4)); m.scale.x = 6.2; m.position.y = 1.5 + h / 2; m.rotation.z = a * sg; });
     const f = q.fly ?? 0; PL.position.set(366 + 210 * f * f, 42 * sm((f - 0.45) / 0.55) * f, -16); PL.rotation.z = 0.2 * sm((f - 0.38) / 0.3); door.visible = s < 2000; lift.visible = s < 2000;
     hero.visible = !(s >= 1000 && s < 2000 && B[2] < -9.6); cont.visible = !(s >= 1000 && s < 2000 && B[2] < -11.8);
