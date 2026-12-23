@@ -175,11 +175,12 @@ import * as burzhuyka from './worlds/burzhuyka';
 import * as semena from './worlds/semena';
 import * as prosadka from './worlds/prosadka';
 import * as nasos from './worlds/nasos';
+import * as chemodan from './worlds/chemodan';
 
 const {fontFamily: ROUND} = loadFont('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: SERIF} = loadSerif('italic', {weights: ['400'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: HOOK} = loadHook('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
-const WORLDS: Record<string, any> = {nasos, flip, plavmost, snegboln, mose, pesok, soloma, lopnula, semena, burzhuyka, snegshuba, prosadka, vspyat, ostrova, stuk, parabola, shirdi, ondol, gazgolder, lednik, vodovorot, volny, prilivy, livni, teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, fontany, funikuler, polder, dok, razvod, akveduk, kolokola, kolesa, peshchery, meteority, kesson, snegpushka, gaes, paternoster, avsezd, seysmo, taran, kran, gorki, kanatka, nizina, kruche, skaly, holod, dyry, kyariz, neftbak, solbash, zimnik, kopenhill, gigant, podlodki, dyuny, izverzh, gory, vodmost, avtobashnya, batiskaf, kering, pilatus, vint, angary, geyzery, flagi, sneg, drevnie, patoka, centralia, zanzibar, tulpan, svinvoyna, lestnicy, pereezd, poezda, zhara, shiplift, zir, fan, kompost, solnduh, banya, peigneur, pivo, takoma, muka, vajont, grad, smerchi, holodilnik, tuman, badgir, samovar, teplica, sietl, smrad, citicorp, salton, kuron, molnii, veter, pustyni, skachki, piza, nyos, choluteca, rayon, pnevmo, silachi, kamni};
+const WORLDS: Record<string, any> = {chemodan, nasos, flip, plavmost, snegboln, mose, pesok, soloma, lopnula, semena, burzhuyka, snegshuba, prosadka, vspyat, ostrova, stuk, parabola, shirdi, ondol, gazgolder, lednik, vodovorot, volny, prilivy, livni, teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, fontany, funikuler, polder, dok, razvod, akveduk, kolokola, kolesa, peshchery, meteority, kesson, snegpushka, gaes, paternoster, avsezd, seysmo, taran, kran, gorki, kanatka, nizina, kruche, skaly, holod, dyry, kyariz, neftbak, solbash, zimnik, kopenhill, gigant, podlodki, dyuny, izverzh, gory, vodmost, avtobashnya, batiskaf, kering, pilatus, vint, angary, geyzery, flagi, sneg, drevnie, patoka, centralia, zanzibar, tulpan, svinvoyna, lestnicy, pereezd, poezda, zhara, shiplift, zir, fan, kompost, solnduh, banya, peigneur, pivo, takoma, muka, vajont, grad, smerchi, holodilnik, tuman, badgir, samovar, teplica, sietl, smrad, citicorp, salton, kuron, molnii, veter, pustyni, skachki, piza, nyos, choluteca, rayon, pnevmo, silachi, kamni};
 // размер кадра берётся из композиции: Short 1080×1920, Long 1920×1080
 const SS = 2;
 const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
@@ -202,7 +203,23 @@ const orbitAt = (o: any, p: number) => {
   const c = o.c;
   return {pos: [c[0] + r * Math.sin(a), c[1] + h, c[2] + r * Math.cos(a)], look: [c[0], c[1] + L(o.lift, 0), c[2]], fov: L(o.fov, 40)};
 };
-const poseOf = (W: any, P: any, p: number, t = 0) => {
+// путь с заданной скоростью: {h: [[p0, p1, s0, s1, v0, v1], …]} — v в ед./с, стыкуется между сценами без рывка (Эрмит)
+export const pathVal = (v: any, p: number, sec: number) => {
+  if (typeof v === 'number' || Array.isArray(v)) return range(v, p);
+  const H: number[][] = v.h;
+  let i = 0;
+  while (i < H.length - 1 && p > H[i][1]) i++;
+  const [p0, p1, s0, s1, v0, v1] = H[i];
+  const d = Math.max(1e-6, p1 - p0), u = clamp01((p - p0) / d), T = d * sec, u2 = u * u, u3 = u2 * u;
+  return s0 * (2 * u3 - 3 * u2 + 1) + s1 * (3 * u2 - 2 * u3) + v0 * T * (u3 - 2 * u2 + u) + v1 * T * (u3 - u2);
+};
+// камера едет за предметом (Ф5 «путь одного предмета»): fol: [план, план] из W.FOL — смещения от W.base(s)
+const poseOf = (W: any, P: any, p: number, t = 0, sec = 3) => {
+  if (P.fol) {
+    const b = W.base(pathVal(P.s, p, sec));
+    const g = (n: string) => { const o = W.FOL[n]; return {pos: o.pos.map((x: number, i: number) => x + b[i]), look: o.look.map((x: number, i: number) => x + b[i]), fov: o.fov}; };
+    return camBetween(g(P.fol[0]), g(P.fol[1] ?? P.fol[0]), ease(clamp01(p / (P.camDur ?? 1))));
+  }
   if (P.orbit) {
     const o = typeof P.orbit === 'string' ? W.ORBITS[P.orbit] : P.orbit;
     const pz = orbitAt(o, p);
@@ -238,7 +255,7 @@ const World: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
   }, []);
   useFrame(() => {
     const p = clamp01(frame / life);
-    const c = poseOf(Wm, P, p, typeof P.t === 'number' ? P.t : t0 + frame / fps);
+    const c = poseOf(Wm, P, p, typeof P.t === 'number' ? P.t : t0 + frame / fps, life / fps);
     const cam = S.camera;
     cam.position.copy(c.pos);
     cam.quaternion.copy(c.q);
@@ -260,6 +277,7 @@ const World: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
     // ключевые точки: {k: [значения], at: [доли сцены]} — плавно по участкам
     for (const k of Object.keys(P)) {
       const v = P[k];
+      if (v && typeof v === 'object' && Array.isArray(v.h)) q[k] = pathVal(v, p, life / fps);
       if (v && typeof v === 'object' && !Array.isArray(v) && Array.isArray(v.k)) {
         const at: number[] = v.at ?? v.k.map((_: number, i: number) => i / (v.k.length - 1));
         let i = 0;
@@ -297,7 +315,7 @@ const Tags: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
   const cam = useMemo(() => new THREE.PerspectiveCamera(40, SW / SH, WORLDS[P.world ?? 'teplo'].NEAR ?? 3, 600), []);
   if (!P.tags?.length) return null;
   const p = clamp01(frame / life);
-  const c = poseOf(Wm, P, p, tt);
+  const c = poseOf(Wm, P, p, tt, life / fps);
   cam.position.copy(c.pos);
   cam.quaternion.copy(c.q);
   cam.fov = c.fov * range(P.fovK, p, 1);
@@ -305,7 +323,7 @@ const Tags: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
   cam.updateMatrixWorld();
   const v = new THREE.Vector3();
   const pr = (pt: any) => {
-    let a = typeof pt === 'string' ? Wm.T[pt] : pt;
+    let a = typeof pt === 'string' ? (pt[0] === '@' ? Wm.base(pathVal(P.s, p, life / fps)).map((x: number, i: number) => x + Wm.FT[pt.slice(1)][i]) : Wm.T[pt]) : pt;
     if (typeof a === 'function') a = a(tt);
     v.set(a[0], a[1], a[2]).project(cam);
     return [(v.x * 0.5 + 0.5) * SW, (1 - (v.y * 0.5 + 0.5)) * SH];

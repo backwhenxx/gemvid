@@ -1,0 +1,709 @@
+{
+ "title": "Чемодан едет под аэропортом быстрее, чем ты бежишь",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "чемодан",
+   "*за шторкой*"
+  ],
+  "sub": "27 км/ч под аэропортом",
+  "fs": {
+   "world": "chemodan",
+   "tod": "golden",
+   "fol": [
+    "tray",
+    "tray"
+   ],
+   "s": 128,
+   "t": 30
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "За этой шторкой твой чемодан разгонится быстрее, чем ты бежишь.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "start",
+     "start2"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       2.5,
+       15,
+       2.6,
+       3.5
+      ]
+     ]
+    },
+    "cont": false,
+    "tod": "day",
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.22
+     },
+     {
+      "file": "chemodan_flap",
+      "at": 0.5,
+      "volume": 0.3
+     }
+    ],
+    "banner": "за шторкой — 27 км/ч",
+    "bannerAt": 0.04,
+    "bannerEnd": 0.62,
+    "bannerY": 250,
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Под аэропортом Дубая — пять этажей вниз и сто сорок километров лент.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "start2",
+     "deep"
+    ],
+    "camDur": 0.62,
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       15,
+       38,
+       3.5,
+       5.5
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.2
+     }
+    ],
+    "tags": [
+     {
+      "s": "5 этажей",
+      "t": "floors",
+      "dx": 60,
+      "dy": -120,
+      "at": 0.42,
+      "end": 1
+     }
+    ],
+    "banner": "140 км лент",
+    "bannerAt": 0.66,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но лента не знает, куда он летит. Поэтому лазеры ищут на ручке штрихкод.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "deep",
+     "scan"
+    ],
+    "camDur": 0.8,
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       38,
+       69,
+       5.5,
+       3.2
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": "golden",
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.2
+     },
+     {
+      "file": "chemodan_beep",
+      "at": 0.88,
+      "volume": 0.35
+     }
+    ],
+    "tags": [
+     {
+      "s": "штрихкод",
+      "t": "@tag",
+      "dx": -150,
+      "dy": 260,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ярлык оторвался? Чемодан свернёт на ручной разбор — и может опоздать на рейс.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "scan",
+     "div"
+    ],
+    "camDur": 0.42,
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       69,
+       83,
+       3.2,
+       3.6
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": "golden",
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.2
+     },
+     {
+      "file": "chemodan_thud",
+      "at": 0.24,
+      "volume": 0.3
+     }
+    ],
+    "tags": [
+     {
+      "s": "без ярлыка",
+      "t": [
+       72,
+       -13,
+       -7
+      ],
+      "dx": -60,
+      "dy": -330,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Наш цел. Теперь рентген: его просвечивают насквозь.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "div",
+     "xr2"
+    ],
+    "camDur": 0.75,
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       83,
+       99.5,
+       3.6,
+       4.2
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": "golden",
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.2
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но на ленте колёса и ремни цепляются. Поэтому он падает в личный жёлтый лоток.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "xr2",
+     "tray"
+    ],
+    "camDur": 0.7,
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       99.5,
+       117,
+       4.2,
+       5
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": "golden",
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.2
+     },
+     {
+      "file": "chemodan_thud",
+      "at": 0.76,
+      "volume": 0.5
+     }
+    ],
+    "tags": [
+     {
+      "s": "лоток с чипом",
+      "t": "@tray",
+      "dx": -100,
+      "dy": 300,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И вот он, разгон: двадцать семь километров в час!",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "tray",
+     "fast2"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       117,
+       160,
+       5,
+       14
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": "golden",
+    "sfx": [
+     {
+      "file": "chemodan_run",
+      "at": 0,
+      "volume": 0.4
+     }
+    ],
+    "banner": "27 км/ч",
+    "bannerAt": 0.42,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но рейс только вечером.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "fast2",
+     "rack0"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       160,
+       178,
+       14,
+       11
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": "golden",
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому лифт ставит его на стеллаж: здесь четыре с половиной тысячи мест.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "rack0",
+     "rack"
+    ],
+    "camDur": 0.8,
+    "s": {
+     "h": [
+      [
+       0,
+       0.34,
+       178,
+       195.65,
+       11,
+       0
+      ],
+      [
+       0.34,
+       0.36,
+       195.65,
+       195.65,
+       0,
+       0
+      ],
+      [
+       0.36,
+       0.64,
+       195.65,
+       203.05,
+       0,
+       0
+      ],
+      [
+       0.66,
+       0.86,
+       203.05,
+       207.65,
+       0,
+       0
+      ]
+     ]
+    },
+    "cont": true,
+    "tod": "golden",
+    "sfx": [
+     {
+      "file": "chemodan_lift",
+      "at": 0.36,
+      "volume": 0.3
+     },
+     {
+      "file": "chemodan_thud",
+      "at": 0.86,
+      "volume": 0.3
+     }
+    ],
+    "banner": "4500 мест",
+    "bannerAt": 0.6,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пора! Лоток наклоняется — и чемодан съезжает к своему рейсу.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "chute0",
+     "chute1"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       0.2,
+       250.64999999999998,
+       257.65,
+       9,
+       0
+      ],
+      [
+       0.2,
+       0.47,
+       257.65,
+       257.65,
+       0,
+       0
+      ],
+      [
+       0.47,
+       1,
+       257.65,
+       274,
+       0,
+       4
+      ]
+     ]
+    },
+    "tilt": [
+     0,
+     1,
+     0.22,
+     0.44
+    ],
+    "cont": false,
+    "tod": "golden",
+    "sfx": [
+     {
+      "file": "chemodan_lift",
+      "at": 0.2,
+      "volume": 0.25
+     },
+     {
+      "file": "chemodan_slide",
+      "at": 0.48,
+      "volume": 0.4
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дальше контейнер,",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "chute1",
+     "box"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       0.85,
+       274,
+       278.77,
+       4,
+       0
+      ]
+     ]
+    },
+    "tilt": 1,
+    "cont": true,
+    "tod": "golden",
+    "sfx": [
+     {
+      "file": "chemodan_thud",
+      "at": 0.8,
+      "volume": 0.45
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "подъёмник, трюм.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "load",
+     "load2"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       0.45,
+       1000,
+       1004.8,
+       3,
+       0
+      ],
+      [
+       0.45,
+       1,
+       1004.8,
+       1016.5,
+       0,
+       9
+      ]
+     ]
+    },
+    "cont": false,
+    "tod": "golden",
+    "sfx": [
+     {
+      "file": "chemodan_lift",
+      "at": 0,
+      "volume": 0.3
+     }
+    ],
+    "tags": [
+     {
+      "s": "трюм",
+      "t": "hold",
+      "dx": 60,
+      "dy": -260,
+      "at": 0.1,
+      "end": 1
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А теряют чемоданы чаще всего на пересадке.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "left",
+     "left"
+    ],
+    "s": 2004.8,
+    "fly": [
+     0,
+     0.36
+    ],
+    "cont": false,
+    "tod": "golden",
+    "sfx": [
+     {
+      "file": "chemodan_jet",
+      "at": 0.1,
+      "volume": 0.3
+     }
+    ],
+    "banner": "39 % потерь — пересадка",
+    "bannerAt": 0.3,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "У тебя один час: ты успеешь. А он?",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "left",
+     "left2"
+    ],
+    "s": 2004.8,
+    "fly": [
+     0.36,
+     1
+    ],
+    "cont": true,
+    "tod": "golden",
+    "sfx": [
+     {
+      "file": "chemodan_jet",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "banner": "час на пересадку: успеет?",
+    "bannerAt": 0.3,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись — и он выедет из такой же шторки.",
+   "props": {
+    "world": "chemodan",
+    "fol": [
+     "out",
+     "out2"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       3000.5,
+       3014.8,
+       3,
+       2.5
+      ]
+     ]
+    },
+    "cont": false,
+    "tod": "day",
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.22
+     },
+     {
+      "file": "chemodan_flap",
+      "at": 0.36,
+      "volume": 0.3
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    }
+   }
+  }
+ ]
+}
