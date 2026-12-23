@@ -136,7 +136,7 @@ export function build(scene, sky) {
     ship.position.set(0, lerp(-0.6, 0, rot) + heave, ZS);
     ship.rotation.set(lerp(0.05 * Math.sin(t * 0.9) * (0.4 + A), 0, rot), 0, rot * Math.PI / 2 + lerp(0.25 * slope, 0.004 * Math.sin(t * 0.6), rot));
     // рентген хвоста и балласт
-    const xr = cl(q.xray ?? 0); tailParts.forEach((m) => { if (m.userData.keep) return; if (!m.userData.matX) { const c = m.userData.mat0.clone(); c.transparent = true; c.depthWrite = false; m.userData.matX = c; }
+    const xr = cl(q.xray ?? 0); tailParts.forEach((m) => { if (m.userData.keep) return; if (!m.userData.matX) { const c = m.userData.mat0.clone(); c.transparent = true; m.userData.matX = c; }
       m.material = xr > 0.004 ? m.userData.matX : m.userData.mat0; m.userData.matX.opacity = 1 - 0.6 * sm(xr); });
     const f = cl(q.fill ?? 0); bal.visible = xr > 0.004 && f > 0.01; bal.scale.set(Math.max(0.01, BALL * f), 1.25, 1.25);
     const ar = sm(q.air ?? 0); airA.forEach((g, i) => { g.visible = ar > 0.01 && xr > 0.3; g.scale.setScalar(Math.max(0.01, ar)); g.position.x = -6 - i * 11 - 2.5 * ((t * 0.8 + i * 0.3) % 1); });
