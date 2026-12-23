@@ -834,12 +834,11 @@
      "y": 300,
      "size": 112
     },
-    "sounds": [
+    "sfx": [
      {
-      "q": "switch click",
-      "at": 0.6,
-      "volume": 0.12,
-      "len": 1
+      "file": "nasos_click",
+      "at": 0.55,
+      "volume": 0.5
      }
     ],
     "events": {}
@@ -924,12 +923,11 @@
       "end": 1
      }
     ],
-    "sounds": [
+    "sfx": [
      {
-      "q": "water pipe flowing",
+      "file": "nasos_water",
       "at": 0.4,
-      "volume": 0.04,
-      "len": 2
+      "volume": 0.12
      }
     ],
     "events": {}
@@ -1053,12 +1051,16 @@
       "end": 1
      }
     ],
-    "sounds": [
+    "sfx": [
      {
-      "q": "industrial fan hum",
-      "at": 0.1,
-      "volume": 0.04,
-      "len": 3
+      "file": "nasos_fan",
+      "at": 0.05,
+      "volume": 0.14
+     },
+     {
+      "file": "nasos_water",
+      "at": 0.5,
+      "volume": 0.08
      }
     ],
     "events": {}
@@ -1166,12 +1168,11 @@
       "end": 1
      }
     ],
-    "sounds": [
+    "sfx": [
      {
-      "q": "faucet sputtering",
-      "at": 0.1,
-      "volume": 0.12,
-      "len": 2
+      "file": "nasos_spit",
+      "at": 0.08,
+      "volume": 0.3
      }
     ],
     "events": {}
@@ -1225,14 +1226,6 @@
       "dy": 330,
       "at": 0.35,
       "end": 1
-     }
-    ],
-    "sounds": [
-     {
-      "q": "fire alarm bell",
-      "at": 0.3,
-      "volume": 0.04,
-      "len": 1.5
      }
     ],
     "events": {}
@@ -1320,14 +1313,19 @@
     "banner": "Нью-Йорк, 2012",
     "bannerAt": 0.1,
     "bannerY": 250,
-    "sounds": [
+    "sfx": [
      {
-      "q": "wind howling",
+      "file": "nasos_wind",
       "at": 0,
-      "volume": 0.06,
-      "len": 3
+      "volume": 0.2
+     },
+     {
+      "file": "nasos_wind",
+      "at": 0.5,
+      "volume": 0.2
      }
     ],
+    "hold": 1,
     "events": {}
    }
   },
@@ -1366,14 +1364,14 @@
       "end": 1
      }
     ],
-    "sounds": [
+    "sfx": [
      {
-      "q": "water pouring bucket",
-      "at": 0.1,
-      "volume": 0.1,
-      "len": 2.5
+      "file": "nasos_water",
+      "at": 0.05,
+      "volume": 0.25
      }
     ],
+    "hold": 1,
     "events": {}
    }
   },
@@ -1415,6 +1413,13 @@
       "dy": -330,
       "at": 0.02,
       "end": 0.4
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_water",
+      "at": 0,
+      "volume": 0.15
      }
     ],
     "events": {}
@@ -1471,14 +1476,6 @@
       "end": 1
      }
     ],
-    "sounds": [
-     {
-      "q": "metal shutter opening",
-      "at": 0.3,
-      "volume": 0.08,
-      "len": 2
-     }
-    ],
     "events": {}
    }
   },
@@ -1523,12 +1520,11 @@
       "end": 1
      }
     ],
-    "sounds": [
+    "sfx": [
      {
-      "q": "electric motor start",
-      "at": 0.3,
-      "volume": 0.06,
-      "len": 2
+      "file": "nasos_motor",
+      "at": 0.28,
+      "volume": 0.2
      }
     ],
     "events": {}
@@ -1600,6 +1596,21 @@
    "volume": 0.22
   },
   {
+   "file": "sfx/nasos_water.wav",
+   "at": 8.172,
+   "volume": 0.12
+  },
+  {
+   "file": "sfx/nasos_fan.wav",
+   "at": 18.266000000000002,
+   "volume": 0.14
+  },
+  {
+   "file": "sfx/nasos_water.wav",
+   "at": 20.480000000000004,
+   "volume": 0.08
+  },
+  {
    "file": "sfx/whoosh.wav",
    "at": 22.96,
    "volume": 0.32
@@ -1615,6 +1626,11 @@
    "volume": 0.22
   },
   {
+   "file": "sfx/nasos_spit.wav",
+   "at": 27.376,
+   "volume": 0.3
+  },
+  {
    "file": "sfx/whoosh.wav",
    "at": 31.550000000000004,
    "volume": 0.22
@@ -1625,14 +1641,39 @@
    "volume": 0.22
   },
   {
+   "file": "sfx/nasos_wind.wav",
+   "at": 41.42,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 44.08,
+   "volume": 0.2
+  },
+  {
    "file": "sfx/whoosh.wav",
    "at": 46.59,
    "volume": 0.22
   },
   {
+   "file": "sfx/nasos_water.wav",
+   "at": 46.854,
+   "volume": 0.25
+  },
+  {
    "file": "sfx/whoosh.wav",
    "at": 48.870000000000005,
    "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_water.wav",
+   "at": 49.02,
+   "volume": 0.15
+  },
+  {
+   "file": "sfx/nasos_motor.wav",
+   "at": 57.7944,
+   "volume": 0.2
   },
   {
    "file": "sfx/whoosh.wav",
