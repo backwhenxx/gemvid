@@ -1,0 +1,948 @@
+{
+ "title": "Под Нью-Йорком замуровали машину на 200 тонн",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "200 тонн",
+   "*под Нью-Йорком*"
+  ],
+  "sub": "почему её не достать",
+  "fs": {
+   "world": "shield",
+   "tod": "day",
+   "loc": 0,
+   "cam": [
+    "h0",
+    "h0"
+   ],
+   "gap": 16,
+   "bk": 1,
+   "ang": 0.4,
+   "t": 4
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Под Нью-Йорком стоит машина на двести тонн.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "m0",
+     "m1"
+    ],
+    "spin": 1,
+    "chips": 1,
+    "gap": 0,
+    "bk": 1,
+    "banner": "200 тонн",
+    "bannerAt": 0.55,
+    "tags": [
+     {
+      "s": "машина",
+      "t": "mach",
+      "dx": -150,
+      "dy": -190,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_drill",
+      "at": 0,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И никто её не достанет.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "c0",
+     "c1"
+    ],
+    "bk": 0,
+    "conc": [
+     0,
+     1,
+     0.1,
+     0.85
+    ],
+    "pour": 0,
+    "sfx": [
+     {
+      "file": "shield_pour",
+      "at": 0,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Она замурована в бетон под Парк-авеню —",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "s0",
+     "s0"
+    ],
+    "conc": 1,
+    "bk": 0,
+    "tags": [
+     {
+      "s": "Парк-авеню",
+      "t": "taxi",
+      "dx": -60,
+      "dy": -330,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_street",
+      "at": 0,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "на глубине четырнадцати этажей.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "cam": [
+     "s0",
+     "s1"
+    ],
+    "camDur": 0.6,
+    "conc": 1,
+    "bk": 0,
+    "gh": [
+     0,
+     1,
+     0.15,
+     0.92
+    ],
+    "banner": "14 этажей вниз",
+    "bannerAt": 0.6,
+    "sfx": [
+     {
+      "file": "shield_steps",
+      "at": 0.15,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это проходческий щит.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "h0",
+     "h0"
+    ],
+    "spin": 0.6,
+    "gap": 16,
+    "bk": 1,
+    "dl": 0,
+    "banner": "проходческий щит",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Впереди — сорок пять стальных дисков.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "cam": [
+     "h0",
+     "h1"
+    ],
+    "spin": 0.6,
+    "gap": 16,
+    "bk": 1,
+    "dl": [
+     0,
+     1,
+     0.15,
+     0.85
+    ],
+    "banner": "45 дисков",
+    "bannerAt": 0.5,
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0,
+      "volume": 0.4
+     },
+     {
+      "file": "shield_ticks",
+      "at": 0.15,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Скалу они не режут.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 1,
+    "cam": [
+     "a0",
+     "a1"
+    ],
+    "roll": [
+     0,
+     0.8
+    ],
+    "crk": 0,
+    "pop": 0,
+    "banner": "не режут",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "shield_roll",
+      "at": 0,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Давят так, что камень лопается!",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 1,
+    "cam": [
+     "a1",
+     "a1"
+    ],
+    "roll": [
+     0.8,
+     1,
+     0,
+     0.35
+    ],
+    "crk": [
+     0,
+     1,
+     0.2,
+     0.62
+    ],
+    "pop": [
+     0,
+     1,
+     0.66,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "shield_crack",
+      "at": 0.22,
+      "volume": 0.6
+     },
+     {
+      "file": "shield_burst",
+      "at": 0.64,
+      "volume": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Упёрлась в стены — и толкнула себя вперёд.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "g0",
+     "g1"
+    ],
+    "hx": -1.7,
+    "spin": 1,
+    "bk": 1,
+    "grip": [
+     0,
+     1,
+     0.05,
+     0.35
+    ],
+    "push": [
+     0,
+     1,
+     0.45,
+     0.95
+    ],
+    "chips": [
+     0,
+     1,
+     0.42,
+     0.55
+    ],
+    "tags": [
+     {
+      "s": "упёрлась",
+      "t": "shoe",
+      "dx": -120,
+      "dy": -260,
+      "at": 0.2,
+      "end": 0.5
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_clamp",
+      "at": 0.28,
+      "volume": 0.6
+     },
+     {
+      "file": "shield_drill",
+      "at": 0.44,
+      "volume": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Четыре года она грызла Манхэттен.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "w0",
+     "w1"
+    ],
+    "hx": [
+     -30,
+     0,
+     0,
+     1
+    ],
+    "ang": {
+     "h": [
+      [
+       0,
+       1,
+       32.4,
+       36.12,
+       1.5,
+       1.5
+      ]
+     ]
+    },
+    "bk": 1,
+    "chips": 1,
+    "banner": "2007 → 2011",
+    "bannerAt": 0.15,
+    "sfx": [
+     {
+      "file": "shield_drill",
+      "at": 0,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И закончила. А теперь — как её вытащить?",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "cam": [
+     "w1",
+     "w2"
+    ],
+    "hx": 0,
+    "ang": {
+     "h": [
+      [
+       0,
+       0.4,
+       36.12,
+       37.4,
+       1.5,
+       0
+      ]
+     ]
+    },
+    "bk": 1,
+    "chips": [
+     1,
+     0,
+     0,
+     0.2
+    ],
+    "banner": "как вытащить?",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "shield_stop",
+      "at": 0,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вверх? Над ней скала, улица и небоскрёбы.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "cam": [
+     "w2",
+     "u1"
+    ],
+    "camDur": 0.55,
+    "ang": 37.4,
+    "up": [
+     0,
+     1,
+     0.05,
+     0.6
+    ],
+    "xup": [
+     0,
+     1,
+     0.66,
+     0.8
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.05,
+      "volume": 0.4
+     },
+     {
+      "file": "shield_no",
+      "at": 0.68,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вперёд? Там сплошной камень.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "cam": [
+     "u1",
+     "f1"
+    ],
+    "camDur": 0.6,
+    "ang": 37.4,
+    "up": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "xup": [
+     1,
+     0,
+     0,
+     0.15
+    ],
+    "fw": [
+     0,
+     1,
+     0.3,
+     0.7
+    ],
+    "xfw": [
+     0,
+     1,
+     0.74,
+     0.9
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.3,
+      "volume": 0.35
+     },
+     {
+      "file": "shield_no",
+      "at": 0.74,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Назад? Километры под рекой,",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "cam": [
+     "f1",
+     "b1"
+    ],
+    "ang": 37.4,
+    "fw": [
+     1,
+     0,
+     0,
+     0.15
+    ],
+    "xfw": [
+     1,
+     0,
+     0,
+     0.12
+    ],
+    "bw": [
+     0,
+     1,
+     0.05,
+     0.85
+    ],
+    "tags": [
+     {
+      "s": "река",
+      "t": "river",
+      "dx": 150,
+      "dy": -250,
+      "at": 0.66,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.1,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "а потом резать на куски и сдавать в лом.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "x0",
+     "x1"
+    ],
+    "ang": 37.4,
+    "bk": 0,
+    "ex": [
+     0,
+     1,
+     0.2,
+     0.8
+    ],
+    "banner": "на лом",
+    "bannerAt": 0.6,
+    "sfx": [
+     {
+      "file": "shield_saw",
+      "at": 0.1,
+      "volume": 0.45
+     },
+     {
+      "file": "shield_clank",
+      "at": 0.7,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Цена — девять миллионов долларов.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 2,
+    "cam": [
+     "y0",
+     "y0"
+    ],
+    "st1": 0,
+    "st2": [
+     0,
+     9,
+     0.05,
+     0.8
+    ],
+    "nw": 0,
+    "banner": "вытащить: 9 млн $",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "shield_cash",
+      "at": 0.05,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А новая стоила от шести до восьми!",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 2,
+    "cam": [
+     "y0",
+     "y1"
+    ],
+    "st1": [
+     0,
+     8,
+     0.1,
+     0.8
+    ],
+    "st2": 9,
+    "nw": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "banner": "новая: 6–8 млн $",
+    "bannerAt": 0.4,
+    "sfx": [
+     {
+      "file": "shield_cash",
+      "at": 0.1,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому её просто залили бетоном.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "p0",
+     "p1"
+    ],
+    "ang": 37.4,
+    "bk": 0,
+    "pour": 1,
+    "conc": [
+     0,
+     1,
+     0.12,
+     0.98
+    ],
+    "sfx": [
+     {
+      "file": "shield_pour",
+      "at": 0,
+      "volume": 0.55
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Теперь она подпирает тоннель, который сама прорыла.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "orbit": "mid",
+    "ang": 37.4,
+    "bk": 0,
+    "conc": 1,
+    "banner": "стала стеной",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "shield_whoosh",
+      "at": 0.1,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А наверху — ни таблички. Только такси.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "night",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "t0",
+     "t1"
+    ],
+    "conc": 1,
+    "bk": 0,
+    "sfx": [
+     {
+      "file": "shield_street",
+      "at": 0,
+      "volume": 0.45
+     },
+     {
+      "file": "shield_horn",
+      "at": 0.62,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Через тысячу лет её откопают.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "e0",
+     "e1"
+    ],
+    "era": 1,
+    "conc": 1,
+    "bk": 0,
+    "rust": 1,
+    "ang": 37.4,
+    "dig": [
+     0,
+     1,
+     0.1,
+     0.95
+    ],
+    "banner": "год 3026",
+    "bannerAt": 0.1,
+    "bannerEnd": 0.7,
+    "sfx": [
+     {
+      "file": "shield_dig",
+      "at": 0.05,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И что решат: храм, оружие или корабль?",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "loc": 0,
+    "cam": [
+     "e1",
+     "e2"
+    ],
+    "era": 1,
+    "conc": 1,
+    "bk": 0,
+    "rust": 1,
+    "ang": 37.4,
+    "dig": 1,
+    "banner": "храм, оружие\nили корабль?",
+    "bannerAt": 0.35,
+    "sfx": [
+     {
+      "file": "shield_low",
+      "at": 0.1,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. Ведь прямо сейчас под Нью-Йорком…",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "m1",
+     "m0"
+    ],
+    "spin": 1,
+    "chips": 1,
+    "bk": 1,
+    "sfx": [
+     {
+      "file": "shield_drill",
+      "at": 0.2,
+      "volume": 0.4
+     }
+    ]
+   }
+  }
+ ]
+}
