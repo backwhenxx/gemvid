@@ -4,7 +4,7 @@
 // поэтому пещера растёт на глазах (grow) и расширяется (ex). Внутри — задняя половина стенки и две жидкости: вода снизу, нефть сверху.
 // q: t, grow (0 скважина … 1 пещера), ex (растворение после откачки 0..1), lev (граница вода/нефть: 0 дно … 1 верх), drill (0..1 глубина скважины),
 //    der (вышка 0..1), inj (вода вниз 0..1), up (поток вверх 0..1), upc (0 рассол, 1 нефть), dis (кристаллы тают 0..1), tow (0..2 башни), ruler (0..1),
-//    br (0..8 бочки), leak (капли бьются о стенку 0..1), sq (стрелки давления 0..1), crack (0..1), old (пунктир прежней стенки 0..1), coin (0..1), hs (дом 0..1)
+//    br (0..8 бочки), sh (помост 0..1), leak (капли бьются о стенку 0..1), sq (стрелки давления 0..1), crack (0..1), old (пунктир прежней стенки 0..1), coin (0..1), hs (дом 0..1)
 import * as THREE from 'three';
 import {makeKit, cutFace, hills, ground, house, rnd, sm, lerp, vnoise} from '../kit';
 
@@ -168,7 +168,7 @@ export function build(scene, sky) {
   // бочки: 7 воды и 1 место
   const brl = []; for (let i = 0; i < 8; i++) { const g = new THREE.Group(); const x = i < 7 ? -5.1 + (i % 4) * 1.75 + (i > 3 ? 0.87 : 0) : 4.6; g.position.set(x, i > 3 && i < 7 ? 2.95 : 0.55, 2.2); scene.add(g); const role = i < 7 ? 'barB' : 'barO';
     cyl(0.8, 0.8, 2.3, role, 0, 1.15, 0, {parent: g, seg: 18}); for (const y of [0.08, 0.8, 1.5, 2.22]) cyl(0.85, 0.85, 0.12, 'steelD', 0, y, 0, {parent: g, seg: 18, cast: false}); brl.push(g); }
-  const shelf = box(15, 0.5, 2.6, 'concrete', -0.4, 0.27, 2.2, {r: 0.05});
+  const shelf = box(15, 0.5, 2.6, 'concrete', -0.4, 0.27, 2.2, {r: 0.05, cast: false});
   // вышка
   const der = new THREE.Group(); scene.add(der);
   for (const sx of [-1, 1]) for (const sz of [-1, 1]) { const m = K.tube([[sx * 2.4, 0.2, sz * 1.8 - 0.4], [sx * 0.5, 13, sz * 0.4 - 0.4]], 0.16, 'yellow', {parent: der, n: 4}); }
@@ -240,7 +240,7 @@ export function build(scene, sky) {
     const tk = q.tow ?? 0; tw.forEach((o, i) => { const e = sm(cl(tk - i)); o.scale.y = Math.max(0.001, e); o.visible = e > 0.01; });
     const rk = sm(cl(q.ruler ?? 0)); rul.scale.y = Math.max(0.001, rk); rul.visible = rk > 0.01;
     // бочки, монеты, дом
-    const bk = q.br ?? 0; brl.forEach((o, i) => pop(o, bk - i)); shelf.visible = bk > 0.01;
+    const bk = q.br ?? 0; brl.forEach((o, i) => pop(o, bk - i)); const shk = sm(cl(q.sh ?? 0)); shelf.visible = shk > 0.005; shelf.scale.x = Math.max(0.001, shk);
     const cn = (q.coin ?? 0) * 11; coins.forEach((o, i) => pop(o, cn - i - 1)); pop(coin1, cn);
     pop(hg, sm(cl(q.hs ?? 0)));
   };
