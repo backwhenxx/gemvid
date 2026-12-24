@@ -1,0 +1,1896 @@
+{
+ "fps": 30,
+ "durationInFrames": 1863,
+ "base": "ep/shield",
+ "voice": "voice.mp3",
+ "words": [
+  {
+   "text": "Под",
+   "start": 0,
+   "end": 0.3
+  },
+  {
+   "text": "Нью-Йорком",
+   "start": 0.6,
+   "end": 0.96
+  },
+  {
+   "text": "стоит",
+   "start": 0.96,
+   "end": 1.32
+  },
+  {
+   "text": "машина",
+   "start": 1.32,
+   "end": 1.84
+  },
+  {
+   "text": "на",
+   "start": 1.84,
+   "end": 2.14
+  },
+  {
+   "text": "двести",
+   "start": 2.14,
+   "end": 2.5
+  },
+  {
+   "text": "тонн.",
+   "start": 2.5,
+   "end": 3.24
+  },
+  {
+   "text": "И",
+   "start": 3.34,
+   "end": 3.58
+  },
+  {
+   "text": "никто",
+   "start": 3.58,
+   "end": 3.94
+  },
+  {
+   "text": "её",
+   "start": 3.94,
+   "end": 4.2
+  },
+  {
+   "text": "не",
+   "start": 4.2,
+   "end": 4.42
+  },
+  {
+   "text": "достанет.",
+   "start": 4.42,
+   "end": 5.24
+  },
+  {
+   "text": "Она",
+   "start": 5.38,
+   "end": 5.62
+  },
+  {
+   "text": "замурована",
+   "start": 5.62,
+   "end": 6.24
+  },
+  {
+   "text": "в",
+   "start": 6.24,
+   "end": 6.4
+  },
+  {
+   "text": "бетон",
+   "start": 6.4,
+   "end": 6.76
+  },
+  {
+   "text": "под",
+   "start": 6.76,
+   "end": 6.98
+  },
+  {
+   "text": "Парк-авеню",
+   "start": 6.98,
+   "end": 7.5200000000000005
+  },
+  {
+   "text": "—",
+   "start": 7.5200000000000005,
+   "end": 8.06
+  },
+  {
+   "text": "на",
+   "start": 8.06,
+   "end": 8.16
+  },
+  {
+   "text": "глубине",
+   "start": 8.16,
+   "end": 8.58
+  },
+  {
+   "text": "четырнадцати",
+   "start": 8.58,
+   "end": 9.46
+  },
+  {
+   "text": "этажей.",
+   "start": 9.46,
+   "end": 10
+  },
+  {
+   "text": "Это",
+   "start": 10.3,
+   "end": 10.6
+  },
+  {
+   "text": "проходческий",
+   "start": 10.6,
+   "end": 11.38
+  },
+  {
+   "text": "щит.",
+   "start": 11.38,
+   "end": 11.84
+  },
+  {
+   "text": "Впереди",
+   "start": 12,
+   "end": 12.54
+  },
+  {
+   "text": "—",
+   "start": 12.54,
+   "end": 12.813333333333333
+  },
+  {
+   "text": "сорок",
+   "start": 12.813333333333333,
+   "end": 13.086666666666666
+  },
+  {
+   "text": "пять",
+   "start": 13.086666666666666,
+   "end": 13.36
+  },
+  {
+   "text": "стальных",
+   "start": 13.36,
+   "end": 13.92
+  },
+  {
+   "text": "дисков.",
+   "start": 13.92,
+   "end": 14.38
+  },
+  {
+   "text": "Скалу",
+   "start": 14.64,
+   "end": 15.16
+  },
+  {
+   "text": "они",
+   "start": 15.16,
+   "end": 15.34
+  },
+  {
+   "text": "не",
+   "start": 15.34,
+   "end": 15.58
+  },
+  {
+   "text": "режут.",
+   "start": 15.58,
+   "end": 16.04
+  },
+  {
+   "text": "Давят",
+   "start": 16.32,
+   "end": 16.7
+  },
+  {
+   "text": "так,",
+   "start": 16.7,
+   "end": 16.94
+  },
+  {
+   "text": "что",
+   "start": 17.02,
+   "end": 17.3
+  },
+  {
+   "text": "камень",
+   "start": 17.3,
+   "end": 17.7
+  },
+  {
+   "text": "лопается!",
+   "start": 17.7,
+   "end": 18.34
+  },
+  {
+   "text": "Упёрлась",
+   "start": 18.7,
+   "end": 19.22
+  },
+  {
+   "text": "в",
+   "start": 19.22,
+   "end": 19.42
+  },
+  {
+   "text": "стены",
+   "start": 19.42,
+   "end": 19.7
+  },
+  {
+   "text": "—",
+   "start": 19.7,
+   "end": 19.7
+  },
+  {
+   "text": "и",
+   "start": 19.7,
+   "end": 20.04
+  },
+  {
+   "text": "толкнула",
+   "start": 20.04,
+   "end": 20.66
+  },
+  {
+   "text": "себя",
+   "start": 20.66,
+   "end": 20.86
+  },
+  {
+   "text": "вперёд.",
+   "start": 20.86,
+   "end": 21.4
+  },
+  {
+   "text": "Четыре",
+   "start": 21.62,
+   "end": 22.3
+  },
+  {
+   "text": "года",
+   "start": 22.3,
+   "end": 22.6
+  },
+  {
+   "text": "она",
+   "start": 22.6,
+   "end": 22.88
+  },
+  {
+   "text": "грызла",
+   "start": 22.88,
+   "end": 23.24
+  },
+  {
+   "text": "Манхэттен.",
+   "start": 23.24,
+   "end": 23.86
+  },
+  {
+   "text": "И",
+   "start": 24.1,
+   "end": 24.34
+  },
+  {
+   "text": "закончила.",
+   "start": 24.34,
+   "end": 24.94
+  },
+  {
+   "text": "А",
+   "start": 25.3,
+   "end": 25.52
+  },
+  {
+   "text": "теперь",
+   "start": 25.52,
+   "end": 25.98
+  },
+  {
+   "text": "—",
+   "start": 25.98,
+   "end": 26.36
+  },
+  {
+   "text": "как",
+   "start": 26.36,
+   "end": 26.52
+  },
+  {
+   "text": "её",
+   "start": 26.52,
+   "end": 26.76
+  },
+  {
+   "text": "вытащить?",
+   "start": 26.76,
+   "end": 27.58
+  },
+  {
+   "text": "Вверх?",
+   "start": 27.78,
+   "end": 28.44
+  },
+  {
+   "text": "Над",
+   "start": 28.44,
+   "end": 28.68
+  },
+  {
+   "text": "ней",
+   "start": 28.68,
+   "end": 28.92
+  },
+  {
+   "text": "скала,",
+   "start": 28.92,
+   "end": 29.5
+  },
+  {
+   "text": "улица",
+   "start": 29.7,
+   "end": 30.08
+  },
+  {
+   "text": "и",
+   "start": 30.08,
+   "end": 30.18
+  },
+  {
+   "text": "небоскрёбы.",
+   "start": 30.18,
+   "end": 30.88
+  },
+  {
+   "text": "Вперёд?",
+   "start": 31.22,
+   "end": 31.82
+  },
+  {
+   "text": "Там",
+   "start": 32,
+   "end": 32.2
+  },
+  {
+   "text": "сплошной",
+   "start": 32.2,
+   "end": 32.66
+  },
+  {
+   "text": "камень.",
+   "start": 32.66,
+   "end": 33.24
+  },
+  {
+   "text": "Назад?",
+   "start": 33.46,
+   "end": 34.06
+  },
+  {
+   "text": "Километры",
+   "start": 34.34,
+   "end": 34.88
+  },
+  {
+   "text": "под",
+   "start": 34.88,
+   "end": 35.04
+  },
+  {
+   "text": "рекой,",
+   "start": 35.04,
+   "end": 35.5
+  },
+  {
+   "text": "а",
+   "start": 35.62,
+   "end": 35.84
+  },
+  {
+   "text": "потом",
+   "start": 35.84,
+   "end": 36.04
+  },
+  {
+   "text": "резать",
+   "start": 36.04,
+   "end": 36.44
+  },
+  {
+   "text": "на",
+   "start": 36.44,
+   "end": 36.6
+  },
+  {
+   "text": "куски",
+   "start": 36.6,
+   "end": 36.94
+  },
+  {
+   "text": "и",
+   "start": 36.94,
+   "end": 37.1
+  },
+  {
+   "text": "сдавать",
+   "start": 37.1,
+   "end": 37.46
+  },
+  {
+   "text": "в",
+   "start": 37.46,
+   "end": 37.68
+  },
+  {
+   "text": "лом.",
+   "start": 37.68,
+   "end": 38.06
+  },
+  {
+   "text": "Цена",
+   "start": 38.16,
+   "end": 38.76
+  },
+  {
+   "text": "—",
+   "start": 38.76,
+   "end": 39.12
+  },
+  {
+   "text": "девять",
+   "start": 39.12,
+   "end": 39.48
+  },
+  {
+   "text": "миллионов",
+   "start": 39.48,
+   "end": 40.02
+  },
+  {
+   "text": "долларов.",
+   "start": 40.02,
+   "end": 40.56
+  },
+  {
+   "text": "А",
+   "start": 40.78,
+   "end": 41.16
+  },
+  {
+   "text": "новая",
+   "start": 41.16,
+   "end": 41.46
+  },
+  {
+   "text": "стоила",
+   "start": 41.46,
+   "end": 41.84
+  },
+  {
+   "text": "от",
+   "start": 41.84,
+   "end": 42.06
+  },
+  {
+   "text": "шести",
+   "start": 42.06,
+   "end": 42.46
+  },
+  {
+   "text": "до",
+   "start": 42.46,
+   "end": 42.58
+  },
+  {
+   "text": "восьми!",
+   "start": 42.58,
+   "end": 43.38
+  },
+  {
+   "text": "Поэтому",
+   "start": 43.38,
+   "end": 43.94
+  },
+  {
+   "text": "её",
+   "start": 43.94,
+   "end": 44.22
+  },
+  {
+   "text": "просто",
+   "start": 44.22,
+   "end": 44.76
+  },
+  {
+   "text": "залили",
+   "start": 44.76,
+   "end": 45.18
+  },
+  {
+   "text": "бетоном.",
+   "start": 45.18,
+   "end": 45.68
+  },
+  {
+   "text": "Теперь",
+   "start": 45.98,
+   "end": 46.3
+  },
+  {
+   "text": "она",
+   "start": 46.3,
+   "end": 46.48
+  },
+  {
+   "text": "подпирает",
+   "start": 46.48,
+   "end": 47.06
+  },
+  {
+   "text": "тоннель,",
+   "start": 47.06,
+   "end": 47.54
+  },
+  {
+   "text": "который",
+   "start": 47.72,
+   "end": 47.96
+  },
+  {
+   "text": "сама",
+   "start": 47.96,
+   "end": 48.36
+  },
+  {
+   "text": "прорыла.",
+   "start": 48.36,
+   "end": 48.96
+  },
+  {
+   "text": "А",
+   "start": 49.3,
+   "end": 49.46
+  },
+  {
+   "text": "наверху",
+   "start": 49.46,
+   "end": 50.18
+  },
+  {
+   "text": "—",
+   "start": 50.18,
+   "end": 50.269999999999996
+  },
+  {
+   "text": "ни",
+   "start": 50.269999999999996,
+   "end": 50.36
+  },
+  {
+   "text": "таблички.",
+   "start": 50.36,
+   "end": 51.02
+  },
+  {
+   "text": "Только",
+   "start": 51.24,
+   "end": 51.56
+  },
+  {
+   "text": "такси.",
+   "start": 51.56,
+   "end": 52.22
+  },
+  {
+   "text": "Через",
+   "start": 52.34,
+   "end": 52.74
+  },
+  {
+   "text": "тысячу",
+   "start": 52.74,
+   "end": 53.14
+  },
+  {
+   "text": "лет",
+   "start": 53.14,
+   "end": 53.28
+  },
+  {
+   "text": "её",
+   "start": 53.28,
+   "end": 53.48
+  },
+  {
+   "text": "откопают.",
+   "start": 53.48,
+   "end": 54.24
+  },
+  {
+   "text": "И",
+   "start": 54.38,
+   "end": 54.56
+  },
+  {
+   "text": "что",
+   "start": 54.56,
+   "end": 54.76
+  },
+  {
+   "text": "решат:",
+   "start": 54.76,
+   "end": 55.36
+  },
+  {
+   "text": "храм,",
+   "start": 55.48,
+   "end": 55.92
+  },
+  {
+   "text": "оружие",
+   "start": 56.22,
+   "end": 56.82
+  },
+  {
+   "text": "или",
+   "start": 56.82,
+   "end": 57.1
+  },
+  {
+   "text": "корабль?",
+   "start": 57.1,
+   "end": 57.62
+  },
+  {
+   "text": "Подпишись.",
+   "start": 57.62,
+   "end": 58.64
+  },
+  {
+   "text": "Ведь",
+   "start": 58.9,
+   "end": 59.06
+  },
+  {
+   "text": "прямо",
+   "start": 59.06,
+   "end": 59.36
+  },
+  {
+   "text": "сейчас",
+   "start": 59.36,
+   "end": 59.88
+  },
+  {
+   "text": "под",
+   "start": 59.88,
+   "end": 60.12
+  },
+  {
+   "text": "Нью-Йорком…",
+   "start": 60.38,
+   "end": 60.86
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fs",
+   "start": 0,
+   "end": 3.26,
+   "say": "Под Нью-Йорком стоит машина на двести тонн.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "m0",
+     "m1"
+    ],
+    "spin": 1,
+    "chips": 1,
+    "gap": 0,
+    "bk": 1,
+    "banner": "200 тонн",
+    "bannerAt": 0.55,
+    "tags": [
+     {
+      "s": "машина",
+      "t": "mach",
+      "dx": -150,
+      "dy": -190,
+      "at": 0.8,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_drill",
+      "at": 0,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 3.26,
+   "end": 5.3,
+   "say": "И никто её не достанет.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "c0",
+     "c1"
+    ],
+    "bk": 0,
+    "conc": [
+     0,
+     1,
+     0.1,
+     0.85
+    ],
+    "pour": 0,
+    "sfx": [
+     {
+      "file": "shield_pour",
+      "at": 0,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 5.3,
+   "end": 7.98,
+   "say": "Она замурована в бетон под Парк-авеню —",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "s0",
+     "s0"
+    ],
+    "conc": 1,
+    "bk": 0,
+    "tags": [
+     {
+      "s": "Парк-авеню",
+      "t": "taxi",
+      "dx": -60,
+      "dy": -330,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_street",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 7.98,
+   "end": 10.22,
+   "say": "на глубине четырнадцати этажей.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "cam": [
+     "s0",
+     "s1"
+    ],
+    "camDur": 0.6,
+    "conc": 1,
+    "bk": 0,
+    "gh": [
+     0,
+     1,
+     0.15,
+     0.92
+    ],
+    "banner": "14 этажей вниз",
+    "bannerAt": 0.6,
+    "sfx": [
+     {
+      "file": "shield_steps",
+      "at": 0.15,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 10.22,
+   "end": 11.92,
+   "say": "Это проходческий щит.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "h0",
+     "h0"
+    ],
+    "spin": 0.6,
+    "gap": 16,
+    "bk": 1,
+    "dl": 0,
+    "banner": "проходческий щит",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 11.92,
+   "end": 14.56,
+   "say": "Впереди — сорок пять стальных дисков.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "cam": [
+     "h0",
+     "h1"
+    ],
+    "spin": 0.6,
+    "gap": 16,
+    "bk": 1,
+    "dl": [
+     0,
+     1,
+     0.15,
+     0.85
+    ],
+    "banner": "45 дисков",
+    "bannerAt": 0.5,
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0,
+      "volume": 0.4
+     },
+     {
+      "file": "shield_ticks",
+      "at": 0.15,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 14.56,
+   "end": 16.240000000000002,
+   "say": "Скалу они не режут.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 1,
+    "cam": [
+     "a0",
+     "a1"
+    ],
+    "roll": [
+     0,
+     0.8
+    ],
+    "crk": 0,
+    "pop": 0,
+    "banner": "не режут",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "shield_roll",
+      "at": 0,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 16.240000000000002,
+   "end": 18.62,
+   "say": "Давят так, что камень лопается!",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 1,
+    "cam": [
+     "a1",
+     "a1"
+    ],
+    "roll": [
+     0.8,
+     1,
+     0,
+     0.35
+    ],
+    "crk": [
+     0,
+     1,
+     0.2,
+     0.62
+    ],
+    "pop": [
+     0,
+     1,
+     0.66,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "shield_crack",
+      "at": 0.22,
+      "volume": 0.6
+     },
+     {
+      "file": "shield_burst",
+      "at": 0.64,
+      "volume": 0.6
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 18.62,
+   "end": 21.540000000000003,
+   "say": "Упёрлась в стены — и толкнула себя вперёд.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "g0",
+     "g1"
+    ],
+    "hx": -1.7,
+    "spin": 1,
+    "bk": 1,
+    "grip": [
+     0,
+     1,
+     0.05,
+     0.35
+    ],
+    "push": [
+     0,
+     1,
+     0.45,
+     0.95
+    ],
+    "chips": [
+     0,
+     1,
+     0.42,
+     0.55
+    ],
+    "tags": [
+     {
+      "s": "упёрлась",
+      "t": "shoe",
+      "dx": -120,
+      "dy": -260,
+      "at": 0.2,
+      "end": 0.5
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_clamp",
+      "at": 0.28,
+      "volume": 0.6
+     },
+     {
+      "file": "shield_drill",
+      "at": 0.44,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 21.540000000000003,
+   "end": 24.020000000000003,
+   "say": "Четыре года она грызла Манхэттен.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "w0",
+     "w1"
+    ],
+    "hx": [
+     -30,
+     0,
+     0,
+     1
+    ],
+    "ang": {
+     "h": [
+      [
+       0,
+       1,
+       32.4,
+       36.12,
+       1.5,
+       1.5
+      ]
+     ]
+    },
+    "bk": 1,
+    "chips": 1,
+    "banner": "2007 → 2011",
+    "bannerAt": 0.15,
+    "sfx": [
+     {
+      "file": "shield_drill",
+      "at": 0,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 24.020000000000003,
+   "end": 27.700000000000003,
+   "say": "И закончила. А теперь — как её вытащить?",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "cam": [
+     "w1",
+     "w2"
+    ],
+    "hx": 0,
+    "ang": {
+     "h": [
+      [
+       0,
+       0.4,
+       36.12,
+       37.4,
+       1.5,
+       0
+      ]
+     ]
+    },
+    "bk": 1,
+    "chips": [
+     1,
+     0,
+     0,
+     0.2
+    ],
+    "banner": "как вытащить?",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "shield_stop",
+      "at": 0,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 27.700000000000003,
+   "end": 31.14,
+   "say": "Вверх? Над ней скала, улица и небоскрёбы.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "cam": [
+     "w2",
+     "u1"
+    ],
+    "camDur": 0.55,
+    "ang": 37.4,
+    "up": [
+     0,
+     1,
+     0.05,
+     0.6
+    ],
+    "xup": [
+     0,
+     1,
+     0.66,
+     0.8
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.05,
+      "volume": 0.4
+     },
+     {
+      "file": "shield_no",
+      "at": 0.68,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 31.14,
+   "end": 33.38,
+   "say": "Вперёд? Там сплошной камень.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "cam": [
+     "u1",
+     "f1"
+    ],
+    "camDur": 0.6,
+    "ang": 37.4,
+    "up": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "xup": [
+     1,
+     0,
+     0,
+     0.15
+    ],
+    "fw": [
+     0,
+     1,
+     0.3,
+     0.7
+    ],
+    "xfw": [
+     0,
+     1,
+     0.74,
+     0.9
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.3,
+      "volume": 0.35
+     },
+     {
+      "file": "shield_no",
+      "at": 0.74,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 33.38,
+   "end": 35.54,
+   "say": "Назад? Километры под рекой,",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "cam": [
+     "f1",
+     "b1"
+    ],
+    "ang": 37.4,
+    "fw": [
+     1,
+     0,
+     0,
+     0.15
+    ],
+    "xfw": [
+     1,
+     0,
+     0,
+     0.12
+    ],
+    "bw": [
+     0,
+     1,
+     0.05,
+     0.85
+    ],
+    "tags": [
+     {
+      "s": "река",
+      "t": "river",
+      "dx": 150,
+      "dy": -250,
+      "at": 0.66,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.1,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 35.54,
+   "end": 38.08,
+   "say": "а потом резать на куски и сдавать в лом.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "x0",
+     "x1"
+    ],
+    "ang": 37.4,
+    "bk": 0,
+    "ex": [
+     0,
+     1,
+     0.2,
+     0.8
+    ],
+    "banner": "на лом",
+    "bannerAt": 0.6,
+    "sfx": [
+     {
+      "file": "shield_saw",
+      "at": 0.1,
+      "volume": 0.45
+     },
+     {
+      "file": "shield_clank",
+      "at": 0.7,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 38.08,
+   "end": 40.7,
+   "say": "Цена — девять миллионов долларов.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 2,
+    "cam": [
+     "y0",
+     "y0"
+    ],
+    "st1": 0,
+    "st2": [
+     0,
+     9,
+     0.05,
+     0.8
+    ],
+    "nw": 0,
+    "banner": "вытащить: 9 млн $",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "shield_cash",
+      "at": 0.05,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 40.7,
+   "end": 43.300000000000004,
+   "say": "А новая стоила от шести до восьми!",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "loc": 2,
+    "cam": [
+     "y0",
+     "y1"
+    ],
+    "st1": [
+     0,
+     8,
+     0.1,
+     0.8
+    ],
+    "st2": 9,
+    "nw": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "banner": "новая: 6–8 млн $",
+    "bannerAt": 0.4,
+    "sfx": [
+     {
+      "file": "shield_cash",
+      "at": 0.1,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 43.300000000000004,
+   "end": 45.9,
+   "say": "Поэтому её просто залили бетоном.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "p0",
+     "p1"
+    ],
+    "ang": 37.4,
+    "bk": 0,
+    "pour": 1,
+    "conc": [
+     0,
+     1,
+     0.12,
+     0.98
+    ],
+    "sfx": [
+     {
+      "file": "shield_pour",
+      "at": 0,
+      "volume": 0.55
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 45.9,
+   "end": 49.22,
+   "say": "Теперь она подпирает тоннель, который сама прорыла.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "orbit": "mid",
+    "ang": 37.4,
+    "bk": 0,
+    "conc": 1,
+    "banner": "стала стеной",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "shield_whoosh",
+      "at": 0.1,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 49.22,
+   "end": 52.260000000000005,
+   "say": "А наверху — ни таблички. Только такси.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "night",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "t0",
+     "t1"
+    ],
+    "conc": 1,
+    "bk": 0,
+    "sfx": [
+     {
+      "file": "shield_street",
+      "at": 0,
+      "volume": 0.45
+     },
+     {
+      "file": "shield_horn",
+      "at": 0.62,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 52.260000000000005,
+   "end": 54.300000000000004,
+   "say": "Через тысячу лет её откопают.",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "e0",
+     "e1"
+    ],
+    "era": 1,
+    "conc": 1,
+    "bk": 0,
+    "rust": 1,
+    "ang": 37.4,
+    "dig": [
+     0,
+     1,
+     0.1,
+     0.95
+    ],
+    "banner": "год 3026",
+    "bannerAt": 0.1,
+    "bannerEnd": 0.7,
+    "sfx": [
+     {
+      "file": "shield_dig",
+      "at": 0.05,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 54.300000000000004,
+   "end": 57.54,
+   "say": "И что решат: храм, оружие или корабль?",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "loc": 0,
+    "cam": [
+     "e1",
+     "e2"
+    ],
+    "era": 1,
+    "conc": 1,
+    "bk": 0,
+    "rust": 1,
+    "ang": 37.4,
+    "dig": 1,
+    "banner": "храм, оружие\nили корабль?",
+    "bannerAt": 0.35,
+    "sfx": [
+     {
+      "file": "shield_low",
+      "at": 0.1,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 57.54,
+   "end": 62.080000000000005,
+   "say": "Подпишись. Ведь прямо сейчас под Нью-Йорком…",
+   "props": {
+    "world": "shield",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "cam": [
+     "m1",
+     "m0"
+    ],
+    "spin": 1,
+    "chips": 1,
+    "bk": 1,
+    "sfx": [
+     {
+      "file": "shield_drill",
+      "at": 0.2,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 3.11,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_pour.wav",
+   "at": 3.26,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 5.1499999999999995,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_street.wav",
+   "at": 5.3,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_steps.wav",
+   "at": 8.316,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 10.07,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_hum.wav",
+   "at": 10.22,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/shield_hum.wav",
+   "at": 11.92,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/shield_ticks.wav",
+   "at": 12.316,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 14.41,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_roll.wav",
+   "at": 14.56,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/shield_crack.wav",
+   "at": 16.7636,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/shield_burst.wav",
+   "at": 17.7632,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 18.470000000000002,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_clamp.wav",
+   "at": 19.437600000000003,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/shield_drill.wav",
+   "at": 19.9048,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 21.390000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_drill.wav",
+   "at": 21.540000000000003,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/shield_stop.wav",
+   "at": 24.020000000000003,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/shield_rise.wav",
+   "at": 27.872000000000003,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/shield_no.wav",
+   "at": 30.0392,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/shield_rise.wav",
+   "at": 31.812,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_no.wav",
+   "at": 32.7976,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/shield_rise.wav",
+   "at": 33.596000000000004,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 35.39,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_saw.wav",
+   "at": 35.794,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/shield_clank.wav",
+   "at": 37.318,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 37.93,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_cash.wav",
+   "at": 38.211,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/shield_cash.wav",
+   "at": 40.96,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 43.150000000000006,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_pour.wav",
+   "at": 43.300000000000004,
+   "volume": 0.55
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 45.92,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 45.75,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_whoosh.wav",
+   "at": 46.232,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 49.07,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_street.wav",
+   "at": 49.22,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/shield_horn.wav",
+   "at": 51.104800000000004,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 52.11000000000001,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_dig.wav",
+   "at": 52.362,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/shield_low.wav",
+   "at": 54.624,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 57.39,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_drill.wav",
+   "at": 58.448,
+   "volume": 0.4
+  }
+ ],
+ "music": null,
+ "accent": "#FF3D8B",
+ "keys": [],
+ "palette": null,
+ "ambience": [],
+ "captionStyle": "word",
+ "wide": false,
+ "brand": true
+}
