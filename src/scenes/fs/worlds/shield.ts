@@ -23,7 +23,7 @@ export const CAMS = {
   g0: {pos: [-3, -38, 27], look: [-6.4, -44.3, 0], fov: 40}, g1: {pos: [3, -39, 25], look: [-4.4, -44.3, 0], fov: 40},
   w0: {pos: [-26, -29, 60], look: [-33, -41, 0], fov: 40}, w1: {pos: [8, -31, 46], look: [-6, -41, 0], fov: 40}, w2: {pos: [10, -32, 42], look: [-5, -42, 0], fov: 40},
   u1: {pos: [10, 2, 138], look: [1, 1, -4], fov: 40}, f1: {pos: [12, -36, 66], look: [8.4, -42, 0], fov: 40},
-  b1: {pos: [-96, -16, 92], look: [-98, -24, 0], fov: 40},
+  b1: {pos: [-66, -10, 132], look: [-72, -17, 0], fov: 40},
   x0: {pos: [5, -38, 40], look: [-6, -45.4, 0], fov: 40}, x1: {pos: [10, -37, 41], look: [-5, -45.4, 0], fov: 40},
   y0: {pos: [12, 14, 62], look: [2, 10.4, 4], fov: 40}, y1: {pos: [-7, 13, 60], look: [0.4, 10.4, 4], fov: 40},
   p0: {pos: [-16, -33, 50], look: [-10, -45.6, 0], fov: 40}, p1: {pos: [-6, -37, 43], look: [-9.4, -45.4, 0], fov: 40},
@@ -105,7 +105,7 @@ export function build(scene, sky) {
     var sb = [];
     for (let i = 0; i < 46; i++) { const x = -150 + i * 7.4 + r() * 4, w = 0.6 + r() * 1.7, role = i % 3 ? 'bandL' : 'bandD'; const yT = -5 - r() * 9, yB = -60 - r() * 45; const x0 = x + yT * S; if (x0 > -130 && x0 < -44) continue;
       bandIn(x, w, yT, TT + 0.1, role); bandIn(x, w, TB - 0.1, yB, role); const m = bandIn(x, w, TT, TB, role); sb.push([m, x + TB * S - 0.3]); }
-    const mg = new THREE.PlaneGeometry(0.45, 0.45), mm = new THREE.InstancedMesh(mg, flat('#a3b1d0'), 240), D = new THREE.Object3D(); for (let i = 0; i < 240; i++) { const y = -7 - r() * 80; D.position.set(-55 + r() * 130, Math.abs(y - CY) < R + 1 ? y - 10 : y, 0.2); D.rotation.z = r() * 3; D.scale.set(0.4 + r() * 0.7, 0.2 + r() * 0.3, 1); D.updateMatrix(); mm.setMatrixAt(i, D.matrix); } mm.userData.noLine = true; mm.frustumCulled = false; earth.add(mm); }
+    const mg = new THREE.PlaneGeometry(0.45, 0.45), mm = new THREE.InstancedMesh(mg, flat('#a3b1d0'), 90), D = new THREE.Object3D(); for (let i = 0; i < 90; i++) { const y = -7 - r() * 80; D.position.set(-55 + r() * 130, Math.abs(y - CY) < R + 1 ? y - 10 : y, 0.2); D.rotation.z = r() * 3; D.scale.set(0.4 + r() * 0.7, 0.2 + r() * 0.3, 1); D.updateMatrix(); mm.setMatrixAt(i, D.matrix); } mm.userData.noLine = true; mm.frustumCulled = false; earth.add(mm); }
   // вода в разрезе
   plane(E, poly([[-62.7, -1], ...top.slice(1, 5), [-111.3, -1]], 0.1), 'w', {material: flat('#4a9ad0')});
   { const g = new THREE.PlaneGeometry(50, 300); g.rotateX(-Math.PI / 2); g.translate(-87, -1, -150); E.add(g, 'water', 0, 0, 0, {cast: false}); }
