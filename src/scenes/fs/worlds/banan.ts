@@ -11,7 +11,7 @@ export const NEAR = 0.5;
 export const SKYFOLLOW = true;
 
 // путь по плантации и мойке: x растёт, y — высота кисти
-const PTS = [[-60, 6.2, 0], [62, 6.2, 0], [64.6, 5.0, 0], [66, 3.15, 0], [75, 3.15, 0], [79, 4.9, 0], [83.4, 4.9, 0], [85.6, 4.1, 0], [86.5, 1.12, 0]];
+const PTS = [[-60, 8.4, 0], [62, 8.4, 0], [65, 6.4, 0], [66.6, 2.35, 0], [75, 2.35, 0], [79, 4.9, 0], [83.4, 4.9, 0], [85.6, 4.1, 0], [86.5, 1.12, 0]];
 const CUM = [0]; for (let i = 1; i < PTS.length; i++) CUM.push(CUM[i - 1] + Math.hypot(...PTS[i].map((v, k) => v - PTS[i - 1][k])));
 const raw = (s) => { let i = 0; while (i < CUM.length - 2 && s > CUM[i + 1]) i++; const k = Math.min(1, Math.max(0, (s - CUM[i]) / (CUM[i + 1] - CUM[i]))); return PTS[i].map((v, j) => lerp(v, PTS[i + 1][j], k)); };
 const smooth = (s) => { const L = CUM[CUM.length - 1], a = [0, 0, 0]; for (let i = -3; i <= 3; i++) { const p = raw(Math.min(L, Math.max(0, s + i * 0.35))); for (let j = 0; j < 3; j++) a[j] += p[j] / 7; } return a; };
@@ -20,7 +20,7 @@ export const SEND = CUM[CUM.length - 1];
 
 export const FOL = {
   p0: {pos: [3.5, 0.4, 8.5], look: [0.4, 0.2, 0], fov: 44}, p1: {pos: [7, 3.5, 19], look: [0.5, 0.2, -2], fov: 46},
-  p2: {pos: [2.5, 1.6, 15], look: [1.4, -2.0, 0], fov: 48}, p3: {pos: [16, 6, 21], look: [-1, 0.6, -3], fov: 46},
+  p2: {pos: [2.5, 1.6, 15], look: [1.4, -3.0, 0], fov: 48}, p3: {pos: [16, 6, 21], look: [-1, -0.2, -3], fov: 46},
   w0: {pos: [5, 7.5, 15], look: [1.5, -0.6, 0], fov: 44}, w1: {pos: [2.2, 6.2, 9.5], look: [0.6, -0.4, 0], fov: 44},
   b0: {pos: [3.2, 9.5, 10.5], look: [0.6, -0.6, 0], fov: 44},
   b1: {pos: [1.5, 8.5, 8.5], look: [0.2, 0, 0], fov: 44},
@@ -112,8 +112,8 @@ export function build(scene, sky) {
   const stems = inst(new THREE.CylinderGeometry(0.42, 0.75, 1, 7), wm, PL.length, P0), leaves = inst(leaf, new THREE.MeshStandardMaterial({color: '#ffffff', flatShading: true, roughness: 1, side: THREE.DoubleSide}), PL.length * 8, P0), bags = inst(new THREE.CylinderGeometry(0.55, 0.85, 3.4, 8), wm, PL.length, P0);
   PL.forEach(([x, z, h, a, u], i) => { put(stems, i, x, h / 2 - 0.3, z, 0, a, 0.03, new THREE.Vector3(1, h, 1)); stems.setColorAt(i, cc.set(u > 0.5 ? '#a7b45a' : '#94a552')); for (let j = 0; j < 8; j++) { put(leaves, i * 8 + j, x, h - 0.6, z, 0, a + j * 0.785 + 0.25 * hash3(i, j, 3), 0.14 * (hash3(i, j, 6) - 0.3), 0.82 + 0.3 * hash3(i, j, 4)); leaves.setColorAt(i * 8 + j, cc.set(['#7cb93f', '#5fa23c', '#94c84c'][Math.floor(hash3(i, j, 5) * 3)])); } put(bags, i, x + 1.5 * Math.cos(a), h - 3.4, z + 1.2, 0, a, 0, u > 0.45 && z > -30 ? 1 : 0.001); bags.setColorAt(i, cc.set('#6fb4e8')); });
   // канатка: трос, опоры-«Г» за тросом, тележки со штангами
-  const CY = 9.6; cyl(0.07, 0.07, 126, 'cable', 3, CY, 0, {...p0, rot: [0, 0, Math.PI / 2], seg: 6});
-  for (let x = -52; x <= 64; x += 14.5) { cyl(0.2, 0.26, 12.6, 'post', x, 6.0, -3.4, {...p0, seg: 8}); box(0.28, 0.28, 3.7, 'post', x, 12.2, -1.7, {...p0}); cyl(0.07, 0.07, 2.5, 'post', x, 10.95, 0, {...p0, seg: 6}); }
+  const CY = 11.8; cyl(0.07, 0.07, 126, 'cable', 3, CY, 0, {...p0, rot: [0, 0, Math.PI / 2], seg: 6});
+  for (let x = -52; x <= 64; x += 14.5) { cyl(0.2, 0.26, 14.8, 'post', x, 7.1, -3.4, {...p0, seg: 8}); box(0.28, 0.28, 3.7, 'post', x, 14.4, -1.7, {...p0}); cyl(0.07, 0.07, 2.5, 'post', x, 13.15, 0, {...p0, seg: 6}); }
   tube([[66, CY, 0], [67.2, CY, -0.25], [68.1, CY, -0.9], [68.75, CY, -1.85], [69, CY, -3], [69, CY, -15]], 0.07, 'cable', p0);
   const bunch = () => { const g = new THREE.Group(); P0.add(g); cyl(0.17, 0.22, 7.0, 'stemB', 0, -4.2, 0, {parent: g, seg: 7}); cyl(0.09, 0.09, 0.9, 'dark', 0, -0.4, 0, {parent: g, seg: 6}); box(0.9, 0.34, 0.3, 'trol', 0, 0.12, 0, {parent: g}); for (const s of [-0.28, 0.28]) cyl(0.2, 0.2, 0.16, 'dark', s, 0.2, 0.22, {parent: g, seg: 10, rot: [Math.PI / 2, 0, 0]}); return g; };
   const TI = 6, PER = 4, hands = (g, skip) => { const im = inst(H5, bm, TI * PER, g); let k = 0; for (let j = 0; j < TI; j++) for (let i = 0; i < PER; i++, k++) { const a = i * Math.PI / 2 + j * 0.62 + (skip ? 0 : 0.3), hid = skip && j === 3 && Math.abs(((a + Math.PI) % (2 * Math.PI)) - Math.PI) < 0.8; put(im, k, 0.1 * Math.sin(a), -2.3 - j * 0.92, 0.1 * Math.cos(a), Math.PI, a, 0, hid ? 0.001 : 1.12 - 0.07 * j); im.setColorAt(k, ripeC(0.02 + 0.1 * hash3(j, i, 7), cc)); } return im; };
@@ -129,9 +129,9 @@ export function build(scene, sky) {
   const wat = new THREE.Mesh(new THREE.PlaneGeometry(12.2, 7.6, 26, 14).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({color: '#7fd4ea', flatShading: true, transparent: true, opacity: 0.72, depthWrite: false, roughness: 0.6})); wat.position.set(70.5, 2.72, -0.6); wat.renderOrder = 2; P0.add(wat); const wp = wat.geometry.attributes.position, w0 = wp.array.slice();
   for (let i = 0; i < 4; i++) { const x = 66 + i * 3; tube([[x, 0.4, -5.6], [x, 5.4, -5.6], [x, 5.9, -5.0], [x, 5.4, -4.4]], 0.16, 'steelK', p0); }
   const jets = []; for (let i = 0; i < 4; i++) { const m = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.26, 2.7, 7), new THREE.MeshBasicMaterial({color: '#dff6ff', transparent: true, opacity: 0.75, depthWrite: false})); m.position.set(66 + i * 3, 4.1, -4.1); m.rotation.x = -0.18; m.renderOrder = 3; P0.add(m); jets.push(m); }
-  const FL = 10, floaters = inst(H5, bm, FL, P0); for (let i = 0; i < FL; i++) floaters.setColorAt(i, ripeC(0.03 + 0.08 * hash3(i, 1, 1), cc));
+  const FL = 6, floaters = inst(H5, bm, FL, P0); for (let i = 0; i < FL; i++) floaters.setColorAt(i, ripeC(0.03 + 0.08 * hash3(i, 1, 1), cc));
   const sap = []; for (let i = 0; i < 6; i++) { const m = new THREE.Mesh(new THREE.CircleGeometry(1, 14).rotateX(-Math.PI / 2), new THREE.MeshBasicMaterial({color: '#fffdf0', transparent: true, opacity: 0.6, depthWrite: false})); m.renderOrder = 4; m.userData.noLine = true; P0.add(m); sap.push(m); }
-  const drops = [0, 1, 2].map(() => add(new THREE.IcosahedronGeometry(0.11, 1), 'white', 0, 0, 0, {...p0, cast: false}));
+  const drops = [0, 1, 2].map(() => add(new THREE.IcosahedronGeometry(0.18, 1), 'white', 0, 0, 0, {...p0, cast: false}));
   box(5.2, 0.24, 2.6, 'belt', 77.6, 3.6, 0, {...p0, rot: [0, 0, 0.4]}); box(5.4, 0.24, 2.6, 'belt', 82, 4.25, 0, {...p0}); for (const x of [79.6, 84]) box(0.3, 4.1, 2.2, 'steelK', x, 2.1, 0, {...p0});
   // открытая коробка
   const boxG = (parent, x, y, z) => { const g = new THREE.Group(); g.position.set(x, y, z); parent.add(g); const q = {parent: g, r: 0.03}; box(4.0, 0.12, 3.2, 'cartonD', 0, 0, 0, q); for (const s of [-1, 1]) { box(4.0, 1.7, 0.12, 'carton', 0, 0.85, s * 1.55, q); box(0.12, 1.7, 3.0, 'carton', s * 1.95, 0.85, 0, q); } box(4.04, 0.34, 0.05, 'leafB2', 0, 0.62, 1.64, q); return g; };
@@ -219,7 +219,7 @@ export function build(scene, sky) {
       const X62 = CUM[1] , bx = s < X62 ? s - 60 : 62 + 3 * (1 - Math.exp(-(s - X62) / 3));
       train.forEach(({g, n}) => { const x = bx + n * 5.2, o = x - 66, a = Math.min(Math.PI / 2, Math.max(0, o / 3)), zz = o > 0 ? -3 * (1 - Math.cos(a)) - Math.max(0, o - 3 * Math.PI / 2) : 0; g.position.set(o > 0 ? 66 + 3 * Math.sin(a) : x, CY + 0.05, zz); g.visible = zz > -14.4; g.rotation.z = 0.05 * Math.sin(t * 2.1 + n * 0.9 * (n ? 1 : 0)); }); bars.forEach((m, i) => { m.position.x = bx + (i - 2.5) * 5.2; m.visible = m.position.x < 63.6; });
       for (let i = 0; i < wp.count; i++) { const x = w0[i * 3], z = w0[i * 3 + 2]; wp.setY(i, 0.09 * Math.sin(x * 1.3 + t * 2.6) + 0.07 * Math.cos(z * 1.9 - t * 2.1 + x)); } wp.needsUpdate = true; wat.geometry.computeVertexNormals();
-      for (let i = 0; i < FL; i++) { const lane = [-3.4, -2.2, 1.9, -1.4 - 1.6][i % 4], x = 65.4 + ((i * 10.2 / FL + hash3(i, 3, 3) * 0.8 + t * 0.55) % 10.2), e = Math.min(1, (x - 65.4) / 1.2, (75.6 - x) / 1.2); put(floaters, i, x, 2.55 + 0.05 * Math.sin(t * 2 + i), lane, 0, i * 1.7 + 0.2 * Math.sin(t * 0.6 + i), 0.08 * Math.sin(t * 1.7 + i), Math.max(0.001, 0.92 * e)); } floaters.instanceMatrix.needsUpdate = true;
+      for (let i = 0; i < FL; i++) { const lane = [-3.2, 2.45, -2.9][i % 3], x = 65.4 + ((i * 10.2 / FL + hash3(i, 3, 3) * 0.8 + t * 0.55) % 10.2), e = Math.min(1, (x - 65.4) / 1.2, (75.6 - x) / 1.2); put(floaters, i, x, 2.55 + 0.05 * Math.sin(t * 2 + i), lane, 0, i * 1.7 + 0.2 * Math.sin(t * 0.6 + i), 0.08 * Math.sin(t * 1.7 + i), Math.max(0.001, (i % 3 === 1 ? 0.72 : 0.95) * e)); } floaters.instanceMatrix.needsUpdate = true;
       sap.forEach((m, i) => { const u = B[0] - 66 - i * 1.4; m.position.set(66 + i * 1.4 - 0.2, 2.86 + i * 0.006, 0.5 * Math.sin(i * 2.3)); const k = Math.max(0, u); m.scale.setScalar(0.01 + 0.35 * Math.min(4, k)); m.material.opacity = u > 0 ? 0.62 * Math.exp(-k * 0.28) * Math.min(1, k * 3) : 0; m.visible = m.material.opacity > 0.01; });
       drops.forEach((m, i) => { const u = (t * 1.1 + i / 3) % 1, k = sm((B[0] - 50) / 2) * on; m.position.set(B[0] + 0.05, B[1] - 1.25 - 4.2 * u * u, B[2] + 0.12); m.scale.set(k, 1.5 * k, k).multiplyScalar(Math.max(0.001, Math.min(1, u * 6))); m.visible = k > 0.02; });
       jets.forEach((m, i) => { m.scale.x = m.scale.z = 1 + 0.1 * Math.sin(t * 9 + i); });
