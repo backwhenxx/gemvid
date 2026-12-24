@@ -1,0 +1,2268 @@
+{
+ "fps": 30,
+ "durationInFrames": 2045,
+ "base": "ep/solpesh",
+ "voice": "voice.mp3",
+ "words": [
+  {
+   "text": "Эту",
+   "start": 0,
+   "end": 0.36
+  },
+  {
+   "text": "пещеру",
+   "start": 0.36,
+   "end": 0.92
+  },
+  {
+   "text": "вымыли",
+   "start": 0.92,
+   "end": 1.36
+  },
+  {
+   "text": "водой",
+   "start": 1.36,
+   "end": 1.84
+  },
+  {
+   "text": "—",
+   "start": 1.84,
+   "end": 1.84
+  },
+  {
+   "text": "и",
+   "start": 1.84,
+   "end": 2.34
+  },
+  {
+   "text": "залили",
+   "start": 2.34,
+   "end": 2.82
+  },
+  {
+   "text": "в",
+   "start": 2.82,
+   "end": 2.92
+  },
+  {
+   "text": "неё",
+   "start": 2.92,
+   "end": 3.18
+  },
+  {
+   "text": "нефть.",
+   "start": 3.18,
+   "end": 3.94
+  },
+  {
+   "text": "Её",
+   "start": 4.06,
+   "end": 4.22
+  },
+  {
+   "text": "высота",
+   "start": 4.22,
+   "end": 4.78
+  },
+  {
+   "text": "—",
+   "start": 4.78,
+   "end": 5.166666666666667
+  },
+  {
+   "text": "семьсот",
+   "start": 5.166666666666667,
+   "end": 5.553333333333334
+  },
+  {
+   "text": "шестьдесят",
+   "start": 5.553333333333334,
+   "end": 5.94
+  },
+  {
+   "text": "метров:",
+   "start": 5.94,
+   "end": 6.68
+  },
+  {
+   "text": "две",
+   "start": 6.94,
+   "end": 7.18
+  },
+  {
+   "text": "Эйфелевы",
+   "start": 7.18,
+   "end": 7.78
+  },
+  {
+   "text": "башни",
+   "start": 7.78,
+   "end": 8.2
+  },
+  {
+   "text": "и",
+   "start": 8.2,
+   "end": 8.54
+  },
+  {
+   "text": "ещё",
+   "start": 8.54,
+   "end": 8.9
+  },
+  {
+   "text": "сотня",
+   "start": 8.9,
+   "end": 9.32
+  },
+  {
+   "text": "метров",
+   "start": 9.32,
+   "end": 9.7
+  },
+  {
+   "text": "сверху.",
+   "start": 9.7,
+   "end": 10.44
+  },
+  {
+   "text": "Таких",
+   "start": 10.56,
+   "end": 10.88
+  },
+  {
+   "text": "пещер",
+   "start": 10.88,
+   "end": 11.24
+  },
+  {
+   "text": "в",
+   "start": 11.24,
+   "end": 11.38
+  },
+  {
+   "text": "Америке",
+   "start": 11.38,
+   "end": 11.96
+  },
+  {
+   "text": "—",
+   "start": 11.96,
+   "end": 12.530000000000001
+  },
+  {
+   "text": "шестьдесят.",
+   "start": 12.530000000000001,
+   "end": 13.1
+  },
+  {
+   "text": "Лопатой",
+   "start": 13.1,
+   "end": 13.7
+  },
+  {
+   "text": "их",
+   "start": 13.7,
+   "end": 13.88
+  },
+  {
+   "text": "не",
+   "start": 13.88,
+   "end": 14.1
+  },
+  {
+   "text": "копали.",
+   "start": 14.1,
+   "end": 14.58
+  },
+  {
+   "text": "В",
+   "start": 14.86,
+   "end": 15
+  },
+  {
+   "text": "толщу",
+   "start": 15,
+   "end": 15.44
+  },
+  {
+   "text": "соли",
+   "start": 15.44,
+   "end": 15.72
+  },
+  {
+   "text": "пробурили",
+   "start": 15.72,
+   "end": 16.26
+  },
+  {
+   "text": "узкую",
+   "start": 16.26,
+   "end": 16.68
+  },
+  {
+   "text": "скважину",
+   "start": 16.68,
+   "end": 17.28
+  },
+  {
+   "text": "и",
+   "start": 17.28,
+   "end": 17.52
+  },
+  {
+   "text": "пустили",
+   "start": 17.52,
+   "end": 18.1
+  },
+  {
+   "text": "пресную",
+   "start": 18.1,
+   "end": 18.64
+  },
+  {
+   "text": "воду.",
+   "start": 18.64,
+   "end": 19.1
+  },
+  {
+   "text": "Соль",
+   "start": 19.36,
+   "end": 19.6
+  },
+  {
+   "text": "растворилась,",
+   "start": 19.6,
+   "end": 20.26
+  },
+  {
+   "text": "как",
+   "start": 20.26,
+   "end": 20.58
+  },
+  {
+   "text": "сахар",
+   "start": 20.58,
+   "end": 21.02
+  },
+  {
+   "text": "в",
+   "start": 21.02,
+   "end": 21.14
+  },
+  {
+   "text": "чае,",
+   "start": 21.14,
+   "end": 21.5
+  },
+  {
+   "text": "а",
+   "start": 21.68,
+   "end": 21.8
+  },
+  {
+   "text": "рассол",
+   "start": 21.8,
+   "end": 22.26
+  },
+  {
+   "text": "откачали",
+   "start": 22.26,
+   "end": 22.9
+  },
+  {
+   "text": "наверх.",
+   "start": 22.9,
+   "end": 23.56
+  },
+  {
+   "text": "Семь",
+   "start": 23.76,
+   "end": 24.1
+  },
+  {
+   "text": "бочек",
+   "start": 24.1,
+   "end": 24.48
+  },
+  {
+   "text": "воды",
+   "start": 24.48,
+   "end": 24.82
+  },
+  {
+   "text": "—",
+   "start": 24.82,
+   "end": 25.14
+  },
+  {
+   "text": "одна",
+   "start": 25.14,
+   "end": 25.48
+  },
+  {
+   "text": "бочка",
+   "start": 25.48,
+   "end": 25.9
+  },
+  {
+   "text": "места.",
+   "start": 25.9,
+   "end": 26.32
+  },
+  {
+   "text": "Но",
+   "start": 26.78,
+   "end": 27.16
+  },
+  {
+   "text": "почему",
+   "start": 27.16,
+   "end": 27.76
+  },
+  {
+   "text": "нефть",
+   "start": 27.76,
+   "end": 28.16
+  },
+  {
+   "text": "не",
+   "start": 28.16,
+   "end": 28.3
+  },
+  {
+   "text": "утекает",
+   "start": 28.3,
+   "end": 28.76
+  },
+  {
+   "text": "в",
+   "start": 28.76,
+   "end": 28.94
+  },
+  {
+   "text": "землю?",
+   "start": 28.94,
+   "end": 29.26
+  },
+  {
+   "text": "Соль",
+   "start": 29.26,
+   "end": 29.98
+  },
+  {
+   "text": "её",
+   "start": 29.98,
+   "end": 30.22
+  },
+  {
+   "text": "не",
+   "start": 30.22,
+   "end": 30.46
+  },
+  {
+   "text": "пропускает.",
+   "start": 30.46,
+   "end": 31.2
+  },
+  {
+   "text": "А",
+   "start": 31.36,
+   "end": 31.44
+  },
+  {
+   "text": "под",
+   "start": 31.44,
+   "end": 31.68
+  },
+  {
+   "text": "таким",
+   "start": 31.68,
+   "end": 31.96
+  },
+  {
+   "text": "давлением",
+   "start": 31.96,
+   "end": 32.64
+  },
+  {
+   "text": "она",
+   "start": 32.64,
+   "end": 32.9
+  },
+  {
+   "text": "ещё",
+   "start": 32.9,
+   "end": 33.22
+  },
+  {
+   "text": "и",
+   "start": 33.22,
+   "end": 33.42
+  },
+  {
+   "text": "течёт",
+   "start": 33.42,
+   "end": 34.04
+  },
+  {
+   "text": "—",
+   "start": 34.04,
+   "end": 34.34
+  },
+  {
+   "text": "медленно,",
+   "start": 34.34,
+   "end": 34.94
+  },
+  {
+   "text": "как",
+   "start": 34.98,
+   "end": 35.2
+  },
+  {
+   "text": "пластилин.",
+   "start": 35.2,
+   "end": 35.86
+  },
+  {
+   "text": "Появилась",
+   "start": 36.14,
+   "end": 36.62
+  },
+  {
+   "text": "трещина",
+   "start": 36.62,
+   "end": 37.22
+  },
+  {
+   "text": "—",
+   "start": 37.22,
+   "end": 37.48
+  },
+  {
+   "text": "соль",
+   "start": 37.48,
+   "end": 37.76
+  },
+  {
+   "text": "сама",
+   "start": 37.76,
+   "end": 38.16
+  },
+  {
+   "text": "её",
+   "start": 38.16,
+   "end": 38.44
+  },
+  {
+   "text": "затянет.",
+   "start": 38.44,
+   "end": 39.22
+  },
+  {
+   "text": "Теперь",
+   "start": 39.34,
+   "end": 39.72
+  },
+  {
+   "text": "загадка:",
+   "start": 39.72,
+   "end": 40.46
+  },
+  {
+   "text": "как",
+   "start": 40.56,
+   "end": 40.84
+  },
+  {
+   "text": "поднять",
+   "start": 40.84,
+   "end": 41.36
+  },
+  {
+   "text": "эту",
+   "start": 41.36,
+   "end": 41.58
+  },
+  {
+   "text": "нефть?",
+   "start": 41.58,
+   "end": 41.96
+  },
+  {
+   "text": "Её",
+   "start": 42.36,
+   "end": 42.74
+  },
+  {
+   "text": "выталкивают",
+   "start": 42.74,
+   "end": 43.56
+  },
+  {
+   "text": "водой.",
+   "start": 43.56,
+   "end": 44.04
+  },
+  {
+   "text": "Воду",
+   "start": 44.44,
+   "end": 44.66
+  },
+  {
+   "text": "льют",
+   "start": 44.66,
+   "end": 44.94
+  },
+  {
+   "text": "на",
+   "start": 44.94,
+   "end": 45.3
+  },
+  {
+   "text": "самое",
+   "start": 45.3,
+   "end": 45.56
+  },
+  {
+   "text": "дно.",
+   "start": 45.56,
+   "end": 46.02
+  },
+  {
+   "text": "Нефть",
+   "start": 46.26,
+   "end": 46.56
+  },
+  {
+   "text": "легче",
+   "start": 46.56,
+   "end": 47.04
+  },
+  {
+   "text": "—",
+   "start": 47.04,
+   "end": 47.24
+  },
+  {
+   "text": "и",
+   "start": 47.24,
+   "end": 47.48
+  },
+  {
+   "text": "сама",
+   "start": 47.48,
+   "end": 47.7
+  },
+  {
+   "text": "идёт",
+   "start": 47.7,
+   "end": 48.12
+  },
+  {
+   "text": "вверх",
+   "start": 48.12,
+   "end": 48.44
+  },
+  {
+   "text": "по",
+   "start": 48.44,
+   "end": 48.6
+  },
+  {
+   "text": "трубе.",
+   "start": 48.6,
+   "end": 48.96
+  },
+  {
+   "text": "Но",
+   "start": 49.26,
+   "end": 49.54
+  },
+  {
+   "text": "вода",
+   "start": 49.54,
+   "end": 50.04
+  },
+  {
+   "text": "снова",
+   "start": 50.04,
+   "end": 50.46
+  },
+  {
+   "text": "ест",
+   "start": 50.46,
+   "end": 50.84
+  },
+  {
+   "text": "соль.",
+   "start": 50.84,
+   "end": 51.24
+  },
+  {
+   "text": "Опустошили",
+   "start": 51.58,
+   "end": 52.2
+  },
+  {
+   "text": "пещеру",
+   "start": 52.2,
+   "end": 52.78
+  },
+  {
+   "text": "один",
+   "start": 52.78,
+   "end": 53.12
+  },
+  {
+   "text": "раз",
+   "start": 53.12,
+   "end": 53.46
+  },
+  {
+   "text": "—",
+   "start": 53.46,
+   "end": 53.56
+  },
+  {
+   "text": "и",
+   "start": 53.56,
+   "end": 53.72
+  },
+  {
+   "text": "она",
+   "start": 53.72,
+   "end": 53.96
+  },
+  {
+   "text": "стала",
+   "start": 53.96,
+   "end": 54.24
+  },
+  {
+   "text": "больше",
+   "start": 54.24,
+   "end": 54.76
+  },
+  {
+   "text": "на",
+   "start": 54.76,
+   "end": 54.98
+  },
+  {
+   "text": "пятнадцать",
+   "start": 54.98,
+   "end": 55.54
+  },
+  {
+   "text": "процентов.",
+   "start": 55.54,
+   "end": 56.24
+  },
+  {
+   "text": "Зато",
+   "start": 56.24,
+   "end": 56.86
+  },
+  {
+   "text": "хранить",
+   "start": 56.86,
+   "end": 57.32
+  },
+  {
+   "text": "так",
+   "start": 57.32,
+   "end": 57.52
+  },
+  {
+   "text": "до",
+   "start": 57.52,
+   "end": 57.74
+  },
+  {
+   "text": "десяти",
+   "start": 57.74,
+   "end": 58.08
+  },
+  {
+   "text": "раз",
+   "start": 58.08,
+   "end": 58.4
+  },
+  {
+   "text": "дешевле,",
+   "start": 58.4,
+   "end": 59.02
+  },
+  {
+   "text": "чем",
+   "start": 59.08,
+   "end": 59.22
+  },
+  {
+   "text": "в",
+   "start": 59.22,
+   "end": 59.4
+  },
+  {
+   "text": "стальных",
+   "start": 59.4,
+   "end": 59.8
+  },
+  {
+   "text": "баках.",
+   "start": 59.8,
+   "end": 60.3
+  },
+  {
+   "text": "А",
+   "start": 60.66,
+   "end": 60.82
+  },
+  {
+   "text": "вы",
+   "start": 60.82,
+   "end": 60.98
+  },
+  {
+   "text": "бы",
+   "start": 60.98,
+   "end": 61.26
+  },
+  {
+   "text": "построили",
+   "start": 61.26,
+   "end": 61.78
+  },
+  {
+   "text": "дом",
+   "start": 61.78,
+   "end": 62.02
+  },
+  {
+   "text": "над",
+   "start": 62.02,
+   "end": 62.26
+  },
+  {
+   "text": "такой",
+   "start": 62.26,
+   "end": 62.5
+  },
+  {
+   "text": "пещерой?",
+   "start": 62.5,
+   "end": 63.1
+  },
+  {
+   "text": "Подпишись.",
+   "start": 63.4,
+   "end": 64.04
+  },
+  {
+   "text": "А",
+   "start": 64.4,
+   "end": 64.52
+  },
+  {
+   "text": "потом",
+   "start": 64.52,
+   "end": 64.9
+  },
+  {
+   "text": "посмотри",
+   "start": 64.9,
+   "end": 65.56
+  },
+  {
+   "text": "вниз",
+   "start": 65.56,
+   "end": 65.92
+  },
+  {
+   "text": "ещё",
+   "start": 65.92,
+   "end": 66.48
+  },
+  {
+   "text": "раз.",
+   "start": 66.48,
+   "end": 66.76
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fs",
+   "start": 0,
+   "end": 3.9799999999999995,
+   "say": "Эту пещеру вымыли водой — и залили в неё нефть.",
+   "props": {
+    "grow": [
+     0.3,
+     1,
+     0,
+     0.42
+    ],
+    "ex": 0,
+    "lev": {
+     "k": [
+      1,
+      1,
+      0.04
+     ],
+     "at": [
+      0,
+      0.5,
+      0.95
+     ]
+    },
+    "drill": 1,
+    "der": 0,
+    "inj": 1,
+    "up": 0,
+    "upc": 1,
+    "dis": [
+     1,
+     0,
+     0.35,
+     0.6
+    ],
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "h1",
+     "h2"
+    ],
+    "banner": "вымыли водой,\nзалили нефтью",
+    "bannerAt": 0,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "sfx": [
+     {
+      "file": "solpesh_water",
+      "at": 0,
+      "volume": 0.3
+     }
+    ],
+    "cont": false,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 3.9799999999999995,
+   "end": 6.86,
+   "say": "Её высота — семьсот шестьдесят метров:",
+   "props": {
+    "grow": 1,
+    "ex": 0,
+    "lev": 0.04,
+    "drill": 1,
+    "der": 0,
+    "inj": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": 0,
+    "ruler": [
+     0,
+     1,
+     0.1,
+     0.7
+    ],
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "h2",
+     "tow"
+    ],
+    "banner": "760 метров",
+    "bannerAt": 0.35,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 6.86,
+   "end": 10.48,
+   "say": "две Эйфелевы башни и ещё сотня метров сверху.",
+   "props": {
+    "grow": 1,
+    "ex": 0,
+    "lev": 0.04,
+    "drill": 1,
+    "der": 0,
+    "inj": 0,
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": [
+     0,
+     2,
+     0.02,
+     0.72
+    ],
+    "ruler": 1,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "tow",
+     "tow"
+    ],
+    "tags": [
+     {
+      "s": "330 м",
+      "t": "tow1",
+      "dx": 60,
+      "dy": 40,
+      "at": 0.3,
+      "end": 1
+     },
+     {
+      "s": "ещё 330 м",
+      "t": "tow2",
+      "dx": 60,
+      "dy": -40,
+      "at": 0.62,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "solpesh_clank",
+      "at": 0.25,
+      "volume": 0.25
+     },
+     {
+      "file": "solpesh_clank",
+      "at": 0.65,
+      "volume": 0.25
+     }
+    ],
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 10.48,
+   "end": 13.02,
+   "say": "Таких пещер в Америке — шестьдесят.",
+   "props": {
+    "grow": 1,
+    "ex": 0,
+    "lev": 0.04,
+    "drill": 1,
+    "der": 0,
+    "inj": 0,
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": [
+     2,
+     0,
+     0,
+     0.4
+    ],
+    "ruler": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "tow",
+     "wide"
+    ],
+    "banner": "60 пещер в соли",
+    "bannerAt": 0.45,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 13.02,
+   "end": 14.78,
+   "say": "Лопатой их не копали.",
+   "props": {
+    "grow": 0,
+    "ex": 0,
+    "lev": 1,
+    "drill": [
+     0,
+     0.02
+    ],
+    "der": 1,
+    "inj": 0,
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "station",
+     "station"
+    ],
+    "sfx": [
+     {
+      "file": "solpesh_drill",
+      "at": 0,
+      "volume": 0.25
+     }
+    ],
+    "cont": false,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 14.78,
+   "end": 17.200000000000003,
+   "say": "В толщу соли пробурили узкую скважину",
+   "props": {
+    "grow": 0,
+    "ex": 0,
+    "lev": 1,
+    "drill": [
+     0.02,
+     0.5
+    ],
+    "der": 1,
+    "inj": 0,
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "station",
+     "drillD"
+    ],
+    "tags": [
+     {
+      "s": "соль",
+      "t": "saltD",
+      "dx": 150,
+      "dy": 120,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "solpesh_drill",
+      "at": 0,
+      "volume": 0.28
+     }
+    ],
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 17.200000000000003,
+   "end": 19.28,
+   "say": "и пустили пресную воду.",
+   "props": {
+    "grow": 0,
+    "ex": 0,
+    "lev": 1,
+    "drill": [
+     0.5,
+     1,
+     0,
+     0.6
+    ],
+    "der": [
+     1,
+     0,
+     0.5,
+     0.8
+    ],
+    "inj": [
+     0,
+     1,
+     0.6,
+     0.95
+    ],
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "drillD",
+     "bore"
+    ],
+    "tags": [
+     {
+      "s": "пресная вода",
+      "t": "bore",
+      "dx": 170,
+      "dy": -160,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "solpesh_water",
+      "at": 0.55,
+      "volume": 0.25
+     }
+    ],
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 19.28,
+   "end": 21.6,
+   "say": "Соль растворилась, как сахар в чае,",
+   "props": {
+    "grow": [
+     0,
+     0.85
+    ],
+    "ex": 0,
+    "lev": 1,
+    "drill": 1,
+    "der": 0,
+    "inj": 1,
+    "up": [
+     0,
+     1,
+     0.3,
+     0.7
+    ],
+    "upc": 0,
+    "dis": [
+     0,
+     1,
+     0,
+     0.25
+    ],
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "bore",
+     "grown"
+    ],
+    "sfx": [
+     {
+      "file": "solpesh_water",
+      "at": 0,
+      "volume": 0.28
+     }
+    ],
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 21.6,
+   "end": 23.680000000000003,
+   "say": "а рассол откачали наверх.",
+   "props": {
+    "grow": [
+     0.85,
+     1
+    ],
+    "ex": 0,
+    "lev": 1,
+    "drill": 1,
+    "der": 0,
+    "inj": 1,
+    "up": 1,
+    "upc": 0,
+    "dis": [
+     1,
+     0
+    ],
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "grown",
+     "up1"
+    ],
+    "tags": [
+     {
+      "s": "рассол",
+      "t": "brine",
+      "dx": 200,
+      "dy": -60,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 23.680000000000003,
+   "end": 26.700000000000003,
+   "say": "Семь бочек воды — одна бочка места.",
+   "props": {
+    "grow": 1,
+    "ex": 0,
+    "lev": 1,
+    "drill": 1,
+    "der": 0,
+    "inj": 1,
+    "up": 1,
+    "upc": 0,
+    "dis": 0,
+    "tow": 0,
+    "ruler": 0,
+    "br": [
+     0,
+     8,
+     0.12,
+     0.8
+    ],
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "up1",
+     "barrels"
+    ],
+    "banner": "7 : 1",
+    "bannerAt": 0.55,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "sfx": [
+     {
+      "file": "solpesh_clank",
+      "at": 0.2,
+      "volume": 0.22
+     },
+     {
+      "file": "solpesh_clank",
+      "at": 0.35,
+      "volume": 0.22
+     },
+     {
+      "file": "solpesh_clank",
+      "at": 0.5,
+      "volume": 0.22
+     },
+     {
+      "file": "solpesh_clank",
+      "at": 0.78,
+      "volume": 0.22
+     }
+    ],
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 26.700000000000003,
+   "end": 29.180000000000003,
+   "say": "Но почему нефть не утекает в землю?",
+   "props": {
+    "grow": 1,
+    "ex": 0,
+    "lev": 0.04,
+    "drill": 1,
+    "der": 0,
+    "inj": 0,
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 1,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "orbit": "mid",
+    "cont": false,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 29.180000000000003,
+   "end": 31.28,
+   "say": "Соль её не пропускает.",
+   "props": {
+    "grow": 1,
+    "ex": 0,
+    "lev": 0.04,
+    "drill": 1,
+    "der": 0,
+    "inj": 0,
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 1,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "midE",
+     "wall"
+    ],
+    "tags": [
+     {
+      "s": "соль",
+      "t": "salt",
+      "dx": 20,
+      "dy": -200,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 31.28,
+   "end": 36.06,
+   "say": "А под таким давлением она ещё и течёт — медленно, как пластилин.",
+   "props": {
+    "grow": 1,
+    "ex": 0,
+    "lev": 0.04,
+    "drill": 1,
+    "der": 0,
+    "inj": 0,
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "sq": [
+     0,
+     1,
+     0.1,
+     0.35
+    ],
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "wall",
+     "sq"
+    ],
+    "banner": "соль течёт",
+    "bannerAt": 0.3,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 36.06,
+   "end": 39.260000000000005,
+   "say": "Появилась трещина — соль сама её затянет.",
+   "props": {
+    "grow": 1,
+    "ex": 0,
+    "lev": 0.04,
+    "drill": 1,
+    "der": 0,
+    "inj": 0,
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "crack": {
+     "k": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "at": [
+      0.1,
+      0.34,
+      0.5,
+      0.92
+     ]
+    },
+    "press": [
+     0,
+     1,
+     0.46,
+     0.92
+    ],
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "sq",
+     "crack"
+    ],
+    "tags": [
+     {
+      "s": "трещина",
+      "t": "crack",
+      "dx": 60,
+      "dy": -230,
+      "at": 0.28,
+      "end": 0.6
+     }
+    ],
+    "sfx": [
+     {
+      "file": "solpesh_crack",
+      "at": 0.14,
+      "volume": 0.4
+     }
+    ],
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 39.260000000000005,
+   "end": 42.28,
+   "say": "Теперь загадка: как поднять эту нефть?",
+   "props": {
+    "grow": 1,
+    "ex": 0,
+    "lev": 0.04,
+    "drill": 1,
+    "der": 0,
+    "inj": 0,
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "crack",
+     "puzzle"
+    ],
+    "banner": "как поднять нефть?",
+    "bannerAt": 0.35,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 42.28,
+   "end": 44.36,
+   "say": "Её выталкивают водой.",
+   "props": {
+    "grow": 1,
+    "ex": 0,
+    "lev": 0.04,
+    "drill": 1,
+    "der": 0,
+    "inj": [
+     0,
+     1,
+     0,
+     0.8
+    ],
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "puzzle",
+     "low"
+    ],
+    "sfx": [
+     {
+      "file": "solpesh_water",
+      "at": 0.2,
+      "volume": 0.28
+     }
+    ],
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 44.36,
+   "end": 46.18,
+   "say": "Воду льют на самое дно.",
+   "props": {
+    "grow": 1,
+    "ex": 0,
+    "lev": [
+     0.04,
+     0.2
+    ],
+    "drill": 1,
+    "der": 0,
+    "inj": 1,
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "low",
+     "low"
+    ],
+    "tags": [
+     {
+      "s": "вода",
+      "t": "water",
+      "dx": 210,
+      "dy": 60,
+      "at": 0.3,
+      "end": 1
+     },
+     {
+      "s": "нефть",
+      "t": "oilLow",
+      "dx": -190,
+      "dy": -150,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "solpesh_water",
+      "at": 0,
+      "volume": 0.28
+     }
+    ],
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 46.18,
+   "end": 49.18,
+   "say": "Нефть легче — и сама идёт вверх по трубе.",
+   "props": {
+    "grow": 1,
+    "ex": 0,
+    "lev": [
+     0.2,
+     0.72
+    ],
+    "drill": 1,
+    "der": 0,
+    "inj": 1,
+    "up": [
+     0,
+     1,
+     0.2,
+     0.55
+    ],
+    "upc": 1,
+    "dis": 0,
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "low",
+     "rise"
+    ],
+    "tags": [
+     {
+      "s": "нефть",
+      "t": "brine",
+      "dx": 220,
+      "dy": -90,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 49.18,
+   "end": 51.5,
+   "say": "Но вода снова ест соль.",
+   "props": {
+    "grow": 1,
+    "ex": [
+     0,
+     0.15,
+     0.5,
+     1
+    ],
+    "lev": [
+     0.72,
+     0.95
+    ],
+    "drill": 1,
+    "der": 0,
+    "inj": 1,
+    "up": 1,
+    "upc": 1,
+    "dis": [
+     0,
+     1,
+     0.1,
+     0.5
+    ],
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "rise",
+     "h2"
+    ],
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 51.5,
+   "end": 56.160000000000004,
+   "say": "Опустошили пещеру один раз — и она стала больше на пятнадцать процентов.",
+   "props": {
+    "grow": 1,
+    "ex": [
+     0.15,
+     1,
+     0.35,
+     0.85
+    ],
+    "lev": [
+     0.95,
+     1,
+     0,
+     0.3
+    ],
+    "drill": 1,
+    "der": 0,
+    "inj": 1,
+    "up": [
+     1,
+     0,
+     0.2,
+     0.4
+    ],
+    "upc": 1,
+    "dis": [
+     1,
+     0,
+     0.6,
+     0.95
+    ],
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": [
+     0,
+     1,
+     0.02,
+     0.35
+    ],
+    "coin": 0,
+    "hs": 0,
+    "cam": [
+     "h2",
+     "grown"
+    ],
+    "tags": [
+     {
+      "s": "прежняя стенка",
+      "t": "old",
+      "dx": 170,
+      "dy": -240,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "banner": "+15 % за один раз",
+    "bannerAt": 0.6,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 56.160000000000004,
+   "end": 60.58,
+   "say": "Зато хранить так до десяти раз дешевле, чем в стальных баках.",
+   "props": {
+    "grow": 1,
+    "ex": 1,
+    "lev": 0.04,
+    "drill": 1,
+    "der": 0,
+    "inj": 0,
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": [
+     0,
+     1,
+     0.12,
+     0.62
+    ],
+    "hs": 0,
+    "cam": [
+     "tanks",
+     "tanks2"
+    ],
+    "tags": [
+     {
+      "s": "пещера",
+      "t": "coinW",
+      "dx": 0,
+      "dy": -190,
+      "at": 0.12,
+      "end": 1
+     },
+     {
+      "s": "стальные баки",
+      "t": "tank",
+      "dx": -60,
+      "dy": -260,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "banner": "до 10 раз дешевле",
+    "bannerAt": 0.35,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "sfx": [
+     {
+      "file": "solpesh_coin",
+      "at": 0.12,
+      "volume": 0.2
+     },
+     {
+      "file": "solpesh_coin",
+      "at": 0.22,
+      "volume": 0.2
+     },
+     {
+      "file": "solpesh_coin",
+      "at": 0.32,
+      "volume": 0.2
+     },
+     {
+      "file": "solpesh_coin",
+      "at": 0.42000000000000004,
+      "volume": 0.2
+     },
+     {
+      "file": "solpesh_coin",
+      "at": 0.52,
+      "volume": 0.2
+     }
+    ],
+    "cont": false,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 60.58,
+   "end": 63.32,
+   "say": "А вы бы построили дом над такой пещерой?",
+   "props": {
+    "grow": 1,
+    "ex": 1,
+    "lev": 0.04,
+    "drill": 1,
+    "der": 0,
+    "inj": 0,
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": [
+     0,
+     1,
+     0.25,
+     0.5
+    ],
+    "orbit": "fin",
+    "banner": "дом над пещерой?",
+    "bannerAt": 0.35,
+    "bannerEnd": 1,
+    "bannerY": 1400,
+    "cont": false,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 63.32,
+   "end": 68.16,
+   "say": "Подпишись. А потом посмотри вниз ещё раз.",
+   "props": {
+    "grow": 1,
+    "ex": 1,
+    "lev": [
+     0.04,
+     1,
+     0.35,
+     1
+    ],
+    "drill": 1,
+    "der": 0,
+    "inj": 1,
+    "up": 0,
+    "upc": 1,
+    "dis": 0,
+    "tow": 0,
+    "ruler": 0,
+    "br": 0,
+    "leak": 0,
+    "sq": 0,
+    "crack": 0,
+    "press": 0,
+    "old": 0,
+    "coin": 0,
+    "hs": 1,
+    "cam": [
+     "finE",
+     "h1"
+    ],
+    "cont": true,
+    "world": "solpesh",
+    "tod": "day",
+    "post": {
+     "bloom": 0.2
+    },
+    "events": {}
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/solpesh_clank.wav",
+   "at": 7.765000000000001,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/solpesh_clank.wav",
+   "at": 9.213000000000001,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 12.87,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/solpesh_drill.wav",
+   "at": 13.02,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/solpesh_drill.wav",
+   "at": 14.78,
+   "volume": 0.28
+  },
+  {
+   "file": "sfx/solpesh_water.wav",
+   "at": 18.344,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/solpesh_water.wav",
+   "at": 19.28,
+   "volume": 0.28
+  },
+  {
+   "file": "sfx/solpesh_clank.wav",
+   "at": 24.284000000000002,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/solpesh_clank.wav",
+   "at": 24.737000000000002,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/solpesh_clank.wav",
+   "at": 25.190000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/solpesh_clank.wav",
+   "at": 26.035600000000002,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 26.720000000000002,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 26.550000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/solpesh_crack.wav",
+   "at": 36.508,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/solpesh_water.wav",
+   "at": 42.696,
+   "volume": 0.28
+  },
+  {
+   "file": "sfx/solpesh_water.wav",
+   "at": 44.36,
+   "volume": 0.28
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 56.010000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/solpesh_coin.wav",
+   "at": 56.690400000000004,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/solpesh_coin.wav",
+   "at": 57.132400000000004,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/solpesh_coin.wav",
+   "at": 57.574400000000004,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/solpesh_coin.wav",
+   "at": 58.016400000000004,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/solpesh_coin.wav",
+   "at": 58.4584,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 60.6,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 60.43,
+   "volume": 0.22
+  }
+ ],
+ "music": null,
+ "accent": "#FF3D8B",
+ "keys": [],
+ "palette": null,
+ "ambience": [],
+ "captionStyle": "word",
+ "wide": false,
+ "brand": true
+}
