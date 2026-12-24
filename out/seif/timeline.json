@@ -1729,7 +1729,7 @@
     "cont": true,
     "cam": [
      "dial",
-     "dial"
+     "dial2"
     ],
     "sfx": [
      {
@@ -1781,7 +1781,7 @@
     },
     "cont": true,
     "cam": [
-     "dial",
+     "dial2",
      "backB"
     ],
     "sfx": [
