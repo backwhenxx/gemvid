@@ -179,11 +179,12 @@ import * as chemodan from './worlds/chemodan';
 import * as solpesh from './worlds/solpesh';
 import * as zagib from './worlds/zagib';
 import * as seif from './worlds/seif';
+import * as banan from './worlds/banan';
 
 const {fontFamily: ROUND} = loadFont('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: SERIF} = loadSerif('italic', {weights: ['400'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: HOOK} = loadHook('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
-const WORLDS: Record<string, any> = {zagib, seif, solpesh, chemodan, nasos, flip, plavmost, snegboln, mose, pesok, soloma, lopnula, semena, burzhuyka, snegshuba, prosadka, vspyat, ostrova, stuk, parabola, shirdi, ondol, gazgolder, lednik, vodovorot, volny, prilivy, livni, teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, fontany, funikuler, polder, dok, razvod, akveduk, kolokola, kolesa, peshchery, meteority, kesson, snegpushka, gaes, paternoster, avsezd, seysmo, taran, kran, gorki, kanatka, nizina, kruche, skaly, holod, dyry, kyariz, neftbak, solbash, zimnik, kopenhill, gigant, podlodki, dyuny, izverzh, gory, vodmost, avtobashnya, batiskaf, kering, pilatus, vint, angary, geyzery, flagi, sneg, drevnie, patoka, centralia, zanzibar, tulpan, svinvoyna, lestnicy, pereezd, poezda, zhara, shiplift, zir, fan, kompost, solnduh, banya, peigneur, pivo, takoma, muka, vajont, grad, smerchi, holodilnik, tuman, badgir, samovar, teplica, sietl, smrad, citicorp, salton, kuron, molnii, veter, pustyni, skachki, piza, nyos, choluteca, rayon, pnevmo, silachi, kamni};
+const WORLDS: Record<string, any> = {banan, zagib, seif, solpesh, chemodan, nasos, flip, plavmost, snegboln, mose, pesok, soloma, lopnula, semena, burzhuyka, snegshuba, prosadka, vspyat, ostrova, stuk, parabola, shirdi, ondol, gazgolder, lednik, vodovorot, volny, prilivy, livni, teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, fontany, funikuler, polder, dok, razvod, akveduk, kolokola, kolesa, peshchery, meteority, kesson, snegpushka, gaes, paternoster, avsezd, seysmo, taran, kran, gorki, kanatka, nizina, kruche, skaly, holod, dyry, kyariz, neftbak, solbash, zimnik, kopenhill, gigant, podlodki, dyuny, izverzh, gory, vodmost, avtobashnya, batiskaf, kering, pilatus, vint, angary, geyzery, flagi, sneg, drevnie, patoka, centralia, zanzibar, tulpan, svinvoyna, lestnicy, pereezd, poezda, zhara, shiplift, zir, fan, kompost, solnduh, banya, peigneur, pivo, takoma, muka, vajont, grad, smerchi, holodilnik, tuman, badgir, samovar, teplica, sietl, smrad, citicorp, salton, kuron, molnii, veter, pustyni, skachki, piza, nyos, choluteca, rayon, pnevmo, silachi, kamni};
 // размер кадра берётся из композиции: Short 1080×1920, Long 1920×1080
 const SS = 2;
 const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
@@ -191,7 +192,7 @@ const ease = (x: number) => x * x * (3 - 2 * x);
 // число или [от, до] или [от, до, p0, p1] — меняется на участке сцены p0..p1
 const range = (v: any, p: number, d = 0) => (Array.isArray(v) ? v[0] + (v[1] - v[0]) * ease(clamp01(v.length > 2 ? (p - v[2]) / Math.max(1e-6, v[3] - v[2]) : p)) : v ?? d);
 // всё числовое в props (кроме служебного) уходит в мир как параметр кадра
-const RESERVED = new Set(['orbit', 'hook', 'fovK', 'camDur', 'bannerAt', 'bannerEnd', 'bannerY', 'bannerSize', 'rank', 'rankAt', 'rankKeep', 'rankOut', 'rankY', 'rankSize', 'meterIn', 'meterOut', 'meterY', 'clock']);
+const RESERVED = new Set(['orbit', 'hook', 'fovK', 'camDur', 'bannerAt', 'bannerEnd', 'bannerY', 'bannerSize', 'rank', 'rankAt', 'rankKeep', 'rankOut', 'rankY', 'rankSize', 'meterIn', 'meterOut', 'meterY', 'clock', 'days', 'daysEnd']);
 const isNum = (v: any) => typeof v === 'number' || (Array.isArray(v) && v.length > 0 && v.every((x) => typeof x === 'number'));
 
 // камера мира может быть функцией глобального времени t (едет вместе с движущимся предметом)
@@ -440,6 +441,13 @@ export const FsScene: React.FC<SceneProps> = ({scene, durationInFrames, life: li
           <div style={{fontSize: 78, fontVariantNumeric: 'tabular-nums', letterSpacing: 2}}>
             {(() => { const m = Math.floor(P.clock[0] + (P.clock[1] - P.clock[0]) * clamp01(frame / life) + 1e-6); return `${String(Math.floor(m / 60)).padStart(2, '0')}:${String(m % 60).padStart(2, '0')}`; })()}
           </div>
+        </div>
+      ) : null}
+      {Array.isArray(P.days) ? (
+        // счётчик дней (Ф5 «путь»): days: [от, до]
+        <div style={{position: 'absolute', left: 48, top: 170, background: '#23272f', border: '5px solid #f6ecd2', borderRadius: 14, boxShadow: '6px 7px 0 rgba(59,42,28,0.35)', padding: '6px 28px 10px', color: '#FFD54A', fontFamily: HOOK, fontWeight: 700, lineHeight: 1.05, textAlign: 'center'}}>
+          <div style={{fontSize: 34, color: '#f6ecd2', letterSpacing: 3}}>ДЕНЬ</div>
+          <div style={{fontSize: 104, minWidth: 110, fontVariantNumeric: 'tabular-nums'}}>{Math.round(P.days[0] + (P.days[1] - P.days[0]) * clamp01(frame / life / (P.daysEnd ?? 0.9)))}</div>
         </div>
       ) : null}
       {P.hook ? <HookTitle H={P.hook} life={life} /> : null}

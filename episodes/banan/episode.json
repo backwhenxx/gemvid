@@ -1,0 +1,942 @@
+{
+ "title": "Банан плыл к тебе три недели. И всё это время спал",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "банан",
+   "*спал 3 недели*"
+  ],
+  "sub": "а разбудили газом",
+  "fs": {
+   "world": "banan",
+   "tod": "day",
+   "loc": 4,
+   "cam": [
+    "k1",
+    "k1"
+   ],
+   "ripe": 0.55,
+   "gas": 1,
+   "avo": 0,
+   "t": 4
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот банан спал три недели.",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": false,
+    "loc": 4,
+    "orbit": "hook",
+    "ripe": [
+     0,
+     0.12
+    ],
+    "gas": 0,
+    "hook": {
+     "lines": [
+      "ЭТОТ БАНАН",
+      "СПАЛ *3 НЕДЕЛИ*"
+     ],
+     "y": 300
+    },
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.3
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А разбудили его — газом.",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": false,
+    "loc": 4,
+    "cam": [
+     "k0",
+     "k1"
+    ],
+    "ripe": [
+     0.0,
+     1,
+     0.25,
+     0.95
+    ],
+    "gas": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "sfx": [
+     {
+      "file": "banan_gas",
+      "at": 0.1,
+      "volume": 0.35
+     }
+    ],
+    "banner": "разбудили газом",
+    "bannerAt": 0.55,
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В Эквадоре его срезали совсем зелёным: спелый до тебя не доедет.",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "fol": [
+     "p0",
+     "p1"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       50,
+       74,
+       4.6,
+       5.4
+      ]
+     ]
+    },
+    "ripe": 0,
+    "tags": [
+     {
+      "s": "Эквадор",
+      "t": "@hero",
+      "dx": -190,
+      "dy": -330,
+      "at": 0.03,
+      "end": 0.4
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_jungle",
+      "at": 0,
+      "volume": 0.3
+     },
+     {
+      "file": "banan_trolley",
+      "at": 0,
+      "volume": 0.25
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но один удар — и кожура почернеет.",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "fol": [
+     "p1",
+     "p2"
+    ],
+    "camDur": 0.55,
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       74,
+       87.5,
+       5.4,
+       5.4
+      ]
+     ]
+    },
+    "ripe": 0,
+    "tags": [
+     {
+      "s": "уронили",
+      "t": "bruise",
+      "dx": 60,
+      "dy": 240,
+      "at": 0.4,
+      "end": 0.95
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_trolley",
+      "at": 0,
+      "volume": 0.25
+     },
+     {
+      "file": "banan_thud",
+      "at": 0.3,
+      "volume": 0.4
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому гроздь едет через плантацию по канатной дороге.",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "fol": [
+     "p2",
+     "p3"
+    ],
+    "camDur": 0.75,
+    "s": {
+     "h": [
+      [
+       0,
+       1,
+       87.5,
+       108,
+       5.4,
+       5
+      ]
+     ]
+    },
+    "ripe": 0,
+    "sfx": [
+     {
+      "file": "banan_trolley",
+      "at": 0,
+      "volume": 0.28
+     }
+    ],
+    "banner": "канатная дорога",
+    "bannerAt": 0.55,
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Из среза течёт липкий сок. Поэтому — ванна.",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "fol": [
+     "p3",
+     "w1"
+    ],
+    "camDur": 0.5,
+    "s": {
+     "h": [
+      [
+       0,
+       0.56,
+       108,
+       120.5,
+       5,
+       6
+      ],
+      [
+       0.56,
+       0.78,
+       120.5,
+       127.5,
+       6,
+       6
+      ],
+      [
+       0.78,
+       1,
+       127.5,
+       131.5,
+       6,
+       4
+      ]
+     ]
+    },
+    "ripe": 0,
+    "tags": [
+     {
+      "s": "липкий сок",
+      "t": "@stem",
+      "dx": 230,
+      "dy": 150,
+      "at": 0.28,
+      "end": 0.56
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_trolley",
+      "at": 0,
+      "volume": 0.22
+     },
+     {
+      "file": "banan_splash",
+      "at": 0.7,
+      "volume": 0.55
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И в коробку.",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "fol": [
+     "b0",
+     "b1"
+    ],
+    "s": {
+     "h": [
+      [
+       0,
+       0.55,
+       140.5,
+       149.9,
+       9,
+       0
+      ]
+     ]
+    },
+    "lid": [
+     0,
+     1,
+     0.55,
+     1
+    ],
+    "ripe": 0,
+    "sfx": [
+     {
+      "file": "banan_box",
+      "at": 0.45,
+      "volume": 0.5
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Впереди океан. Но в тепле банан созреет за неделю.",
+   "props": {
+    "world": "banan",
+    "tod": [
+     "morning",
+     "day",
+     "golden"
+    ],
+    "cont": false,
+    "loc": 1,
+    "cam": [
+     "sea0",
+     "sea1"
+    ],
+    "ripe": 0,
+    "days": [
+     1,
+     21
+    ],
+    "tags": [
+     {
+      "s": "наш контейнер",
+      "t": "shipc",
+      "dx": 120,
+      "dy": -260,
+      "at": 0.42,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_sea",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "banan_horn",
+      "at": 0.05,
+      "volume": 0.25
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому его усыпляют: ровно плюс тринадцать.",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": false,
+    "loc": 2,
+    "cam": [
+     "c3",
+     "c0"
+    ],
+    "camDur": 0.75,
+    "temp": [
+     25,
+     13,
+     0.1,
+     0.8
+    ],
+    "ripe": 0,
+    "sfx": [
+     {
+      "file": "banan_cold",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "banan_beep",
+      "at": 0.8,
+      "volume": 0.3
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Холоднее — почернеет. Теплее — проснётся.",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": true,
+    "loc": 2,
+    "cam": [
+     "c0",
+     "c1"
+    ],
+    "temp": {
+     "k": [
+      13,
+      6,
+      6,
+      20,
+      20
+     ],
+     "at": [
+      0,
+      0.2,
+      0.5,
+      0.72,
+      1
+     ]
+    },
+    "cold": {
+     "k": [
+      0,
+      0,
+      0.92,
+      0.92,
+      0
+     ],
+     "at": [
+      0,
+      0.12,
+      0.42,
+      0.52,
+      0.7
+     ]
+    },
+    "ripe": {
+     "k": [
+      0,
+      0,
+      0.95,
+      0.95
+     ],
+     "at": [
+      0,
+      0.62,
+      0.95,
+      1
+     ]
+    },
+    "sfx": [
+     {
+      "file": "banan_cold",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "banan_beep",
+      "at": 0.55,
+      "volume": 0.3
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но страшнее всего — сосед.",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": true,
+    "loc": 2,
+    "cam": [
+     "c1",
+     "c2"
+    ],
+    "temp": [
+     20,
+     13,
+     0,
+     0.3
+    ],
+    "ripe": [
+     0.95,
+     0,
+     0,
+     0.4
+    ],
+    "nb": [
+     0,
+     1,
+     0.35,
+     0.85
+    ],
+    "sfx": [
+     {
+      "file": "banan_low",
+      "at": 0.1,
+      "volume": 0.4
+     }
+    ],
+    "tags": [
+     {
+      "s": "сосед",
+      "t": "nb",
+      "dx": 40,
+      "dy": 250,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Спелый банан выделяет газ этилен.",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": true,
+    "loc": 2,
+    "cam": [
+     "c2",
+     "c2"
+    ],
+    "temp": 13,
+    "ripe": 0,
+    "nb": 1,
+    "eth": [
+     0,
+     1,
+     0,
+     0.35
+    ],
+    "sfx": [
+     {
+      "file": "banan_gas",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "banner": "газ этилен",
+    "bannerAt": 0.6,
+    "tags": [
+     {
+      "s": "сосед",
+      "t": "nb",
+      "dx": 40,
+      "dy": 250,
+      "at": 0,
+      "end": 0.4
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Одна жёлтая коробка может разбудить весь контейнер: восемнадцать тонн!",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": true,
+    "loc": 2,
+    "cam": [
+     "c2",
+     "c3"
+    ],
+    "camDur": 0.7,
+    "temp": 13,
+    "eth": [
+     1,
+     0,
+     0.1,
+     0.5
+    ],
+    "nb": 1,
+    "ripe": [
+     0,
+     1,
+     0.06,
+     0.24
+    ],
+    "wave": [
+     0,
+     1,
+     0.08,
+     0.95
+    ],
+    "sfx": [
+     {
+      "file": "banan_wave",
+      "at": 0,
+      "volume": 0.45
+     }
+    ],
+    "banner": "18 тонн",
+    "bannerAt": 0.7,
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Наш доплыл спящим: твёрдый, зелёный. Его запирают в камере —",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": false,
+    "loc": 3,
+    "cam": [
+     "r0",
+     "r1"
+    ],
+    "camDur": 0.62,
+    "ripe": 0,
+    "wave": 0,
+    "door": [
+     0,
+     1,
+     0.55,
+     0.95
+    ],
+    "sfx": [
+     {
+      "file": "banan_door",
+      "at": 0.55,
+      "volume": 0.45
+     }
+    ],
+    "banner": "день 21: зелёный",
+    "bannerAt": 0.12,
+    "bannerEnd": 0.6,
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и пускают тот самый газ.",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": false,
+    "loc": 3,
+    "in": 1,
+    "cam": [
+     "r2",
+     "r2b"
+    ],
+    "ripe": 0,
+    "wave": 0,
+    "gas": [
+     0,
+     1,
+     0,
+     0.35
+    ],
+    "sfx": [
+     {
+      "file": "banan_gas",
+      "at": 0,
+      "volume": 0.45
+     },
+     {
+      "file": "banan_fan",
+      "at": 0,
+      "volume": 0.2
+     }
+    ],
+    "tags": [
+     {
+      "s": "этилен",
+      "t": "gasp",
+      "dx": -240,
+      "dy": -170,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сутки — и он проснулся. Через пять дней — жёлтый!",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": false,
+    "loc": 3,
+    "in": 1,
+    "orbit": "rip",
+    "ripe": [
+     0,
+     1,
+     0.1,
+     0.85
+    ],
+    "wave": [
+     0,
+     1,
+     0.1,
+     0.95
+    ],
+    "gas": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "days": [
+     1,
+     5
+    ],
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0.05,
+      "volume": 0.25
+     },
+     {
+      "file": "banan_wave",
+      "at": 0.1,
+      "volume": 0.4
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дома тоже работает: положи рядом твёрдое авокадо — банан разбудит и его.",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": false,
+    "loc": 4,
+    "cam": [
+     "k2",
+     "k3"
+    ],
+    "ripe": 1,
+    "gas": [
+     0,
+     1,
+     0.25,
+     0.5
+    ],
+    "tow": 1,
+    "avo": [
+     0,
+     1,
+     0.5,
+     0.95
+    ],
+    "sfx": [
+     {
+      "file": "banan_gas",
+      "at": 0.4,
+      "volume": 0.25
+     }
+    ],
+    "tags": [
+     {
+      "s": "авокадо",
+      "t": "avo",
+      "dx": 60,
+      "dy": 260,
+      "at": 0.3,
+      "end": 0.62
+     },
+     {
+      "s": "мягкое!",
+      "t": "avo",
+      "dx": 60,
+      "dy": 260,
+      "at": 0.86,
+      "end": 1
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Только где держать бананы: в холодильнике или на столе?",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": true,
+    "loc": 4,
+    "cam": [
+     "k3",
+     "k4"
+    ],
+    "camDur": 0.5,
+    "ripe": 1,
+    "tow": 1,
+    "gas": [
+     1,
+     0,
+     0,
+     0.15
+    ],
+    "avo": 1,
+    "fridge": [
+     0,
+     1,
+     0.4,
+     0.7
+    ],
+    "sfx": [
+     {
+      "file": "banan_fridge",
+      "at": 0.42,
+      "volume": 0.4
+     }
+    ],
+    "banner": "холодильник или стол?",
+    "bannerAt": 0.55,
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись — и посмотри на свой банан.",
+   "props": {
+    "world": "banan",
+    "tod": "day",
+    "cont": false,
+    "loc": 4,
+    "orbit": "end",
+    "ripe": [
+     1,
+     0,
+     0.72,
+     1
+    ],
+    "avo": 1,
+    "gas": 0,
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.25
+     }
+    ],
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250
+   }
+  }
+ ]
+}
