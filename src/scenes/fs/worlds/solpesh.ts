@@ -11,7 +11,7 @@ import {makeKit, cutFace, hills, ground, house, rnd, sm, lerp, vnoise} from '../
 export const NEAR = 0.8;
 const cl = (v) => Math.min(1, Math.max(0, v));
 export function S(x, z) { return 0.5 * sm((-z - 22) / 14) * Math.sin(x * 0.09 + 1) + 0.03 * Math.sin(x * 0.7 + z * 0.5); }
-const X0 = -130, X1 = 130, BOT = -150;
+const X0 = -130, X1 = 130, BOT = -200;
 const CT = -32, CB = -108, CH = CT - CB;           // верх и низ пещеры
 const PT = -29, PB = -112, PW = 7;                 // колонна соли вокруг пещеры
 const saltTop = (x) => -21 - 46 * sm((Math.abs(x) - 66) / 46) + 0.6 * Math.sin(x * 0.16) + 0.3 * Math.sin(x * 0.41 + 1);
@@ -29,7 +29,7 @@ const rad = (y, g, ex, seed = 0) => { const p = prof(y, seed); return Math.max(M
 
 export const T = {
   cave: [-2.6, -62, 0.1], top: [0, -33, 0.1], bottom: [0, -106, 0.1], salt: [9.5, -58, 0.05], salt2: [-10, -74, 0.05], well: [0.5, -14, 0.3], wellS: [0, 2.6, 0.3],
-  pond: [-19, 0.1, -9], tow: [12.5, -52, 3], tow1: [12.5, -86, 3], tow2: [12.5, -53, 3], ruler: [-7.6, -70, 0.4], tank: [21, 5.4, -10], brine: [0.6, -20, 0.5], oil: [2.2, -60, 0.1], water: [2, -98, 0.1],
+  pond: [-19, 0.1, -9], tow: [12.5, -52, 3], tow1: [12.5, -86, 3], tow2: [12.5, -53, 3], ruler: [-7.6, -70, 0.4], tank: [18, 5.2, -8], brine: [0.6, -20, 0.5], oil: [2.2, -60, 0.1], water: [2, -98, 0.1],
   crack: [8.2, -66.4, 0.2], wall: [4.1, -60, 0.1], old: [4.0, -80, 0.2], add: [5.0, -92, 0.1], face: [0, -100, 0.1], nb: [23, -40, 0.1], coinT: [21, 13, -6], coinW: [7.8, 0.9, -3], house: [-8, 5, -3], saltD: [6, -38, 0.1], bore: [0.3, -84, 0.2], oilLow: [-2, -86, 0.1], brl: [1.4, 1.4, 1.5],
 };
 export const CAMS = {
@@ -51,14 +51,14 @@ export const CAMS = {
   puzzle: {pos: [5, -50, 84], look: [0, -62, 0], fov: 50},
   low: {pos: [7, -90, 40], look: [0, -97, 0], fov: 46},
   rise: {pos: [6, -26, 48], look: [0, -36, 0], fov: 48},
-  tanks: {pos: [15, 11, 46], look: [10, 3.5, -4], fov: 50},
-  finE: {pos: [16.5, 7, 93.56], look: [0, -30, 0], fov: 52},
-  tanks2: {pos: [15, 9.5, 41], look: [11, 3.5, -4], fov: 50},
+  tanks: {pos: [14.6, 9.5, 34], look: [14.4, 2.6, -6], fov: 50},
+  finE: {pos: [13.54, 7, 76.82], look: [0, -30, 0], fov: 52},
+  tanks2: {pos: [14.6, 8.5, 29], look: [14.4, 2.6, -6], fov: 50},
   cover: {pos: [8, -58, 74], look: [1.5, -66, 0], fov: 46},
 };
 export const ORBITS = {
   mid: {c: [0, -66, 0], r: [60, 46], h: [12, 3], a: [-42, -6], fov: 46},
-  fin: {c: [0, -30, 0], r: [62, 95], h: [38, 37], a: [-30, 10], fov: 52},
+  fin: {c: [0, -30, 0], r: [56, 78], h: [38, 37], a: [-30, 10], fov: 52},
 };
 
 export function build(scene, sky) {
@@ -96,23 +96,32 @@ export function build(scene, sky) {
   // ── пещера: лицо соли вокруг неё, задняя стенка, жидкости
   const NR = 96, SEG = 20;
   const shellM = new THREE.MeshStandardMaterial({color: '#e9d2ca', roughness: 1, side: THREE.DoubleSide, flatShading: true, emissive: new THREE.Color('#8a5a50'), emissiveIntensity: 0.18});
-  const oilM = new THREE.MeshStandardMaterial({color: '#4a2c17', roughness: 0.5, transparent: true, opacity: 0.88, depthWrite: false, side: THREE.DoubleSide, emissive: new THREE.Color('#6a3a18'), emissiveIntensity: 0.25});
+  const oilM = new THREE.MeshStandardMaterial({color: '#4a2a18', roughness: 0.5, transparent: true, opacity: 0.93, depthWrite: false, side: THREE.DoubleSide, emissive: new THREE.Color('#5a2f12'), emissiveIntensity: 0.3});
   const watM = new THREE.MeshStandardMaterial({color: '#3f9fe0', roughness: 0.4, transparent: true, opacity: 0.74, depthWrite: false, side: THREE.DoubleSide, emissive: new THREE.Color('#2a7fc0'), emissiveIntensity: 0.25});
+  // объём жидкости: тёмные края, мягкие блики вдоль столба
+  const liqT = (lo, hi) => { const c = document.createElement('canvas'); c.width = 256; c.height = 8; const x = c.getContext('2d'); const g = x.createLinearGradient(0, 0, 256, 0);
+    g.addColorStop(0, lo); g.addColorStop(0.16, '#a8a8a8'); g.addColorStop(0.3, hi); g.addColorStop(0.42, '#b0b0b0'); g.addColorStop(0.75, '#8c8c8c'); g.addColorStop(0.86, '#a0a0a0'); g.addColorStop(1, lo); x.fillStyle = g; x.fillRect(0, 0, 256, 8);
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; };
+  oilM.map = oilM.emissiveMap = liqT('#4a4a4a', '#ffffff'); watM.map = liqT('#8a8a8a', '#ffffff');
+  const rimM = new THREE.MeshStandardMaterial({color: '#8c5a4c', roughness: 1, side: THREE.DoubleSide});
   const mirM = new THREE.MeshStandardMaterial({color: '#f0b45a', roughness: 0.4, side: THREE.DoubleSide, emissive: new THREE.Color('#c07a2a'), emissiveIntensity: 0.4});
   const RY = []; for (let i = 0; i <= NR; i++) { // гуще у верха и низа
     const u = i / NR; RY.push(PB + (PT - PB) * (u - 0.09 * Math.sin(u * Math.PI * 2) / 1.0 * 0.9)); }
+  for (const yy of [CB, CT]) { let b = 0; RY.forEach((y, i) => { if (Math.abs(y - yy) < Math.abs(RY[b] - yy)) b = i; }); RY[b] = yy; }
   const grid = (cols, rows, mat, ro = 0) => { const g = new THREE.BufferGeometry(); const n = (cols + 1) * (rows + 1); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(n * 3), 3)); const nn = new Float32Array(n * 3); for (let i = 0; i < n; i++) nn[i * 3 + 2] = 1; g.setAttribute('normal', new THREE.BufferAttribute(nn, 3)); g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(n * 2), 2));
     const I = []; for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) { const a = j * (cols + 1) + i, b = a + 1, c = a + cols + 1, d = c + 1; I.push(a, b, c, b, d, c); } g.setIndex(I);
     const m = new THREE.Mesh(g, mat); m.frustumCulled = false; m.renderOrder = ro; scene.add(m); return m; };
   const cavern = (cx, seed) => {
-    const L = grid(1, NR, saltM), R = grid(1, NR, saltM), sh = grid(SEG, NR, shellM), oil = grid(1, 60, oilM, 5), wat = grid(1, 60, watM, 5), mir = grid(SEG, 1, mirM, 4);
+    const L = grid(1, NR, saltM), R = grid(1, NR, saltM), sh = grid(SEG, NR, shellM), oil = grid(1, 60, oilM, 5), wat = grid(1, 60, watM, 5), mir = grid(SEG, 1, mirM, 4), rl = grid(1, NR, rimM), rr = grid(1, NR, rimM);
+    for (const m of [oil, wat]) { const u = m.geometry.attributes.uv; for (let j = 0; j <= 60; j++) { u.setXY(j * 2, 0, j / 60); u.setXY(j * 2 + 1, 1, j / 60); } }
     return (g, ex, lev) => {
       const pl = L.geometry.attributes.position, pr = R.geometry.attributes.position, ul = L.geometry.attributes.uv, ur = R.geometry.attributes.uv, ps = sh.geometry.attributes.position;
       for (let j = 0; j <= NR; j++) { const y = RY[j], r = rad(y, g, ex, seed);
         const put = (p, u, i, x) => { p.setXYZ(j * 2 + i, x, y, 0); u.setXY(j * 2 + i, x / UV, y / UV); };
         put(pl, ul, 0, cx - PW); put(pl, ul, 1, cx - r); put(pr, ur, 0, cx + r); put(pr, ur, 1, cx + PW);
+        const w = r > 0 ? 0.24 : 0, q1 = rl.geometry.attributes.position, q2 = rr.geometry.attributes.position; q1.setXYZ(j * 2, cx - r - w, y, 0.03); q1.setXYZ(j * 2 + 1, cx - r, y, 0.03); q2.setXYZ(j * 2, cx + r, y, 0.03); q2.setXYZ(j * 2 + 1, cx + r + w, y, 0.03);
         for (let i = 0; i <= SEG; i++) { const a = Math.PI * i / SEG; ps.setXYZ(j * (SEG + 1) + i, cx + Math.cos(a) * r, y, -Math.sin(a) * r); } }
-      for (const a of [pl, pr, ul, ur, ps]) a.needsUpdate = true; sh.geometry.computeVertexNormals();
+      for (const a of [pl, pr, ul, ur, ps, rl.geometry.attributes.position, rr.geometry.attributes.position]) a.needsUpdate = true; sh.geometry.computeVertexNormals();
       const yw = lerp(CB + 0.05, CT - 0.05, cl(lev));
       const fill = (m, y0, y1) => { const p = m.geometry.attributes.position; for (let j = 0; j <= 60; j++) { const y = lerp(y0, y1, j / 60), r = Math.max(0.001, rad(y, g, ex, seed) - 0.03); p.setXYZ(j * 2, cx - r, y, -0.04); p.setXYZ(j * 2 + 1, cx + r, y, -0.04); } p.needsUpdate = true; m.visible = y1 - y0 > 0.12; };
       fill(wat, CB + 0.02, yw); fill(oil, yw, CT - 0.02);
@@ -121,7 +130,7 @@ export function build(scene, sky) {
   };
   const main = cavern(0, 0);
   NBX.forEach((x, i) => { cavern(x, 1.7 + i * 1.3)(1, 0, [0.06, 0.12, 0.05, 0.3, 0.1, 0.18][i]);
-    box(1.1, PT - 0.2 - CT + 28.9, 0.1, 'steelD', x, (CT + 0.4) / 2, 0.08, {r: 0.02, cast: false}); box(0.5, 32, 0.12, 'oB', x, CT / 2, 0.12, {r: 0.02, cast: false});
+    box(1.1, 31.7, 0.1, 'steelD', x, (CT + 0.4) / 2, 0.08, {r: 0.02, cast: false}); box(0.5, 32, 0.12, 'oB', x, CT / 2, 0.12, {r: 0.02, cast: false});
     cyl(0.6, 0.75, 1.6, 'red', x, 0.8, -0.2, {seg: 10}); box(2, 0.4, 0.5, 'steel', x, 1.4, -0.2); });
   // кристаллы в соли
   { const r = rnd(12); for (let i = 0, n = 0; i < 700 && n < 90; i++) { const x = lerp(-60, 60, r()), y = lerp(-128, -25, r()); if (y < PB || [0, ...NBX].some((c) => Math.abs(x - c) < 7.4) && y < PT + 1) { if (Math.abs(x) < 5.6 || [0, ...NBX].some((c) => Math.abs(x - c) < 6)) continue; }
@@ -181,7 +190,7 @@ export function build(scene, sky) {
   // ── кристаллы, которые отходят от стенки и тают
   const cr = []; { const r = rnd(41); for (let i = 0; i < 70; i++) cr.push({m: box(1, 1, 1, 'crys', 0, 0, 0, {r: 0.08, cast: false}), y: lerp(CB + 5, CT - 5, r()), s: i % 2 ? 1 : -1, o: r(), z: r(), k: 0.4 + r() * 0.45}); }
   // капли нефти бьются о стенку
-  const dr = []; { const r = rnd(8); for (let i = 0; i < 14; i++) dr.push({m: add(bG, 'oB', 0, 0, 0, {cast: false}), y: -53 - i * 1.25, o: r()}); }
+  const dr = []; { const r = rnd(8); for (let i = 0; i < 18; i++) dr.push({m: add(bG, 'oB', 0, 0, 0, {cast: false}), y: -50 - (i >> 1) * 4.2 - (i % 2) * 1.7, o: r(), sd: i % 2 ? 1 : -1}); }
   // стрелки давления
   const arrM = new THREE.MeshStandardMaterial({color: '#e8643c', flatShading: true, emissive: new THREE.Color('#e8643c'), emissiveIntensity: 0.25});
   const arrow = () => { const g = new THREE.Group(); box(2.0, 0.7, 0.3, 'arrow', -1.5, 0, 0, {parent: g, r: 0.05, cast: false, material: arrM}); const c = add(new THREE.ConeGeometry(0.95, 1.4, 4), 'arrow', 0.2, 0, 0, {parent: g, rot: [0, 0, -Math.PI / 2], cast: false, material: arrM}); c.scale.z = 0.35; scene.add(g); return g; };
@@ -194,12 +203,12 @@ export function build(scene, sky) {
   const old = []; for (const s of [-1, 1]) for (let y = CB + 4; y < CT - 3; y += 2.6) old.push(box(0.26, 1.5, 0.1, 'yellow', s * prof(y + 0.7, 0), y + 0.7, 0.2, {r: 0.02, cast: false}));
 
   // ── дом для вопроса
-  const hg = new THREE.Group(); hg.position.set(-7.2, 0, 0); scene.add(hg); house(K, 0, -8.4, -1.6, {parent: hg, wall: 'white'});
+  const hg = new THREE.Group(); hg.position.set(-8.4, 0, 0); hg.userData.k = 1.35; scene.add(hg); house(K, 0, -8.4, -1.6, {parent: hg, wall: 'white'});
   // ── деревья, облака
   { const r = rnd(3); for (const [x, z, h, s] of [[-32, -14, 3, 1.5], [-38, -24, 3.4, 1.7], [-28, -28, 3.2, 1.6], [-50, -18, 3.4, 1.8], [40, -14, 3.2, 1.6], [46, -26, 3.6, 1.8], [54, -12, 3, 1.5], [10, -34, 3.4, 1.7], [-6, -36, 3.6, 1.8], [-14, -30, 3.2, 1.6], [62, -30, 3.6, 1.8], [-64, -28, 3.6, 1.9], [36, -40, 3.6, 1.9], [-44, -42, 3.6, 1.9]]) tree(x, S(x, z) - 0.05, z, h, s, Math.floor(r() * 99)); }
   const clouds = [cloud(sky, -34, 44, -90, 4.4, 51), cloud(sky, 14, 54, -100, 5.0, 52), cloud(sky, 46, 42, -94, 4.0, 53), cloud(sky, -70, 58, -100, 4.6, 54)];
 
-  const pop = (o, k) => { const e = cl(k); const s = e < 1e-3 ? 0.001 : e * (1 + 0.18 * Math.sin(e * Math.PI)); o.scale.setScalar(s); o.visible = e > 0.01; };
+  const pop = (o, k) => { const e = cl(k), f = o.userData.k ?? 1; const s = f * (e < 1e-3 ? 0.001 : e * (1 + 0.18 * Math.sin(e * Math.PI))); o.scale.setScalar(s); o.visible = e > 0.01; };
   const cB = new THREE.Color('#eef6fa'), cO = new THREE.Color('#e08a2e'), eB = new THREE.Color('#9fc8dc'), eO = new THREE.Color('#c0651a');
   const animate = (q) => {
     const t = q.t ?? 0, g = cl(q.grow ?? 1), ex = cl(q.ex ?? 0), lev = q.lev ?? 0.04, dl = q.drill ?? 1;
@@ -220,7 +229,7 @@ export function build(scene, sky) {
     // кристаллы
     const dis = cl(q.dis ?? 0); cr.forEach(({m, y, s, o, z, k}) => { const u = ((t * 0.3 + o) % 1 + 1) % 1, r = rad(y, g, ex); const a = Math.max(0.3, r - 0.1) * (1 - 0.62 * u); m.position.set(s * a, y - u * 3, 0.25 - z * 0.5); const sc = k * Math.sin(Math.PI * Math.pow(u, 0.5)) * dis * Math.min(1, r / 2); m.scale.setScalar(Math.max(0.001, sc)); m.rotation.set(u * 2 + o * 6, u * 1.5, o * 6); m.visible = sc > 0.02; });
     // капли о стенку
-    const lk = cl(q.leak ?? 0); dr.forEach(({m, y, o}) => { const u = ((t * 0.42 + o) % 1 + 1) % 1, w = 1 - Math.abs(1 - 2 * u), r = rad(y, g, ex) - 0.4; m.position.set(lerp(r - 2.4, r, sm(w)), y, 0.35); m.scale.set(w > 0.94 ? 0.7 : 1, 1, 1); m.visible = lk > 0.02 && o < lk * 1.05; });
+    const lk = cl(q.leak ?? 0); dr.forEach(({m, y, o, sd}) => { const u = ((t * 0.42 + o) % 1 + 1) % 1, w = 1 - Math.abs(1 - 2 * u), r = rad(y, g, ex) - 0.4; m.position.set(sd * lerp(r - 2.4, r, sm(w)), y, 0.35); m.scale.set(w > 0.94 ? 0.7 : 1, 1, 1); m.visible = lk > 0.02 && o < lk * 1.05; });
     // стрелки
     const sq = cl(q.sq ?? 0); sqA.forEach(({g: a, s, y}, i) => { const u = 0.5 + 0.5 * Math.sin(t * 2.4 + i * 0.4); a.position.set(s * (rad(y, g, ex) + 1.6 + 0.7 * u), y, 0.45); a.scale.setScalar(Math.max(0.001, sq)); a.visible = sq > 0.02; });
     const ck = q.crack ?? 0, press = cl(q.press ?? 0); { const p = crk.geometry.attributes.position; const x0 = rad(-66, g, ex) - 0.15; for (let j = 0; j <= CN; j++) { const u = j / CN, w = 0.55 * ck * (1 - Math.pow(u, 1.4)); const x = x0 + u * 7.2 * Math.min(1, ck * 1.3); const y = cy(u); p.setXYZ(j * 2, x, y - w, 0.06); p.setXYZ(j * 2 + 1, x, y + w, 0.06); } p.needsUpdate = true; crk.visible = ck > 0.015; }
