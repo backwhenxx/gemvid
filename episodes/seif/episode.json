@@ -5,18 +5,6 @@
  "captionStyle": "word",
  "autoOutro": false,
  "stillPairs": false,
- "styleTest": {
-  "scenes": [
-   11,
-   14,
-   20,
-   21,
-   23
-  ],
-  "post": {
-   "bloom": 0.2
-  }
- },
  "ambience": [],
  "cover": {
   "lines": [

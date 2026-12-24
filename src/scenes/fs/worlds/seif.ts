@@ -175,11 +175,11 @@ export function build(scene, sky) {
   for (const z of [-0.6, 0.6]) K1.box(0.12, 0.26, 0.36, 'glass', -2.12, 0.95, z, {parent: car, mat: {emissive: 1, ei: 2}, cast: false});
 
   // ── Хиросима: выгоревший банк, уцелевшее хранилище
-  const K2 = makeKit(ruin, Object.assign({}, PAL2, {steelF: '#8f8478', steelB: '#77736e', frame: '#6f675f', frame2: '#5c554f', brass: '#9c8256', chrome: '#a9a49c', conc: '#cfc6b6', concB: '#857a6e', char: '#5a5049', dirt: '#a39484', hillR: '#9aa39c', vaultIn: '#b08a5c'}));
+  const K2 = makeKit(ruin, Object.assign({}, PAL2, {steelF: '#8f8478', steelB: '#77736e', frame: '#6f675f', frame2: '#5c554f', brass: '#9c8256', chrome: '#a9a49c', conc: '#cfc6b6', concB: '#685d53', char: '#463d37', dirt: '#a39484', hillR: '#9aa39c', vaultIn: '#b08a5c'}));
   const SR = (x, z) => FL + 0.9 * (vnoise(x * 0.12 + 3, 0, z * 0.12) - 0.5) * sm((Math.hypot(x, z) - 14) / 16);
   { const m = ground(K2, (x, z) => SR(x, z + 120), 'dirt', -130, 130, -250, 2.6); m.position.z = 120; }
   hills(K2, 'hillR', -110, -170, (x, z) => FL + 6 + 20 * vnoise(x * 0.025 + 5, 0, z * 0.03), 6);
-  K2.add(wallGeo(-9.6, 9.6, FL, 9.2, 3.8), 'conc', 0, 0, -3.8); K2.box(19.2, 1.4, 16.4, 'conc', 0, 9.95, -8.2, {r: 0.1}); for (const s of [-1, 1]) K2.box(1.0, 17.2, 12.2, 'conc', s * 9.1, 0.6, -10, {r: 0.05}); K2.box(19.2, 17.2, 0.8, 'conc', 0, 0.6, -16.2, {r: 0.05});
+  K2.add(wallGeo(-9.6, 9.6, FL, 9.2, 3.8), 'conc', 0, 0, -3.8); K2.box(19.2, 1.4, 16.4, 'conc', 0, 9.95, -8.2, {r: 0.1}); for (const s of [-1, 1]) K2.box(1.0, 17.2, 12.2, 'conc', s * 8.8, 0.6, -10, {r: 0.05}); K2.box(18.5, 17.1, 0.8, 'conc', 0, 0.55, -16.3, {r: 0.05});
   interior(K2, ruin, true); const d2 = makeDoor(K2, ruin);
   // остов здания: простенки с проёмами разной высоты, перемычки
   const pier = (x, z, h, w = 2.2, dd = 1.6) => K2.box(w, h, dd, 'concB', x, FL + h / 2 - 0.3, z, {r: 0.06});
