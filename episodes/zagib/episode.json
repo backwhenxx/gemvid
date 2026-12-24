@@ -1,0 +1,1375 @@
+{
+ "title": "Самолёту загнули крыло — и сэкономили 38 млрд литров",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": true,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "ЗАГНУЛИ",
+   "*КРЫЛО*"
+  ],
+  "sub": "38 млрд литров керосина",
+  "fs": {
+   "world": "zagib",
+   "tod": "day",
+   "post": {
+    "bloom": 0.18
+   },
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "loc": 0,
+   "e": 1,
+   "b": 1,
+   "v": 0.4,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Самолёту загнули кончик крыла вверх —",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 1,
+    "b": [
+     0,
+     1,
+     0.12,
+     0.62
+    ],
+    "v": [
+     1,
+     0.4,
+     0.3,
+     0.9
+    ],
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": false,
+    "orbit": "hook",
+    "hook": {
+     "lines": [
+      "38 МИЛЛИАРДОВ",
+      "ЛИТРОВ ЗА",
+      "*ЗАГНУТЫЙ* КОНЧИК"
+     ],
+     "at": 0.02,
+     "end": 1,
+     "y": 280,
+     "size": 92
+    },
+    "sfx": [
+     {
+      "file": "chemodan_jet",
+      "at": 0,
+      "volume": 0.22
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и сэкономили тридцать восемь миллиардов литров керосина.",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 1,
+    "b": 1,
+    "v": 0.4,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": false,
+    "cam": [
+     "wide",
+     "hook2"
+    ],
+    "bannerAt": 0.15,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "bannerSize": 72,
+    "banner": "38 000 000 000\nлитров керосина",
+    "sfx": [
+     {
+      "file": "chemodan_jet",
+      "at": 0,
+      "volume": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Откуда столько в одном загибе?",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 1,
+    "b": 1,
+    "v": 0.4,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": true,
+    "cam": [
+     "hook2",
+     "near"
+    ],
+    "tags": [
+     {
+      "s": "вот этот загиб",
+      "t": "tip",
+      "dx": -190,
+      "dy": -330,
+      "at": 0.5,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Крыло держит самолёт так:",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "b": [
+     1,
+     0,
+     0.4,
+     0.6
+    ],
+    "v": [
+     0.4,
+     0,
+     0,
+     0.3
+    ],
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": true,
+    "cam": [
+     "near",
+     "press"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "снизу воздух давит сильнее, чем сверху.",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 0,
+    "b": 0,
+    "v": 0,
+    "fl": 0,
+    "curl": 0,
+    "pr": [
+     0,
+     1,
+     0.0,
+     0.3
+    ],
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": true,
+    "cam": [
+     "press",
+     "press2"
+    ],
+    "tags": [
+     {
+      "s": "давит сильнее",
+      "t": "under",
+      "dx": -60,
+      "dy": 260,
+      "at": 0.25,
+      "end": 1
+     },
+     {
+      "s": "давит слабее",
+      "t": "over",
+      "dx": -60,
+      "dy": -250,
+      "at": 0.6,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но на самом краю он находит лазейку:",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 0,
+    "b": 0,
+    "v": 0,
+    "fl": [
+     0,
+     1,
+     0.45,
+     0.8
+    ],
+    "curl": [
+     0,
+     1,
+     0.5,
+     0.9
+    ],
+    "pr": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": true,
+    "cam": [
+     "press2",
+     "tip"
+    ],
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0.45,
+      "volume": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "перетекает наверх и закручивается в вихрь.",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 0,
+    "b": 0,
+    "v": [
+     0,
+     1,
+     0.25,
+     0.85
+    ],
+    "fl": 1,
+    "curl": [
+     1,
+     0,
+     0.2,
+     0.45
+    ],
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": true,
+    "cam": [
+     "tip",
+     "swirl"
+    ],
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Такой вихрь висит за самолётом минуты",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 0,
+    "b": 0,
+    "v": 1,
+    "fl": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "curl": 0,
+    "pr": 0,
+    "cs": [
+     0,
+     0.8,
+     0.35,
+     1
+    ],
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": true,
+    "cam": [
+     "swirl",
+     "behind"
+    ],
+    "tags": [
+     {
+      "s": "вихрь",
+      "t": "vort",
+      "dx": -150,
+      "dy": -330,
+      "at": 0.15,
+      "end": 0.7
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.22
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и может перевернуть маленький самолёт.",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 0,
+    "b": 0,
+    "v": 1,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": [
+     0.8,
+     1,
+     0,
+     0.2
+    ],
+    "roll": [
+     0,
+     1,
+     0.15,
+     0.8
+    ],
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": true,
+    "cam": [
+     "behind",
+     "behind2"
+    ],
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0.1,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А крутит его твой керосин.",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 0,
+    "b": 0,
+    "v": 1,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": [
+     1,
+     0,
+     0,
+     0.45
+    ],
+    "roll": 1,
+    "hot": [
+     0,
+     1,
+     0.25,
+     0.7
+    ],
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": true,
+    "cam": [
+     "behind2",
+     "engine"
+    ],
+    "sfx": [
+     {
+      "file": "chemodan_jet",
+      "at": 0.1,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так сделай крыло длиннее!",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": [
+     0,
+     2.4,
+     0.3,
+     0.85
+    ],
+    "b": 0,
+    "v": [
+     1,
+     0.35,
+     0.4,
+     1
+    ],
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": true,
+    "cam": [
+     "engine",
+     "longw"
+    ],
+    "tags": [
+     {
+      "s": "длиннее",
+      "t": "edge",
+      "dx": -60,
+      "dy": -330,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "chemodan_slide",
+      "at": 0.3,
+      "volume": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но у ворот в аэропорту",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 1,
+    "e": 2.4,
+    "b": 0,
+    "v": 0,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": [
+     0,
+     1,
+     0.25,
+     0.95
+    ],
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": false,
+    "cam": [
+     "gateTop0",
+     "gateTop"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "для него тридцать шесть метров. Не влезешь.",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 1,
+    "e": 2.4,
+    "b": 0,
+    "v": 0,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": [
+     0,
+     1,
+     0.6,
+     0.8
+    ],
+    "tape": 1,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": true,
+    "cam": [
+     "gateTop",
+     "gateHit"
+    ],
+    "bannerAt": 0.05,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "bannerSize": 72,
+    "banner": "место — 36 метров",
+    "sfx": [
+     {
+      "file": "chemodan_beep",
+      "at": 0.74,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому лишнее загнули вверх.",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 1,
+    "e": [
+     2.4,
+     1,
+     0.35,
+     0.85
+    ],
+    "b": [
+     0,
+     1,
+     0.35,
+     0.9
+    ],
+    "v": 0,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": [
+     1,
+     0,
+     0.6,
+     1
+    ],
+    "tape": 1,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": true,
+    "cam": [
+     "gateHit",
+     "fold"
+    ],
+    "sfx": [
+     {
+      "file": "chemodan_lift",
+      "at": 0.35,
+      "volume": 0.28
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Два с половиной метра.",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 1,
+    "e": 1,
+    "b": 1,
+    "v": 0,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 1,
+    "rul": [
+     0,
+     1,
+     0.05,
+     0.5
+    ],
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": true,
+    "cam": [
+     "fold",
+     "ruler"
+    ],
+    "bannerAt": 0.1,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "bannerSize": 72,
+    "banner": "2,5 метра",
+    "sfx": [
+     {
+      "file": "chemodan_thud",
+      "at": 0.5,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Лазейка почти закрылась, вихрь ослаб.",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 1,
+    "b": 1,
+    "v": [
+     1,
+     0.35,
+     0.45,
+     0.95
+    ],
+    "fl": 1,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": false,
+    "orbit": "mid",
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0.1,
+      "volume": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Выигрыш смешной: четыре процента.",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 1,
+    "b": 1,
+    "v": 0.35,
+    "fl": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": true,
+    "cam": [
+     "midEnd",
+     "wide"
+    ],
+    "bannerAt": 0.5,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "bannerSize": 96,
+    "banner": "минус 4 %"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но один самолёт сжигает за год около десяти миллионов литров.",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 2,
+    "e": 1,
+    "b": 1,
+    "v": 0,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": [
+     0,
+     1,
+     0.05,
+     0.8
+    ],
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": false,
+    "cam": [
+     "fuel0",
+     "fuel"
+    ],
+    "bannerAt": 0.55,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "bannerSize": 72,
+    "banner": "10 000 000 литров\nв год",
+    "tags": [
+     {
+      "s": "керосин на год",
+      "t": "bigcube",
+      "dx": -60,
+      "dy": -330,
+      "at": 0.2,
+      "end": 0.55
+     }
+    ],
+    "sfx": [
+     {
+      "file": "seif_pour",
+      "at": 0.05,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Четыре процента — уже четыреста тысяч.",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 2,
+    "e": 1,
+    "b": 1,
+    "v": 0,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 1,
+    "slab": [
+     0,
+     1,
+     0.05,
+     0.8
+    ],
+    "fleet": 0,
+    "lev": 0,
+    "blue": 1,
+    "cont": true,
+    "cam": [
+     "fuel",
+     "fuel2"
+    ],
+    "bannerAt": 0.35,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "bannerSize": 62,
+    "banner": "4 % = 400 000 литров",
+    "sfx": [
+     {
+      "file": "chemodan_lift",
+      "at": 0.05,
+      "volume": 0.2
+     },
+     {
+      "file": "chemodan_thud",
+      "at": 0.78,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А таких самолётов девять тысяч.",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 1,
+    "b": 1,
+    "v": 0.3,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": [
+     0,
+     1,
+     0,
+     0.95
+    ],
+    "lev": 0,
+    "blue": 1,
+    "cont": false,
+    "cam": [
+     "fleet",
+     "fleet2"
+    ],
+    "bannerAt": 0.4,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "bannerSize": 72,
+    "banner": "× 9 000 самолётов",
+    "sfx": [
+     {
+      "file": "chemodan_jet",
+      "at": 0,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И летают они почти двадцать лет.",
+   "props": {
+    "world": "zagib",
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 1,
+    "b": 1,
+    "v": 0.3,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 1,
+    "lev": 0,
+    "blue": [
+     1,
+     0
+    ],
+    "cont": true,
+    "cam": [
+     "fleet2",
+     "fleet3"
+    ],
+    "bannerAt": 0.3,
+    "bannerEnd": 1,
+    "bannerY": 250,
+    "bannerSize": 72,
+    "banner": "× почти 20 лет",
+    "sfx": [
+     {
+      "file": "chemodan_jet",
+      "at": 0,
+      "volume": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вот они, тридцать восемь миллиардов:",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 3,
+    "e": 1,
+    "b": 1,
+    "v": 0.3,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": [
+     0,
+     0.96,
+     0.05,
+     1
+    ],
+    "blue": 1,
+    "cont": false,
+    "cam": [
+     "city",
+     "finStart"
+    ],
+    "tags": [
+     {
+      "s": "330 метров",
+      "t": "tower",
+      "dx": 30,
+      "dy": -330,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "seif_pour",
+      "at": 0,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "куб керосина выше Эйфелевой башни.",
+   "props": {
+    "world": "zagib",
+    "tod": "day",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 3,
+    "e": 1,
+    "b": 1,
+    "v": 0.3,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": [
+     0.96,
+     1,
+     0,
+     0.3
+    ],
+    "blue": 1,
+    "cont": true,
+    "orbit": "fin",
+    "tags": [
+     {
+      "s": "330 м",
+      "t": "tower",
+      "dx": 30,
+      "dy": -330,
+      "at": 0.05,
+      "end": 1
+     },
+     {
+      "s": "336 м",
+      "t": "cube",
+      "dx": 60,
+      "dy": -330,
+      "at": 0.25,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А билеты подешевели?",
+   "props": {
+    "world": "zagib",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 1,
+    "b": 1,
+    "v": 0.25,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 0,
+    "cont": false,
+    "cam": [
+     "window",
+     "window2"
+    ],
+    "sfx": [
+     {
+      "file": "chemodan_jet",
+      "at": 0,
+      "volume": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. И посмотри в окно:",
+   "props": {
+    "world": "zagib",
+    "tod": "golden",
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 1,
+    "b": 1,
+    "v": 0.25,
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": 0,
+    "cont": true,
+    "cam": [
+     "window2",
+     "window3"
+    ],
+    "sfx": [
+     {
+      "file": "chemodan_jet",
+      "at": 0,
+      "volume": 0.15
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "самолёту загнули кончик крыла.",
+   "props": {
+    "world": "zagib",
+    "tod": [
+     "golden",
+     "day"
+    ],
+    "post": {
+     "bloom": 0.18
+    },
+    "loc": 0,
+    "e": 1,
+    "b": [
+     1,
+     0,
+     0.55,
+     1
+    ],
+    "v": [
+     0.4,
+     1,
+     0.5,
+     1
+    ],
+    "fl": 0,
+    "curl": 0,
+    "pr": 0,
+    "cs": 0,
+    "roll": 0,
+    "hot": 0,
+    "alarm": 0,
+    "tape": 0,
+    "rul": 0,
+    "fuel": 0,
+    "slab": 0,
+    "fleet": 0,
+    "lev": 0,
+    "blue": [
+     0,
+     1
+    ],
+    "cont": false,
+    "orbit": "loop",
+    "sfx": [
+     {
+      "file": "chemodan_jet",
+      "at": 0,
+      "volume": 0.22
+     }
+    ]
+   }
+  }
+ ]
+}

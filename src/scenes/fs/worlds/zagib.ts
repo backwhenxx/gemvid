@@ -45,6 +45,12 @@ export const T = {
   vort: [9.0, 0.7, 9], cessna: [9.0, 0.6, 19], engine: [2.9, -0.95, -2.2], line: [9, G0 + 0.1, 8], gate: [0, G0 + 0.1, 11.6], nb: [12, 0.35, 2.2],
   bigcube: [1.5, 6.5, -12.7], small: [7.5, 0.2, 13.9], tower: [-4.2, 3.2, -1], cube: [4.7, 3.6, 4.3],
 };
+export const ORBITS = {
+  hook: {c: [8.9, 0.7, 2.6], r: [9.5, 9], h: [2.4, 2.6], a: [112, 32], fov: 42},
+  mid: {c: [8.9, 0.7, 2.6], r: [9.5, 9], h: [3.4, 2.6], a: [118, 25], fov: 42},
+  fin: {c: [1.9, 2.0, 0], r: [40, 36], h: [7, 5], a: [8, -26], fov: 46},
+  loop: {c: [8.9, 0.7, 2.6], r: [10, 9.5], h: [3.2, 2.4], a: [15, 112], fov: 42},
+};
 export const CAMS = {
   hook2: {pos: [19, 9.5, 29], look: [2.6, -0.4, 0], fov: 46},
   wide: {pos: [18, 6.5, 20], look: [4.6, 0, 0.5], fov: 44},
@@ -65,10 +71,17 @@ export const CAMS = {
   fuel2: {pos: [16, 7, 36], look: [4.0, 1.2, 0], fov: 42},
   fleet: {pos: [9, 7.5, 27], look: [2.5, -0.5, -4], fov: 46},
   fleet2: {pos: [6, 15, 38], look: [2, -2, -22], fov: 50},
+  fleet3: {pos: [5, 19, 44], look: [1.5, -3, -26], fov: 50},
   city: {pos: [6, 7, 38], look: [1.9, 1.6, 0], fov: 46},
   city2: {pos: [8, 9, 40], look: [1.9, 2.0, 0], fov: 46},
   window: {pos: [2.0, 1.15, -0.8], look: [9.3, 0.62, 2.6], fov: 46},
   window2: {pos: [4.4, 1.7, -0.2], look: [9.3, 0.85, 2.6], fov: 44},
+  window3: {pos: [3.6, 1.9, 0.8], look: [9.3, 0.8, 2.6], fov: 44},
+  press2: {pos: [13.4, 1.0, 13], look: [5.2, -0.1, 0.6], fov: 40},
+  gateTop0: {pos: [2.2, 47, 39], look: [2.2, -1, 1.5], fov: 42},
+  midEnd: {pos: [12.70, 3.3, 10.76], look: [8.9, 0.7, 2.6], fov: 42},
+  fuel0: {pos: [13, 15, 47], look: [1.2, 2.6, -5], fov: 42},
+  finStart: {pos: [7.47, 9, 39.61], look: [1.9, 2.0, 0], fov: 46},
   cover: {pos: [14, 3.4, 13], look: [8.2, 0.9, 2], fov: 42},
 };
 
@@ -179,7 +192,10 @@ export function build(scene, sky) {
   const Q = 10.77, CZ = -18, CX = 1.5;
   const frameBox = (parent, x, y0, z, a, h, r) => { for (const sx of [-1, 1]) for (const sz of [-1, 1]) box(r, h, r, 'frame', x + sx * (a / 2 + r / 2), y0 + h / 2, z + sz * (a / 2 + r / 2), {parent, r: 0.01}); for (const y of [y0 + h]) { for (const s of [-1, 1]) { box(a + 2 * r, r, r, 'frame', x, y, z + s * (a / 2 + r / 2), {parent, r: 0.01}); box(r, r, a + 2 * r, 'frame', x + s * (a / 2 + r / 2), y, z, {parent, r: 0.01}); } } };
   frameBox(fuG, CX, G0, CZ, Q, Q + 0.3, 0.2);
-  const liq = add(new THREE.BoxGeometry(Q - 0.06, 1, Q - 0.06), 'kero', CX, G0, CZ, {parent: fuG, mat: {emissive: 1, ei: 0.22, rough: 0.35}});
+  // керосин: светлее к верху и к одному углу, чтобы куб не был плоским пятном
+  const kTex = (() => { const c = document.createElement('canvas'); c.width = 64; c.height = 256; const g = c.getContext('2d'), l = g.createLinearGradient(0, 0, 0, 256); l.addColorStop(0, '#ffd27a'); l.addColorStop(0.12, '#f9b548'); l.addColorStop(1, '#d97f1e'); g.fillStyle = l; g.fillRect(0, 0, 64, 256); const w = g.createLinearGradient(0, 0, 64, 0); w.addColorStop(0, 'rgba(255,240,200,0.28)'); w.addColorStop(0.4, 'rgba(255,240,200,0)'); w.addColorStop(1, 'rgba(120,50,0,0.16)'); g.fillStyle = w; g.fillRect(0, 0, 64, 256); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+  const kMat = new THREE.MeshStandardMaterial({map: kTex, roughness: 0.5, emissive: '#e08a20', emissiveIntensity: 0.12});
+  const liq = add(new THREE.BoxGeometry(Q - 0.06, 1, Q - 0.06), 'kero', CX, G0, CZ, {parent: fuG, material: kMat});
   const slab = add(new THREE.BoxGeometry(1, 1, 1), 'slab', 0, 0, 0, {parent: fuG, mat: {emissive: 1, ei: 0.3}});
 
   // ── город: 1 ед. = 40 м
@@ -190,6 +206,10 @@ export function build(scene, sky) {
     for (let j = 0; j < 9; j++) for (let i = 0; i < 21; i++) { const x = -42 + i * 4.2, z = -13 - j * 4.4; if (Math.abs(x + 4.2) < 3.4 && j < 5) continue; const w = 2.7 + r() * 0.7, d = 2.4 + r() * 0.8, h = 0.55 + r() * 0.3; add(new THREE.BoxGeometry(w, h, d), 'wall', x, G0 + h / 2, z, {parent: ciG, material: TX[(i + j) % 3]}); const rf = add(new THREE.CylinderGeometry(0.62, 0.74, 0.28, 4, 1), 'frame', x, G0 + h + 0.14, z, {parent: ciG}); rf.geometry.rotateY(Math.PI / 4); rf.scale.set(w * 0.95, 1, d * 0.95); }
     for (const s of [-1, 1]) for (let i = 0; i < 12; i++) add(blob(0.42, i + 7, 0.2, 1.4), i % 2 ? 'leaf' : 'leaf2', -4.2 + s * 2.2, G0 + 0.4, -4.5 - i * 1.7, {parent: ciG});
     for (let i = 0; i < 34; i++) add(blob(0.36 + r() * 0.12, i + 90, 0.2, 1.4), i % 3 ? 'leaf' : 'leafDark', -26 + i * 1.6, G0 + 0.36, 8.7 + r() * 0.7, {parent: ciG}); }
+  // ближний берег: дорожка, аллеи, катер на реке
+  box(300, 0.08, 1.1, 'sand', 0, G0 + 0.05, 18.6, {parent: ciG, cast: false, r: 0.02}); box(1.0, 0.08, 16, 'sand', 1.5, G0 + 0.07, 27, {parent: ciG, cast: false, r: 0.02});
+  for (let i = 0; i < 22; i++) { add(blob(0.44, i + 200, 0.2, 1.4), i % 2 ? 'leaf' : 'leaf2', -16 + i * 1.65, G0 + 0.42, 16.6, {parent: ciG}); if (Math.abs(-16 + i * 1.65 - 1.5) > 1.2) add(blob(0.5, i + 240, 0.2, 1.4), i % 3 ? 'leafDark' : 'leaf', -16 + i * 1.65, G0 + 0.46, 20.6 + (i % 2) * 1.5, {parent: ciG}); }
+  { const g = grp(ciG); g.position.set(-1.5, G0 + 0.3, 12.6); box(2.2, 0.26, 0.55, 'white', 0, 0, 0, {parent: g, r: 0.1}); box(1.3, 0.24, 0.42, 'win', -0.1, 0.24, 0, {parent: g, r: 0.06}); }
   // башня 330 м = 8,25 ед.
   { const X = -4.2, Z = 0, prof = (y) => 1.56 * Math.pow(1 - y / 8.6, 2.7) + 0.08; const LV = [0, 0.5, 1.0, 1.45, 2.1, 2.9, 3.9, 5.0, 6.1, 7.1];
     for (const sx of [-1, 1]) for (const sz of [-1, 1]) K.tube(LV.map((y) => [X + sx * prof(y), G0 + y, Z + sz * prof(y)]), 0.15, 'iron', {parent: ciG, n: 40, rs: 4});
@@ -198,7 +218,7 @@ export function build(scene, sky) {
     box(2.3, 0.2, 2.3, 'iron', X, G0 + 1.45, Z, {parent: ciG}); box(1.35, 0.17, 1.35, 'iron', X, G0 + 2.9, Z, {parent: ciG}); box(0.5, 0.2, 0.5, 'iron', X, G0 + 7.1, Z, {parent: ciG}); cyl(0.03, 0.1, 1.05, 'iron', X, G0 + 7.72, Z, {parent: ciG});
     for (const s of [-1, 1]) { const arc = []; for (let i = 0; i <= 10; i++) { const a = Math.PI * i / 10; arc.push([X - 1.05 * Math.cos(a), G0 + 0.15 + 1.0 * Math.sin(a), Z + s * 1.22]); } K.tube(arc, 0.06, 'iron', {parent: ciG, n: 24, rs: 5}); } }
   const CQ = 8.4; frameBox(ciG, 4.7, G0 + 0.13, 0, CQ, CQ + 0.1, 0.14);
-  const cl = add(new THREE.BoxGeometry(CQ - 0.06, 1, CQ - 0.06), 'kero', 4.7, G0, 0, {parent: ciG, mat: {emissive: 1, ei: 0.22, rough: 0.35}});
+  const cl = add(new THREE.BoxGeometry(CQ - 0.06, 1, CQ - 0.06), 'kero', 4.7, G0, 0, {parent: ciG, material: kMat});
   const mini = new THREE.Mesh(flGeo, fleet.material); mini.scale.setScalar(0.055); ciG.add(mini);
   const ciCl = [cloud(ciG, -22, 14, -50, 2.4, 71), cloud(ciG, 16, 17, -60, 2.8, 72), cloud(ciG, 38, 13, -45, 2.0, 73)];
 
