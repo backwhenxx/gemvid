@@ -102,7 +102,7 @@ export function build(scene, sky) {
   const liqT = (lo, hi) => { const c = document.createElement('canvas'); c.width = 256; c.height = 8; const x = c.getContext('2d'); const g = x.createLinearGradient(0, 0, 256, 0);
     g.addColorStop(0, lo); g.addColorStop(0.16, '#a8a8a8'); g.addColorStop(0.3, hi); g.addColorStop(0.42, '#b0b0b0'); g.addColorStop(0.75, '#8c8c8c'); g.addColorStop(0.86, '#a0a0a0'); g.addColorStop(1, lo); x.fillStyle = g; x.fillRect(0, 0, 256, 8);
     const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; };
-  oilM.map = oilM.emissiveMap = liqT('#4a4a4a', '#ffffff'); watM.map = liqT('#8a8a8a', '#ffffff');
+  oilM.map = oilM.emissiveMap = liqT('#4a4a4a', '#ffffff'); watM.map = liqT('#8a8a8a', '#ffffff'); watM.color.set('#6cc0ff'); watM.emissive.set('#1f78c0'); watM.emissiveIntensity = 0.35;
   const rimM = new THREE.MeshStandardMaterial({color: '#8c5a4c', roughness: 1, side: THREE.DoubleSide});
   const mirM = new THREE.MeshStandardMaterial({color: '#f0b45a', roughness: 0.4, side: THREE.DoubleSide, emissive: new THREE.Color('#c07a2a'), emissiveIntensity: 0.4});
   const RY = []; for (let i = 0; i <= NR; i++) { // гуще у верха и низа
