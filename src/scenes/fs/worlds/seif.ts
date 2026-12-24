@@ -5,7 +5,7 @@
 // q: out (дверь выдвинута к зрителю), h/c/b (слой на месте), s (ступеньки), ex (слои разъехались), drill (z кончика сверла), brk, spk, tor, heat, spr,
 //    pour, nit, boom, bamp, jolt, open (угол, рад), lock, back, tl, d2, hand, hand1, stop, car, ropen
 import * as THREE from 'three';
-import {makeKit, hills, house, ground, rnd, sm, lerp, vnoise} from '../kit';
+import {makeKit, hills, house, ground, rnd, sm, lerp, vnoise, hash3} from '../kit';
 
 export const NEAR = 1.2;
 const OUT = 4.6, PXH = -7.2, PZH = 0.4, FL = -8;
@@ -21,6 +21,7 @@ export const CAMS = {
   crack: {pos: [13, 7.4, 14], look: [0.2, 4.4, 0.2], fov: 40}, boom: {pos: [17, 6, 30], look: [0.4, 0.2, 2], fov: 40}, step: {pos: [14, 7.6, 15], look: [0.2, 4.4, -0.6], fov: 40},
   homeA: {pos: [10, 4.6, 24], look: [0.6, 3.0, 0], fov: 40}, homeB: {pos: [6, 3.6, 16], look: [0.7, 2.6, 0], fov: 40},
   backA: {pos: [2, 3.4, 33], look: [-11.4, -0.2, 4], fov: 40}, backB: {pos: [-5, 2.6, 21], look: [-12.6, 0.7, 5], fov: 40}, dial: {pos: [-6.6, 2.2, 16.5], look: [-12.5, 1.1, 5.4], fov: 40},
+  dial2: {pos: [-8.2, 1.9, 14], look: [-12.4, 1.2, 5.6], fov: 40},
   full: {pos: [8, 3.4, 35], look: [0, -0.4, 0], fov: 40}, full2: {pos: [6, 2.8, 31], look: [0, -0.4, 0], fov: 40},
   ruinA: {pos: [46, 27, 92], look: [-1, 3, -6], fov: 40}, ruinB: {pos: [34, 19, 76], look: [-1, 2.4, -5], fov: 40}, ruinC: {pos: [16, 6, 47], look: [0, 0.2, 0], fov: 40}, ruinD: {pos: [7, 1.8, 24], look: [0.6, -0.8, -3], fov: 40},
   cover: {pos: [14, 5, 30], look: [0, 0.4, 1.5], fov: 40},
@@ -159,8 +160,10 @@ export function build(scene, sky) {
   const fl = new THREE.Group(); bank.add(fl); cyl(0.75, 0.75, 1.5, 'nitro', 0, 0, 0, {parent: fl, seg: 14}); cyl(0.3, 0.75, 0.7, 'ice', 0, 1.1, 0, {parent: fl, seg: 14}); cyl(0.3, 0.3, 0.5, 'ice', 0, 1.65, 0, {parent: fl, seg: 12});
   const stream = cyl(0.09, 0.09, 1, 'nitro', 0, 0, 0, {seg: 6, cast: false}), cup = box(0.8, 0.22, 0.8, 'white', 0, 0, 0, {r: 0.05, cast: false}), liq = add(new THREE.BoxGeometry(0.34, 0.27, 1), 'nitro', -0.08, 0, 0, {cast: false, mat: {emissive: 1, ei: 0.35}});
   // ── взрыв в щели
-  const fires = [], smk = []; const smM = new THREE.MeshStandardMaterial({color: '#cfc6ba', roughness: 1, flatShading: true, transparent: true, opacity: 0, depthWrite: false});
-  for (let i = 0; i < 15; i++) { const a = Math.PI / 2 + (i / 14) * Math.PI * 1.5; fires.push([a, add(blob(0.95, 80 + i, 0.3, 1.8), i % 2 ? 'fire' : 'fireY', 0, 0, 0, {cast: false, recv: false, mat: {emissive: 1, ei: 1.0}})]); const s = add(blob(1.0, 110 + i, 0.25, 1.5), 'smoke', 0, 0, 0, {cast: false, recv: false, material: smM}); s.renderOrder = 5; s.userData.noLine = true; smk.push([a, s]); }
+  const fires = [], smk = [], spike = new THREE.ConeGeometry(0.62, 1, 5); spike.translate(0, 0.5, 0); const smM = new THREE.MeshStandardMaterial({color: '#cfc6ba', roughness: 1, flatShading: true, transparent: true, opacity: 0, depthWrite: false});
+  for (let i = 0; i < 15; i++) { const a = Math.PI / 2 + (i / 14) * Math.PI * 1.5; for (const y of [0, 1]) { // языки вспышки: острые гранёные конусы из щели наружу и к зрителю
+      const aa = a + (y ? 0.08 : 0), m = add(spike, y ? 'fireY' : 'fire', 0, 0, 0, {cast: false, recv: false, mat: {emissive: 1, ei: y ? 1.3 : 1.0}});
+      m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), new THREE.Vector3(Math.cos(aa) * 0.75, Math.sin(aa) * 0.75, 0.66).normalize()); fires.push([aa, m, (y ? 2.3 : 4.2) * (0.7 + 0.6 * hash3(i, y, 5)), y]); } const s = add(blob(1.0, 110 + i, 0.25, 1.5), 'smoke', 0, 0, 0, {cast: false, recv: false, material: smM}); s.renderOrder = 5; s.userData.noLine = true; smk.push([a, s]); }
 
   // ── дом кассира (ночь)
   const K1 = makeKit(home, {grass: '#7fae58'});
@@ -214,7 +217,7 @@ export function build(scene, sky) {
     fl.position.set(-0.1 - 1.9 - (1 - Math.min(1, po * 2)) * 4, rF + 2.0 + (1 - Math.min(1, po * 2)) * 5, 0.7); fl.rotation.z = -1.95 * tl; stream.visible = tl > 0.95; stream.scale.y = 1.35; stream.position.set(-0.2, rF + 0.62, 0.7);
     const LL = ni * ((q.s ?? 0) > 0.5 ? 0.9 : 1.7 + 0.25); liq.visible = ni > 0.01; liq.scale.z = Math.max(0.01, LL); liq.position.set(-0.08, rF, 0.27 - LL / 2);
     // взрыв
-    const bo = q.boom ?? 0, am = q.bamp ?? 1; fires.forEach(([a, m], i) => { const u = Math.min(1, bo / 0.55), e = Math.sin(Math.PI * Math.sqrt(u)); m.visible = bo > 0.005 && u < 1; m.scale.setScalar(Math.max(0.01, e * am * (0.8 + 0.4 * ((i * 7) % 5) / 5))); const r = rF + u * 1.6 * am; m.position.set(Math.cos(a) * r, Math.sin(a) * r, 0.5 + u * 3.4 * am); });
+    const bo = q.boom ?? 0, am = q.bamp ?? 1; fires.forEach(([a, m, len, y]) => { const u = Math.min(1, bo / 0.6), e = sm(u / 0.22) * (1 - sm((u - 0.35) / 0.65)); m.visible = bo > 0.005 && u < 0.995; m.scale.set(Math.max(0.01, e * am * (y ? 0.7 : 1.15)), Math.max(0.01, e * am * len * 1.25), Math.max(0.01, e * am * (y ? 0.7 : 1.15))); m.position.set(Math.cos(a) * rF, Math.sin(a) * rF, (y ? 0.45 : 0.3) + (q.jolt ?? 0) * 1.5); });
     smM.opacity = 0.55 * sm(bo / 0.25) * (1 - sm((bo - 0.55) / 0.45)); smk.forEach(([a, m], i) => { m.visible = bo > 0.05 && bo < 0.995; m.scale.setScalar(am * (0.5 + 1.7 * sm(bo))); const r = rF + bo * 2.6 * am; m.position.set(Math.cos(a) * r, Math.sin(a) * r + bo * 1.2, 0.8 + bo * 4.6 * am); });
   };
   return {animate, wins, lamps};
