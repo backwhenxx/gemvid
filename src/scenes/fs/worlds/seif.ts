@@ -18,17 +18,17 @@ export const CAMS = {
   start: {pos: [9, 3.2, 34], look: [0, -0.6, 0], fov: 40}, start2: {pos: [11, 3.4, 30], look: [0, 0.2, 0], fov: 40},
   drill: {pos: [15, 4.6, 17], look: [0.4, 2.1, 0.4], fov: 40}, asm: {pos: [18, 5.2, 23], look: [0.2, 1.6, 1.6], fov: 40},
   hard: {pos: [14, 4.6, 14], look: [0.3, 2.4, 0.2], fov: 40}, torch: {pos: [14, 5.6, 13], look: [0.4, 3.0, 0.2], fov: 40},
-  crack: {pos: [13, 7.4, 14], look: [0.2, 4.4, 0.2], fov: 40}, boom: {pos: [16, 5.4, 27], look: [0, 0.8, 0.6], fov: 40}, step: {pos: [14, 7.6, 15], look: [0.2, 4.4, -0.6], fov: 40},
-  homeA: {pos: [10, 4.6, 24], look: [0.6, 3.0, 0], fov: 40}, homeB: {pos: [5.5, 3.2, 13.5], look: [0.7, 2.6, 0], fov: 40},
+  crack: {pos: [13, 7.4, 14], look: [0.2, 4.4, 0.2], fov: 40}, boom: {pos: [17, 6, 30], look: [0.4, 0.2, 2], fov: 40}, step: {pos: [14, 7.6, 15], look: [0.2, 4.4, -0.6], fov: 40},
+  homeA: {pos: [10, 4.6, 24], look: [0.6, 3.0, 0], fov: 40}, homeB: {pos: [6, 3.6, 16], look: [0.7, 2.6, 0], fov: 40},
   backA: {pos: [2, 3.4, 33], look: [-11.4, -0.2, 4], fov: 40}, backB: {pos: [-5, 2.6, 21], look: [-12.6, 0.7, 5], fov: 40}, dial: {pos: [-6.6, 2.2, 16.5], look: [-12.5, 1.1, 5.4], fov: 40},
   full: {pos: [8, 3.4, 35], look: [0, -0.4, 0], fov: 40}, full2: {pos: [6, 2.8, 31], look: [0, -0.4, 0], fov: 40},
-  ruinA: {pos: [22, 9, 62], look: [0, 1.5, 0], fov: 40}, ruinB: {pos: [15, 5, 46], look: [0, 0.2, 0], fov: 40}, ruinC: {pos: [11, 3, 36], look: [0, -0.4, 0], fov: 40}, ruinD: {pos: [7, 1.8, 24], look: [0.6, -0.8, -3], fov: 40},
+  ruinA: {pos: [46, 27, 92], look: [-1, 3, -6], fov: 40}, ruinB: {pos: [34, 19, 76], look: [-1, 2.4, -5], fov: 40}, ruinC: {pos: [16, 6, 47], look: [0, 0.2, 0], fov: 40}, ruinD: {pos: [7, 1.8, 24], look: [0.6, -0.8, -3], fov: 40},
   cover: {pos: [14, 5, 30], look: [0, 0.4, 1.5], fov: 40},
-  midEnd: {pos: [32.013, 7, 18.522], look: [0, 0.6, 4], fov: 40},
+  midEnd: {pos: [38.065, 7.6, 23.25], look: [0, 0.6, 5.5], fov: 40},
 };
 export const ORBITS = {
   // облёт вокруг разъехавшихся слоёв; конец = CAMS.midEnd
-  mid: {c: [0, 0.6, 4], r: [35, 35.153], h: [3, 6.4], a: [6, 65.6], fov: 40},
+  mid: {c: [0, 0.6, 5.5], r: [42, 42], h: [3, 7], a: [8, 65], fov: 40},
 };
 
 const arc = (r, a0, a1, n) => { const o = []; for (let i = 0; i <= n; i++) { const a = a0 + (a1 - a0) * i / n; o.push([r * Math.cos(a), r * Math.sin(a)]); } return o; };
@@ -76,7 +76,7 @@ function makeDoor(K, root) {
   const okM = new THREE.MeshStandardMaterial({color: '#d9b45a', emissive: new THREE.Color('#000'), roughness: 0.8});
   const dials = [0, -2.05, 2.05].map((x, i) => { const g = new THREE.Group(); g.position.set(x, 1.1, -5.12); tl.add(g);
     const rm = okM.clone(); const r = new THREE.Mesh(new THREE.TorusGeometry(0.92, 0.1, 8, 28), rm); g.add(r);
-    cyl(0.88, 0.88, 0.16, 'white', 0, 0, 0, {parent: g, rot: [Math.PI / 2, 0, 0], seg: 28});
+    cyl(0.88, 0.88, 0.16, 'white', 0, 0, 0, {parent: g, rot: [Math.PI / 2, 0, 0], seg: 28, mat: {emissive: 1, ei: 0.3}});
     for (let k = 0; k < 12; k++) { const a = k * Math.PI / 6; const b = box(k % 3 ? 0.05 : 0.09, k % 3 ? 0.12 : 0.2, 0.05, 'dark', Math.cos(a) * 0.72, Math.sin(a) * 0.72, -0.1, {parent: g, r: 0.01}); b.rotation.z = a - Math.PI / 2; }
     const hh = (len, w, z) => { const h = new THREE.Group(); g.add(h); box(w, len, 0.05, 'red', 0, len / 2 - 0.08, z, {parent: h, r: 0.01}); return h; };
     return {g, rm, m: hh(0.68, 0.08, -0.17), hr: hh(0.46, 0.11, -0.24)}; });
@@ -89,7 +89,7 @@ function makeDoor(K, root) {
     const pr = [1, o.h ?? 1, o.c ?? 1, o.b ?? 1], ex = o.ex ?? 0;
     L.forEach((l, i) => { l.g.visible = pr[i] > 0.002; l.g.position.set(0, (1 - pr[i]) * 19, ex * (3 - i) * 2.2); });
     const j = o.jolt ?? 0;
-    piv.rotation.y = -(o.open ?? 0); D.position.set(-PXH + j * 0.5, -j * 0.8, -PZH + (o.out ?? 0) * OUT + j * 3.2); D.rotation.set(j * 0.16, j * 0.2, 0);
+    piv.rotation.y = -(o.open ?? 0); D.position.set(-PXH + j * 1.2, -j * 1.7, -PZH + (o.out ?? 0) * OUT + j * 8.5); D.rotation.set(j * 0.26, j * 0.22, -j * 0.1);
     back.visible = (o.back ?? 0) > 0.01; tl.visible = (o.tl ?? 1) > 0.002; tl.position.y = (1 - (o.tl ?? 1)) * 14;
     rods.forEach((r) => { r.position.x = 3.3 + 1.0 * (o.lock ?? 0); });
     const hd = (o.hand ?? 0) * Math.PI * 2, h1 = (o.hand1 ?? o.hand ?? 0) * Math.PI * 2;
@@ -126,8 +126,8 @@ export function build(scene, sky) {
     const g = new THREE.BoxGeometry(3.94, 1, 3.94), m4 = new THREE.Matrix4();
     ti.forEach((a, k) => { const m = new THREE.InstancedMesh(g, K.M(k ? 'tileB' : 'tileA'), a.length); a.forEach((p, i) => m.setMatrixAt(i, m4.makeTranslation(p[0], FL - 0.5, p[1]))); m.receiveShadow = true; m.frustumCulled = false; bank.add(m); });
     box(110, 1, 70, 'wallD', 0, FL - 0.9, 26, {cast: false}); }
-  box(9, 5, 3.4, 'woodDark', 17.5, FL + 2.5, 7, {r: 0.1}); box(9.8, 0.4, 4.2, 'wood', 17.5, FL + 5.2, 7, {r: 0.08});
-  cyl(0.6, 0.8, 0.25, 'brass', 15.6, FL + 5.5, 7, {seg: 12}); cyl(0.1, 0.1, 1.5, 'brass', 15.6, FL + 6.3, 7, {seg: 6}); cyl(0.45, 1.1, 0.8, 'green', 15.6, FL + 7.2, 7, {seg: 14});
+  box(9, 5, 3.4, 'woodDark', 27, FL + 2.5, 5, {r: 0.1}); box(9.8, 0.4, 4.2, 'wood', 27, FL + 5.2, 5, {r: 0.08});
+  cyl(0.6, 0.8, 0.25, 'brass', 25.1, FL + 5.5, 5, {seg: 12}); cyl(0.1, 0.1, 1.5, 'brass', 25.1, FL + 6.3, 5, {seg: 6}); cyl(0.45, 1.1, 0.8, 'green', 25.1, FL + 7.2, 5, {seg: 14});
   for (const [x, z] of [[9.6, 5], [9.6, 12]]) { cyl(0.6, 0.75, 0.3, 'brass', x, FL + 0.15, z, {seg: 12}); cyl(0.14, 0.14, 3.6, 'brass', x, FL + 2, z, {seg: 8}); add(new THREE.SphereGeometry(0.3, 10, 8), 'brass', x, FL + 3.9, z); }
   tube([[9.6, FL + 3.5, 5], [9.6, FL + 2.6, 8.5], [9.6, FL + 3.5, 12]], 0.16, 'jarB', {n: 20});
   const door = makeDoor(K, bank);
@@ -160,7 +160,7 @@ export function build(scene, sky) {
   const stream = cyl(0.09, 0.09, 1, 'nitro', 0, 0, 0, {seg: 6, cast: false}), cup = box(0.8, 0.22, 0.8, 'white', 0, 0, 0, {r: 0.05, cast: false}), liq = add(new THREE.BoxGeometry(0.34, 0.27, 1), 'nitro', -0.08, 0, 0, {cast: false, mat: {emissive: 1, ei: 0.35}});
   // ── взрыв в щели
   const fires = [], smk = []; const smM = new THREE.MeshStandardMaterial({color: '#cfc6ba', roughness: 1, flatShading: true, transparent: true, opacity: 0, depthWrite: false});
-  for (let i = 0; i < 15; i++) { const a = Math.PI / 2 + (i / 14) * Math.PI * 1.5; fires.push([a, add(blob(0.95, 80 + i, 0.3, 1.8), i % 2 ? 'fire' : 'fireY', 0, 0, 0, {cast: false, recv: false, mat: {emissive: 1, ei: 1.0}})]); const s = add(blob(1.0, 110 + i, 0.25, 1.5), 'smoke', 0, 0, 0, {cast: false, recv: false, material: smM}); s.renderOrder = 5; smk.push([a, s]); }
+  for (let i = 0; i < 15; i++) { const a = Math.PI / 2 + (i / 14) * Math.PI * 1.5; fires.push([a, add(blob(0.95, 80 + i, 0.3, 1.8), i % 2 ? 'fire' : 'fireY', 0, 0, 0, {cast: false, recv: false, mat: {emissive: 1, ei: 1.0}})]); const s = add(blob(1.0, 110 + i, 0.25, 1.5), 'smoke', 0, 0, 0, {cast: false, recv: false, material: smM}); s.renderOrder = 5; s.userData.noLine = true; smk.push([a, s]); }
 
   // ── дом кассира (ночь)
   const K1 = makeKit(home, {grass: '#7fae58'});
@@ -175,9 +175,9 @@ export function build(scene, sky) {
   for (const z of [-0.6, 0.6]) K1.box(0.12, 0.26, 0.36, 'glass', -2.12, 0.95, z, {parent: car, mat: {emissive: 1, ei: 2}, cast: false});
 
   // ── Хиросима: выгоревший банк, уцелевшее хранилище
-  const K2 = makeKit(ruin, Object.assign({}, PAL2, {steelF: '#8f8478', steelB: '#77736e', frame: '#6f675f', frame2: '#5c554f', brass: '#9c8256', chrome: '#a9a49c', conc: '#b8aea0', concB: '#8f8578', char: '#5a5049', dirt: '#9c8a76', hillR: '#9aa39c', vaultIn: '#b08a5c'}));
+  const K2 = makeKit(ruin, Object.assign({}, PAL2, {steelF: '#8f8478', steelB: '#77736e', frame: '#6f675f', frame2: '#5c554f', brass: '#9c8256', chrome: '#a9a49c', conc: '#cfc6b6', concB: '#857a6e', char: '#5a5049', dirt: '#a39484', hillR: '#9aa39c', vaultIn: '#b08a5c'}));
   const SR = (x, z) => FL + 0.9 * (vnoise(x * 0.12 + 3, 0, z * 0.12) - 0.5) * sm((Math.hypot(x, z) - 14) / 16);
-  { const m = ground(K2, (x, z) => SR(x, z + 60), 'dirt', -110, 110, -190, 2.2); m.position.z = 60; }
+  { const m = ground(K2, (x, z) => SR(x, z + 120), 'dirt', -130, 130, -250, 2.6); m.position.z = 120; }
   hills(K2, 'hillR', -110, -170, (x, z) => FL + 6 + 20 * vnoise(x * 0.025 + 5, 0, z * 0.03), 6);
   K2.add(wallGeo(-9.6, 9.6, FL, 9.2, 3.8), 'conc', 0, 0, -3.8); K2.box(19.2, 1.4, 16.4, 'conc', 0, 9.95, -8.2, {r: 0.1}); for (const s of [-1, 1]) K2.box(1.0, 17.2, 12.2, 'conc', s * 9.1, 0.6, -10, {r: 0.05}); K2.box(19.2, 17.2, 0.8, 'conc', 0, 0.6, -16.2, {r: 0.05});
   interior(K2, ruin, true); const d2 = makeDoor(K2, ruin);
@@ -185,8 +185,8 @@ export function build(scene, sky) {
   const pier = (x, z, h, w = 2.2, dd = 1.6) => K2.box(w, h, dd, 'concB', x, FL + h / 2 - 0.3, z, {r: 0.06});
   for (const [x, h] of [[-30, 17], [-24.5, 21], [15, 20], [20.5, 14], [26, 18]]) pier(x, 7, h); K2.box(7.6, 1.5, 1.5, 'concB', -27.2, 5.2, 7, {r: 0.06}); K2.box(7.6, 1.5, 1.5, 'concB', 17.8, 3.8, 7, {r: 0.06}); K2.box(7.4, 1.5, 1.5, 'concB', 23.2, 3.8, 7, {r: 0.06});
   for (const [z, h] of [[0, 19], [-7, 23], [-14, 16], [-21, 20]]) { pier(-30, z, h, 1.6, 2.2); pier(26, z, h - 4, 1.6, 2.2); } for (const [x, h] of [[-24, 22], [-17, 25], [-10, 23], [-3, 26], [4, 22], [11, 24], [18, 17]]) pier(x, -24, h); K2.box(44, 1.5, 1.5, 'concB', -4, 9.4, -24, {r: 0.06}); K2.box(1.5, 1.5, 22, 'concB', -30, 5.2, -3.5, {r: 0.06});
-  { const r = rnd(12); for (let i = 0; i < 70; i++) { const a = r() * 6.283, d = 17 + r() * 34, x = Math.cos(a) * d, z = Math.sin(a) * d - 4; if (Math.abs(x) < 14 && z > -4 && z < 26 || x < -4 && x > -22 && z > -2 && z < 15) continue; const s = 0.5 + r() * 1.3; K2.add(blob(s, 200 + i, 0.35, 1.8, 1.3, 0.65, 1), i % 3 ? 'concB' : 'char', x, SR(x, z) + s * 0.2, z); }
-    for (let i = 0; i < 16; i++) { const x = -90 + r() * 180, z = -45 - r() * 45, h = 4 + r() * 10; if (Math.abs(x) < 10) continue; K2.box(3 + r() * 4, h, 3 + r() * 3, i % 2 ? 'concB' : 'char', x, FL + h / 2 - 0.4, z, {r: 0.1}); } }
+  { const r = rnd(12); for (let i = 0; i < 130; i++) { const a = r() * 6.283, d = 17 + r() * 46, x = Math.cos(a) * d, z = Math.sin(a) * d - 4; if (Math.abs(x) < 14 && z > -4 && z < 26 || x < -4 && x > -22 && z > -2 && z < 15) continue; const s = 0.5 + r() * 1.3; K2.add(blob(s, 200 + i, 0.35, 1.8, 1.3, 0.65, 1), i % 3 ? 'concB' : 'char', x, SR(x, z) + s * 0.2, z); }
+    for (let i = 0; i < 34; i++) { const x = -95 + r() * 190, z = -42 - r() * 60, h = 2 + r() * r() * 12; K2.box(3 + r() * 4, h, 3 + r() * 3, i % 2 ? 'concB' : 'char', x, FL + h / 2 - 0.4, z, {r: 0.1}); } }
   K2.tree(34, FL, 16, 5, 1.6, 5, {bare: true}); K2.tree(-38, FL, -8, 6, 1.8, 9, {bare: true});
   const c2 = makeKit(sky, {}); const cl = [[-70, 62, -190, 9], [50, 74, -210, 11], [-10, 90, -220, 8]].map((c, i) => c2.cloud(sky, c[0], c[1], c[2], c[3], 40 + i));
 
