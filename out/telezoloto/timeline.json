@@ -1,0 +1,2392 @@
+{
+ "fps": 30,
+ "durationInFrames": 1972,
+ "base": "ep/telezoloto",
+ "voice": "voice.mp3",
+ "words": [
+  {
+   "text": "В",
+   "start": 0,
+   "end": 0.3
+  },
+  {
+   "text": "тонне",
+   "start": 0.3,
+   "end": 0.62
+  },
+  {
+   "text": "старых",
+   "start": 0.62,
+   "end": 0.98
+  },
+  {
+   "text": "телефонов",
+   "start": 0.98,
+   "end": 1.7
+  },
+  {
+   "text": "—",
+   "start": 1.7,
+   "end": 1.98
+  },
+  {
+   "text": "триста",
+   "start": 1.98,
+   "end": 2.26
+  },
+  {
+   "text": "граммов",
+   "start": 2.26,
+   "end": 2.68
+  },
+  {
+   "text": "золота.",
+   "start": 2.68,
+   "end": 3.22
+  },
+  {
+   "text": "В",
+   "start": 3.56,
+   "end": 3.72
+  },
+  {
+   "text": "тонне",
+   "start": 3.72,
+   "end": 4.02
+  },
+  {
+   "text": "золотой",
+   "start": 4.02,
+   "end": 4.42
+  },
+  {
+   "text": "руды",
+   "start": 4.42,
+   "end": 4.94
+  },
+  {
+   "text": "—",
+   "start": 4.94,
+   "end": 5.28
+  },
+  {
+   "text": "пять.",
+   "start": 5.28,
+   "end": 5.62
+  },
+  {
+   "text": "Откуда",
+   "start": 5.62,
+   "end": 6.18
+  },
+  {
+   "text": "оно",
+   "start": 6.18,
+   "end": 6.32
+  },
+  {
+   "text": "в",
+   "start": 6.32,
+   "end": 6.48
+  },
+  {
+   "text": "телефоне?",
+   "start": 6.48,
+   "end": 6.92
+  },
+  {
+   "text": "Смотри",
+   "start": 7.3,
+   "end": 7.7
+  },
+  {
+   "text": "на",
+   "start": 7.7,
+   "end": 7.9
+  },
+  {
+   "text": "плату:",
+   "start": 7.9,
+   "end": 8.28
+  },
+  {
+   "text": "жёлтые",
+   "start": 8.5,
+   "end": 8.96
+  },
+  {
+   "text": "контакты",
+   "start": 8.96,
+   "end": 9.48
+  },
+  {
+   "text": "покрыты",
+   "start": 9.48,
+   "end": 9.96
+  },
+  {
+   "text": "золотом,",
+   "start": 9.96,
+   "end": 10.66
+  },
+  {
+   "text": "в",
+   "start": 10.78,
+   "end": 11.02
+  },
+  {
+   "text": "сто",
+   "start": 11.02,
+   "end": 11.18
+  },
+  {
+   "text": "раз",
+   "start": 11.18,
+   "end": 11.42
+  },
+  {
+   "text": "тоньше",
+   "start": 11.42,
+   "end": 11.84
+  },
+  {
+   "text": "волоса.",
+   "start": 11.84,
+   "end": 12.54
+  },
+  {
+   "text": "Медь",
+   "start": 12.76,
+   "end": 13.06
+  },
+  {
+   "text": "позеленеет,",
+   "start": 13.06,
+   "end": 14.06
+  },
+  {
+   "text": "серебро",
+   "start": 14.32,
+   "end": 14.84
+  },
+  {
+   "text": "почернеет.",
+   "start": 14.84,
+   "end": 15.66
+  },
+  {
+   "text": "А",
+   "start": 15.92,
+   "end": 16.16
+  },
+  {
+   "text": "золото",
+   "start": 16.16,
+   "end": 16.62
+  },
+  {
+   "text": "не",
+   "start": 16.62,
+   "end": 16.78
+  },
+  {
+   "text": "ржавеет,",
+   "start": 16.78,
+   "end": 17.44
+  },
+  {
+   "text": "и",
+   "start": 17.58,
+   "end": 17.78
+  },
+  {
+   "text": "связь",
+   "start": 17.78,
+   "end": 18.08
+  },
+  {
+   "text": "не",
+   "start": 18.08,
+   "end": 18.24
+  },
+  {
+   "text": "пропадает.",
+   "start": 18.24,
+   "end": 18.74
+  },
+  {
+   "text": "В",
+   "start": 19.04,
+   "end": 19.22
+  },
+  {
+   "text": "одном",
+   "start": 19.22,
+   "end": 19.4
+  },
+  {
+   "text": "телефоне",
+   "start": 19.4,
+   "end": 19.94
+  },
+  {
+   "text": "его",
+   "start": 19.94,
+   "end": 20.28
+  },
+  {
+   "text": "три",
+   "start": 20.28,
+   "end": 20.58
+  },
+  {
+   "text": "сотых",
+   "start": 20.58,
+   "end": 20.96
+  },
+  {
+   "text": "грамма.",
+   "start": 20.96,
+   "end": 21.46
+  },
+  {
+   "text": "Крупинка.",
+   "start": 21.64,
+   "end": 22.26
+  },
+  {
+   "text": "Но",
+   "start": 22.52,
+   "end": 22.84
+  },
+  {
+   "text": "в",
+   "start": 22.84,
+   "end": 23.1
+  },
+  {
+   "text": "тонне",
+   "start": 23.1,
+   "end": 23.6
+  },
+  {
+   "text": "—",
+   "start": 23.6,
+   "end": 23.87
+  },
+  {
+   "text": "десять",
+   "start": 23.87,
+   "end": 24.14
+  },
+  {
+   "text": "тысяч",
+   "start": 24.14,
+   "end": 24.54
+  },
+  {
+   "text": "телефонов.",
+   "start": 24.54,
+   "end": 25.22
+  },
+  {
+   "text": "Вот",
+   "start": 25.52,
+   "end": 25.78
+  },
+  {
+   "text": "и",
+   "start": 25.78,
+   "end": 25.92
+  },
+  {
+   "text": "триста",
+   "start": 25.92,
+   "end": 26.16
+  },
+  {
+   "text": "граммов:",
+   "start": 26.16,
+   "end": 26.66
+  },
+  {
+   "text": "хватит",
+   "start": 26.84,
+   "end": 27.28
+  },
+  {
+   "text": "на",
+   "start": 27.28,
+   "end": 27.48
+  },
+  {
+   "text": "сотню",
+   "start": 27.48,
+   "end": 27.74
+  },
+  {
+   "text": "колец.",
+   "start": 27.74,
+   "end": 28.16
+  },
+  {
+   "text": "Только",
+   "start": 28.16,
+   "end": 28.78
+  },
+  {
+   "text": "как",
+   "start": 28.78,
+   "end": 29.24
+  },
+  {
+   "text": "его",
+   "start": 29.24,
+   "end": 29.48
+  },
+  {
+   "text": "достать?",
+   "start": 29.48,
+   "end": 30.08
+  },
+  {
+   "text": "Платы",
+   "start": 30.46,
+   "end": 30.86
+  },
+  {
+   "text": "кидают",
+   "start": 30.86,
+   "end": 31.28
+  },
+  {
+   "text": "в",
+   "start": 31.28,
+   "end": 31.42
+  },
+  {
+   "text": "расплавленную",
+   "start": 31.42,
+   "end": 32.14
+  },
+  {
+   "text": "медь.",
+   "start": 32.14,
+   "end": 32.52
+  },
+  {
+   "text": "Пластик",
+   "start": 32.7,
+   "end": 33.16
+  },
+  {
+   "text": "сгорает,",
+   "start": 33.16,
+   "end": 33.76
+  },
+  {
+   "text": "а",
+   "start": 33.96,
+   "end": 34.12
+  },
+  {
+   "text": "золото",
+   "start": 34.12,
+   "end": 34.54
+  },
+  {
+   "text": "растворяется,",
+   "start": 34.54,
+   "end": 35.16
+  },
+  {
+   "text": "как",
+   "start": 35.26,
+   "end": 35.44
+  },
+  {
+   "text": "сахар",
+   "start": 35.44,
+   "end": 35.86
+  },
+  {
+   "text": "в",
+   "start": 35.86,
+   "end": 35.98
+  },
+  {
+   "text": "чае.",
+   "start": 35.98,
+   "end": 36.4
+  },
+  {
+   "text": "Затем",
+   "start": 36.56,
+   "end": 36.98
+  },
+  {
+   "text": "медь",
+   "start": 36.98,
+   "end": 37.28
+  },
+  {
+   "text": "отливают",
+   "start": 37.28,
+   "end": 37.84
+  },
+  {
+   "text": "плитой",
+   "start": 37.84,
+   "end": 38.34
+  },
+  {
+   "text": "и",
+   "start": 38.34,
+   "end": 38.54
+  },
+  {
+   "text": "пускают",
+   "start": 38.54,
+   "end": 39.1
+  },
+  {
+   "text": "ток.",
+   "start": 39.1,
+   "end": 39.56
+  },
+  {
+   "text": "Она",
+   "start": 39.7,
+   "end": 39.94
+  },
+  {
+   "text": "переползает",
+   "start": 39.94,
+   "end": 40.56
+  },
+  {
+   "text": "на",
+   "start": 40.56,
+   "end": 40.74
+  },
+  {
+   "text": "соседнюю",
+   "start": 40.74,
+   "end": 41.26
+  },
+  {
+   "text": "плиту.",
+   "start": 41.26,
+   "end": 41.6
+  },
+  {
+   "text": "А",
+   "start": 41.88,
+   "end": 42.04
+  },
+  {
+   "text": "золото",
+   "start": 42.04,
+   "end": 42.46
+  },
+  {
+   "text": "не",
+   "start": 42.46,
+   "end": 42.7
+  },
+  {
+   "text": "умеет",
+   "start": 42.7,
+   "end": 43.16
+  },
+  {
+   "text": "—",
+   "start": 43.16,
+   "end": 43.16
+  },
+  {
+   "text": "и",
+   "start": 43.16,
+   "end": 43.38
+  },
+  {
+   "text": "падает",
+   "start": 43.38,
+   "end": 43.82
+  },
+  {
+   "text": "на",
+   "start": 43.82,
+   "end": 44
+  },
+  {
+   "text": "дно.",
+   "start": 44,
+   "end": 44.24
+  },
+  {
+   "text": "Так",
+   "start": 44.48,
+   "end": 44.8
+  },
+  {
+   "text": "Япония",
+   "start": 44.96,
+   "end": 45.3
+  },
+  {
+   "text": "собрала",
+   "start": 45.3,
+   "end": 45.82
+  },
+  {
+   "text": "шесть",
+   "start": 45.82,
+   "end": 46.16
+  },
+  {
+   "text": "миллионов",
+   "start": 46.16,
+   "end": 46.6
+  },
+  {
+   "text": "телефонов",
+   "start": 46.6,
+   "end": 47.2
+  },
+  {
+   "text": "и",
+   "start": 47.2,
+   "end": 47.56
+  },
+  {
+   "text": "гору",
+   "start": 47.56,
+   "end": 47.84
+  },
+  {
+   "text": "техники.",
+   "start": 47.84,
+   "end": 48.36
+  },
+  {
+   "text": "Вышло",
+   "start": 48.66,
+   "end": 49.22
+  },
+  {
+   "text": "пять",
+   "start": 49.22,
+   "end": 49.54
+  },
+  {
+   "text": "тысяч",
+   "start": 49.54,
+   "end": 49.9
+  },
+  {
+   "text": "олимпийских",
+   "start": 49.9,
+   "end": 50.5
+  },
+  {
+   "text": "медалей!",
+   "start": 50.5,
+   "end": 50.98
+  },
+  {
+   "text": "Но",
+   "start": 51.24,
+   "end": 51.46
+  },
+  {
+   "text": "в",
+   "start": 51.46,
+   "end": 51.66
+  },
+  {
+   "text": "мире",
+   "start": 51.66,
+   "end": 51.86
+  },
+  {
+   "text": "перерабатывают",
+   "start": 51.86,
+   "end": 52.68
+  },
+  {
+   "text": "меньше",
+   "start": 52.68,
+   "end": 53.02
+  },
+  {
+   "text": "четверти.",
+   "start": 53.02,
+   "end": 53.76
+  },
+  {
+   "text": "Остальное",
+   "start": 53.96,
+   "end": 54.5
+  },
+  {
+   "text": "—",
+   "start": 54.5,
+   "end": 54.76
+  },
+  {
+   "text": "на",
+   "start": 54.76,
+   "end": 55
+  },
+  {
+   "text": "свалке.",
+   "start": 55,
+   "end": 55.48
+  },
+  {
+   "text": "Или",
+   "start": 55.76,
+   "end": 55.92
+  },
+  {
+   "text": "у",
+   "start": 55.92,
+   "end": 56.06
+  },
+  {
+   "text": "тебя",
+   "start": 56.06,
+   "end": 56.24
+  },
+  {
+   "text": "в",
+   "start": 56.24,
+   "end": 56.42
+  },
+  {
+   "text": "ящике.",
+   "start": 56.42,
+   "end": 56.84
+  },
+  {
+   "text": "Ты",
+   "start": 56.84,
+   "end": 57.28
+  },
+  {
+   "text": "бы",
+   "start": 57.28,
+   "end": 57.6
+  },
+  {
+   "text": "свой",
+   "start": 57.6,
+   "end": 57.78
+  },
+  {
+   "text": "сдал,",
+   "start": 57.78,
+   "end": 58.34
+  },
+  {
+   "text": "продал",
+   "start": 58.56,
+   "end": 59.02
+  },
+  {
+   "text": "—",
+   "start": 59.02,
+   "end": 59.02
+  },
+  {
+   "text": "или",
+   "start": 59.02,
+   "end": 59.46
+  },
+  {
+   "text": "пусть",
+   "start": 59.46,
+   "end": 59.82
+  },
+  {
+   "text": "лежит?",
+   "start": 59.82,
+   "end": 60.3
+  },
+  {
+   "text": "Подпишись.",
+   "start": 60.52,
+   "end": 61.18
+  },
+  {
+   "text": "И",
+   "start": 61.34,
+   "end": 61.62
+  },
+  {
+   "text": "загляни",
+   "start": 61.62,
+   "end": 61.92
+  },
+  {
+   "text": "в",
+   "start": 61.92,
+   "end": 62.08
+  },
+  {
+   "text": "ящик:",
+   "start": 62.08,
+   "end": 62.72
+  },
+  {
+   "text": "в",
+   "start": 62.78,
+   "end": 62.96
+  },
+  {
+   "text": "тонне",
+   "start": 62.96,
+   "end": 63.32
+  },
+  {
+   "text": "старых",
+   "start": 63.32,
+   "end": 63.72
+  },
+  {
+   "text": "телефонов…",
+   "start": 63.72,
+   "end": 64.28
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fs",
+   "start": 0,
+   "end": 3.48,
+   "say": "В тонне старых телефонов — триста граммов золота.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "hook0",
+     "hook1"
+    ],
+    "loc": 0,
+    "cloth": 0,
+    "pour": 1,
+    "coins": [
+     0,
+     60,
+     0.3,
+     0.95
+    ],
+    "one": 0,
+    "banner": "300 г золота",
+    "bannerAt": 0.52,
+    "sfx": [
+     {
+      "file": "banan_box",
+      "at": 0,
+      "volume": 0.3
+     },
+     {
+      "file": "shield_cash",
+      "at": 0.5,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 3.48,
+   "end": 5.54,
+   "say": "В тонне золотой руды — пять.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "hook1",
+     "both"
+    ],
+    "loc": 0,
+    "cloth": 0,
+    "pour": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "coins": 60,
+    "one": [
+     0,
+     1,
+     0.45,
+     0.75
+    ],
+    "banner": "5 г",
+    "bannerAt": 0.72,
+    "tags": [
+     {
+      "s": "одна монета",
+      "t": "one",
+      "dx": -40,
+      "dy": -330,
+      "at": 0.74,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "solpesh_coin",
+      "at": 0.73,
+      "volume": 0.6
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 5.54,
+   "end": 7.22,
+   "say": "Откуда оно в телефоне?",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "ph0",
+     "ph1"
+    ],
+    "loc": 1,
+    "up": 1,
+    "crumb": 0,
+    "dr": 0,
+    "ex": 0,
+    "off": 0,
+    "yaw": [
+     -28,
+     -14
+    ],
+    "sfx": [
+     {
+      "file": "shield_whoosh",
+      "at": 0,
+      "volume": 0.2
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 7.22,
+   "end": 8.42,
+   "say": "Смотри на плату:",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "ph1",
+     "ph1"
+    ],
+    "loc": 1,
+    "up": 1,
+    "crumb": 0,
+    "dr": 0,
+    "ex": [
+     0,
+     1,
+     0,
+     0.9
+    ],
+    "off": 0,
+    "yaw": [
+     -14,
+     4
+    ],
+    "tags": [
+     {
+      "s": "плата",
+      "t": "board",
+      "dx": 150,
+      "dy": -300,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "seif_clunk",
+      "at": 0.1,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 8.42,
+   "end": 10.7,
+   "say": "жёлтые контакты покрыты золотом,",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "ph1",
+     "pad"
+    ],
+    "loc": 1,
+    "up": 1,
+    "crumb": 0,
+    "dr": 0,
+    "ex": 1,
+    "off": [
+     0,
+     1,
+     0.1,
+     0.7
+    ],
+    "glow": [
+     0,
+     1,
+     0.4,
+     0.9
+    ],
+    "yaw": 4,
+    "tags": [
+     {
+      "s": "золото",
+      "t": "pads",
+      "dx": -60,
+      "dy": 300,
+      "at": 0.72,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_whoosh",
+      "at": 0.1,
+      "volume": 0.2
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 10.7,
+   "end": 12.68,
+   "say": "в сто раз тоньше волоса.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "mac0",
+     "mac1"
+    ],
+    "loc": 2,
+    "film": [
+     0,
+     1,
+     0.02,
+     0.4
+    ],
+    "hair": [
+     0,
+     1,
+     0.05,
+     0.5
+    ],
+    "tags": [
+     {
+      "s": "слой золота",
+      "t": "film",
+      "dx": -20,
+      "dy": -330,
+      "at": 0.35,
+      "end": 1
+     },
+     {
+      "s": "волос",
+      "t": "hair",
+      "dx": 0,
+      "dy": -420,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "chemodan_slide",
+      "at": 0.1,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 12.68,
+   "end": 14.24,
+   "say": "Медь позеленеет,",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "ox0",
+     "ox0"
+    ],
+    "loc": 3,
+    "rot": [
+     0,
+     0.55,
+     0.1,
+     1
+    ],
+    "tags": [
+     {
+      "s": "медь",
+      "t": "cu",
+      "dx": -20,
+      "dy": -300,
+      "at": 0.05,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_low",
+      "at": 0.1,
+      "volume": 0.2
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 14.24,
+   "end": 15.84,
+   "say": "серебро почернеет.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "ox0",
+     "ox0"
+    ],
+    "loc": 3,
+    "rot": [
+     0.55,
+     1,
+     0,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "серебро",
+      "t": "ag",
+      "dx": 0,
+      "dy": -330,
+      "at": 0.05,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_click",
+      "at": 0.6,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 15.84,
+   "end": 18.96,
+   "say": "А золото не ржавеет, и связь не пропадает.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "ox0",
+     "ox1"
+    ],
+    "loc": 3,
+    "rot": 1,
+    "tags": [
+     {
+      "s": "золото",
+      "t": "au",
+      "dx": -20,
+      "dy": -330,
+      "at": 0.1,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_beep",
+      "at": 0.55,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 18.96,
+   "end": 21.560000000000002,
+   "say": "В одном телефоне его три сотых грамма.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "cr0",
+     "cr1"
+    ],
+    "loc": 1,
+    "up": 1,
+    "ex": 0,
+    "off": 0,
+    "dr": 0,
+    "yaw": -14,
+    "hidePh": 1,
+    "crumb": 1,
+    "banner": "0,03 г",
+    "bannerAt": 0.5,
+    "sfx": [
+     {
+      "file": "shield_whoosh",
+      "at": 0.1,
+      "volume": 0.2
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 21.560000000000002,
+   "end": 22.44,
+   "say": "Крупинка.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "cr1",
+     "cr1"
+    ],
+    "loc": 1,
+    "up": 1,
+    "ex": 0,
+    "off": 0,
+    "dr": 0,
+    "yaw": -14,
+    "hidePh": 1,
+    "crumb": 1,
+    "tags": [
+     {
+      "s": "всё золото",
+      "t": "crumb",
+      "dx": -150,
+      "dy": -290,
+      "at": 0.05,
+      "end": 1
+     },
+     {
+      "s": "спичка",
+      "t": "match",
+      "dx": 90,
+      "dy": 330,
+      "at": 0.05,
+      "end": 1
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 22.44,
+   "end": 25.44,
+   "say": "Но в тонне — десять тысяч телефонов.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "ten0",
+     "ten1"
+    ],
+    "loc": 0,
+    "cloth": 0,
+    "pour": 1,
+    "coins": 0,
+    "one": 0,
+    "banner": "0,03 г × 10 000",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "banan_box",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "banan_box",
+      "at": 0.5,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 25.44,
+   "end": 26.76,
+   "say": "Вот и триста граммов:",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "ten1",
+     "ten1"
+    ],
+    "loc": 0,
+    "cloth": 0,
+    "pour": [
+     1,
+     0,
+     0,
+     0.6
+    ],
+    "coins": [
+     0,
+     60,
+     0,
+     0.75
+    ],
+    "one": 0,
+    "banner": "= 300 г",
+    "sfx": [
+     {
+      "file": "shield_cash",
+      "at": 0.1,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 26.76,
+   "end": 28.080000000000002,
+   "say": "хватит на сотню колец.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "ringC",
+     "ringC"
+    ],
+    "loc": 0,
+    "cloth": 1,
+    "pour": 0,
+    "coins": 60,
+    "one": 0,
+    "rings": [
+     0,
+     1,
+     0,
+     0.9
+    ],
+    "banner": "100 колец",
+    "bannerAt": 0.3,
+    "sfx": [
+     {
+      "file": "solpesh_coin",
+      "at": 0.2,
+      "volume": 0.4
+     },
+     {
+      "file": "solpesh_coin",
+      "at": 0.6,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 28.080000000000002,
+   "end": 30.380000000000003,
+   "say": "Только как его достать?",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "orbit": "mid",
+    "loc": 1,
+    "up": 1,
+    "crumb": 0,
+    "dr": 0,
+    "ex": [
+     0.35,
+     1
+    ],
+    "off": 0,
+    "yaw": 0,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 30.380000000000003,
+   "end": 32.620000000000005,
+   "say": "Платы кидают в расплавленную медь.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "fur0",
+     "fur1"
+    ],
+    "loc": 4,
+    "feed": [
+     0.3,
+     1,
+     0,
+     0.4
+    ],
+    "mix": 0,
+    "tags": [
+     {
+      "s": "жидкая медь",
+      "t": "bath",
+      "dx": -120,
+      "dy": 330,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "banan_thud",
+      "at": 0.4,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 32.620000000000005,
+   "end": 33.88,
+   "say": "Пластик сгорает,",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "fur1",
+     "fur1"
+    ],
+    "loc": 4,
+    "feed": 1,
+    "mix": [
+     0,
+     0.3
+    ],
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 33.88,
+   "end": 36.480000000000004,
+   "say": "а золото растворяется, как сахар в чае.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "fur1",
+     "fur2"
+    ],
+    "loc": 4,
+    "feed": [
+     1,
+     0,
+     0,
+     0.6
+    ],
+    "mix": [
+     0.3,
+     1,
+     0,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "золото",
+      "t": "bath",
+      "dx": 150,
+      "dy": 300,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_low",
+      "at": 0,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 36.480000000000004,
+   "end": 38.260000000000005,
+   "say": "Затем медь отливают плитой",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "tan0",
+     "tan0"
+    ],
+    "loc": 4,
+    "dip": [
+     0,
+     1,
+     0,
+     0.85
+    ],
+    "hot": [
+     1,
+     0.15,
+     0.1,
+     1
+    ],
+    "hk": 0,
+    "cur": 0,
+    "gold": 0,
+    "flow": 0,
+    "tags": [
+     {
+      "s": "плита меди",
+      "t": "anode",
+      "dx": -10,
+      "dy": -330,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0,
+      "volume": 0.3
+     },
+     {
+      "file": "seif_pour",
+      "at": 0.6,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 38.260000000000005,
+   "end": 39.620000000000005,
+   "say": "и пускают ток.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "tan0",
+     "tan0"
+    ],
+    "loc": 4,
+    "dip": 1,
+    "hot": [
+     0.15,
+     0
+    ],
+    "hk": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "cur": [
+     0,
+     0.08
+    ],
+    "gold": 0,
+    "flow": [
+     0,
+     1,
+     0.3,
+     0.9
+    ],
+    "banner": "ток",
+    "bannerAt": 0.5,
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0.35,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 39.620000000000005,
+   "end": 41.800000000000004,
+   "say": "Она переползает на соседнюю плиту.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "tan0",
+     "tan1"
+    ],
+    "loc": 4,
+    "dip": 1,
+    "hot": 0,
+    "hk": 1,
+    "cur": [
+     0.08,
+     0.6
+    ],
+    "gold": [
+     0,
+     0.12,
+     0.4,
+     1
+    ],
+    "flow": 1,
+    "tags": [
+     {
+      "s": "медь растёт",
+      "t": "cath",
+      "dx": 10,
+      "dy": -330,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 41.800000000000004,
+   "end": 44.4,
+   "say": "А золото не умеет — и падает на дно.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "tan1",
+     "tan2"
+    ],
+    "loc": 4,
+    "dip": 1,
+    "hot": 0,
+    "hk": 1,
+    "cur": [
+     0.6,
+     1
+    ],
+    "gold": [
+     0.12,
+     1,
+     0,
+     0.95
+    ],
+    "flow": [
+     1,
+     0.4
+    ],
+    "tags": [
+     {
+      "s": "золото",
+      "t": "slime",
+      "dx": 160,
+      "dy": 280,
+      "at": 0.62,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0,
+      "volume": 0.25
+     },
+     {
+      "file": "solpesh_coin",
+      "at": 0.45,
+      "volume": 0.4
+     },
+     {
+      "file": "solpesh_coin",
+      "at": 0.75,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 44.4,
+   "end": 47.120000000000005,
+   "say": "Так Япония собрала шесть миллионов телефонов",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "jp0",
+     "jp1"
+    ],
+    "loc": 5,
+    "turn": 0,
+    "hero": 0,
+    "banner": "6 000 000 телефонов",
+    "bannerAt": 0.45,
+    "bannerSize": 58,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 47.120000000000005,
+   "end": 48.58,
+   "say": "и гору техники.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "jp1",
+     "jp1"
+    ],
+    "loc": 5,
+    "turn": [
+     0,
+     0.18,
+     0.3,
+     1
+    ],
+    "hero": 0,
+    "banner": "79 000 тонн техники",
+    "bannerSize": 58,
+    "sfx": [
+     {
+      "file": "banan_box",
+      "at": 0.3,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 48.58,
+   "end": 51.160000000000004,
+   "say": "Вышло пять тысяч олимпийских медалей!",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "jp1",
+     "jp2"
+    ],
+    "loc": 5,
+    "turn": [
+     0.18,
+     1,
+     0,
+     0.85
+    ],
+    "hero": [
+     0,
+     1,
+     0.1,
+     0.75
+    ],
+    "banner": "5000 медалей",
+    "bannerAt": 0.3,
+    "sfx": [
+     {
+      "file": "shield_cash",
+      "at": 0.05,
+      "volume": 0.4
+     },
+     {
+      "file": "solpesh_coin",
+      "at": 0.45,
+      "volume": 0.5
+     },
+     {
+      "file": "solpesh_coin",
+      "at": 0.6,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 51.160000000000004,
+   "end": 53.88,
+   "say": "Но в мире перерабатывают меньше четверти.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "gr0",
+     "gr0"
+    ],
+    "loc": 6,
+    "grid": [
+     0,
+     0.62,
+     0.2,
+     1
+    ],
+    "banner": "22 из 100",
+    "bannerAt": 0.55,
+    "sfx": [
+     {
+      "file": "banan_beep",
+      "at": 0.35,
+      "volume": 0.2
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 53.88,
+   "end": 55.68,
+   "say": "Остальное — на свалке.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "gr0",
+     "gr2"
+    ],
+    "loc": 6,
+    "grid": [
+     0.62,
+     1,
+     0,
+     0.4
+    ],
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0.3,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 55.68,
+   "end": 56.760000000000005,
+   "say": "Или у тебя в ящике.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "dr0",
+     "dr1"
+    ],
+    "loc": 1,
+    "ex": 0,
+    "off": 0,
+    "yaw": 0,
+    "crumb": 0,
+    "up": 0,
+    "dr": [
+     0,
+     1,
+     0.05,
+     0.65
+    ],
+    "sfx": [
+     {
+      "file": "chemodan_slide",
+      "at": 0.1,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 56.760000000000005,
+   "end": 60.440000000000005,
+   "say": "Ты бы свой сдал, продал — или пусть лежит?",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "dr1",
+     "dr2"
+    ],
+    "loc": 1,
+    "ex": 0,
+    "off": 0,
+    "crumb": 0,
+    "up": [
+     0,
+     0.72,
+     0.02,
+     0.55
+    ],
+    "yaw": [
+     0,
+     24,
+     0.3,
+     1
+    ],
+    "dr": 1,
+    "banner": "сдать, продать\nили пусть лежит?",
+    "bannerAt": 0.2,
+    "bannerSize": 60,
+    "sfx": [
+     {
+      "file": "shield_whoosh",
+      "at": 0.05,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 60.440000000000005,
+   "end": 62.7,
+   "say": "Подпишись. И загляни в ящик:",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "dr2",
+     "dr3"
+    ],
+    "loc": 1,
+    "ex": 0,
+    "off": 0,
+    "crumb": 0,
+    "up": [
+     0.72,
+     0,
+     0.1,
+     0.75
+    ],
+    "yaw": [
+     24,
+     0,
+     0,
+     0.7
+    ],
+    "dr": 1,
+    "sfx": [
+     {
+      "file": "seif_clunk",
+      "at": 0.75,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 62.7,
+   "end": 65.72458,
+   "say": "в тонне старых телефонов…",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "hook0",
+     "hook0"
+    ],
+    "loc": 0,
+    "cloth": 0,
+    "pour": 1,
+    "coins": 0,
+    "one": 0,
+    "sfx": [
+     {
+      "file": "banan_box",
+      "at": 0,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/solpesh_coin.wav",
+   "at": 4.9838000000000005,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 5.39,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_whoosh.wav",
+   "at": 5.54,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/seif_clunk.wav",
+   "at": 7.34,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/shield_whoosh.wav",
+   "at": 8.648,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 10.549999999999999,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/chemodan_slide.wav",
+   "at": 10.898,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 12.53,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_low.wav",
+   "at": 12.836,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 15.2,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/banan_beep.wav",
+   "at": 17.556,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 18.810000000000002,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_whoosh.wav",
+   "at": 19.220000000000002,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 22.290000000000003,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_box.wav",
+   "at": 22.44,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/banan_box.wav",
+   "at": 23.94,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/shield_cash.wav",
+   "at": 25.572000000000003,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 26.610000000000003,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/solpesh_coin.wav",
+   "at": 27.024,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/solpesh_coin.wav",
+   "at": 27.552000000000003,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 28.1,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 27.930000000000003,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 30.230000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/seif_torch.wav",
+   "at": 30.380000000000003,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 31.276000000000003,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/seif_torch.wav",
+   "at": 32.620000000000005,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/shield_low.wav",
+   "at": 33.88,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 36.330000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_rise.wav",
+   "at": 36.480000000000004,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/seif_pour.wav",
+   "at": 37.548,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/shield_hum.wav",
+   "at": 38.736000000000004,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/shield_hum.wav",
+   "at": 39.620000000000005,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_hum.wav",
+   "at": 41.800000000000004,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/solpesh_coin.wav",
+   "at": 42.97,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/solpesh_coin.wav",
+   "at": 43.75,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 44.25,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_box.wav",
+   "at": 47.558,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_cash.wav",
+   "at": 48.708999999999996,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/solpesh_coin.wav",
+   "at": 49.741,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/solpesh_coin.wav",
+   "at": 50.128,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 51.010000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_beep.wav",
+   "at": 52.112,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 54.42,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 55.53,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/chemodan_slide.wav",
+   "at": 55.788,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/shield_whoosh.wav",
+   "at": 56.944,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/seif_clunk.wav",
+   "at": 62.135000000000005,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 62.550000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_box.wav",
+   "at": 62.7,
+   "volume": 0.3
+  }
+ ],
+ "music": null,
+ "accent": "#FF3D8B",
+ "keys": [],
+ "palette": null,
+ "ambience": [],
+ "captionStyle": "word",
+ "wide": false,
+ "brand": true
+}
