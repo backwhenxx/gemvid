@@ -1,0 +1,1315 @@
+{
+ "title": "В телефонах золота в 60 раз больше, чем в руде",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "parts": 12,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "ЗОЛОТО",
+   "*в телефонах*"
+  ],
+  "sub": "в 60 раз больше, чем в руде",
+  "fs": {
+   "world": "telezoloto",
+   "tod": "day",
+   "post": {
+    "bloom": 0.15
+   },
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "loc": 0,
+   "pour": 1,
+   "coins": 60,
+   "one": 1,
+   "cloth": 0,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "В тонне старых телефонов — триста граммов золота.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "hook0",
+     "hook1"
+    ],
+    "loc": 0,
+    "cloth": 0,
+    "pour": 1,
+    "coins": [
+     0,
+     60,
+     0.3,
+     0.95
+    ],
+    "one": 0,
+    "banner": "300 г золота",
+    "bannerAt": 0.52,
+    "sfx": [
+     {
+      "file": "banan_box",
+      "at": 0,
+      "volume": 0.3
+     },
+     {
+      "file": "shield_cash",
+      "at": 0.5,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В тонне золотой руды — пять.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "hook1",
+     "both"
+    ],
+    "loc": 0,
+    "cloth": 0,
+    "pour": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "coins": 60,
+    "one": [
+     0,
+     1,
+     0.45,
+     0.75
+    ],
+    "banner": "5 г",
+    "bannerAt": 0.72,
+    "tags": [
+     {
+      "s": "одна монета",
+      "t": "one",
+      "dx": -40,
+      "dy": -330,
+      "at": 0.74,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "solpesh_coin",
+      "at": 0.73,
+      "volume": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Откуда оно в телефоне?",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "ph0",
+     "ph1"
+    ],
+    "loc": 1,
+    "up": 1,
+    "crumb": 0,
+    "dr": 0,
+    "ex": 0,
+    "off": 0,
+    "yaw": [
+     -28,
+     -14
+    ],
+    "sfx": [
+     {
+      "file": "shield_whoosh",
+      "at": 0,
+      "volume": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Смотри на плату:",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "ph1",
+     "ph1"
+    ],
+    "loc": 1,
+    "up": 1,
+    "crumb": 0,
+    "dr": 0,
+    "ex": [
+     0,
+     1,
+     0,
+     0.9
+    ],
+    "off": 0,
+    "yaw": [
+     -14,
+     4
+    ],
+    "tags": [
+     {
+      "s": "плата",
+      "t": "board",
+      "dx": 150,
+      "dy": -300,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "seif_clunk",
+      "at": 0.1,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "жёлтые контакты покрыты золотом,",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "ph1",
+     "pad"
+    ],
+    "loc": 1,
+    "up": 1,
+    "crumb": 0,
+    "dr": 0,
+    "ex": 1,
+    "off": [
+     0,
+     1,
+     0.1,
+     0.7
+    ],
+    "glow": [
+     0,
+     1,
+     0.4,
+     0.9
+    ],
+    "yaw": 4,
+    "tags": [
+     {
+      "s": "золото",
+      "t": "pads",
+      "dx": -60,
+      "dy": 300,
+      "at": 0.72,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_whoosh",
+      "at": 0.1,
+      "volume": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "в сто раз тоньше волоса.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "mac0",
+     "mac1"
+    ],
+    "loc": 2,
+    "film": [
+     0,
+     1,
+     0.02,
+     0.4
+    ],
+    "hair": [
+     0,
+     1,
+     0.05,
+     0.5
+    ],
+    "tags": [
+     {
+      "s": "слой золота",
+      "t": "film",
+      "dx": -20,
+      "dy": -330,
+      "at": 0.35,
+      "end": 1
+     },
+     {
+      "s": "волос",
+      "t": "hair",
+      "dx": 0,
+      "dy": -420,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "chemodan_slide",
+      "at": 0.1,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Медь позеленеет,",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "ox0",
+     "ox0"
+    ],
+    "loc": 3,
+    "rot": [
+     0,
+     0.55,
+     0.1,
+     1
+    ],
+    "tags": [
+     {
+      "s": "медь",
+      "t": "cu",
+      "dx": -20,
+      "dy": -300,
+      "at": 0.05,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_low",
+      "at": 0.1,
+      "volume": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "серебро почернеет.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "ox0",
+     "ox0"
+    ],
+    "loc": 3,
+    "rot": [
+     0.55,
+     1,
+     0,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "серебро",
+      "t": "ag",
+      "dx": 0,
+      "dy": -330,
+      "at": 0.05,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_click",
+      "at": 0.6,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А золото не ржавеет, и связь не пропадает.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "ox0",
+     "ox1"
+    ],
+    "loc": 3,
+    "rot": 1,
+    "tags": [
+     {
+      "s": "золото",
+      "t": "au",
+      "dx": -20,
+      "dy": -330,
+      "at": 0.1,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_beep",
+      "at": 0.55,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В одном телефоне его три сотых грамма.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "cr0",
+     "cr1"
+    ],
+    "loc": 1,
+    "up": 1,
+    "ex": 0,
+    "off": 0,
+    "dr": 0,
+    "yaw": -14,
+    "hidePh": 1,
+    "crumb": 1,
+    "banner": "0,03 г",
+    "bannerAt": 0.5,
+    "sfx": [
+     {
+      "file": "shield_whoosh",
+      "at": 0.1,
+      "volume": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Крупинка.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "cr1",
+     "cr1"
+    ],
+    "loc": 1,
+    "up": 1,
+    "ex": 0,
+    "off": 0,
+    "dr": 0,
+    "yaw": -14,
+    "hidePh": 1,
+    "crumb": 1,
+    "tags": [
+     {
+      "s": "всё золото",
+      "t": "crumb",
+      "dx": -150,
+      "dy": -290,
+      "at": 0.05,
+      "end": 1
+     },
+     {
+      "s": "спичка",
+      "t": "match",
+      "dx": 90,
+      "dy": 330,
+      "at": 0.05,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но в тонне — десять тысяч телефонов.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "ten0",
+     "ten1"
+    ],
+    "loc": 0,
+    "cloth": 0,
+    "pour": 1,
+    "coins": 0,
+    "one": 0,
+    "banner": "0,03 г × 10 000",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "banan_box",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "banan_box",
+      "at": 0.5,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вот и триста граммов:",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "ten1",
+     "ten1"
+    ],
+    "loc": 0,
+    "cloth": 0,
+    "pour": [
+     1,
+     0,
+     0,
+     0.6
+    ],
+    "coins": [
+     0,
+     60,
+     0,
+     0.75
+    ],
+    "one": 0,
+    "banner": "= 300 г",
+    "sfx": [
+     {
+      "file": "shield_cash",
+      "at": 0.1,
+      "volume": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "хватит на сотню колец.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "ringC",
+     "ringC"
+    ],
+    "loc": 0,
+    "cloth": 1,
+    "pour": 0,
+    "coins": 60,
+    "one": 0,
+    "rings": [
+     0,
+     1,
+     0,
+     0.9
+    ],
+    "banner": "100 колец",
+    "bannerAt": 0.3,
+    "sfx": [
+     {
+      "file": "solpesh_coin",
+      "at": 0.2,
+      "volume": 0.4
+     },
+     {
+      "file": "solpesh_coin",
+      "at": 0.6,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Только как его достать?",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "orbit": "mid",
+    "loc": 1,
+    "up": 1,
+    "crumb": 0,
+    "dr": 0,
+    "ex": [
+     0.35,
+     1
+    ],
+    "off": 0,
+    "yaw": 0
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Платы кидают в расплавленную медь.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "fur0",
+     "fur1"
+    ],
+    "loc": 4,
+    "feed": [
+     0.3,
+     1,
+     0,
+     0.4
+    ],
+    "mix": 0,
+    "tags": [
+     {
+      "s": "жидкая медь",
+      "t": "bath",
+      "dx": -120,
+      "dy": 330,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "banan_thud",
+      "at": 0.4,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Пластик сгорает,",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "fur1",
+     "fur1"
+    ],
+    "loc": 4,
+    "feed": 1,
+    "mix": [
+     0,
+     0.3
+    ],
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0,
+      "volume": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "а золото растворяется, как сахар в чае.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "fur1",
+     "fur2"
+    ],
+    "loc": 4,
+    "feed": [
+     1,
+     0,
+     0,
+     0.6
+    ],
+    "mix": [
+     0.3,
+     1,
+     0,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "золото",
+      "t": "bath",
+      "dx": 150,
+      "dy": 300,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_low",
+      "at": 0,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Затем медь отливают плитой",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "tan0",
+     "tan0"
+    ],
+    "loc": 4,
+    "dip": [
+     0,
+     1,
+     0,
+     0.85
+    ],
+    "hot": [
+     1,
+     0.15,
+     0.1,
+     1
+    ],
+    "hk": 0,
+    "cur": 0,
+    "gold": 0,
+    "flow": 0,
+    "tags": [
+     {
+      "s": "плита меди",
+      "t": "anode",
+      "dx": -10,
+      "dy": -330,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0,
+      "volume": 0.3
+     },
+     {
+      "file": "seif_pour",
+      "at": 0.6,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и пускают ток.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "tan0",
+     "tan0"
+    ],
+    "loc": 4,
+    "dip": 1,
+    "hot": [
+     0.15,
+     0
+    ],
+    "hk": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "cur": [
+     0,
+     0.08
+    ],
+    "gold": 0,
+    "flow": [
+     0,
+     1,
+     0.3,
+     0.9
+    ],
+    "banner": "ток",
+    "bannerAt": 0.5,
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0.35,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Она переползает на соседнюю плиту.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "tan0",
+     "tan1"
+    ],
+    "loc": 4,
+    "dip": 1,
+    "hot": 0,
+    "hk": 1,
+    "cur": [
+     0.08,
+     0.6
+    ],
+    "gold": [
+     0,
+     0.12,
+     0.4,
+     1
+    ],
+    "flow": 1,
+    "tags": [
+     {
+      "s": "медь растёт",
+      "t": "cath",
+      "dx": 10,
+      "dy": -330,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А золото не умеет — и падает на дно.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "tan1",
+     "tan2"
+    ],
+    "loc": 4,
+    "dip": 1,
+    "hot": 0,
+    "hk": 1,
+    "cur": [
+     0.6,
+     1
+    ],
+    "gold": [
+     0.12,
+     1,
+     0,
+     0.95
+    ],
+    "flow": [
+     1,
+     0.4
+    ],
+    "tags": [
+     {
+      "s": "золото",
+      "t": "slime",
+      "dx": 160,
+      "dy": 280,
+      "at": 0.62,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0,
+      "volume": 0.25
+     },
+     {
+      "file": "solpesh_coin",
+      "at": 0.45,
+      "volume": 0.4
+     },
+     {
+      "file": "solpesh_coin",
+      "at": 0.75,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так Япония собрала шесть миллионов телефонов",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "jp0",
+     "jp1"
+    ],
+    "loc": 5,
+    "turn": 0,
+    "hero": 0,
+    "banner": "6 000 000 телефонов",
+    "bannerAt": 0.45,
+    "bannerSize": 58
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и гору техники.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "jp1",
+     "jp1"
+    ],
+    "loc": 5,
+    "turn": [
+     0,
+     0.18,
+     0.3,
+     1
+    ],
+    "hero": 0,
+    "banner": "79 000 тонн техники",
+    "bannerSize": 58,
+    "sfx": [
+     {
+      "file": "banan_box",
+      "at": 0.3,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вышло пять тысяч олимпийских медалей!",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "jp1",
+     "jp2"
+    ],
+    "loc": 5,
+    "turn": [
+     0.18,
+     1,
+     0,
+     0.85
+    ],
+    "hero": [
+     0,
+     1,
+     0.1,
+     0.75
+    ],
+    "banner": "5000 медалей",
+    "bannerAt": 0.3,
+    "sfx": [
+     {
+      "file": "shield_cash",
+      "at": 0.05,
+      "volume": 0.4
+     },
+     {
+      "file": "solpesh_coin",
+      "at": 0.45,
+      "volume": 0.5
+     },
+     {
+      "file": "solpesh_coin",
+      "at": 0.6,
+      "volume": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но в мире перерабатывают меньше четверти.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "gr0",
+     "gr0"
+    ],
+    "loc": 6,
+    "grid": [
+     0,
+     0.62,
+     0.2,
+     1
+    ],
+    "banner": "22 из 100",
+    "bannerAt": 0.55,
+    "sfx": [
+     {
+      "file": "banan_beep",
+      "at": 0.35,
+      "volume": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Остальное — на свалке.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "gr0",
+     "gr2"
+    ],
+    "loc": 6,
+    "grid": [
+     0.62,
+     1,
+     0,
+     0.4
+    ],
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0.3,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Или у тебя в ящике.",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "dr0",
+     "dr1"
+    ],
+    "loc": 1,
+    "ex": 0,
+    "off": 0,
+    "yaw": 0,
+    "crumb": 0,
+    "up": 0,
+    "dr": [
+     0,
+     1,
+     0.05,
+     0.65
+    ],
+    "sfx": [
+     {
+      "file": "chemodan_slide",
+      "at": 0.1,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ты бы свой сдал, продал — или пусть лежит?",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "dr1",
+     "dr2"
+    ],
+    "loc": 1,
+    "ex": 0,
+    "off": 0,
+    "crumb": 0,
+    "up": [
+     0,
+     0.72,
+     0.02,
+     0.55
+    ],
+    "yaw": [
+     0,
+     24,
+     0.3,
+     1
+    ],
+    "dr": 1,
+    "banner": "сдать, продать\nили пусть лежит?",
+    "bannerAt": 0.2,
+    "bannerSize": 60,
+    "sfx": [
+     {
+      "file": "shield_whoosh",
+      "at": 0.05,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. И загляни в ящик:",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "dr2",
+     "dr3"
+    ],
+    "loc": 1,
+    "ex": 0,
+    "off": 0,
+    "crumb": 0,
+    "up": [
+     0.72,
+     0,
+     0.1,
+     0.75
+    ],
+    "yaw": [
+     24,
+     0,
+     0,
+     0.7
+    ],
+    "dr": 1,
+    "sfx": [
+     {
+      "file": "seif_clunk",
+      "at": 0.75,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "в тонне старых телефонов…",
+   "props": {
+    "world": "telezoloto",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "hook0",
+     "hook0"
+    ],
+    "loc": 0,
+    "cloth": 0,
+    "pour": 1,
+    "coins": 0,
+    "one": 0,
+    "sfx": [
+     {
+      "file": "banan_box",
+      "at": 0,
+      "volume": 0.3
+     }
+    ]
+   }
+  }
+ ]
+}
