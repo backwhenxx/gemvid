@@ -50,7 +50,7 @@ export const CAMS = {
   far0: {pos: [16, 11, 25], look: [-18, 1.6, -5], fov: 46},
   far1: {pos: [6, 13, 27], look: [-25, 0.6, -6], fov: 46},
   map0: {pos: [4, 46, 42], look: [2, 0, -1], fov: 46},
-  map1: {pos: [13, 62, 58], look: [11, 0, 0], fov: 46},
+  map1: {pos: [13, 62, 58], look: [9, 0, 0], fov: 46},
   night0: {pos: [9, 2.2, 25], look: [0, 6.4, 0], fov: 46},
   night1: {pos: [6, 2.0, 23], look: [0, 6.6, 0], fov: 46},
   cover: {pos: [11, 6, 24], look: [0, 3.2, 0], fov: 44},
@@ -128,8 +128,9 @@ export function build(scene, sky) {
 
   // ══ loc 0: равнина, срез годовых слоёв
   const G0 = loc[0], slabs = new THREE.Group(); G0.add(slabs); const SB = [];
-  for (let k = -6; k < 9; k++) { const geo = new THREE.BoxGeometry(260, 1, 170); geo.translate(0, 0.5, -85); const m = add(geo, k % 2 ? 's0' : k < -2 ? 's2' : 's1', 0, k, 0, {parent: slabs, cast: false}); SB.push([m, k]); }
-  { let y = -6; for (const [h, r] of [[3, 'ice1'], [5, 'ice2'], [30, 'ice3']]) { const geo = new THREE.BoxGeometry(260, h, 170); geo.translate(0, -h / 2, -85); add(geo, r, 0, y, 0, {parent: slabs, cast: false}); y -= h; } }
+  for (let k = -6; k < 9; k++) { const geo = new THREE.BoxGeometry(260, 1, 170, 20, 1, 14); geo.translate(0, 0.5, -85); const m = add(geo, k % 2 ? 's0' : k < -2 ? 's2' : 's1', 0, k, 0, {parent: slabs, cast: false}); SB.push([m, k]); }
+  { let y = -6; for (const [h, r] of [[3, 'ice1'], [5, 'ice2'], [30, 'ice3']]) { const geo = new THREE.BoxGeometry(260, h, 170, 20, 2, 14); geo.translate(0, -h / 2, -85); add(geo, r, 0, y, 0, {parent: slabs, cast: false}); y -= h; } }
+  const capG = new THREE.BoxGeometry(260, 0.3, 170, 20, 1, 14); capG.translate(0, -0.15, -84.96); const cap0 = add(capG, 's0', 0, 0, 0, {parent: slabs, cast: false}); // верх снега — всегда один слой одного цвета
   const top0 = new THREE.Group(); G0.add(top0); dunes(top0, 90, 5, -60, 60, -7, -90);
   const poleG = new THREE.Group(); G0.add(poleG);
   // мерный шест: метр красный, метр белый
@@ -198,7 +199,7 @@ export function build(scene, sky) {
     if (sun) { const c = [[0, 0, 0], [0, 0, 0], [-18, 0, 0], [0, 0, 0]][L], R = [26, 32, 46, 52][L]; sun.position.x += c[0]; sun.position.multiplyScalar(1); sun.target.position.set(c[0], -2 + (L === 0 ? (q.sn ?? 0) : 0), -2); if (L === 0) sun.position.y += q.sn ?? 0; if (L > 1) { sun.position.x = c[0] + (sun.position.x - c[0]) * 2; sun.position.y *= 2; sun.position.z *= 2; } if (sR !== R) { sR = R; const k = sun.shadow.camera; k.left = k.bottom = -R; k.right = k.top = R; k.far = 160; k.updateProjectionMatrix(); } }
     if (L === 0) {
       const sn = q.sn ?? 0, hy = (q.hy ?? 0) + 14 * Math.pow(1 - cl(1 - (q.lift ?? 0)), 1.0) * (q.lift ? 1 : 0), step = q.step ?? 0, fl = q.fl ?? sn, fh = q.fh ?? sn;
-      poleG.visible = (q.pole ?? 1) > 0.5; slabs.position.z = q.zc ?? ZF; SB.forEach(([m, k]) => { const h = cl(sn - k); m.visible = h > 0.02; m.scale.y = Math.max(0.02, h); }); top0.position.y = sn - 0.03;
+      poleG.visible = (q.pole ?? 1) > 0.5; slabs.position.z = q.zc ?? ZF; SB.forEach(([m, k]) => { const h = cl(sn - 0.15 - k); m.visible = h > 0.02; m.scale.y = Math.max(0.02, h); }); cap0.position.y = sn; top0.position.y = sn - 0.03;
       const ord = [0, 1, 2, 3], feet = ord.map((i) => { const u = cl(step - i); if (u <= 0) return fl; const up = (q.hy ?? 0) - 1.15; return u < 0.45 ? lerp(fl, Math.max(up, fh), sm(u / 0.45)) : lerp(Math.max(up, fh), fh, sm((u - 0.65) / 0.35)); });
       mounds.forEach((m, i) => { const u = sm(cl((cl(step - i) - 0.3) / 0.35)), h = fh - sn; m.visible = u > 0.01 && h > 0.05; m.position.y = sn; m.scale.set(0.5 + 0.5 * u, Math.max(0.01, h * u), 0.5 + 0.5 * u); });
       home.g.position.y = hy; home.set(hy, feet, q.ski ?? 0, q.crush ?? 0, (q.leg ?? 1) > 0.5);
