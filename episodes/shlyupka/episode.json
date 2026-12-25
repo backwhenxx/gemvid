@@ -1,0 +1,1404 @@
+{
+ "title": "Эту шлюпку сбросили с 40 метров. С людьми внутри",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "40 метров",
+   "*вниз*"
+  ],
+  "sub": "шлюпка, которую бросают",
+  "fs": {
+   "world": "shlyupka",
+   "tod": "golden",
+   "post": {
+    "bloom": 0.2
+   },
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "loc": 0,
+   "tau": 3.3,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эту шлюпку сбросили с сорока метров. С людьми внутри.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "hook0",
+     "hook1"
+    ],
+    "loc": 0,
+    "tau": {
+     "h": [
+      [
+       0,
+       1,
+       0.9,
+       5.32,
+       1,
+       1
+      ]
+     ]
+    },
+    "banner": "40 метров",
+    "bannerAt": 0.36,
+    "bannerEnd": 0.98,
+    "sfx": [
+     {
+      "file": "shield_roll",
+      "at": 0,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_wind",
+      "at": 0.25,
+      "volume": 0.25
+     },
+     {
+      "file": "hit",
+      "at": 0.79,
+      "volume": 0.4
+     },
+     {
+      "file": "banan_splash",
+      "at": 0.79,
+      "volume": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Собери такую сам.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "cab0",
+     "cab0"
+    ],
+    "loc": 1,
+    "dav": 1,
+    "ramp": 0,
+    "hy": [
+     15.8,
+     15.4
+    ],
+    "sharp": 0,
+    "can": 0,
+    "eng": 0,
+    "seat": 0,
+    "banner": "собери сам",
+    "bannerAt": 0.1,
+    "sfx": [
+     {
+      "file": "seif_clunk",
+      "at": 0.3,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Платформа горит, ты спускаешь лодку на тросах.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "cab0",
+     "cab1"
+    ],
+    "loc": 1,
+    "dav": 1,
+    "ramp": 0,
+    "hy": [
+     15.4,
+     11.8
+    ],
+    "sharp": 0,
+    "can": 0,
+    "eng": 0,
+    "seat": 0,
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0,
+      "volume": 0.3
+     },
+     {
+      "file": "shield_rise",
+      "at": 0.45,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но ветер бьёт её о сталь, как мяч об стену.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "cab1",
+     "cab2"
+    ],
+    "camDur": 0.5,
+    "loc": 1,
+    "dav": 1,
+    "ramp": 0,
+    "hy": 11.8,
+    "sw": {
+     "k": [
+      0,
+      0.9,
+      -1.35,
+      0.7,
+      -1.95,
+      -1.2
+     ],
+     "at": [
+      0,
+      0.22,
+      0.47,
+      0.66,
+      0.84,
+      1
+     ]
+    },
+    "dent": {
+     "k": [
+      0,
+      0,
+      0.6,
+      0.6,
+      1,
+      1
+     ],
+     "at": [
+      0,
+      0.46,
+      0.5,
+      0.83,
+      0.87,
+      1
+     ]
+    },
+    "wind": [
+     0,
+     1,
+     0,
+     0.15
+    ],
+    "wave": [
+     0.3,
+     0.75
+    ],
+    "sharp": 0,
+    "can": 0,
+    "eng": 0,
+    "seat": 0,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.4
+     },
+     {
+      "file": "shield_clank",
+      "at": 0.46,
+      "volume": 0.6
+     },
+     {
+      "file": "shield_clank",
+      "at": 0.83,
+      "volume": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому — без тросов.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "ramp0",
+     "ramp0"
+    ],
+    "loc": 0,
+    "tau": 0,
+    "flat": 1,
+    "cab": 1,
+    "lift": [
+     2.6,
+     0,
+     0.45,
+     0.95
+    ],
+    "ramp": [
+     0,
+     1,
+     0.02,
+     0.6
+    ],
+    "sharp": 0,
+    "can": 0,
+    "eng": 0,
+    "seat": 0,
+    "sfx": [
+     {
+      "file": "shield_clank",
+      "at": 0.5,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ставишь горку и просто бросаешь.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "ramp0",
+     "ramp1"
+    ],
+    "loc": 0,
+    "flat": 1,
+    "cab": [
+     1,
+     0,
+     0.05,
+     0.35
+    ],
+    "tau": {
+     "h": [
+      [
+       0,
+       0.4,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.4,
+       1,
+       0,
+       1.53,
+       1,
+       1
+      ]
+     ]
+    },
+    "sharp": 0,
+    "can": 0,
+    "eng": 0,
+    "seat": 0,
+    "tags": [
+     {
+      "s": "горка",
+      "t": "rampT",
+      "dx": 60,
+      "dy": -300,
+      "at": 0.1,
+      "end": 0.5
+     }
+    ],
+    "sfx": [
+     {
+      "file": "seif_clunk",
+      "at": 0.05,
+      "volume": 0.4
+     },
+     {
+      "file": "shield_roll",
+      "at": 0.42,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но на ста километрах в час плоское дно шлёпает о воду,",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "ramp1",
+     "slap1"
+    ],
+    "loc": 0,
+    "flat": 1,
+    "tau": {
+     "h": [
+      [
+       0,
+       1,
+       1.53,
+       5.09,
+       1,
+       1
+      ]
+     ]
+    },
+    "crush": [
+     0,
+     1,
+     0.81,
+     0.85
+    ],
+    "sharp": 0,
+    "can": 0,
+    "eng": 0,
+    "seat": 0,
+    "banner": "около 100 км/ч",
+    "bannerAt": 0.12,
+    "bannerEnd": 0.8,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0.1,
+      "volume": 0.3
+     },
+     {
+      "file": "hit",
+      "at": 0.8,
+      "volume": 0.6
+     },
+     {
+      "file": "banan_splash",
+      "at": 0.8,
+      "volume": 0.7
+     },
+     {
+      "file": "shield_crack",
+      "at": 0.82,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "как живот прыгуна.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "slap1",
+     "slap2"
+    ],
+    "loc": 0,
+    "flat": 1,
+    "tau": {
+     "h": [
+      [
+       0,
+       1,
+       5.09,
+       6.48,
+       1,
+       1
+      ]
+     ]
+    },
+    "crush": 1,
+    "sharp": 0,
+    "can": 0,
+    "eng": 0,
+    "seat": 0
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому нос — клином.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "nose0",
+     "nose1"
+    ],
+    "loc": 0,
+    "tau": 0,
+    "can": 0,
+    "eng": 0,
+    "seat": 0,
+    "sharp": [
+     0,
+     1,
+     0.25,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "нос-клин",
+      "t": "noseR",
+      "dx": 40,
+      "dy": 330,
+      "at": 0.7,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.25,
+      "volume": 0.3
+     },
+     {
+      "file": "seif_clunk",
+      "at": 0.72,
+      "volume": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Входит, как ныряльщик.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "dive0",
+     "dive1"
+    ],
+    "loc": 0,
+    "tau": {
+     "h": [
+      [
+       0,
+       1,
+       3.95,
+       5.5,
+       1,
+       1
+      ]
+     ]
+    },
+    "can": 0,
+    "eng": 0,
+    "seat": 0,
+    "sfx": [
+     {
+      "file": "banan_splash",
+      "at": 0.28,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но внутри всех швырнёт вперёд.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "seat0",
+     "seat0"
+    ],
+    "loc": 0,
+    "tau": 20,
+    "can": 0,
+    "eng": 0,
+    "seat": 0,
+    "toss": [
+     0,
+     1,
+     0.46,
+     0.8
+    ],
+    "dx": {
+     "k": [
+      -2.0,
+      0,
+      0
+     ],
+     "at": [
+      0,
+      0.5,
+      1
+     ]
+    },
+    "kick": [
+     0,
+     1,
+     0.44,
+     0.56
+    ],
+    "sfx": [
+     {
+      "file": "shield_whoosh",
+      "at": 0.4,
+      "volume": 0.4
+     },
+     {
+      "file": "shield_stop",
+      "at": 0.5,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому кресла — спиной к удару.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "seat0",
+     "seat1"
+    ],
+    "loc": 0,
+    "tau": 20,
+    "can": 0,
+    "eng": 0,
+    "seat": [
+     0,
+     1,
+     0.2,
+     0.75
+    ],
+    "toss": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "kick": [
+     1,
+     0,
+     0,
+     0.2
+    ],
+    "tags": [
+     {
+      "s": "спиной вперёд",
+      "t": "seat",
+      "dx": -60,
+      "dy": -420,
+      "at": 0.72,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "seif_clunk",
+      "at": 0.3,
+      "volume": 0.3
+     },
+     {
+      "file": "seif_clunk",
+      "at": 0.5,
+      "volume": 0.3
+     },
+     {
+      "file": "seif_clunk",
+      "at": 0.7,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но теперь она ныряет целиком:",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "und0",
+     "und1"
+    ],
+    "loc": 0,
+    "tau": {
+     "h": [
+      [
+       0,
+       1,
+       3.95,
+       6.03,
+       1,
+       1
+      ]
+     ]
+    },
+    "can": 0,
+    "eng": 0,
+    "sfx": [
+     {
+      "file": "banan_splash",
+      "at": 0.2,
+      "volume": 0.5
+     },
+     {
+      "file": "shield_low",
+      "at": 0.35,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "зальёт и перевернёт.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "und1",
+     "cap1"
+    ],
+    "loc": 0,
+    "tau": {
+     "h": [
+      [
+       0,
+       1,
+       6.03,
+       9.1,
+       1,
+       1
+      ]
+     ]
+    },
+    "roll": [
+     0,
+     1,
+     0.08,
+     0.85
+    ],
+    "can": 0,
+    "eng": 0,
+    "sfx": [
+     {
+      "file": "shield_pour",
+      "at": 0.1,
+      "volume": 0.4
+     },
+     {
+      "file": "banan_wave",
+      "at": 0.4,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому сверху — купол,",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "asm0",
+     "asm0"
+    ],
+    "loc": 0,
+    "tau": 20,
+    "can": [
+     0,
+     1,
+     0.1,
+     0.75
+    ],
+    "eng": 0,
+    "tags": [
+     {
+      "s": "купол",
+      "t": "canopy",
+      "dx": 60,
+      "dy": -300,
+      "at": 0.74,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_whoosh",
+      "at": 0.15,
+      "volume": 0.3
+     },
+     {
+      "file": "seif_clunk",
+      "at": 0.72,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "внизу — тяжёлый двигатель.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "asm0",
+     "asm1"
+    ],
+    "loc": 0,
+    "tau": 20,
+    "eng": [
+     0,
+     1,
+     0.1,
+     0.6
+    ],
+    "down": [
+     0,
+     1,
+     0.55,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "двигатель",
+      "t": "engine",
+      "dx": -40,
+      "dy": 330,
+      "at": 0.62,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_clank",
+      "at": 0.58,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Встаёт сама, как неваляшка.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "asm1",
+     "roll1"
+    ],
+    "loc": 0,
+    "tau": 20,
+    "down": [
+     1,
+     0,
+     0,
+     0.1
+    ],
+    "roll": {
+     "k": [
+      0,
+      1,
+      2.12,
+      1.95,
+      2
+     ],
+     "at": [
+      0,
+      0.34,
+      0.64,
+      0.82,
+      1
+     ]
+    },
+    "wave": {
+     "k": [
+      0.3,
+      0.8,
+      0.3
+     ],
+     "at": [
+      0,
+      0.35,
+      1
+     ]
+    },
+    "sfx": [
+     {
+      "file": "banan_wave",
+      "at": 0,
+      "volume": 0.5
+     },
+     {
+      "file": "banan_splash",
+      "at": 0.3,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но вокруг горит нефть.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": [
+     "golden",
+     "dusk"
+    ],
+    "cont": true,
+    "cam": [
+     "roll1",
+     "fire0"
+    ],
+    "loc": 0,
+    "tau": 20,
+    "fire": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0.1,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому насос льёт на крышу морскую воду.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "dusk",
+    "cont": true,
+    "cam": [
+     "fire0",
+     "spr0"
+    ],
+    "loc": 0,
+    "tau": 20,
+    "fire": 1,
+    "intake": {
+     "k": [
+      0,
+      0,
+      1,
+      1,
+      0
+     ],
+     "at": [
+      0,
+      0.1,
+      0.25,
+      0.85,
+      1
+     ]
+    },
+    "spray": [
+     0,
+     1,
+     0.25,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "вода снизу",
+      "t": "intake",
+      "dx": -150,
+      "dy": 320,
+      "at": 0.3,
+      "end": 0.85
+     }
+    ],
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "shield_pour",
+      "at": 0.3,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Восемь минут в огне.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "dusk",
+    "cont": true,
+    "cam": [
+     "spr0",
+     "spr1"
+    ],
+    "loc": 0,
+    "tau": 20,
+    "fire": 1,
+    "spray": 1,
+    "banner": "8 минут",
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но люки закрыты, а двигатель съедает воздух.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "dusk",
+    "cont": true,
+    "cam": [
+     "spr1",
+     "cut0"
+    ],
+    "loc": 0,
+    "tau": 20,
+    "fire": 1,
+    "spray": [
+     1,
+     0.55
+    ],
+    "open": [
+     0,
+     1,
+     0.12,
+     0.5
+    ],
+    "air": {
+     "k": [
+      0,
+      1,
+      1,
+      0.12
+     ],
+     "at": [
+      0,
+      0.4,
+      0.6,
+      1
+     ]
+    },
+    "tags": [
+     {
+      "s": "двигатель дышит",
+      "t": "engIn",
+      "dx": 90,
+      "dy": -480,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0.4,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому внутри баллоны: ещё десять минут.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "dusk",
+    "cont": true,
+    "cam": [
+     "cut0",
+     "cut1"
+    ],
+    "loc": 0,
+    "tau": 20,
+    "fire": 1,
+    "spray": 0.55,
+    "open": 1,
+    "tank": [
+     0,
+     1,
+     0.08,
+     0.42
+    ],
+    "air": [
+     0.12,
+     1,
+     0.45,
+     0.75
+    ],
+    "airT": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "tags": [
+     {
+      "s": "баллоны с воздухом",
+      "t": "tank",
+      "dx": 120,
+      "dy": 400,
+      "at": 0.42,
+      "end": 1
+     }
+    ],
+    "banner": "+10 минут",
+    "bannerAt": 0.6,
+    "sfx": [
+     {
+      "file": "seif_clunk",
+      "at": 0.2,
+      "volume": 0.4
+     },
+     {
+      "file": "seif_clunk",
+      "at": 0.38,
+      "volume": 0.4
+     },
+     {
+      "file": "banan_gas",
+      "at": 0.45,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Проверка: пустую сбросили почти с шестидесяти семи метров.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "test0",
+     "test1"
+    ],
+    "camDur": 0.42,
+    "loc": 2,
+    "tau2": {
+     "h": [
+      [
+       0,
+       0.37,
+       0,
+       0,
+       0,
+       0
+      ],
+      [
+       0.37,
+       1,
+       0,
+       2.7,
+       1,
+       1
+      ]
+     ]
+    },
+    "ramp": 1,
+    "ruler": [
+     0,
+     1,
+     0.02,
+     0.36
+    ],
+    "house": [
+     0,
+     1,
+     0.55,
+     0.98
+    ],
+    "banner": "67 метров",
+    "bannerAt": 0.52,
+    "bannerEnd": 0.99,
+    "sfx": [
+     {
+      "file": "shield_ticks",
+      "at": 0.05,
+      "volume": 0.3
+     },
+     {
+      "file": "seif_clunk",
+      "at": 0.36,
+      "volume": 0.4
+     },
+     {
+      "file": "nasos_wind",
+      "at": 0.4,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это выше двадцати этажей.",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "test1",
+     "test1"
+    ],
+    "loc": 2,
+    "tau2": {
+     "h": [
+      [
+       0,
+       1,
+       2.7,
+       4.82,
+       1,
+       1
+      ]
+     ]
+    },
+    "ruler": 1,
+    "house": 1,
+    "banner": "выше 20 этажей",
+    "bannerAt": 0.05,
+    "sfx": [
+     {
+      "file": "hit",
+      "at": 0.45,
+      "volume": 0.5
+     },
+     {
+      "file": "banan_splash",
+      "at": 0.45,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сел бы спиной вперёд — или ждал вертолёт?",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "test1",
+     "fin1"
+    ],
+    "loc": 2,
+    "tau2": {
+     "h": [
+      [
+       0,
+       1,
+       4.82,
+       7.87,
+       1,
+       1
+      ]
+     ]
+    },
+    "ruler": 1,
+    "house": 1,
+    "heli": [
+     0,
+     1,
+     0.1,
+     0.85
+    ],
+    "banner": "спиной вперёд\nили вертолёт?",
+    "bannerAt": 0.3,
+    "sfx": [
+     {
+      "file": "banan_wave",
+      "at": 0.1,
+      "volume": 0.35
+     },
+     {
+      "file": "nasos_wind",
+      "at": 0.4,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. И помни:",
+   "props": {
+    "world": "shlyupka",
+    "post": {
+     "bloom": 0.2
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "loop0",
+     "hook0"
+    ],
+    "loc": 0,
+    "tau": {
+     "h": [
+      [
+       0,
+       1,
+       0,
+       0.9,
+       0,
+       1
+      ]
+     ]
+    },
+    "sfx": [
+     {
+      "file": "shield_roll",
+      "at": 0.6,
+      "volume": 0.25
+     }
+    ]
+   }
+  }
+ ]
+}
