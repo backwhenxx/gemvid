@@ -1,0 +1,2612 @@
+{
+ "fps": 30,
+ "durationInFrames": 1894,
+ "base": "ep/halley",
+ "voice": "voice.mp3",
+ "words": [
+  {
+   "text": "Этот",
+   "start": 0,
+   "end": 0.56
+  },
+  {
+   "text": "дом",
+   "start": 0.56,
+   "end": 0.84
+  },
+  {
+   "text": "сбежал",
+   "start": 0.84,
+   "end": 1.44
+  },
+  {
+   "text": "от",
+   "start": 1.44,
+   "end": 1.58
+  },
+  {
+   "text": "трещины",
+   "start": 1.58,
+   "end": 2.14
+  },
+  {
+   "text": "во",
+   "start": 2.14,
+   "end": 2.28
+  },
+  {
+   "text": "льду.",
+   "start": 2.28,
+   "end": 2.76
+  },
+  {
+   "text": "На",
+   "start": 2.96,
+   "end": 3.2
+  },
+  {
+   "text": "лыжах!",
+   "start": 3.2,
+   "end": 3.8
+  },
+  {
+   "text": "Собери",
+   "start": 4.14,
+   "end": 4.5
+  },
+  {
+   "text": "такой",
+   "start": 4.5,
+   "end": 4.76
+  },
+  {
+   "text": "сам.",
+   "start": 4.76,
+   "end": 5.18
+  },
+  {
+   "text": "Антарктида,",
+   "start": 5.74,
+   "end": 6.42
+  },
+  {
+   "text": "минус",
+   "start": 6.7,
+   "end": 7.02
+  },
+  {
+   "text": "пятьдесят.",
+   "start": 7.02,
+   "end": 7.68
+  },
+  {
+   "text": "Ставишь",
+   "start": 7.98,
+   "end": 8.44
+  },
+  {
+   "text": "домик",
+   "start": 8.44,
+   "end": 8.88
+  },
+  {
+   "text": "на",
+   "start": 8.88,
+   "end": 9.02
+  },
+  {
+   "text": "лёд.",
+   "start": 9.02,
+   "end": 9.5
+  },
+  {
+   "text": "Но",
+   "start": 9.64,
+   "end": 9.88
+  },
+  {
+   "text": "снег",
+   "start": 9.88,
+   "end": 10.2
+  },
+  {
+   "text": "тут",
+   "start": 10.2,
+   "end": 10.42
+  },
+  {
+   "text": "не",
+   "start": 10.42,
+   "end": 10.66
+  },
+  {
+   "text": "тает:",
+   "start": 10.66,
+   "end": 11.18
+  },
+  {
+   "text": "плюс",
+   "start": 11.36,
+   "end": 11.74
+  },
+  {
+   "text": "метр",
+   "start": 11.74,
+   "end": 12.18
+  },
+  {
+   "text": "каждый",
+   "start": 12.18,
+   "end": 12.58
+  },
+  {
+   "text": "год.",
+   "start": 12.58,
+   "end": 12.88
+  },
+  {
+   "text": "Дом",
+   "start": 13.36,
+   "end": 13.6
+  },
+  {
+   "text": "уходит",
+   "start": 13.6,
+   "end": 14.02
+  },
+  {
+   "text": "вниз,",
+   "start": 14.02,
+   "end": 14.44
+  },
+  {
+   "text": "и",
+   "start": 14.44,
+   "end": 14.7
+  },
+  {
+   "text": "его",
+   "start": 14.7,
+   "end": 15.02
+  },
+  {
+   "text": "сминает,",
+   "start": 15.02,
+   "end": 15.54
+  },
+  {
+   "text": "как",
+   "start": 15.54,
+   "end": 15.82
+  },
+  {
+   "text": "банку.",
+   "start": 15.82,
+   "end": 16.32
+  },
+  {
+   "text": "Поэтому",
+   "start": 16.62,
+   "end": 17.22
+  },
+  {
+   "text": "—",
+   "start": 17.22,
+   "end": 17.22
+  },
+  {
+   "text": "ноги.",
+   "start": 17.22,
+   "end": 17.92
+  },
+  {
+   "text": "Теперь",
+   "start": 18.16,
+   "end": 18.66
+  },
+  {
+   "text": "метель",
+   "start": 18.66,
+   "end": 19.06
+  },
+  {
+   "text": "пролетает",
+   "start": 19.06,
+   "end": 19.66
+  },
+  {
+   "text": "под",
+   "start": 19.66,
+   "end": 19.92
+  },
+  {
+   "text": "полом.",
+   "start": 19.92,
+   "end": 20.34
+  },
+  {
+   "text": "Но",
+   "start": 20.64,
+   "end": 20.86
+  },
+  {
+   "text": "снег",
+   "start": 20.86,
+   "end": 21.2
+  },
+  {
+   "text": "растёт",
+   "start": 21.2,
+   "end": 21.62
+  },
+  {
+   "text": "и",
+   "start": 21.62,
+   "end": 21.78
+  },
+  {
+   "text": "под",
+   "start": 21.78,
+   "end": 21.92
+  },
+  {
+   "text": "ногами.",
+   "start": 21.92,
+   "end": 22.46
+  },
+  {
+   "text": "Пара",
+   "start": 22.68,
+   "end": 22.96
+  },
+  {
+   "text": "лет",
+   "start": 22.96,
+   "end": 23.34
+  },
+  {
+   "text": "—",
+   "start": 23.34,
+   "end": 23.44
+  },
+  {
+   "text": "и",
+   "start": 23.44,
+   "end": 23.6
+  },
+  {
+   "text": "ты",
+   "start": 23.6,
+   "end": 23.84
+  },
+  {
+   "text": "снова",
+   "start": 23.84,
+   "end": 24.1
+  },
+  {
+   "text": "в",
+   "start": 24.1,
+   "end": 24.24
+  },
+  {
+   "text": "сугробе.",
+   "start": 24.24,
+   "end": 24.76
+  },
+  {
+   "text": "Поэтому",
+   "start": 25.02,
+   "end": 25.54
+  },
+  {
+   "text": "ноги",
+   "start": 25.54,
+   "end": 26.18
+  },
+  {
+   "text": "—",
+   "start": 26.18,
+   "end": 26.22
+  },
+  {
+   "text": "домкраты.",
+   "start": 26.22,
+   "end": 27
+  },
+  {
+   "text": "Поднял",
+   "start": 27.22,
+   "end": 27.68
+  },
+  {
+   "text": "одну,",
+   "start": 27.68,
+   "end": 27.92
+  },
+  {
+   "text": "подсыпал",
+   "start": 28.26,
+   "end": 28.78
+  },
+  {
+   "text": "снега,",
+   "start": 28.78,
+   "end": 29.4
+  },
+  {
+   "text": "поставил.",
+   "start": 29.4,
+   "end": 30.12
+  },
+  {
+   "text": "И",
+   "start": 30.32,
+   "end": 30.56
+  },
+  {
+   "text": "так",
+   "start": 30.56,
+   "end": 30.84
+  },
+  {
+   "text": "каждую.",
+   "start": 30.84,
+   "end": 31.4
+  },
+  {
+   "text": "Дом",
+   "start": 31.74,
+   "end": 31.88
+  },
+  {
+   "text": "вылезает",
+   "start": 31.88,
+   "end": 32.6
+  },
+  {
+   "text": "сам!",
+   "start": 32.6,
+   "end": 32.88
+  },
+  {
+   "text": "Но",
+   "start": 33.3,
+   "end": 33.54
+  },
+  {
+   "text": "сам",
+   "start": 33.54,
+   "end": 33.88
+  },
+  {
+   "text": "лёд",
+   "start": 33.88,
+   "end": 34.18
+  },
+  {
+   "text": "ползёт",
+   "start": 34.18,
+   "end": 34.58
+  },
+  {
+   "text": "к",
+   "start": 34.58,
+   "end": 34.8
+  },
+  {
+   "text": "морю:",
+   "start": 34.8,
+   "end": 35.3
+  },
+  {
+   "text": "метр",
+   "start": 35.3,
+   "end": 35.76
+  },
+  {
+   "text": "в",
+   "start": 35.76,
+   "end": 35.94
+  },
+  {
+   "text": "день.",
+   "start": 35.94,
+   "end": 36.16
+  },
+  {
+   "text": "А",
+   "start": 36.5,
+   "end": 36.68
+  },
+  {
+   "text": "край",
+   "start": 36.68,
+   "end": 36.82
+  },
+  {
+   "text": "откалывается.",
+   "start": 36.82,
+   "end": 37.72
+  },
+  {
+   "text": "Поэтому",
+   "start": 38.02,
+   "end": 38.58
+  },
+  {
+   "text": "под",
+   "start": 38.58,
+   "end": 38.96
+  },
+  {
+   "text": "ноги",
+   "start": 38.96,
+   "end": 39.46
+  },
+  {
+   "text": "—",
+   "start": 39.46,
+   "end": 39.46
+  },
+  {
+   "text": "лыжи.",
+   "start": 39.46,
+   "end": 40.04
+  },
+  {
+   "text": "Цепляй",
+   "start": 40.22,
+   "end": 40.72
+  },
+  {
+   "text": "трактор!",
+   "start": 40.72,
+   "end": 41.24
+  },
+  {
+   "text": "Но",
+   "start": 41.54,
+   "end": 41.78
+  },
+  {
+   "text": "такую",
+   "start": 41.78,
+   "end": 42.08
+  },
+  {
+   "text": "махину",
+   "start": 42.08,
+   "end": 42.62
+  },
+  {
+   "text": "с",
+   "start": 42.62,
+   "end": 42.8
+  },
+  {
+   "text": "места",
+   "start": 42.8,
+   "end": 43.04
+  },
+  {
+   "text": "не",
+   "start": 43.04,
+   "end": 43.28
+  },
+  {
+   "text": "сдвинуть.",
+   "start": 43.28,
+   "end": 43.8
+  },
+  {
+   "text": "Поэтому",
+   "start": 44.12,
+   "end": 44.54
+  },
+  {
+   "text": "режешь",
+   "start": 44.54,
+   "end": 45
+  },
+  {
+   "text": "её",
+   "start": 45,
+   "end": 45.28
+  },
+  {
+   "text": "на",
+   "start": 45.28,
+   "end": 45.56
+  },
+  {
+   "text": "восемь",
+   "start": 45.56,
+   "end": 45.88
+  },
+  {
+   "text": "вагонов.",
+   "start": 45.88,
+   "end": 46.48
+  },
+  {
+   "text": "Проверка:",
+   "start": 46.88,
+   "end": 47.54
+  },
+  {
+   "text": "рядом",
+   "start": 47.8,
+   "end": 48.22
+  },
+  {
+   "text": "пошла",
+   "start": 48.22,
+   "end": 48.6
+  },
+  {
+   "text": "трещина.",
+   "start": 48.6,
+   "end": 49.2
+  },
+  {
+   "text": "Станцию",
+   "start": 49.46,
+   "end": 50
+  },
+  {
+   "text": "утащили",
+   "start": 50,
+   "end": 50.6
+  },
+  {
+   "text": "на",
+   "start": 50.6,
+   "end": 50.92
+  },
+  {
+   "text": "двадцать",
+   "start": 50.92,
+   "end": 51.22
+  },
+  {
+   "text": "три",
+   "start": 51.22,
+   "end": 51.52
+  },
+  {
+   "text": "километра.",
+   "start": 51.52,
+   "end": 52.3
+  },
+  {
+   "text": "А",
+   "start": 52.5,
+   "end": 52.64
+  },
+  {
+   "text": "через",
+   "start": 52.64,
+   "end": 52.96
+  },
+  {
+   "text": "шесть",
+   "start": 52.96,
+   "end": 53.28
+  },
+  {
+   "text": "лет",
+   "start": 53.28,
+   "end": 53.6
+  },
+  {
+   "text": "откололся",
+   "start": 53.6,
+   "end": 54.4
+  },
+  {
+   "text": "айсберг",
+   "start": 54.4,
+   "end": 54.92
+  },
+  {
+   "text": "больше",
+   "start": 54.92,
+   "end": 55.3
+  },
+  {
+   "text": "Петербурга.",
+   "start": 55.3,
+   "end": 56.3
+  },
+  {
+   "text": "Зимой",
+   "start": 56.5,
+   "end": 56.96
+  },
+  {
+   "text": "там",
+   "start": 56.96,
+   "end": 57.2
+  },
+  {
+   "text": "больше",
+   "start": 57.2,
+   "end": 57.6
+  },
+  {
+   "text": "ста",
+   "start": 57.6,
+   "end": 57.98
+  },
+  {
+   "text": "дней",
+   "start": 57.98,
+   "end": 58.2
+  },
+  {
+   "text": "без",
+   "start": 58.2,
+   "end": 58.54
+  },
+  {
+   "text": "солнца.",
+   "start": 58.54,
+   "end": 58.96
+  },
+  {
+   "text": "Остался",
+   "start": 58.96,
+   "end": 59.72
+  },
+  {
+   "text": "бы?",
+   "start": 59.72,
+   "end": 60.1
+  },
+  {
+   "text": "Подпишись.",
+   "start": 60.34,
+   "end": 60.92
+  },
+  {
+   "text": "И",
+   "start": 60.92,
+   "end": 61.36
+  },
+  {
+   "text": "помни:",
+   "start": 61.36,
+   "end": 61.7
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fs",
+   "start": 0,
+   "end": 2.88,
+   "say": "Этот дом сбежал от трещины во льду.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "hook0",
+     "hook1"
+    ],
+    "loc": 2,
+    "gp": 11,
+    "mv": {
+     "h": [
+      [
+       0,
+       1,
+       -3.2,
+       1.4,
+       1.6,
+       1.6
+      ]
+     ]
+    },
+    "tip": [
+     4,
+     -140,
+     0,
+     0.95
+    ],
+    "cw": 7.5,
+    "sfx": [
+     {
+      "file": "shield_crack",
+      "at": 0,
+      "volume": 0.6
+     },
+     {
+      "file": "shield_low",
+      "at": 0.1,
+      "volume": 0.4
+     },
+     {
+      "file": "banan_trolley",
+      "at": 0.1,
+      "volume": 0.2
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 2.88,
+   "end": 4.06,
+   "say": "На лыжах!",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "hs0",
+     "hs1"
+    ],
+    "loc": 2,
+    "gp": 11,
+    "mv": {
+     "h": [
+      [
+       0,
+       1,
+       6.3,
+       8.3,
+       1.6,
+       1.6
+      ]
+     ]
+    },
+    "tip": -120,
+    "cw": 7.5,
+    "tags": [
+     {
+      "s": "лыжи",
+      "t": "hskiT",
+      "dx": -40,
+      "dy": 330,
+      "at": 0.15,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "chemodan_slide",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 4.06,
+   "end": 5.66,
+   "say": "Собери такой сам.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "put0",
+     "put0"
+    ],
+    "loc": 0,
+    "leg": 0,
+    "sn": 0,
+    "hy": 0,
+    "lift": [
+     0.62,
+     0.4
+    ],
+    "banner": "собери сам",
+    "bannerAt": 0.1,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 5.66,
+   "end": 7.9,
+   "say": "Антарктида, минус пятьдесят.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "put0",
+     "put1"
+    ],
+    "loc": 0,
+    "leg": 0,
+    "sn": 0,
+    "hy": 0,
+    "lift": [
+     0.4,
+     0.16
+    ],
+    "wind": [
+     0,
+     0.6
+    ],
+    "wy": 1,
+    "banner": "−50 °C",
+    "bannerAt": 0.45,
+    "bannerSize": 90,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 7.9,
+   "end": 9.56,
+   "say": "Ставишь домик на лёд.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "put1",
+     "put1"
+    ],
+    "loc": 0,
+    "leg": 0,
+    "sn": 0,
+    "hy": 0,
+    "lift": [
+     0.16,
+     0,
+     0,
+     0.6
+    ],
+    "wind": [
+     0.6,
+     0.3
+    ],
+    "wy": 1,
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0.55,
+      "volume": 0.6
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 9.56,
+   "end": 13.28,
+   "say": "Но снег тут не тает: плюс метр каждый год.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "bury0",
+     "bury1"
+    ],
+    "loc": 0,
+    "leg": 0,
+    "hy": 0,
+    "zc": [
+     3.4,
+     0.1,
+     0,
+     0.3
+    ],
+    "sn": [
+     0,
+     3.1,
+     0.2,
+     1
+    ],
+    "wind": 0.7,
+    "wy": 1,
+    "banner": "+1 метр в год",
+    "bannerAt": 0.42,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.4
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.45,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.65,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.85,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 13.28,
+   "end": 14.36,
+   "say": "Дом уходит вниз,",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "bury1",
+     "bury1"
+    ],
+    "loc": 0,
+    "leg": 0,
+    "hy": 0,
+    "zc": 0.1,
+    "sn": [
+     3.1,
+     6.4
+    ],
+    "wind": 0.7,
+    "wy": 1,
+    "sfx": [
+     {
+      "file": "shield_low",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 14.36,
+   "end": 16.540000000000003,
+   "say": "и его сминает, как банку.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "bury1",
+     "crush1"
+    ],
+    "loc": 0,
+    "leg": 0,
+    "hy": 0,
+    "zc": 0.1,
+    "sn": 6.4,
+    "crush": {
+     "k": [
+      0,
+      0.45,
+      0.5,
+      1
+     ],
+     "at": [
+      0,
+      0.3,
+      0.45,
+      0.75
+     ]
+    },
+    "sfx": [
+     {
+      "file": "shield_clank",
+      "at": 0.12,
+      "volume": 0.5
+     },
+     {
+      "file": "shield_crack",
+      "at": 0.5,
+      "volume": 0.55
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 16.540000000000003,
+   "end": 18.080000000000002,
+   "say": "Поэтому — ноги.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "leg0",
+     "leg0"
+    ],
+    "loc": 0,
+    "sn": 0,
+    "hy": [
+     0.2,
+     3.2,
+     0.2,
+     0.85
+    ],
+    "tags": [
+     {
+      "s": "ноги",
+      "t": "legT",
+      "dx": -20,
+      "dy": 330,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.15,
+      "volume": 0.4
+     },
+     {
+      "file": "seif_clunk",
+      "at": 0.82,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 18.080000000000002,
+   "end": 20.560000000000002,
+   "say": "Теперь метель пролетает под полом.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "leg0",
+     "leg1"
+    ],
+    "loc": 0,
+    "sn": 0,
+    "hy": 3.2,
+    "wind": [
+     0,
+     1,
+     0,
+     0.25
+    ],
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 20.560000000000002,
+   "end": 22.6,
+   "say": "Но снег растёт и под ногами.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "grow0",
+     "grow0"
+    ],
+    "loc": 0,
+    "zc": 2.2,
+    "fl": 0,
+    "fh": 0,
+    "sn": [
+     0,
+     1.9,
+     0.1,
+     1
+    ],
+    "hy": 3.2,
+    "wind": 0.5,
+    "wy": 1,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 22.6,
+   "end": 24.94,
+   "say": "Пара лет — и ты снова в сугробе.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "grow0",
+     "grow1"
+    ],
+    "loc": 0,
+    "zc": 2.2,
+    "fl": 0,
+    "fh": 0,
+    "sn": [
+     1.9,
+     4.3,
+     0,
+     0.85
+    ],
+    "hy": 3.2,
+    "wind": 0.5,
+    "wy": 1,
+    "sfx": [
+     {
+      "file": "shield_low",
+      "at": 0.2,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 24.94,
+   "end": 27.14,
+   "say": "Поэтому ноги — домкраты.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "jack0",
+     "jack0"
+    ],
+    "loc": 0,
+    "zc": 2.2,
+    "sn": 2.4,
+    "fl": 0,
+    "fh": 3.3,
+    "hy": [
+     3,
+     4.4,
+     0.35,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "домкрат",
+      "t": "jack",
+      "dx": 120,
+      "dy": -420,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.35,
+      "volume": 0.4
+     },
+     {
+      "file": "shield_hum",
+      "at": 0.3,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 27.14,
+   "end": 28.180000000000003,
+   "say": "Поднял одну,",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "jack0",
+     "jack0"
+    ],
+    "loc": 0,
+    "zc": 2.2,
+    "sn": 2.4,
+    "fl": 0,
+    "fh": 3.3,
+    "hy": 4.4,
+    "step": [
+     0,
+     0.45
+    ],
+    "dz": [
+     19,
+     15.5
+    ],
+    "dzz": 2.35,
+    "pushOn": 1,
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.1,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 28.180000000000003,
+   "end": 29.32,
+   "say": "подсыпал снега,",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "jack0",
+     "jack0"
+    ],
+    "loc": 0,
+    "zc": 2.2,
+    "sn": 2.4,
+    "fl": 0,
+    "fh": 3.3,
+    "hy": 4.4,
+    "step": [
+     0.45,
+     0.65
+    ],
+    "dz": [
+     15.5,
+     8.6,
+     0,
+     0.8
+    ],
+    "dzz": 2.35,
+    "pushOn": 1,
+    "sfx": [
+     {
+      "file": "shield_dig",
+      "at": 0.1,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 29.32,
+   "end": 30.240000000000002,
+   "say": "поставил.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "jack0",
+     "jack1"
+    ],
+    "loc": 0,
+    "zc": 2.2,
+    "sn": 2.4,
+    "fl": 0,
+    "fh": 3.3,
+    "hy": 4.4,
+    "step": [
+     0.65,
+     1,
+     0,
+     0.7
+    ],
+    "dz": [
+     8.6,
+     13
+    ],
+    "dzz": 2.35,
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0.6,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 30.240000000000002,
+   "end": 31.66,
+   "say": "И так каждую.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "climb0",
+     "climb0"
+    ],
+    "loc": 0,
+    "zc": 2.2,
+    "sn": 2.4,
+    "fl": 0,
+    "fh": 3.3,
+    "hy": 4.4,
+    "step": [
+     1,
+     4
+    ],
+    "dz": 14,
+    "dzz": -1,
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0.3,
+      "volume": 0.45
+     },
+     {
+      "file": "banan_thud",
+      "at": 0.62,
+      "volume": 0.45
+     },
+     {
+      "file": "banan_thud",
+      "at": 0.93,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 31.66,
+   "end": 33.22,
+   "say": "Дом вылезает сам!",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "climb0",
+     "climb1"
+    ],
+    "loc": 0,
+    "zc": 2.2,
+    "sn": [
+     2.4,
+     3.3
+    ],
+    "fl": 0,
+    "fh": 3.3,
+    "hy": [
+     4.4,
+     7,
+     0,
+     0.8
+    ],
+    "step": 4,
+    "dz": 14,
+    "dzz": -1,
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 33.22,
+   "end": 35.22,
+   "say": "Но сам лёд ползёт к морю:",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "sea0",
+     "sea1"
+    ],
+    "loc": 1,
+    "dr": [
+     0,
+     2.6
+    ],
+    "ghost": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "arr": [
+     0,
+     1,
+     0.2,
+     0.6
+    ],
+    "sfx": [
+     {
+      "file": "banan_sea",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "shield_low",
+      "at": 0.2,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 35.22,
+   "end": 36.42,
+   "say": "метр в день.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "sea1",
+     "sea1"
+    ],
+    "loc": 1,
+    "dr": [
+     2.6,
+     3.8
+    ],
+    "ghost": 1,
+    "arr": 1,
+    "banner": "1 метр в день",
+    "bannerAt": 0.05,
+    "sfx": [
+     {
+      "file": "nasos_click",
+      "at": 0.1,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 36.42,
+   "end": 37.940000000000005,
+   "say": "А край откалывается.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "sea1",
+     "sea2"
+    ],
+    "loc": 1,
+    "dr": [
+     3.8,
+     4.4
+    ],
+    "ghost": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "arr": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "cal": [
+     0,
+     1,
+     0.1,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "shield_crack",
+      "at": 0.05,
+      "volume": 0.6
+     },
+     {
+      "file": "banan_splash",
+      "at": 0.4,
+      "volume": 0.6
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 37.940000000000005,
+   "end": 40.14,
+   "say": "Поэтому под ноги — лыжи.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "ski0",
+     "ski0"
+    ],
+    "loc": 0,
+    "sn": 0,
+    "pole": 0,
+    "hy": {
+     "k": [
+      3.2,
+      3.2,
+      3.45,
+      3.2
+     ],
+     "at": [
+      0,
+      0.25,
+      0.45,
+      0.8
+     ]
+    },
+    "ski": [
+     0,
+     1,
+     0.3,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "лыжа",
+      "t": "skiT",
+      "dx": -30,
+      "dy": 300,
+      "at": 0.68,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.25,
+      "volume": 0.35
+     },
+     {
+      "file": "seif_clunk",
+      "at": 0.74,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 40.14,
+   "end": 41.46,
+   "say": "Цепляй трактор!",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "tow0",
+     "tow1"
+    ],
+    "loc": 0,
+    "sn": 0,
+    "pole": 0,
+    "hy": 3.2,
+    "ski": 1,
+    "dz": [
+     -15,
+     -10.8,
+     0,
+     0.65
+    ],
+    "rope": [
+     0,
+     1,
+     0.6,
+     0.9
+    ],
+    "sfx": [
+     {
+      "file": "banan_trolley",
+      "at": 0,
+      "volume": 0.3
+     },
+     {
+      "file": "shield_clamp",
+      "at": 0.85,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 41.46,
+   "end": 44.04,
+   "say": "Но такую махину с места не сдвинуть.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "long0",
+     "long1"
+    ],
+    "loc": 2,
+    "gp": 0,
+    "tra": 0,
+    "jk": [
+     0,
+     1,
+     0.15,
+     0.4
+    ],
+    "tags": [
+     {
+      "s": "станция целиком",
+      "t": "midL",
+      "dx": 60,
+      "dy": -430,
+      "at": 0.2,
+      "end": 0.9
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0.1,
+      "volume": 0.4
+     },
+     {
+      "file": "shield_stop",
+      "at": 0.7,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 44.04,
+   "end": 46.800000000000004,
+   "say": "Поэтому режешь её на восемь вагонов.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "long1",
+     "split1"
+    ],
+    "loc": 2,
+    "tra": 0,
+    "cutl": [
+     0,
+     1,
+     0,
+     0.45
+    ],
+    "gp": [
+     0,
+     6,
+     0.5,
+     1
+    ],
+    "banner": "8 вагонов",
+    "bannerAt": 0.55,
+    "sfx": [
+     {
+      "file": "shield_saw",
+      "at": 0.1,
+      "volume": 0.3
+     },
+     {
+      "file": "shield_clank",
+      "at": 0.5,
+      "volume": 0.45
+     },
+     {
+      "file": "seif_clunk",
+      "at": 0.7,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 46.800000000000004,
+   "end": 47.72,
+   "say": "Проверка:",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "test0",
+     "test0"
+    ],
+    "loc": 2,
+    "gp": 11,
+    "mv": 0,
+    "tip": 46,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 47.72,
+   "end": 49.38,
+   "say": "рядом пошла трещина.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "test0",
+     "test1"
+    ],
+    "loc": 2,
+    "gp": 11,
+    "mv": 0,
+    "tip": [
+     46,
+     -150,
+     0.05,
+     0.9
+    ],
+    "cw": 8,
+    "sfx": [
+     {
+      "file": "shield_crack",
+      "at": 0.05,
+      "volume": 0.65
+     },
+     {
+      "file": "shield_low",
+      "at": 0.2,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 49.38,
+   "end": 50.52,
+   "say": "Станцию утащили",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "far0",
+     "far1"
+    ],
+    "loc": 2,
+    "gp": 11,
+    "mv": {
+     "h": [
+      [
+       0,
+       1,
+       0,
+       5,
+       3.5,
+       3.5
+      ]
+     ]
+    },
+    "tip": -150,
+    "cw": 8,
+    "sfx": [
+     {
+      "file": "banan_trolley",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "chemodan_slide",
+      "at": 0.1,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 50.52,
+   "end": 52.42,
+   "say": "на двадцать три километра.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "map0",
+     "map0"
+    ],
+    "loc": 3,
+    "way": [
+     0,
+     1,
+     0.05,
+     0.7
+    ],
+    "banner": "23 км",
+    "bannerAt": 0.25,
+    "bannerSize": 90,
+    "tags": [
+     {
+      "s": "станция",
+      "t": "stn",
+      "dx": 30,
+      "dy": -300,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_click",
+      "at": 0.2,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.4,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.6,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 52.42,
+   "end": 53.52,
+   "say": "А через шесть лет",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "map0",
+     "map0"
+    ],
+    "loc": 3,
+    "way": 1,
+    "banner": "январь 2023",
+    "bannerAt": 0.1,
+    "sfx": [
+     {
+      "file": "seif_tick",
+      "at": 0.3,
+      "volume": 0.35
+     },
+     {
+      "file": "seif_tick",
+      "at": 0.7,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 53.52,
+   "end": 56.42,
+   "say": "откололся айсберг больше Петербурга.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "map0",
+     "map1"
+    ],
+    "loc": 3,
+    "way": 1,
+    "aw": [
+     0,
+     1,
+     0.02,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "1550 км²",
+      "t": "berg",
+      "dx": -20,
+      "dy": -330,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_crack",
+      "at": 0,
+      "volume": 0.6
+     },
+     {
+      "file": "banan_wave",
+      "at": 0.25,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 56.42,
+   "end": 58.88,
+   "say": "Зимой там больше ста дней без солнца.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": [
+     "dusk",
+     "night"
+    ],
+    "cont": false,
+    "cam": [
+     "night0",
+     "night1"
+    ],
+    "cool": [
+     0.3,
+     0
+    ],
+    "todAt": [
+     0,
+     0.6
+    ],
+    "loc": 0,
+    "sn": 0,
+    "pole": 0,
+    "hy": 3.2,
+    "ski": 1,
+    "aur": [
+     0,
+     1,
+     0.2,
+     0.9
+    ],
+    "wind": 0.25,
+    "banner": "100+ дней ночи",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 58.88,
+   "end": 60.84,
+   "say": "Остался бы? Подпишись.",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "night",
+    "cont": true,
+    "cam": [
+     "night1",
+     "night0"
+    ],
+    "cool": 0,
+    "loc": 0,
+    "sn": 0,
+    "pole": 0,
+    "hy": 3.2,
+    "ski": 1,
+    "aur": 1,
+    "wind": 0.25,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 60.84,
+   "end": 63.120000000000005,
+   "say": "И помни:",
+   "props": {
+    "world": "halley",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 250,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "hook0",
+     "hook0"
+    ],
+    "loc": 2,
+    "gp": 11,
+    "mv": -3.2,
+    "tip": 4,
+    "cw": 7.5,
+    "sfx": [
+     {
+      "file": "shield_low",
+      "at": 0.2,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 2.73,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/chemodan_slide.wav",
+   "at": 2.88,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 3.9099999999999997,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 4.06,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 5.66,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 8.813,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 9.41,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 9.56,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 11.234,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 11.978,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 12.722,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/shield_low.wav",
+   "at": 13.28,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_clank.wav",
+   "at": 14.621599999999999,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/shield_crack.wav",
+   "at": 15.450000000000001,
+   "volume": 0.55
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 16.390000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_rise.wav",
+   "at": 16.771,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/seif_clunk.wav",
+   "at": 17.8028,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 18.080000000000002,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 20.410000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 20.560000000000002,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_low.wav",
+   "at": 23.068,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 24.790000000000003,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_rise.wav",
+   "at": 25.71,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/shield_hum.wav",
+   "at": 25.6,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/shield_rise.wav",
+   "at": 27.244,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/shield_dig.wav",
+   "at": 28.294000000000004,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 29.872,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 30.090000000000003,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 30.666,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 31.1204,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 31.5606,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/shield_rise.wav",
+   "at": 31.66,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 33.07,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_sea.wav",
+   "at": 33.22,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_low.wav",
+   "at": 33.62,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 35.339999999999996,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/shield_crack.wav",
+   "at": 36.496,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/banan_splash.wav",
+   "at": 37.028000000000006,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 37.790000000000006,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_rise.wav",
+   "at": 38.49,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/seif_clunk.wav",
+   "at": 39.568000000000005,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 39.99,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_trolley.wav",
+   "at": 40.14,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/shield_clamp.wav",
+   "at": 41.262,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 41.31,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_hum.wav",
+   "at": 41.718,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/shield_stop.wav",
+   "at": 43.266,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/shield_saw.wav",
+   "at": 44.316,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/shield_clank.wav",
+   "at": 45.42,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/seif_clunk.wav",
+   "at": 45.972,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 46.650000000000006,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 46.800000000000004,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/shield_crack.wav",
+   "at": 47.803,
+   "volume": 0.65
+  },
+  {
+   "file": "sfx/shield_low.wav",
+   "at": 48.052,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 49.230000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_trolley.wav",
+   "at": 49.38,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/chemodan_slide.wav",
+   "at": 49.494,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 50.370000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 50.900000000000006,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 51.28,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 51.660000000000004,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/seif_tick.wav",
+   "at": 52.75,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/seif_tick.wav",
+   "at": 53.190000000000005,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_crack.wav",
+   "at": 53.52,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/banan_wave.wav",
+   "at": 54.245000000000005,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 56.27,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 56.42,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 58.88,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 60.690000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_low.wav",
+   "at": 61.29600000000001,
+   "volume": 0.3
+  }
+ ],
+ "music": null,
+ "accent": "#FF3D8B",
+ "keys": [],
+ "palette": null,
+ "ambience": [],
+ "captionStyle": "word",
+ "wide": false,
+ "brand": true
+}
