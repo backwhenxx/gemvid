@@ -1,0 +1,1346 @@
+{
+ "title": "Из этого молока делают вещь, которая держит 100 тонн",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "parts": 12,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "МОЛОКО",
+   "*из дерева*"
+  ],
+  "sub": "держит 100 тонн",
+  "fs": {
+   "world": "kauchuk",
+   "tod": "morning",
+   "post": {
+    "bloom": 0.15
+   },
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "loc": 0,
+   "cut": 1,
+   "milk": 1,
+   "cup": 0.7,
+   "wt": 0.85,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Это дерево надрезали, и потекло молоко.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "morning",
+    "cont": false,
+    "orbit": "hook",
+    "loc": 0,
+    "cut": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "kn": {
+     "k": [
+      1,
+      1,
+      0
+     ],
+     "at": [
+      0,
+      0.5,
+      0.62
+     ]
+    },
+    "milk": [
+     0,
+     1,
+     0.3,
+     0.85
+    ],
+    "cup": [
+     0.05,
+     0.15,
+     0.8,
+     1
+    ],
+    "hook": {
+     "lines": [
+      "ДЕРЕВО,",
+      "КОТОРОЕ",
+      "*ДОЯТ*"
+     ],
+     "y": 250
+    },
+    "sfx": [
+     {
+      "file": "banan_jungle",
+      "at": 0,
+      "volume": 0.25
+     },
+     {
+      "file": "chemodan_slide",
+      "at": 0.15,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_water",
+      "at": 0.6,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Скоро оно удержит сто тонн.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "tr0",
+     "tr1"
+    ],
+    "loc": 0,
+    "cut": 1,
+    "milk": 1,
+    "cup": [
+     0.15,
+     0.3
+    ],
+    "wt": [
+     0,
+     1,
+     0,
+     0.62
+    ],
+    "banner": "100 тонн?",
+    "bannerAt": 0.55,
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0,
+      "volume": 0.25
+     },
+     {
+      "file": "shield_low",
+      "at": 0.55,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "За раз дерево даёт меньше стакана.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "cu0",
+     "cu1"
+    ],
+    "loc": 0,
+    "cut": 1,
+    "milk": 1,
+    "cup": [
+     0.3,
+     1,
+     0,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "меньше стакана",
+      "t": "cup",
+      "dx": 60,
+      "dy": 330,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_water",
+      "at": 0,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Капнули кислоты —",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "pa0",
+     "pa0"
+    ],
+    "loc": 1,
+    "acid": [
+     0.2,
+     1,
+     0,
+     0.35
+    ],
+    "curd": 0,
+    "tags": [
+     {
+      "s": "кислота",
+      "t": "acid",
+      "dx": 0,
+      "dy": -260,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_splash",
+      "at": 0.35,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и молоко свернулось в творог.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "pa0",
+     "pa1"
+    ],
+    "loc": 1,
+    "acid": [
+     1,
+     0.2,
+     0.1,
+     0.5
+    ],
+    "curd": [
+     0,
+     1,
+     0,
+     0.8
+    ],
+    "sfx": [
+     {
+      "file": "banan_cold",
+      "at": 0.1,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Творог раскатали в коврик",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "ro0",
+     "ro1"
+    ],
+    "loc": 1,
+    "roll": [
+     0,
+     1,
+     0,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "shield_roll",
+      "at": 0,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и повесили коптиться, как рыбу.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "sm0",
+     "sm1"
+    ],
+    "loc": 2,
+    "hang": [
+     0,
+     1,
+     0,
+     0.45
+    ],
+    "am": [
+     0,
+     0.35,
+     0.4,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0,
+      "volume": 0.25
+     },
+     {
+      "file": "chemodan_flap",
+      "at": 0.2,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "На пять дней.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "sm1",
+     "sm1"
+    ],
+    "loc": 2,
+    "hang": 1,
+    "am": [
+     0.35,
+     1
+    ],
+    "days": [
+     1,
+     5
+    ],
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.3,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.6,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Теперь он тянется.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "st0",
+     "st1"
+    ],
+    "loc": 3,
+    "str": [
+     1,
+     2.1,
+     0.25,
+     0.8
+    ],
+    "heat": 0,
+    "frost": 0,
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.25,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но в жару липнет,",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "st1",
+     "st1"
+    ],
+    "loc": 3,
+    "str": 2.1,
+    "heat": [
+     0,
+     1,
+     0.1,
+     0.85
+    ],
+    "frost": 0,
+    "banner": "жара: липнет",
+    "bannerAt": 0.5,
+    "sfx": [
+     {
+      "file": "banan_gas",
+      "at": 0.2,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "а на морозе дубеет.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "st1",
+     "st0"
+    ],
+    "loc": 3,
+    "str": 2.1,
+    "heat": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "frost": [
+     0,
+     1,
+     0.2,
+     0.75
+    ],
+    "banner": "мороз: дубеет",
+    "bannerAt": 0.5,
+    "sfx": [
+     {
+      "file": "seif_wind",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "solpesh_crack",
+      "at": 0.65,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому добавили серу и нагрели.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "mi0",
+     "mi0"
+    ],
+    "loc": 4,
+    "slip": [
+     -1.2,
+     0,
+     0,
+     0.4
+    ],
+    "sul": [
+     0,
+     0.55,
+     0.45,
+     1
+    ],
+    "pull": 0,
+    "tags": [
+     {
+      "s": "нити каучука",
+      "t": [
+       -3,
+       8.6,
+       0.4
+      ],
+      "dx": -60,
+      "dy": -420,
+      "at": 0.05,
+      "end": 0.5
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_low",
+      "at": 0.1,
+      "volume": 0.2
+     },
+     {
+      "file": "solpesh_coin",
+      "at": 0.6,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Она сшила нити внутри, как мостики:",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "mi0",
+     "mi1"
+    ],
+    "loc": 4,
+    "slip": 0,
+    "sul": [
+     0.55,
+     1,
+     0,
+     0.6
+    ],
+    "pull": 0,
+    "tags": [
+     {
+      "s": "мостик из серы",
+      "t": [
+       1.6,
+       7,
+       0.9
+      ],
+      "dx": 60,
+      "dy": -430,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_click",
+      "at": 0.15,
+      "volume": 0.35
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.4,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "потяни — и прыгнет назад.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "mi1",
+     "mi1"
+    ],
+    "loc": 4,
+    "slip": 0,
+    "sul": 1,
+    "pull": {
+     "k": [
+      0,
+      1,
+      1,
+      -0.08,
+      0.03,
+      0
+     ],
+     "at": [
+      0,
+      0.4,
+      0.52,
+      0.68,
+      0.8,
+      0.92
+     ]
+    },
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0,
+      "volume": 0.3
+     },
+     {
+      "file": "seif_snap",
+      "at": 0.55,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но белый быстро стирается.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "gr0",
+     "gr0"
+    ],
+    "loc": 5,
+    "gr": 1,
+    "wear": [
+     0.08,
+     1,
+     0.1,
+     1
+    ],
+    "soot": 0,
+    "pr": 0,
+    "tags": [
+     {
+      "s": "белый",
+      "t": "wear",
+      "dx": -60,
+      "dy": -360,
+      "at": 0.05,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_saw",
+      "at": 0,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому всыпали сажу:",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "gr0",
+     "gr1"
+    ],
+    "loc": 5,
+    "gr": 0,
+    "wear": 1,
+    "soot": [
+     0,
+     1,
+     0.2,
+     1
+    ],
+    "pr": 0,
+    "tags": [
+     {
+      "s": "сажа",
+      "t": "sootB",
+      "dx": 60,
+      "dy": -400,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_box",
+      "at": 0.35,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "чёрный служит в десять раз дольше.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "gr1",
+     "gr2"
+    ],
+    "loc": 5,
+    "gr": 0,
+    "wear": 1,
+    "soot": 1,
+    "pr": [
+     0,
+     1,
+     0,
+     0.25
+    ],
+    "wearB": [
+     0,
+     0.09,
+     0.25,
+     1
+    ],
+    "banner": "в 10 раз дольше",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "shield_saw",
+      "at": 0.2,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Чёрную ленту намотали слой за слоем,",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "dr0",
+     "dr1"
+    ],
+    "loc": 6,
+    "wind": {
+     "h": [
+      [
+       0,
+       1,
+       0.15,
+       1.4,
+       0.42,
+       0.42
+      ]
+     ]
+    },
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "внутрь — стальные тросы.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "dr1",
+     "dr1"
+    ],
+    "loc": 6,
+    "wind": {
+     "h": [
+      [
+       0,
+       1,
+       1.4,
+       2.12,
+       0.42,
+       0.36
+      ]
+     ]
+    },
+    "tags": [
+     {
+      "s": "стальные тросы",
+      "t": "cord",
+      "dx": 40,
+      "dy": -420,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "shield_clank",
+      "at": 0.4,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И запекли в форме, как вафлю.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "pr0",
+     "pr1"
+    ],
+    "loc": 6,
+    "wind": 5,
+    "lid": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "bake": [
+     0,
+     1,
+     0.4,
+     0.7
+    ],
+    "steam": [
+     0,
+     1,
+     0.4,
+     0.6
+    ],
+    "sfx": [
+     {
+      "file": "shield_clamp",
+      "at": 0.36,
+      "volume": 0.5
+     },
+     {
+      "file": "banan_gas",
+      "at": 0.5,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Догадался, что это?",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "pr1",
+     "pr1"
+    ],
+    "loc": 6,
+    "wind": 5,
+    "lid": 0,
+    "bake": 1,
+    "steam": 1,
+    "banner": "что это?",
+    "bannerAt": 0.1,
+    "bannerSize": 84,
+    "sfx": [
+     {
+      "file": "banan_gas",
+      "at": 0,
+      "volume": 0.3
+     },
+     {
+      "file": "seif_tick",
+      "at": 0.3,
+      "volume": 0.4
+     },
+     {
+      "file": "seif_tick",
+      "at": 0.7,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Шина! Четыре метра, пять тонн.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "orbit": "tyre",
+    "loc": 7,
+    "drv": -60,
+    "lone": 1,
+    "ry": -0.5,
+    "car": 1,
+    "banner": "4 метра · 5 тонн",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "shield_burst",
+      "at": 0,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Восемь таких везут самый большой самосвал в мире.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "t0",
+     "t1"
+    ],
+    "loc": 7,
+    "lone": 0,
+    "car": 1,
+    "drv": {
+     "h": [
+      [
+       0,
+       1,
+       -26,
+       2,
+       10,
+       8
+      ]
+     ]
+    },
+    "banner": "БелАЗ-75710",
+    "bannerAt": 0.5,
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0,
+      "volume": 0.45
+     },
+     {
+      "file": "banan_horn",
+      "at": 0.4,
+      "volume": 0.2
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "По сто тонн на колесо!",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "w0",
+     "w1"
+    ],
+    "loc": 7,
+    "drv": -60,
+    "lone": 1,
+    "ry": -0.5,
+    "car": 0,
+    "w7": [
+     0,
+     1,
+     0,
+     0.42
+    ],
+    "sq": {
+     "k": [
+      0,
+      0,
+      1,
+      0.8,
+      0.86
+     ],
+     "at": [
+      0,
+      0.4,
+      0.52,
+      0.66,
+      0.8
+     ]
+    },
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0.4,
+      "volume": 0.7
+     },
+     {
+      "file": "shield_low",
+      "at": 0.4,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Из нефти резину тоже делают.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "oi0",
+     "oi0"
+    ],
+    "loc": 8,
+    "load": [
+     0,
+     1,
+     0.2,
+     0.9
+    ],
+    "hot": 0,
+    "tear": 0,
+    "tags": [
+     {
+      "s": "из нефти",
+      "t": "oil",
+      "dx": -60,
+      "dy": -420,
+      "at": 0.2,
+      "end": 1
+     },
+     {
+      "s": "из дерева",
+      "t": "tree",
+      "dx": 60,
+      "dy": -420,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.2,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но она сильнее греется и легче рвётся.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "oi0",
+     "oi1"
+    ],
+    "loc": 8,
+    "load": [
+     1,
+     1.35
+    ],
+    "hot": [
+     0,
+     1,
+     0.1,
+     0.55
+    ],
+    "tear": [
+     0,
+     1,
+     0.7,
+     0.92
+    ],
+    "tags": [
+     {
+      "s": "из нефти",
+      "t": "oil",
+      "dx": -60,
+      "dy": -420,
+      "at": 0,
+      "end": 0.66
+     },
+     {
+      "s": "из дерева",
+      "t": "tree",
+      "dx": 60,
+      "dy": -420,
+      "at": 0,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_gas",
+      "at": 0.2,
+      "volume": 0.25
+     },
+     {
+      "file": "seif_snap",
+      "at": 0.7,
+      "volume": 0.6
+     },
+     {
+      "file": "banan_thud",
+      "at": 0.88,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому для гигантов до сих пор доят деревья.",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "morning",
+    "cont": false,
+    "orbit": "farm",
+    "loc": 9,
+    "big": 1,
+    "sfx": [
+     {
+      "file": "banan_jungle",
+      "at": 0,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "На чём ты догадался: на твороге, на коптильне или на саже?",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "ch0",
+     "ch1"
+    ],
+    "loc": 1,
+    "tags": [
+     {
+      "s": "творог",
+      "t": "r1",
+      "dx": 0,
+      "dy": -330,
+      "at": 0.36,
+      "end": 1
+     },
+     {
+      "s": "коптильня",
+      "t": "r2",
+      "dx": 0,
+      "dy": -250,
+      "at": 0.56,
+      "end": 1
+     },
+     {
+      "s": "сажа",
+      "t": "r3",
+      "dx": 0,
+      "dy": -330,
+      "at": 0.82,
+      "end": 1
+     }
+    ],
+    "banner": "На чём догадался?",
+    "bannerEnd": 0.98,
+    "sfx": [
+     {
+      "file": "nasos_click",
+      "at": 0.38,
+      "volume": 0.35
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.58,
+      "volume": 0.35
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.84,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. А начинается всё так…",
+   "props": {
+    "world": "kauchuk",
+    "post": {
+     "bloom": 0.15
+    },
+    "bannerY": 230,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "tr1",
+     "tr0"
+    ],
+    "loc": 0,
+    "cut": [
+     0,
+     0.05,
+     0.85,
+     1
+    ],
+    "kn": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "milk": 0,
+    "cup": 0.02,
+    "sfx": [
+     {
+      "file": "banan_jungle",
+      "at": 0,
+      "volume": 0.25
+     }
+    ]
+   }
+  }
+ ]
+}
