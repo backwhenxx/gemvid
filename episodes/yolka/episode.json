@@ -1,0 +1,1199 @@
+{
+ "title": "Ёлка простояла месяц. Секрет — срезать 2 сантиметра",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "parts": 12,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "ЁЛКА",
+   "*ЦЕЛЫЙ МЕСЯЦ*"
+  ],
+  "sub": "секрет — срезать 2 см",
+  "fs": {
+   "world": "yolka",
+   "tod": "golden",
+   "post": {
+    "bloom": 0.18
+   },
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "loc": 0,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эта ёлка простоит месяц.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "orbit": "hook",
+    "loc": 0,
+    "hook": {
+     "lines": [
+      "ЁЛКА ПРОСТОИТ",
+      "ЦЕЛЫЙ",
+      "*МЕСЯЦ*"
+     ],
+     "y": 230
+    },
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А эта высохнет за неделю.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "b0",
+     "b1"
+    ],
+    "loc": 0,
+    "wilt": [
+     0,
+     1,
+     0.05,
+     0.8
+    ],
+    "fall": [
+     0,
+     1,
+     0.2,
+     0.9
+    ],
+    "days": [
+     1,
+     7
+    ],
+    "sfx": [
+     {
+      "file": "banan_wave",
+      "at": 0.1,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Разница — два сантиметра.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "s2",
+     "s3"
+    ],
+    "loc": 1,
+    "ty": 14,
+    "tank": 0,
+    "fill": 1,
+    "line": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "2 см",
+      "t": "slice",
+      "dx": 240,
+      "dy": 260,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "banner": "2 сантиметра",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "nasos_click",
+      "at": 0.42,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Срубленная ёлка ещё жива.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "v0",
+     "v1"
+    ],
+    "loc": 0,
+    "sap": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.1,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Корней нет, а она пьёт: до четырёх литров в первые сутки!",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "bo0",
+     "bo1"
+    ],
+    "loc": 0,
+    "sap": 1,
+    "drunk": [
+     0,
+     4,
+     0.1,
+     0.92
+    ],
+    "banner": "до 4 литров в сутки",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "nasos_water",
+      "at": 0.1,
+      "volume": 0.35
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.3,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.5,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.7,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.9,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И без насоса. Хвоя испаряет воду",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "orbit": "mid",
+    "loc": 0,
+    "sap": 1,
+    "vap": [
+     0,
+     1,
+     0.25,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "хвоя испаряет",
+      "t": "needles",
+      "dx": 130,
+      "dy": -330,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.2
+     },
+     {
+      "file": "banan_gas",
+      "at": 0.4,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и тянет новую снизу, как через тысячи соломинок.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "m0",
+     "m1"
+    ],
+    "loc": 1,
+    "ty": 0,
+    "lvl": 4,
+    "fill": [
+     0.1,
+     1,
+     0.02,
+     0.7
+    ],
+    "flow": 1,
+    "tags": [
+     {
+      "s": "«соломинки» в стволе",
+      "t": "tubes",
+      "dx": -30,
+      "dy": -330,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_water",
+      "at": 0,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но шесть часов без воды — и срез затянула смола.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "r0",
+     "r1"
+    ],
+    "loc": 1,
+    "ty": [
+     4,
+     14,
+     0,
+     0.3
+    ],
+    "lvl": 4,
+    "tank": 0,
+    "fill": 1,
+    "air": [
+     0,
+     1,
+     0.3,
+     0.9
+    ],
+    "resin": [
+     0,
+     1,
+     0.38,
+     0.95
+    ],
+    "clock": [
+     0,
+     360
+    ],
+    "tags": [
+     {
+      "s": "смола",
+      "t": "resin",
+      "dx": -150,
+      "dy": 330,
+      "at": 0.62,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_spit",
+      "at": 0.03,
+      "volume": 0.25
+     },
+     {
+      "file": "seif_tick",
+      "at": 0.3,
+      "volume": 0.35
+     },
+     {
+      "file": "seif_tick",
+      "at": 0.5,
+      "volume": 0.35
+     },
+     {
+      "file": "seif_tick",
+      "at": 0.7,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Соломинки закрыты.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "r1",
+     "r1"
+    ],
+    "loc": 1,
+    "ty": 14,
+    "lvl": 4,
+    "tank": 0,
+    "fill": 1,
+    "air": 1,
+    "resin": 1,
+    "banner": "закупорено",
+    "bannerAt": 0.3,
+    "sfx": [
+     {
+      "file": "shield_stop",
+      "at": 0.35,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Теперь ставь хоть в ведро: пить она не может.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "w0",
+     "w1"
+    ],
+    "loc": 1,
+    "ty": [
+     14,
+     0,
+     0,
+     0.35
+    ],
+    "lvl": 4,
+    "fill": 1,
+    "air": 1,
+    "resin": 1,
+    "flow": 0,
+    "tags": [
+     {
+      "s": "вода не проходит",
+      "t": "resinW",
+      "dx": 60,
+      "dy": -480,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_splash",
+      "at": 0.2,
+      "volume": 0.45
+     },
+     {
+      "file": "shield_no",
+      "at": 0.6,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому отпили снизу два сантиметра.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "s0",
+     "s1"
+    ],
+    "loc": 1,
+    "ty": 14,
+    "tank": 0,
+    "fill": 1,
+    "air": 1,
+    "resin": 1,
+    "line": [
+     0,
+     1,
+     0.2,
+     0.45
+    ],
+    "saw": [
+     0,
+     0.3,
+     0.45,
+     1
+    ],
+    "tags": [
+     {
+      "s": "2 см",
+      "t": "slice",
+      "dx": 230,
+      "dy": 230,
+      "at": 0.42,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_saw",
+      "at": 0.6,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ровно, не наискось.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "s1",
+     "s1"
+    ],
+    "loc": 1,
+    "ty": 14,
+    "tank": 0,
+    "fill": 1,
+    "air": 1,
+    "resin": 1,
+    "line": [
+     1,
+     0,
+     0.6,
+     0.75
+    ],
+    "saw": [
+     0.3,
+     1,
+     0,
+     0.68
+    ],
+    "drop": [
+     0,
+     1,
+     0.66,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "shield_saw",
+      "at": 0,
+      "volume": 0.45
+     },
+     {
+      "file": "banan_box",
+      "at": 0.92,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И сразу в воду!",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "w0",
+     "w1"
+    ],
+    "loc": 1,
+    "gone": 1,
+    "ty": [
+     14,
+     -2,
+     0,
+     0.4
+    ],
+    "lvl": 4,
+    "fill": 1,
+    "air": [
+     1,
+     0,
+     0.4,
+     0.95
+    ],
+    "flow": [
+     0,
+     1,
+     0.6,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "banan_splash",
+      "at": 0.28,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Только не стёсывай бока под подставку:",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "d0",
+     "d1"
+    ],
+    "loc": 3,
+    "drink": 1,
+    "shave": [
+     0,
+     1,
+     0.25,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "seif_drill",
+      "at": 0.2,
+      "volume": 0.18
+     },
+     {
+      "file": "banan_box",
+      "at": 0.5,
+      "volume": 0.3
+     },
+     {
+      "file": "banan_box",
+      "at": 0.8,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "пьёт как раз наружный слой.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "d1",
+     "d0"
+    ],
+    "loc": 3,
+    "drink": [
+     0,
+     1,
+     0.02,
+     0.5
+    ],
+    "shave": 0,
+    "tags": [
+     {
+      "s": "этот слой пьёт",
+      "t": "ring",
+      "dx": 60,
+      "dy": -430,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_water",
+      "at": 0,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сахар и аспирин? Не нужны.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "w0",
+     "w1"
+    ],
+    "loc": 1,
+    "gone": 1,
+    "ty": -2,
+    "lvl": 4,
+    "fill": 1,
+    "flow": 1,
+    "sug": [
+     0,
+     1,
+     0,
+     0.35
+    ],
+    "no": [
+     0,
+     1,
+     0.6,
+     0.85
+    ],
+    "tags": [
+     {
+      "s": "сахар",
+      "t": "sugar",
+      "dx": -20,
+      "dy": -300,
+      "at": 0.2,
+      "end": 0.6
+     },
+     {
+      "s": "аспирин",
+      "t": "pills",
+      "dx": 20,
+      "dy": -420,
+      "at": 0.38,
+      "end": 0.6
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0.15,
+      "volume": 0.3
+     },
+     {
+      "file": "banan_thud",
+      "at": 0.32,
+      "volume": 0.3
+     },
+     {
+      "file": "shield_no",
+      "at": 0.62,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Простая вода.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "w1",
+     "w1"
+    ],
+    "loc": 1,
+    "gone": 1,
+    "ty": -2,
+    "lvl": 4,
+    "fill": 1,
+    "flow": 1,
+    "sug": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "no": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "banner": "просто вода",
+    "bannerAt": 0.15,
+    "sfx": [
+     {
+      "file": "nasos_water",
+      "at": 0,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но следи: ушла вода ниже среза — и смола вернётся.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "w1",
+     "w0"
+    ],
+    "loc": 1,
+    "gone": 1,
+    "ty": -2,
+    "lvl": [
+     4,
+     -5,
+     0.05,
+     0.55
+    ],
+    "fill": 1,
+    "flow": {
+     "k": [
+      1,
+      1,
+      0
+     ],
+     "at": [
+      0,
+      0.4,
+      0.55
+     ]
+    },
+    "air": [
+     0,
+     0.8,
+     0.5,
+     0.95
+    ],
+    "resB": [
+     0,
+     1,
+     0.55,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "вода ниже среза",
+      "t": "lvl",
+      "dx": -250,
+      "dy": 190,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_low",
+      "at": 0.35,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А сухая ёлка вспыхивает",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "dusk",
+    "cont": false,
+    "cam": [
+     "f0",
+     "f0"
+    ],
+    "loc": 2,
+    "ig": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "fire1": [
+     0,
+     0.75,
+     0.45,
+     1
+    ],
+    "fire2": [
+     0,
+     1,
+     0.42,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "сухая",
+      "t": "dry",
+      "dx": -60,
+      "dy": -560,
+      "at": 0,
+      "end": 0.45
+     },
+     {
+      "s": "с водой",
+      "t": "wet",
+      "dx": 60,
+      "dy": -560,
+      "at": 0,
+      "end": 0.45
+     }
+    ],
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0.3,
+      "volume": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "за семь секунд.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "dusk",
+    "cont": true,
+    "cam": [
+     "f0",
+     "f1"
+    ],
+    "loc": 2,
+    "ig": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "fire1": [
+     0.75,
+     1
+    ],
+    "char": [
+     0,
+     0.3
+    ],
+    "fire2": [
+     1,
+     0.6
+    ],
+    "banner": "7 секунд!",
+    "bannerAt": 0.1,
+    "bannerSize": 90,
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0,
+      "volume": 0.6
+     },
+     {
+      "file": "shield_burst",
+      "at": 0,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Та, что пьёт, — гаснет сама.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "dusk",
+    "cont": true,
+    "cam": [
+     "f1",
+     "f1"
+    ],
+    "loc": 2,
+    "fire1": [
+     1,
+     0.45
+    ],
+    "char": [
+     0.3,
+     1
+    ],
+    "fire2": [
+     0.6,
+     0,
+     0.1,
+     0.5
+    ],
+    "smoke2": [
+     0,
+     1,
+     0.35,
+     0.65
+    ],
+    "tags": [
+     {
+      "s": "погасла",
+      "t": "wet",
+      "dx": 30,
+      "dy": -560,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0,
+      "volume": 0.45
+     },
+     {
+      "file": "banan_gas",
+      "at": 0.4,
+      "volume": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ель простоит недели три, пихта — до пяти.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 1330,
+    "tod": "golden",
+    "cont": false,
+    "orbit": "weeks",
+    "loc": 0,
+    "days": [
+     1,
+     35
+    ],
+    "banner": "ель — 3 недели\nпихта — до 5",
+    "bannerAt": 0.2,
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.2
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.2,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.4,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.6,
+      "volume": 0.25
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А у тебя какая: живая или искусственная?",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "k0",
+     "k1"
+    ],
+    "loc": 0,
+    "art": [
+     0,
+     1,
+     0.1,
+     0.45
+    ],
+    "tags": [
+     {
+      "s": "живая",
+      "t": "live",
+      "dx": 60,
+      "dy": -430,
+      "at": 0.35,
+      "end": 1
+     },
+     {
+      "s": "искусственная",
+      "t": "art",
+      "dx": -30,
+      "dy": -520,
+      "at": 0.62,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_box",
+      "at": 0.3,
+      "volume": 0.35
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.4,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.66,
+      "volume": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись — и долей воды своей ёлке.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "orbit": "fin",
+    "loc": 0,
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0.3,
+      "volume": 0.2
+     },
+     {
+      "file": "nasos_water",
+      "at": 0.35,
+      "volume": 0.25
+     }
+    ]
+   }
+  }
+ ]
+}
