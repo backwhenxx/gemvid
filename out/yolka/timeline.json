@@ -1,0 +1,2279 @@
+{
+ "fps": 30,
+ "durationInFrames": 1848,
+ "base": "ep/yolka",
+ "voice": "voice.mp3",
+ "words": [
+  {
+   "text": "Эта",
+   "start": 0,
+   "end": 0.66
+  },
+  {
+   "text": "ёлка",
+   "start": 0.66,
+   "end": 1.16
+  },
+  {
+   "text": "простоит",
+   "start": 1.16,
+   "end": 1.88
+  },
+  {
+   "text": "месяц.",
+   "start": 1.88,
+   "end": 2.52
+  },
+  {
+   "text": "А",
+   "start": 2.92,
+   "end": 3.1
+  },
+  {
+   "text": "эта",
+   "start": 3.1,
+   "end": 3.48
+  },
+  {
+   "text": "высохнет",
+   "start": 3.48,
+   "end": 4.14
+  },
+  {
+   "text": "за",
+   "start": 4.14,
+   "end": 4.3
+  },
+  {
+   "text": "неделю.",
+   "start": 4.3,
+   "end": 4.94
+  },
+  {
+   "text": "Разница",
+   "start": 5.14,
+   "end": 5.8
+  },
+  {
+   "text": "—",
+   "start": 5.8,
+   "end": 6.02
+  },
+  {
+   "text": "два",
+   "start": 6.02,
+   "end": 6.28
+  },
+  {
+   "text": "сантиметра.",
+   "start": 6.28,
+   "end": 7.04
+  },
+  {
+   "text": "Срубленная",
+   "start": 7.46,
+   "end": 8.14
+  },
+  {
+   "text": "ёлка",
+   "start": 8.14,
+   "end": 8.5
+  },
+  {
+   "text": "ещё",
+   "start": 8.5,
+   "end": 8.78
+  },
+  {
+   "text": "жива.",
+   "start": 8.78,
+   "end": 9.36
+  },
+  {
+   "text": "Корней",
+   "start": 9.54,
+   "end": 10
+  },
+  {
+   "text": "нет,",
+   "start": 10,
+   "end": 10.32
+  },
+  {
+   "text": "а",
+   "start": 10.46,
+   "end": 10.62
+  },
+  {
+   "text": "она",
+   "start": 10.62,
+   "end": 10.88
+  },
+  {
+   "text": "пьёт:",
+   "start": 10.88,
+   "end": 11.3
+  },
+  {
+   "text": "до",
+   "start": 11.56,
+   "end": 11.7
+  },
+  {
+   "text": "четырёх",
+   "start": 11.7,
+   "end": 12.22
+  },
+  {
+   "text": "литров",
+   "start": 12.22,
+   "end": 12.66
+  },
+  {
+   "text": "в",
+   "start": 12.66,
+   "end": 12.84
+  },
+  {
+   "text": "первые",
+   "start": 12.84,
+   "end": 13.24
+  },
+  {
+   "text": "сутки!",
+   "start": 13.24,
+   "end": 13.86
+  },
+  {
+   "text": "И",
+   "start": 13.86,
+   "end": 14.12
+  },
+  {
+   "text": "без",
+   "start": 14.12,
+   "end": 14.38
+  },
+  {
+   "text": "насоса.",
+   "start": 14.38,
+   "end": 15.12
+  },
+  {
+   "text": "Хвоя",
+   "start": 15.32,
+   "end": 15.74
+  },
+  {
+   "text": "испаряет",
+   "start": 15.74,
+   "end": 16.26
+  },
+  {
+   "text": "воду",
+   "start": 16.26,
+   "end": 16.68
+  },
+  {
+   "text": "и",
+   "start": 16.68,
+   "end": 16.84
+  },
+  {
+   "text": "тянет",
+   "start": 16.84,
+   "end": 17.2
+  },
+  {
+   "text": "новую",
+   "start": 17.2,
+   "end": 17.6
+  },
+  {
+   "text": "снизу,",
+   "start": 17.6,
+   "end": 18.2
+  },
+  {
+   "text": "как",
+   "start": 18.26,
+   "end": 18.42
+  },
+  {
+   "text": "через",
+   "start": 18.42,
+   "end": 18.76
+  },
+  {
+   "text": "тысячи",
+   "start": 18.76,
+   "end": 19.32
+  },
+  {
+   "text": "соломинок.",
+   "start": 19.32,
+   "end": 19.9
+  },
+  {
+   "text": "Но",
+   "start": 20.18,
+   "end": 20.5
+  },
+  {
+   "text": "шесть",
+   "start": 20.5,
+   "end": 20.82
+  },
+  {
+   "text": "часов",
+   "start": 20.82,
+   "end": 21.16
+  },
+  {
+   "text": "без",
+   "start": 21.16,
+   "end": 21.42
+  },
+  {
+   "text": "воды",
+   "start": 21.42,
+   "end": 21.82
+  },
+  {
+   "text": "—",
+   "start": 21.82,
+   "end": 21.82
+  },
+  {
+   "text": "и",
+   "start": 21.82,
+   "end": 22.3
+  },
+  {
+   "text": "срез",
+   "start": 22.3,
+   "end": 22.58
+  },
+  {
+   "text": "затянула",
+   "start": 22.58,
+   "end": 23.28
+  },
+  {
+   "text": "смола.",
+   "start": 23.28,
+   "end": 23.74
+  },
+  {
+   "text": "Соломинки",
+   "start": 24.02,
+   "end": 24.58
+  },
+  {
+   "text": "закрыты.",
+   "start": 24.58,
+   "end": 25.2
+  },
+  {
+   "text": "Теперь",
+   "start": 25.36,
+   "end": 25.72
+  },
+  {
+   "text": "ставь",
+   "start": 25.72,
+   "end": 26.06
+  },
+  {
+   "text": "хоть",
+   "start": 26.06,
+   "end": 26.26
+  },
+  {
+   "text": "в",
+   "start": 26.26,
+   "end": 26.46
+  },
+  {
+   "text": "ведро:",
+   "start": 26.46,
+   "end": 26.86
+  },
+  {
+   "text": "пить",
+   "start": 26.98,
+   "end": 27.22
+  },
+  {
+   "text": "она",
+   "start": 27.22,
+   "end": 27.46
+  },
+  {
+   "text": "не",
+   "start": 27.46,
+   "end": 27.68
+  },
+  {
+   "text": "может.",
+   "start": 27.68,
+   "end": 27.94
+  },
+  {
+   "text": "Поэтому",
+   "start": 27.94,
+   "end": 28.74
+  },
+  {
+   "text": "отпили",
+   "start": 28.74,
+   "end": 29.34
+  },
+  {
+   "text": "снизу",
+   "start": 29.34,
+   "end": 29.84
+  },
+  {
+   "text": "два",
+   "start": 29.84,
+   "end": 30
+  },
+  {
+   "text": "сантиметра.",
+   "start": 30,
+   "end": 30.94
+  },
+  {
+   "text": "Ровно,",
+   "start": 31.18,
+   "end": 31.6
+  },
+  {
+   "text": "не",
+   "start": 31.7,
+   "end": 31.82
+  },
+  {
+   "text": "наискось.",
+   "start": 31.82,
+   "end": 32.34
+  },
+  {
+   "text": "И",
+   "start": 32.58,
+   "end": 32.78
+  },
+  {
+   "text": "сразу",
+   "start": 32.78,
+   "end": 33.16
+  },
+  {
+   "text": "в",
+   "start": 33.16,
+   "end": 33.42
+  },
+  {
+   "text": "воду!",
+   "start": 33.42,
+   "end": 33.8
+  },
+  {
+   "text": "Только",
+   "start": 33.92,
+   "end": 34.2
+  },
+  {
+   "text": "не",
+   "start": 34.2,
+   "end": 34.44
+  },
+  {
+   "text": "стёсывай",
+   "start": 34.44,
+   "end": 34.86
+  },
+  {
+   "text": "бока",
+   "start": 34.86,
+   "end": 35.12
+  },
+  {
+   "text": "под",
+   "start": 35.12,
+   "end": 35.34
+  },
+  {
+   "text": "подставку:",
+   "start": 35.34,
+   "end": 36
+  },
+  {
+   "text": "пьёт",
+   "start": 36.18,
+   "end": 36.46
+  },
+  {
+   "text": "как",
+   "start": 36.46,
+   "end": 36.68
+  },
+  {
+   "text": "раз",
+   "start": 36.68,
+   "end": 36.9
+  },
+  {
+   "text": "наружный",
+   "start": 36.9,
+   "end": 37.46
+  },
+  {
+   "text": "слой.",
+   "start": 37.46,
+   "end": 37.8
+  },
+  {
+   "text": "Сахар",
+   "start": 38.16,
+   "end": 38.6
+  },
+  {
+   "text": "и",
+   "start": 38.6,
+   "end": 38.62
+  },
+  {
+   "text": "аспирин?",
+   "start": 38.62,
+   "end": 39.18
+  },
+  {
+   "text": "Не",
+   "start": 39.4,
+   "end": 39.68
+  },
+  {
+   "text": "нужны.",
+   "start": 39.68,
+   "end": 40.16
+  },
+  {
+   "text": "Простая",
+   "start": 40.42,
+   "end": 40.82
+  },
+  {
+   "text": "вода.",
+   "start": 40.82,
+   "end": 41.3
+  },
+  {
+   "text": "Но",
+   "start": 41.4,
+   "end": 41.68
+  },
+  {
+   "text": "следи:",
+   "start": 41.68,
+   "end": 42.2
+  },
+  {
+   "text": "ушла",
+   "start": 42.34,
+   "end": 42.78
+  },
+  {
+   "text": "вода",
+   "start": 42.78,
+   "end": 43.12
+  },
+  {
+   "text": "ниже",
+   "start": 43.12,
+   "end": 43.48
+  },
+  {
+   "text": "среза",
+   "start": 43.48,
+   "end": 44.02
+  },
+  {
+   "text": "—",
+   "start": 44.02,
+   "end": 44.14
+  },
+  {
+   "text": "и",
+   "start": 44.14,
+   "end": 44.34
+  },
+  {
+   "text": "смола",
+   "start": 44.34,
+   "end": 44.62
+  },
+  {
+   "text": "вернётся.",
+   "start": 44.62,
+   "end": 45.22
+  },
+  {
+   "text": "А",
+   "start": 45.64,
+   "end": 45.84
+  },
+  {
+   "text": "сухая",
+   "start": 45.84,
+   "end": 46.34
+  },
+  {
+   "text": "ёлка",
+   "start": 46.34,
+   "end": 46.8
+  },
+  {
+   "text": "вспыхивает",
+   "start": 46.8,
+   "end": 47.48
+  },
+  {
+   "text": "за",
+   "start": 47.48,
+   "end": 47.72
+  },
+  {
+   "text": "семь",
+   "start": 47.72,
+   "end": 47.98
+  },
+  {
+   "text": "секунд.",
+   "start": 47.98,
+   "end": 48.58
+  },
+  {
+   "text": "Та,",
+   "start": 48.86,
+   "end": 49.12
+  },
+  {
+   "text": "что",
+   "start": 49.12,
+   "end": 49.28
+  },
+  {
+   "text": "пьёт,",
+   "start": 49.28,
+   "end": 49.82
+  },
+  {
+   "text": "—",
+   "start": 49.82,
+   "end": 50.08
+  },
+  {
+   "text": "гаснет",
+   "start": 50.08,
+   "end": 50.48
+  },
+  {
+   "text": "сама.",
+   "start": 50.48,
+   "end": 50.84
+  },
+  {
+   "text": "Ель",
+   "start": 51.34,
+   "end": 51.62
+  },
+  {
+   "text": "простоит",
+   "start": 51.62,
+   "end": 52.16
+  },
+  {
+   "text": "недели",
+   "start": 52.16,
+   "end": 52.62
+  },
+  {
+   "text": "три,",
+   "start": 52.62,
+   "end": 52.88
+  },
+  {
+   "text": "пихта",
+   "start": 53.24,
+   "end": 53.76
+  },
+  {
+   "text": "—",
+   "start": 53.76,
+   "end": 53.76
+  },
+  {
+   "text": "до",
+   "start": 53.76,
+   "end": 53.96
+  },
+  {
+   "text": "пяти.",
+   "start": 53.96,
+   "end": 54.26
+  },
+  {
+   "text": "А",
+   "start": 54.6,
+   "end": 54.82
+  },
+  {
+   "text": "у",
+   "start": 54.82,
+   "end": 54.94
+  },
+  {
+   "text": "тебя",
+   "start": 54.94,
+   "end": 55.18
+  },
+  {
+   "text": "какая:",
+   "start": 55.18,
+   "end": 55.6
+  },
+  {
+   "text": "живая",
+   "start": 55.84,
+   "end": 56.4
+  },
+  {
+   "text": "или",
+   "start": 56.4,
+   "end": 56.64
+  },
+  {
+   "text": "искусственная?",
+   "start": 56.64,
+   "end": 57.36
+  },
+  {
+   "text": "Подпишись",
+   "start": 57.36,
+   "end": 58.44
+  },
+  {
+   "text": "—",
+   "start": 58.44,
+   "end": 58.44
+  },
+  {
+   "text": "и",
+   "start": 58.44,
+   "end": 58.78
+  },
+  {
+   "text": "долей",
+   "start": 58.78,
+   "end": 59.06
+  },
+  {
+   "text": "воды",
+   "start": 59.06,
+   "end": 59.32
+  },
+  {
+   "text": "своей",
+   "start": 59.32,
+   "end": 59.78
+  },
+  {
+   "text": "ёлке.",
+   "start": 59.78,
+   "end": 60.22
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fs",
+   "start": 0,
+   "end": 2.84,
+   "say": "Эта ёлка простоит месяц.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "orbit": "hook",
+    "loc": 0,
+    "hook": {
+     "lines": [
+      "ЁЛКА ПРОСТОИТ",
+      "ЦЕЛЫЙ",
+      "*МЕСЯЦ*"
+     ],
+     "y": 230
+    },
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 2.84,
+   "end": 5.06,
+   "say": "А эта высохнет за неделю.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "b0",
+     "b1"
+    ],
+    "loc": 0,
+    "wilt": [
+     0,
+     1,
+     0.05,
+     0.8
+    ],
+    "fall": [
+     0,
+     1,
+     0.2,
+     0.9
+    ],
+    "days": [
+     1,
+     7
+    ],
+    "sfx": [
+     {
+      "file": "banan_wave",
+      "at": 0.1,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 5.06,
+   "end": 7.38,
+   "say": "Разница — два сантиметра.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "s2",
+     "s3"
+    ],
+    "loc": 1,
+    "ty": 14,
+    "tank": 0,
+    "fill": 1,
+    "line": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "2 см",
+      "t": "slice",
+      "dx": 240,
+      "dy": 260,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "banner": "2 сантиметра",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "nasos_click",
+      "at": 0.42,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 7.38,
+   "end": 9.459999999999999,
+   "say": "Срубленная ёлка ещё жива.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "v0",
+     "v1"
+    ],
+    "loc": 0,
+    "sap": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.1,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 9.459999999999999,
+   "end": 13.78,
+   "say": "Корней нет, а она пьёт: до четырёх литров в первые сутки!",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "bo0",
+     "bo1"
+    ],
+    "loc": 0,
+    "sap": 1,
+    "drunk": [
+     0,
+     4,
+     0.1,
+     0.92
+    ],
+    "banner": "до 4 литров в сутки",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "nasos_water",
+      "at": 0.1,
+      "volume": 0.35
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.3,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.5,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.7,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.9,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 13.78,
+   "end": 16.6,
+   "say": "И без насоса. Хвоя испаряет воду",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "orbit": "mid",
+    "loc": 0,
+    "sap": 1,
+    "vap": [
+     0,
+     1,
+     0.25,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "хвоя испаряет",
+      "t": "needles",
+      "dx": 130,
+      "dy": -330,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.2
+     },
+     {
+      "file": "banan_gas",
+      "at": 0.4,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 16.6,
+   "end": 20.1,
+   "say": "и тянет новую снизу, как через тысячи соломинок.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "m0",
+     "m1"
+    ],
+    "loc": 1,
+    "ty": 0,
+    "lvl": 4,
+    "fill": [
+     0.1,
+     1,
+     0.02,
+     0.7
+    ],
+    "flow": 1,
+    "tags": [
+     {
+      "s": "«соломинки» в стволе",
+      "t": "tubes",
+      "dx": -30,
+      "dy": -330,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_water",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 20.1,
+   "end": 23.94,
+   "say": "Но шесть часов без воды — и срез затянула смола.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "r0",
+     "r1"
+    ],
+    "loc": 1,
+    "ty": [
+     4,
+     14,
+     0,
+     0.3
+    ],
+    "lvl": 4,
+    "tank": 0,
+    "fill": 1,
+    "air": [
+     0,
+     1,
+     0.3,
+     0.9
+    ],
+    "resin": [
+     0,
+     1,
+     0.38,
+     0.95
+    ],
+    "clock": [
+     0,
+     360
+    ],
+    "tags": [
+     {
+      "s": "смола",
+      "t": "resin",
+      "dx": -150,
+      "dy": 330,
+      "at": 0.62,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_spit",
+      "at": 0.03,
+      "volume": 0.25
+     },
+     {
+      "file": "seif_tick",
+      "at": 0.3,
+      "volume": 0.35
+     },
+     {
+      "file": "seif_tick",
+      "at": 0.5,
+      "volume": 0.35
+     },
+     {
+      "file": "seif_tick",
+      "at": 0.7,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 23.94,
+   "end": 25.28,
+   "say": "Соломинки закрыты.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "r1",
+     "r1"
+    ],
+    "loc": 1,
+    "ty": 14,
+    "lvl": 4,
+    "tank": 0,
+    "fill": 1,
+    "air": 1,
+    "resin": 1,
+    "banner": "закупорено",
+    "bannerAt": 0.3,
+    "sfx": [
+     {
+      "file": "shield_stop",
+      "at": 0.35,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 25.28,
+   "end": 27.860000000000003,
+   "say": "Теперь ставь хоть в ведро: пить она не может.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "w0",
+     "w1"
+    ],
+    "loc": 1,
+    "ty": [
+     14,
+     0,
+     0,
+     0.35
+    ],
+    "lvl": 4,
+    "fill": 1,
+    "air": 1,
+    "resin": 1,
+    "flow": 0,
+    "tags": [
+     {
+      "s": "вода не проходит",
+      "t": "resinW",
+      "dx": 60,
+      "dy": -480,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_splash",
+      "at": 0.2,
+      "volume": 0.45
+     },
+     {
+      "file": "shield_no",
+      "at": 0.6,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 27.860000000000003,
+   "end": 31.1,
+   "say": "Поэтому отпили снизу два сантиметра.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "s0",
+     "s1"
+    ],
+    "loc": 1,
+    "ty": 14,
+    "tank": 0,
+    "fill": 1,
+    "air": 1,
+    "resin": 1,
+    "line": [
+     0,
+     1,
+     0.2,
+     0.45
+    ],
+    "saw": [
+     0,
+     0.3,
+     0.45,
+     1
+    ],
+    "tags": [
+     {
+      "s": "2 см",
+      "t": "slice",
+      "dx": 230,
+      "dy": 230,
+      "at": 0.42,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_saw",
+      "at": 0.6,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 31.1,
+   "end": 32.5,
+   "say": "Ровно, не наискось.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "s1",
+     "s1"
+    ],
+    "loc": 1,
+    "ty": 14,
+    "tank": 0,
+    "fill": 1,
+    "air": 1,
+    "resin": 1,
+    "line": [
+     1,
+     0,
+     0.6,
+     0.75
+    ],
+    "saw": [
+     0.3,
+     1,
+     0,
+     0.68
+    ],
+    "drop": [
+     0,
+     1,
+     0.66,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "shield_saw",
+      "at": 0,
+      "volume": 0.45
+     },
+     {
+      "file": "banan_box",
+      "at": 0.92,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 32.5,
+   "end": 33.84,
+   "say": "И сразу в воду!",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "w0",
+     "w1"
+    ],
+    "loc": 1,
+    "gone": 1,
+    "ty": [
+     14,
+     -2,
+     0,
+     0.4
+    ],
+    "lvl": 4,
+    "fill": 1,
+    "air": [
+     1,
+     0,
+     0.4,
+     0.95
+    ],
+    "flow": [
+     0,
+     1,
+     0.6,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "banan_splash",
+      "at": 0.28,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 33.84,
+   "end": 36.1,
+   "say": "Только не стёсывай бока под подставку:",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "d0",
+     "d1"
+    ],
+    "loc": 3,
+    "drink": 1,
+    "shave": [
+     0,
+     1,
+     0.25,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "seif_drill",
+      "at": 0.2,
+      "volume": 0.18
+     },
+     {
+      "file": "banan_box",
+      "at": 0.5,
+      "volume": 0.3
+     },
+     {
+      "file": "banan_box",
+      "at": 0.8,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 36.1,
+   "end": 38.08,
+   "say": "пьёт как раз наружный слой.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "d1",
+     "d0"
+    ],
+    "loc": 3,
+    "drink": [
+     0,
+     1,
+     0.02,
+     0.5
+    ],
+    "shave": 0,
+    "tags": [
+     {
+      "s": "этот слой пьёт",
+      "t": "ring",
+      "dx": 60,
+      "dy": -430,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_water",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 38.08,
+   "end": 40.34,
+   "say": "Сахар и аспирин? Не нужны.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "w0",
+     "w1"
+    ],
+    "loc": 1,
+    "gone": 1,
+    "ty": -2,
+    "lvl": 4,
+    "fill": 1,
+    "flow": 1,
+    "sug": [
+     0,
+     1,
+     0,
+     0.35
+    ],
+    "no": [
+     0,
+     1,
+     0.6,
+     0.85
+    ],
+    "tags": [
+     {
+      "s": "сахар",
+      "t": "sugar",
+      "dx": -20,
+      "dy": -300,
+      "at": 0.2,
+      "end": 0.6
+     },
+     {
+      "s": "аспирин",
+      "t": "pills",
+      "dx": 20,
+      "dy": -420,
+      "at": 0.38,
+      "end": 0.6
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0.15,
+      "volume": 0.3
+     },
+     {
+      "file": "banan_thud",
+      "at": 0.32,
+      "volume": 0.3
+     },
+     {
+      "file": "shield_no",
+      "at": 0.62,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 40.34,
+   "end": 41.32,
+   "say": "Простая вода.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "w1",
+     "w1"
+    ],
+    "loc": 1,
+    "gone": 1,
+    "ty": -2,
+    "lvl": 4,
+    "fill": 1,
+    "flow": 1,
+    "sug": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "no": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "banner": "просто вода",
+    "bannerAt": 0.15,
+    "sfx": [
+     {
+      "file": "nasos_water",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 41.32,
+   "end": 45.56,
+   "say": "Но следи: ушла вода ниже среза — и смола вернётся.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "w1",
+     "w0"
+    ],
+    "loc": 1,
+    "gone": 1,
+    "ty": -2,
+    "lvl": [
+     4,
+     -5,
+     0.05,
+     0.55
+    ],
+    "fill": 1,
+    "flow": {
+     "k": [
+      1,
+      1,
+      0
+     ],
+     "at": [
+      0,
+      0.4,
+      0.55
+     ]
+    },
+    "air": [
+     0,
+     0.8,
+     0.5,
+     0.95
+    ],
+    "resB": [
+     0,
+     1,
+     0.55,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "вода ниже среза",
+      "t": "lvl",
+      "dx": -250,
+      "dy": 190,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_low",
+      "at": 0.35,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 45.56,
+   "end": 47.4,
+   "say": "А сухая ёлка вспыхивает",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "dusk",
+    "cont": false,
+    "cam": [
+     "f0",
+     "f0"
+    ],
+    "loc": 2,
+    "ig": [
+     0,
+     1,
+     0,
+     0.4
+    ],
+    "fire1": [
+     0,
+     0.75,
+     0.45,
+     1
+    ],
+    "fire2": [
+     0,
+     1,
+     0.42,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "сухая",
+      "t": "dry",
+      "dx": -60,
+      "dy": -560,
+      "at": 0,
+      "end": 0.45
+     },
+     {
+      "s": "с водой",
+      "t": "wet",
+      "dx": 60,
+      "dy": -560,
+      "at": 0,
+      "end": 0.45
+     }
+    ],
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0.3,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 47.4,
+   "end": 48.78,
+   "say": "за семь секунд.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "dusk",
+    "cont": true,
+    "cam": [
+     "f0",
+     "f1"
+    ],
+    "loc": 2,
+    "ig": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "fire1": [
+     0.75,
+     1
+    ],
+    "char": [
+     0,
+     0.3
+    ],
+    "fire2": [
+     1,
+     0.6
+    ],
+    "banner": "7 секунд!",
+    "bannerAt": 0.1,
+    "bannerSize": 90,
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0,
+      "volume": 0.6
+     },
+     {
+      "file": "shield_burst",
+      "at": 0,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 48.78,
+   "end": 51.260000000000005,
+   "say": "Та, что пьёт, — гаснет сама.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "dusk",
+    "cont": true,
+    "cam": [
+     "f1",
+     "f1"
+    ],
+    "loc": 2,
+    "fire1": [
+     1,
+     0.45
+    ],
+    "char": [
+     0.3,
+     1
+    ],
+    "fire2": [
+     0.6,
+     0,
+     0.1,
+     0.5
+    ],
+    "smoke2": [
+     0,
+     1,
+     0.35,
+     0.65
+    ],
+    "tags": [
+     {
+      "s": "погасла",
+      "t": "wet",
+      "dx": 30,
+      "dy": -560,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0,
+      "volume": 0.45
+     },
+     {
+      "file": "banan_gas",
+      "at": 0.4,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 51.260000000000005,
+   "end": 54.52,
+   "say": "Ель простоит недели три, пихта — до пяти.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 1330,
+    "tod": "golden",
+    "cont": false,
+    "orbit": "weeks",
+    "loc": 0,
+    "days": [
+     1,
+     35
+    ],
+    "banner": "ель — 3 недели\nпихта — до 5",
+    "bannerAt": 0.2,
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.2
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.2,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.4,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.6,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 54.52,
+   "end": 57.28,
+   "say": "А у тебя какая: живая или искусственная?",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "k0",
+     "k1"
+    ],
+    "loc": 0,
+    "art": [
+     0,
+     1,
+     0.1,
+     0.45
+    ],
+    "tags": [
+     {
+      "s": "живая",
+      "t": "live",
+      "dx": 60,
+      "dy": -430,
+      "at": 0.35,
+      "end": 1
+     },
+     {
+      "s": "искусственная",
+      "t": "art",
+      "dx": -30,
+      "dy": -520,
+      "at": 0.62,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_box",
+      "at": 0.3,
+      "volume": 0.35
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.4,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.66,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 57.28,
+   "end": 61.6,
+   "say": "Подпишись — и долей воды своей ёлке.",
+   "props": {
+    "world": "yolka",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "orbit": "fin",
+    "loc": 0,
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0.3,
+      "volume": 0.2
+     },
+     {
+      "file": "nasos_water",
+      "at": 0.35,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 0.02,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 2.69,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_wave.wav",
+   "at": 3.062,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 4.909999999999999,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 6.0344,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 7.2299999999999995,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_rise.wav",
+   "at": 7.588,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 9.309999999999999,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_water.wav",
+   "at": 9.892,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 10.755999999999998,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 11.62,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 12.483999999999998,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 13.347999999999999,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 13.799999999999999,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 13.629999999999999,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_whoosh.wav",
+   "at": 13.78,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/banan_gas.wav",
+   "at": 14.908,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 16.450000000000003,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_water.wav",
+   "at": 16.6,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 19.950000000000003,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_spit.wav",
+   "at": 20.215200000000003,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/seif_tick.wav",
+   "at": 21.252000000000002,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/seif_tick.wav",
+   "at": 22.020000000000003,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/seif_tick.wav",
+   "at": 22.788,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_stop.wav",
+   "at": 24.409000000000002,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 25.130000000000003,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_splash.wav",
+   "at": 25.796000000000003,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/shield_no.wav",
+   "at": 26.828000000000003,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 27.710000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_saw.wav",
+   "at": 29.804000000000002,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/shield_saw.wav",
+   "at": 31.1,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/banan_box.wav",
+   "at": 32.388,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 32.35,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_splash.wav",
+   "at": 32.8752,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 33.690000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/seif_drill.wav",
+   "at": 34.292,
+   "volume": 0.18
+  },
+  {
+   "file": "sfx/banan_box.wav",
+   "at": 34.97,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/banan_box.wav",
+   "at": 35.648,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 35.95,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_water.wav",
+   "at": 36.1,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 37.93,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 38.419,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 38.8032,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/shield_no.wav",
+   "at": 39.4812,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/nasos_water.wav",
+   "at": 40.34,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/banan_low.wav",
+   "at": 42.804,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 45.410000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/seif_torch.wav",
+   "at": 46.112,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/seif_torch.wav",
+   "at": 47.4,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/shield_burst.wav",
+   "at": 47.4,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/seif_torch.wav",
+   "at": 48.78,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/banan_gas.wav",
+   "at": 49.772000000000006,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 51.28000000000001,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 51.11000000000001,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_whoosh.wav",
+   "at": 51.260000000000005,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 51.912000000000006,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 52.56400000000001,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 53.216,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 54.370000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_box.wav",
+   "at": 55.348,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 55.624,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 56.3416,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 57.300000000000004,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 57.13,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_whoosh.wav",
+   "at": 58.576,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/nasos_water.wav",
+   "at": 58.792,
+   "volume": 0.25
+  }
+ ],
+ "music": null,
+ "accent": "#FF3D8B",
+ "keys": [],
+ "palette": null,
+ "ambience": [],
+ "captionStyle": "word",
+ "wide": false,
+ "brand": true
+}
