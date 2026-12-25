@@ -159,7 +159,7 @@ function makeBoat(K, parent) {
   const set = (q) => {
     const k = sm(q.sharp ?? 1), dent = q.dent ?? 0, fl = q.crush ?? 0, op = sm(q.open ?? 0), s0 = lerp(-1, 0.72, op), t = q.t ?? 0;
     hF.userData.set(k, s0, dent, fl); hB.userData.set(k, -1, dent, fl); lH.visible = lC.visible = op > 0.01; if (op > 0.01) { lH.userData.set(1, -0.98, 0, 0); lC.userData.set(1, -0.98, 0, 0); } capS.userData.set(k, dent); capN.userData.set(k, 0); rims.forEach((r) => r.userData.set(k, dent));
-    const cn = q.can ?? 1, ck = sm(cn), cy = 7 * Math.pow(1 - ck, 1.5); const cv = cn > 0.004;
+    const cn = q.can ?? 1, ck = sm(cn), cy = 13 * Math.pow(1 - ck, 1.5); const cv = cn > 0.004;
     for (const m of [cF, cB, capC, top]) { m.visible = cv; m.position.y = cy; } cF.userData.set(1, s0, 0, 0); cB.userData.set(1, -1, 0, 0); capC.userData.set(1, 0);
     ports.forEach(([m, x]) => { const v = cl((x - SH.x(s0, 1)) / 0.3 - 0.4); m.visible = cv && v > 0.01; m.scale.setScalar(Math.max(0.01, v)); m.position.y = 0.42 + cy; });
     const st = q.seat ?? 1; seats.forEach(([s, i]) => { s.rotation.y = Math.PI * sm(cl(st * 1.9 - i * 0.18)); });
@@ -290,10 +290,10 @@ export function build(scene, sky) {
     bub.forEach((b) => { const u = w2 - b.w; const on = !flat && loc !== 1 && u > 0.05 && u < 3.4; b.m.visible = on; if (!on) return; const p = dive(b.w); const yy = p[1] + b.dx * 0.6 + b.v * u; b.m.visible = yy < -0.25; b.m.position.set(p[0] - 1.2 + b.dx + 0.15 * Math.sin(3 * t + b.s * 9), yy, ZB + b.dz + 1.0); b.m.scale.setScalar(b.s * sm(cl(u * 5)) * cl((-0.25 - yy) * 2)); });
     // линейка, дом, вертолёт
     const rr = q.ruler ?? 0; rul.visible = rr > 0.01; const L = Math.max(0.01, 33.4 * rr); rul.scale.y = L; rul.position.y = L / 2; tick.forEach((m, i) => { m.visible = rr > 0.01 && (i + 1) * 5 < L; }); { const v = sm(cl((L - 20) / 1.5)); m40.visible = v > 0.01; m40.scale.setScalar(Math.max(0.01, v)); const v2 = sm(cl((L - 32.4) / 1)); m67.visible = v2 > 0.01; m67.scale.setScalar(Math.max(0.01, v2)); }
-    const hs = q.house ?? 0; house.visible = hs > 0.004; house.position.y = -36 * (1 - sm(hs));
+    const hs = q.house ?? 0; house.visible = hs > 0.004; house.position.y = -48 * (1 - sm(hs));
     const he = q.heli ?? 0; heli.visible = he > 0.004; heli.position.set(lerp(-14, 13.5, sm(he)), 9.8 + 0.25 * Math.sin(t * 1.4), -4.5); heli.rotation.set(0, -0.35, -0.22 * Math.sin(Math.PI * cl(he)) + 0.02 * Math.sin(t * 2)); rot.rotation.y = t * 7.3;
     // стрелки
-    const wi = sm(q.wind ?? 0); winds.forEach((m, i) => { m.visible = wi > 0.01; m.scale.setScalar(Math.max(0.01, wi)); m.position.set(0.7 - i * 0.5 - 1.1 * ((t * 0.9 + i * 0.33) % 1), 14.9 - i * 3.0, 0.6); });
+    const wi = sm(q.wind ?? 0); winds.forEach((m, i) => { m.visible = wi > 0.01; m.scale.setScalar(Math.max(0.01, wi)); m.position.set(0.7 - i * 0.5 - 1.1 * ((t * 0.9 + i * 0.33) % 1), [15.4, 13.6, 8.6][i], 0.6); });
     const kk = sm(q.kick ?? 0); kick.visible = kk > 0.01; kick.scale.setScalar(Math.max(0.01, kk)); kick.position.set(wx - 1.6 + 0.25 * Math.sin(t * 5), y + 1.35, ZB); kick.rotation.x = -0.9;
     const dk = sm(q.down ?? 0); down.visible = dk > 0.01; down.scale.setScalar(Math.max(0.01, dk)); down.position.set(wx - 2.25, y - 1.15 + 0.12 * Math.sin(t * 4), ZB + 1.1);
     const ik = sm(q.intake ?? 0); inA.visible = ik > 0.01; inA.scale.setScalar(Math.max(0.01, ik)); inA.position.set(wx - 0.8, y - 3.1 + 0.25 * ((t * 1.1) % 1), ZB + 1.1);
