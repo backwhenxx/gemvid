@@ -23,6 +23,6 @@ jobs:
       - run: python3 scripts/stress_ai.py ${{ inputs.episodes }} 2>&1 | grep -v Warning | tee stress_report.txt
       - run: |
           git config user.name "gemvid-bot"; git config user.email "actions@github.com"
-          for e in ${{ inputs.episodes }}; do git add -f episodes/$e/stress.json || true; done
+          for e in ${{ inputs.episodes }}; do git add -f episodes/$e/stress.json episodes/$e/voice_marked.txt || true; done
           mkdir -p out; cp stress_report.txt out/stress_report.txt; git add -f out/stress_report.txt
           git commit -m "Ударения: проверка [skip ci]" && for i in 1 2 3 4; do git pull --rebase -q -X theirs && git push -q && break; sleep 4; done

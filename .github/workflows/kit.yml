@@ -1,0 +1,19 @@
+name: Набор звуков
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {description: "list или get", required: true, default: "list"}
+permissions:
+  contents: write
+jobs:
+  kit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg) >/dev/null
+      - run: node scripts/kit.mjs ${{ inputs.mode }}
+      - run: |
+          git config user.name "gemvid-bot"; git config user.email "actions@github.com"
+          git add -f research/kit public/kit 2>/dev/null || git add -f research/kit
+          git commit -m "Набор звуков: ${{ inputs.mode }} [skip ci]" && for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep 4; done

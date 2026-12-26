@@ -324,17 +324,26 @@ else if (ep.autoOutro !== false) scenes.push({type: 'outro', start: voiceEnd, en
 else last.end = voiceEnd + (ep.tail ?? 1.2);
 const total = scenes[scenes.length - 1].end;
 
+// Темп (Денис 26.12: «очень много кадров меняется, каша — чуть-чуть снизить»): планов ≤ 20 в минуту, резких склеек ≤ 9 в минуту
+if (!ep.wide && !ep.paceOk) {
+  const cuts = scenes.filter((s, i) => i && !s.props?.cont && s.type !== 'outro').length;
+  const m = Math.max(1, total / 60);
+  const short = scenes.filter((s, i) => i && s.type !== 'outro' && s.end - s.start < 1.6).length;
+  log(`темп: планов ${scenes.length}, резких склеек ${cuts}, короче 1,6 с — ${short}, на ${total.toFixed(0)} с`);
+  if (scenes.length > Math.ceil(20 * m) || cuts > Math.ceil(9 * m))
+    throw new Error(`ТЕМП: планов ${scenes.length} (можно ${Math.ceil(20 * m)}), резких склеек ${cuts} (можно ${Math.ceil(9 * m)}). Объедини соседние сцены в один плавный план (cont: true). PRODUCER.md §0а`);
+}
+
 // ---------- звуки ----------
 await makeSfx();
 const sfx = []; // стартовый «тук/бульк» убран (Денис 27.11)
 scenes.forEach((s, i) => {
-  if (s.props?.orbit) sfx.push({file: 'sfx/whoosh.wav', at: s.start + 0.02, volume: 0.32}); // облёт-хук «вшух»
+  if (i === 0 && s.props?.orbit) sfx.push({file: 'sfx/whoosh.wav', at: s.start + 0.02, volume: 0.32}); // «вшух» — только в самом начале (Денис 26.12)
   if (i === 0) return;
   if (s.type === 'outro') {
     sfx.push({file: 'sfx/riser.wav', at: Math.max(0, s.start - 1.55), volume: 0.18}, {file: 'sfx/tuk.wav', at: s.start, volume: 0.5});
     return;
   }
-  if (!s.props.cont) sfx.push({file: 'sfx/whoosh.wav', at: Math.max(0, s.start - 0.15), volume: 0.22});
   if (s.type === 'slam' || s.props.slam) sfx.push({file: 'sfx/tuk.wav', at: s.start + 0.05, volume: 0.45});
   if (s.type === 'gauge') sfx.push({file: 'sfx/tuk.wav', at: s.start + 0.1, volume: 0.3});
   if (s.type === 'number') sfx.push({file: 'sfx/ding.wav', at: s.start + Math.min((s.end - s.start) * 0.55, 1.4), volume: 0.3});
@@ -359,6 +368,45 @@ const ambience = (ep.ambience ?? [])
     return {file: g.file, from, to, volume: a.volume ?? 0.15};
   })
   .filter(Boolean);
+// Денис 26.12: «слишком много звуков, громкие, перебивают голос». Лимит и громкость держит код, а не сценарист:
+// не чаще одного звука в 4 с, всего около 1 на 7 с; самый громкий миг звука — на 15 дБ тише голоса, фон — на 24 дБ.
+{
+  const pcm = (f) => {
+    const b = execFileSync('ffmpeg', ['-v', 'error', '-i', f, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], {maxBuffer: 1 << 29});
+    return new Float32Array(b.buffer.slice(b.byteOffset, b.byteOffset + (b.length & ~3)));
+  };
+  const rms = (x) => {
+    const o = [];
+    for (let i = 0; i + 1600 <= x.length || (i === 0 && x.length); i += 1600) {
+      const n = Math.min(1600, x.length - i);
+      let e = 0;
+      for (let k = 0; k < n; k++) e += x[i + k] ** 2;
+      o.push(Math.sqrt(e / n) + 1e-6);
+    }
+    return o.sort((a, b) => a - b);
+  };
+  const pub = (f) => path.join(ROOT, 'public', f);
+  const vf = voiceFile ? [path.join(ROOT, 'public', pubBase, voiceFile), path.join(epDir, voiceFile)].find((f) => fs.existsSync(f)) : null;
+  const v = vf ? rms(pcm(vf)) : [0.15];
+  const voice = v[Math.floor(v.length * 0.65)]; // уровень речи без пауз
+  const lvl = {};
+  const level = (f, q) => (lvl[f + q] ??= (() => {
+    const x = rms(pcm(pub(f)));
+    return x[Math.min(x.length - 1, Math.floor(x.length * q))];
+  })());
+  const all = sfx.filter((c) => fs.existsSync(pub(c.file)));
+  const max = Math.max(4, Math.round(total / 7));
+  const keep = [];
+  for (const c of [...all].sort((a, b) => b.volume - a.volume)) {
+    if (keep.length < max && keep.every((k) => Math.abs(k.at - c.at) >= 4)) keep.push(c);
+  }
+  keep.sort((a, b) => a.at - b.at);
+  keep.forEach((c) => (c.volume = Math.min(1, +((voice * 10 ** (-15 / 20)) / level(c.file, 1)).toFixed(4))));
+  ambience.forEach((a) => (a.volume = Math.min(1, +((voice * 10 ** (-24 / 20)) / level(a.file, 0.8)).toFixed(4))));
+  if (all.length > keep.length) log(`⚠ звуки: в сценарии ${all.length}, оставлено ${keep.length} (лимит ${max}, шаг 4 с). Оставить самому только нужные!`);
+  log(`звуки: ${keep.map((c) => `${c.at.toFixed(1)} с ${path.basename(c.file, '.wav')}`).join(' · ')}`);
+  sfx.splice(0, sfx.length, ...keep);
+}
 fs.writeFileSync(path.join(outDir, 'sounds.json'), JSON.stringify(Object.values(snd), null, 1));
 
 // фаза вращения (маяк): луч смотрит на камеру ровно на нужном слове → props.phase всем сценам одинаково

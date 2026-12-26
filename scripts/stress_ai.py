@@ -45,6 +45,15 @@ def show(w, i):
             if k == i: r += A
     return r
 
+def show2(w, i):
+    k = -1; r = ''
+    for ch in w:
+        r += ch
+        if ch.lower() in V:
+            k += 1
+            if k == i: r += A
+    return r
+
 def accentors():
     acc = {}
     try:
@@ -135,6 +144,25 @@ if __name__ == '__main__':
                 if len(set(al)) > 1: print(f"  ⚠ без метки, словари спорят: {r['w']} →", ' / '.join(show(r['w'], a) for a in al))
             elif al and all(a != r['mark'] for a in al): print(f"  ✖ метка против словарей: {show(r['w'], r['mark'])} → {' / '.join(sorted({show(r['w'], a) for a in al}))}")
             elif r['mark'] not in al[:] or len(set(al)) > 1: print(f"  · словари расходятся: метка {show(r['w'], r['mark'])}, есть и", ' / '.join(show(r['w'], a) for a in al if a != r['mark']))
+        # размеченный текст: метка на каждом слове, где согласны словари (или уже стоит метка сценариста, не спорящая с ними)
+        it = iter(rows); amb = []
+        def put(m):
+            out = []
+            for part in m.group(0).split('-'):
+                base = part.replace(A, '')
+                if not base: out.append(part); continue
+                r = next(it); al = [r[n] for n in acc if r.get(n) is not None]; k = r['mark']
+                if r['nv'] < 2 or 'ё' in base.lower(): out.append(part if r['nv'] > 1 else base); continue
+                if k is None:
+                    if al and len(set(al)) == 1: k = al[0]
+                    elif al: amb.append(base)
+                elif al and all(x != k for x in al): amb.append(part)
+                out.append(show2(base, k) if k is not None else base)
+            return '-'.join(out)
+        body = re.split(r'(\[[^\]]*\])', t)
+        marked = ''.join(x if x.startswith('[') else re.sub(r'[А-Яа-яЁё' + A + r']+(?:-[А-Яа-яЁё' + A + r']+)*', put, x) for x in body)
+        open(d + '/voice_marked.txt', 'w', encoding='utf8').write(marked)
+        print('  решить вручную (словарь, правило):', ', '.join(amb) if amb else 'нет спорных слов')
         if os.path.exists(d + '/voice.mp3'):
             try:
                 F = audio_feat(slug, rows)
