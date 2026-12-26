@@ -89,7 +89,7 @@ void main(){ float r = length(vP); if (r > ${LB.toFixed(1)}) discard; float rn =
 
 export function build(scene, sky) {
   const K = makeKit(scene, {tower: '#f1ede4', nac: '#ece7dc', heath: '#8fb562', veld: '#d9ab62', mesa: '#b9785a', mesaT: '#cf9468', shrub: '#8b9a55', shrub2: '#a8a45a', sea: '#4f9fd0', rockN: '#a3a6ac', cabin: '#b8402f',
-    qred: '#d8321f', tin: '#c9ced4', tinIn: '#9aa1a8', vane: '#f4efe4', vaneD: '#5a4a3e', quill: '#e6d3a4', pine: '#3f7f5c', forest: '#2e4a3a', c1: '#c8483a', c2: '#2f5f9a', c3: '#e8b23a', c4: '#f2efe8', c5: '#2f3440', canal: '#5a93b0', arcC: '#ffc928', yard: '#8c8a88'});
+    qred: '#d8321f', tin: '#c9ced4', tinIn: '#9aa1a8', vane: '#f4efe4', vaneD: '#5a4a3e', quill: '#e6d3a4', pine: '#3f7f5c', forest: '#2e4a3a', c1: '#c8483a', c2: '#2f5f9a', c3: '#e8b23a', c4: '#f2efe8', c5: '#2f3440', canal: '#5a93b0', arcC: '#ffc928', yard: '#8c8a88', heather: '#a98aa6', shrubN: '#6f9a4e'});
   const {add, box, cyl, blob, tree, fir, cloud} = K;
   const grp = (p = scene) => { const g = new THREE.Group(); p.add(g); return g; };
   const land = (parent, f, role, x0, x1, z0, z1, st, o = {}) => { const nx = Math.round((x1 - x0) / st), nz = Math.round((z1 - z0) / st), P = [], I = [];
@@ -125,6 +125,8 @@ export function build(scene, sky) {
   land(no, SN, 'heath', -110, 110, -40, 90, 1.5);
   sea(no, -130, 200);
   { const r = rnd(4); for (let i = 0; i < 70; i++) { const x = lerp(-48, 48, r()), z = lerp(-26, 26, r()); if (Math.hypot(x * 0.8, z - 4) < 13) continue; if (z > 8 && Math.abs(x) < 24) continue; const s = 0.5 + r() * 1.3; add(blob(s, 300 + i, 0.25, 1.2, 1.3, 0.7, 1), 'rockN', x, SN(x, z) + s * 0.15, z, {parent: no}); } }
+  const tufts = (parent, f, n, x1, z0, z1, seed, avoid) => { const r = rnd(seed); for (let i = 0; i < n; i++) { const x = lerp(-x1, x1, r()), z = lerp(z0, z1, r()), s = 0.22 + r() * 0.34; if (avoid(x, z)) continue; add(blob(s, 1200 + seed * 7 + i, 0.25, 1.4, 1.4, 0.75, 1.2), r() < 0.45 ? 'heather' : 'shrubN', x, f(x, z) + s * 0.25, z, {parent}); } };
+  tufts(no, SN, 190, 26, -10, 36, 5, (x, z) => Math.hypot(x, z + 4) < 2.5 || (z > 3.8 && z < 10 && Math.abs(x) < 8.5));
   for (const [x, z, s] of [[-26, -52, 5], [18, -60, 7], [42, -50, 5], [-52, -66, 8], [3, -78, 5]]) add(blob(s, x + 90, 0.25, 1.2, 1.9, 0.4, 1), 'rockN', x, -0.9, z, {parent: no, cast: false});
   { hills({add: (g, r, x, y, z, o) => add(g, r, x, y, z, {...o, parent: no})}, 'hillFar', -120, -185, (x, z) => -3 + 26 * sm((-z - 120) / 45) * (0.35 + 0.65 * Math.abs(Math.sin(x * 0.045 + 1.1))) + 5 * vnoise(x * 0.08, 3, z * 0.08), 6); }
   for (const [x, z, ry] of [[-13, -15, 0.3], [-16.5, -12.5, 0.1], [14, -17, -0.4]]) { const g = grp(no); g.position.set(x, SN(x, z), z); g.rotation.y = ry; box(1.5, 1.0, 1.0, 'cabin', 0, 0.5, 0, {parent: g, r: 0.02}); const rf = add(new THREE.CylinderGeometry(0.72, 0.72, 1.7, 3, 1), 'dark', 0, 1.16, 0, {parent: g, rot: [Math.PI / 2, Math.PI / 2, 0]}); rf.rotation.set(0, 0, Math.PI / 2); rf.scale.set(0.8, 1, 1); box(0.3, 0.34, 0.06, 'white', 0.35, 0.55, 0.52, {parent: g, r: 0.01, cast: false}); box(0.3, 0.34, 0.06, 'white', -0.35, 0.55, 0.52, {parent: g, r: 0.01, cast: false}); }
@@ -137,6 +139,7 @@ export function build(scene, sky) {
   hills({add: (g, r, x, y, z, o) => add(g, r, x, y, z, {...o, parent: fo})}, 'hillFar', -90, -170, (x, z) => 2 + 24 * sm((-z - 90) / 50) * (0.4 + 0.6 * Math.abs(Math.sin(x * 0.045 + 0.4))) + 4 * vnoise(x * 0.08, 3, z * 0.08), 6);
   turbine(fo, -4.7, 0, TZ, 0.55, 0.3, 'hero'); turbine(fo, 4.7, 0, TZ, 0.55, 1.5, 'hero'); turbine(fo, -4.7, 7.5, -21, 0.55, 2.4, 'hero'); turbine(fo, 4.7, 7.5, -21, 0.55, 0.9, 'hero');
   { const r = rnd(8); for (let i = 0; i < 34; i++) { const s = r() < 0.5 ? -1 : 1, x = s * lerp(10.5, 30, r()), z = lerp(-26, 14, r()), q = 0.4 + r(); add(blob(q, 400 + i, 0.25, 1.2, 1.3, 0.7, 1), 'rockN', x, S1(x, z) + q * 0.1, z, {parent: fo}); } }
+  tufts(fo, S1, 120, 13, -8, 27, 6, (x, z) => (z > 3.8 && z < 10 && Math.abs(x) < 8.5) || Math.hypot(Math.abs(x) - 4.7, z + 4) < 1.6);
   // перья: 18 штук в два ряда, воткнуты в землю
   const feG = grp(), FE = [];
   const vaneGeo = (k) => { const s = new THREE.Shape(); if (!k) { s.moveTo(0, 0.5); s.bezierCurveTo(0.42, 0.7, 0.42, 1.5, 0.18, 1.86); s.lineTo(-0.16, 1.86); s.bezierCurveTo(-0.34, 1.5, -0.32, 0.8, 0, 0.5); } else { s.moveTo(0.18, 1.86); s.bezierCurveTo(0.12, 2.1, 0.05, 2.25, -0.02, 2.36); s.bezierCurveTo(-0.08, 2.2, -0.12, 2.0, -0.16, 1.86); s.closePath(); }
