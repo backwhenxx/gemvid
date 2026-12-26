@@ -1,0 +1,2334 @@
+{
+ "fps": 30,
+ "durationInFrames": 1900,
+ "base": "ep/kamvata",
+ "voice": "voice.mp3",
+ "words": [
+  {
+   "text": "Этот",
+   "start": 0,
+   "end": 0.48
+  },
+  {
+   "text": "камень",
+   "start": 0.48,
+   "end": 0.86
+  },
+  {
+   "text": "сейчас",
+   "start": 0.86,
+   "end": 1.22
+  },
+  {
+   "text": "накрутят,",
+   "start": 1.22,
+   "end": 1.78
+  },
+  {
+   "text": "как",
+   "start": 1.86,
+   "end": 2.04
+  },
+  {
+   "text": "сладкую",
+   "start": 2.04,
+   "end": 2.56
+  },
+  {
+   "text": "вату.",
+   "start": 2.56,
+   "end": 3.08
+  },
+  {
+   "text": "Возможно,",
+   "start": 3.4,
+   "end": 3.96
+  },
+  {
+   "text": "она",
+   "start": 4.28,
+   "end": 4.46
+  },
+  {
+   "text": "уже",
+   "start": 4.46,
+   "end": 4.74
+  },
+  {
+   "text": "у",
+   "start": 4.74,
+   "end": 4.82
+  },
+  {
+   "text": "тебя",
+   "start": 4.82,
+   "end": 5.12
+  },
+  {
+   "text": "дома.",
+   "start": 5.12,
+   "end": 5.44
+  },
+  {
+   "text": "Идею",
+   "start": 5.98,
+   "end": 6.44
+  },
+  {
+   "text": "подсказал",
+   "start": 6.44,
+   "end": 7.06
+  },
+  {
+   "text": "вулкан:",
+   "start": 7.06,
+   "end": 7.82
+  },
+  {
+   "text": "ветер",
+   "start": 8.08,
+   "end": 8.5
+  },
+  {
+   "text": "тянет",
+   "start": 8.5,
+   "end": 8.84
+  },
+  {
+   "text": "брызги",
+   "start": 8.84,
+   "end": 9.28
+  },
+  {
+   "text": "лавы",
+   "start": 9.28,
+   "end": 9.62
+  },
+  {
+   "text": "в",
+   "start": 9.62,
+   "end": 9.84
+  },
+  {
+   "text": "тонкие",
+   "start": 9.84,
+   "end": 10.28
+  },
+  {
+   "text": "нити.",
+   "start": 10.28,
+   "end": 10.64
+  },
+  {
+   "text": "На",
+   "start": 11.02,
+   "end": 11.18
+  },
+  {
+   "text": "Гавайях",
+   "start": 11.18,
+   "end": 11.74
+  },
+  {
+   "text": "их",
+   "start": 11.74,
+   "end": 11.96
+  },
+  {
+   "text": "зовут",
+   "start": 11.96,
+   "end": 12.34
+  },
+  {
+   "text": "волосами",
+   "start": 12.34,
+   "end": 13.1
+  },
+  {
+   "text": "богини.",
+   "start": 13.1,
+   "end": 13.58
+  },
+  {
+   "text": "Люди",
+   "start": 14.04,
+   "end": 14.38
+  },
+  {
+   "text": "собрали",
+   "start": 14.38,
+   "end": 14.84
+  },
+  {
+   "text": "вулкан",
+   "start": 14.84,
+   "end": 15.26
+  },
+  {
+   "text": "в",
+   "start": 15.26,
+   "end": 15.44
+  },
+  {
+   "text": "печи:",
+   "start": 15.44,
+   "end": 15.94
+  },
+  {
+   "text": "полторы",
+   "start": 16.1,
+   "end": 16.66
+  },
+  {
+   "text": "тысячи",
+   "start": 16.66,
+   "end": 17.2
+  },
+  {
+   "text": "градусов,",
+   "start": 17.2,
+   "end": 17.8
+  },
+  {
+   "text": "и",
+   "start": 17.94,
+   "end": 18.16
+  },
+  {
+   "text": "камень",
+   "start": 18.16,
+   "end": 18.58
+  },
+  {
+   "text": "течёт,",
+   "start": 18.58,
+   "end": 19.06
+  },
+  {
+   "text": "как",
+   "start": 19.16,
+   "end": 19.32
+  },
+  {
+   "text": "мёд.",
+   "start": 19.32,
+   "end": 19.86
+  },
+  {
+   "text": "Струя",
+   "start": 20.1,
+   "end": 20.5
+  },
+  {
+   "text": "падает",
+   "start": 20.5,
+   "end": 20.96
+  },
+  {
+   "text": "на",
+   "start": 20.96,
+   "end": 21.18
+  },
+  {
+   "text": "бешеные",
+   "start": 21.18,
+   "end": 21.74
+  },
+  {
+   "text": "колёса.",
+   "start": 21.74,
+   "end": 22.42
+  },
+  {
+   "text": "Капли",
+   "start": 22.52,
+   "end": 22.94
+  },
+  {
+   "text": "тянутся",
+   "start": 22.94,
+   "end": 23.48
+  },
+  {
+   "text": "в",
+   "start": 23.48,
+   "end": 23.66
+  },
+  {
+   "text": "нити,",
+   "start": 23.66,
+   "end": 23.98
+  },
+  {
+   "text": "в",
+   "start": 24.2,
+   "end": 24.42
+  },
+  {
+   "text": "десять",
+   "start": 24.42,
+   "end": 24.78
+  },
+  {
+   "text": "раз",
+   "start": 24.78,
+   "end": 25.04
+  },
+  {
+   "text": "тоньше",
+   "start": 25.04,
+   "end": 25.48
+  },
+  {
+   "text": "волоса.",
+   "start": 25.48,
+   "end": 26.06
+  },
+  {
+   "text": "Но",
+   "start": 26.28,
+   "end": 26.56
+  },
+  {
+   "text": "такая",
+   "start": 26.56,
+   "end": 26.94
+  },
+  {
+   "text": "вата",
+   "start": 26.94,
+   "end": 27.2
+  },
+  {
+   "text": "рассыпается.",
+   "start": 27.2,
+   "end": 28.02
+  },
+  {
+   "text": "Поэтому",
+   "start": 28.32,
+   "end": 28.7
+  },
+  {
+   "text": "на",
+   "start": 28.7,
+   "end": 28.9
+  },
+  {
+   "text": "неё",
+   "start": 28.9,
+   "end": 29.06
+  },
+  {
+   "text": "брызгают",
+   "start": 29.06,
+   "end": 29.62
+  },
+  {
+   "text": "клей",
+   "start": 29.62,
+   "end": 29.94
+  },
+  {
+   "text": "и",
+   "start": 29.94,
+   "end": 29.94
+  },
+  {
+   "text": "запекают,",
+   "start": 29.94,
+   "end": 30.78
+  },
+  {
+   "text": "как",
+   "start": 30.78,
+   "end": 31
+  },
+  {
+   "text": "пирог.",
+   "start": 31,
+   "end": 31.66
+  },
+  {
+   "text": "Вышел",
+   "start": 31.76,
+   "end": 32.4
+  },
+  {
+   "text": "мягкий",
+   "start": 32.4,
+   "end": 32.96
+  },
+  {
+   "text": "коврик.",
+   "start": 32.96,
+   "end": 33.58
+  },
+  {
+   "text": "Его",
+   "start": 33.68,
+   "end": 33.9
+  },
+  {
+   "text": "жгут",
+   "start": 33.9,
+   "end": 34.2
+  },
+  {
+   "text": "горелкой:",
+   "start": 34.2,
+   "end": 34.78
+  },
+  {
+   "text": "тысяча",
+   "start": 34.92,
+   "end": 35.46
+  },
+  {
+   "text": "градусов",
+   "start": 35.46,
+   "end": 36.02
+  },
+  {
+   "text": "—",
+   "start": 36.02,
+   "end": 36.12
+  },
+  {
+   "text": "а",
+   "start": 36.12,
+   "end": 36.34
+  },
+  {
+   "text": "он",
+   "start": 36.34,
+   "end": 36.5
+  },
+  {
+   "text": "не",
+   "start": 36.5,
+   "end": 36.74
+  },
+  {
+   "text": "горит.",
+   "start": 36.74,
+   "end": 37.1
+  },
+  {
+   "text": "Он",
+   "start": 37.28,
+   "end": 37.46
+  },
+  {
+   "text": "же",
+   "start": 37.46,
+   "end": 37.76
+  },
+  {
+   "text": "камень!",
+   "start": 37.76,
+   "end": 38.18
+  },
+  {
+   "text": "Догадался,",
+   "start": 38.56,
+   "end": 39.16
+  },
+  {
+   "text": "где",
+   "start": 39.24,
+   "end": 39.36
+  },
+  {
+   "text": "он",
+   "start": 39.36,
+   "end": 39.58
+  },
+  {
+   "text": "прячется?",
+   "start": 39.58,
+   "end": 40.08
+  },
+  {
+   "text": "В",
+   "start": 40.34,
+   "end": 40.6
+  },
+  {
+   "text": "стенах",
+   "start": 40.6,
+   "end": 40.94
+  },
+  {
+   "text": "домов.",
+   "start": 40.94,
+   "end": 41.42
+  },
+  {
+   "text": "Это",
+   "start": 41.56,
+   "end": 41.86
+  },
+  {
+   "text": "утеплитель!",
+   "start": 41.86,
+   "end": 42.58
+  },
+  {
+   "text": "Греет",
+   "start": 42.98,
+   "end": 43.34
+  },
+  {
+   "text": "не",
+   "start": 43.34,
+   "end": 43.54
+  },
+  {
+   "text": "камень,",
+   "start": 43.54,
+   "end": 43.96
+  },
+  {
+   "text": "а",
+   "start": 44.06,
+   "end": 44.3
+  },
+  {
+   "text": "воздух,",
+   "start": 44.3,
+   "end": 44.88
+  },
+  {
+   "text": "запутанный",
+   "start": 44.88,
+   "end": 45.36
+  },
+  {
+   "text": "в",
+   "start": 45.36,
+   "end": 45.56
+  },
+  {
+   "text": "нитях.",
+   "start": 45.56,
+   "end": 45.92
+  },
+  {
+   "text": "Плита",
+   "start": 46.2,
+   "end": 46.58
+  },
+  {
+   "text": "в",
+   "start": 46.58,
+   "end": 46.8
+  },
+  {
+   "text": "ладонь",
+   "start": 46.8,
+   "end": 47.16
+  },
+  {
+   "text": "держит",
+   "start": 47.16,
+   "end": 47.56
+  },
+  {
+   "text": "тепло,",
+   "start": 47.56,
+   "end": 47.98
+  },
+  {
+   "text": "почти",
+   "start": 47.98,
+   "end": 48.36
+  },
+  {
+   "text": "как",
+   "start": 48.36,
+   "end": 48.72
+  },
+  {
+   "text": "два",
+   "start": 48.72,
+   "end": 48.98
+  },
+  {
+   "text": "метра",
+   "start": 48.98,
+   "end": 49.26
+  },
+  {
+   "text": "кирпича.",
+   "start": 49.26,
+   "end": 49.88
+  },
+  {
+   "text": "Но",
+   "start": 50.06,
+   "end": 50.34
+  },
+  {
+   "text": "намокнет",
+   "start": 50.34,
+   "end": 50.94
+  },
+  {
+   "text": "—",
+   "start": 50.94,
+   "end": 50.94
+  },
+  {
+   "text": "и",
+   "start": 50.94,
+   "end": 51.22
+  },
+  {
+   "text": "греть",
+   "start": 51.22,
+   "end": 51.48
+  },
+  {
+   "text": "перестанет.",
+   "start": 51.48,
+   "end": 52.2
+  },
+  {
+   "text": "Поэтому",
+   "start": 52.4,
+   "end": 52.86
+  },
+  {
+   "text": "её",
+   "start": 52.86,
+   "end": 53.22
+  },
+  {
+   "text": "прячут",
+   "start": 53.22,
+   "end": 53.58
+  },
+  {
+   "text": "под",
+   "start": 53.58,
+   "end": 53.8
+  },
+  {
+   "text": "плёнку.",
+   "start": 53.8,
+   "end": 54.3
+  },
+  {
+   "text": "Чем",
+   "start": 54.3,
+   "end": 54.8
+  },
+  {
+   "text": "бы",
+   "start": 54.8,
+   "end": 55
+  },
+  {
+   "text": "ты",
+   "start": 55,
+   "end": 55.18
+  },
+  {
+   "text": "утеплил",
+   "start": 55.18,
+   "end": 55.66
+  },
+  {
+   "text": "дом:",
+   "start": 55.66,
+   "end": 55.88
+  },
+  {
+   "text": "каменной",
+   "start": 56.1,
+   "end": 56.52
+  },
+  {
+   "text": "ватой,",
+   "start": 56.52,
+   "end": 56.9
+  },
+  {
+   "text": "пенопластом",
+   "start": 57.04,
+   "end": 57.82
+  },
+  {
+   "text": "или",
+   "start": 57.82,
+   "end": 58.06
+  },
+  {
+   "text": "опилками?",
+   "start": 58.06,
+   "end": 58.56
+  },
+  {
+   "text": "Подпишись.",
+   "start": 58.94,
+   "end": 59.5
+  },
+  {
+   "text": "И",
+   "start": 59.5,
+   "end": 59.88
+  },
+  {
+   "text": "глянь",
+   "start": 59.88,
+   "end": 60.12
+  },
+  {
+   "text": "под",
+   "start": 60.12,
+   "end": 60.36
+  },
+  {
+   "text": "ноги:",
+   "start": 60.36,
+   "end": 60.76
+  },
+  {
+   "text": "вдруг",
+   "start": 60.94,
+   "end": 61.24
+  },
+  {
+   "text": "там",
+   "start": 61.24,
+   "end": 61.46
+  },
+  {
+   "text": "лежит…",
+   "start": 61.46,
+   "end": 62.08
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fs",
+   "start": 0,
+   "end": 3.32,
+   "say": "Этот камень сейчас накрутят, как сладкую вату.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "h0",
+     "h1"
+    ],
+    "loc": 0,
+    "melt": [
+     0.45,
+     0.85
+    ],
+    "grow": [
+     0.1,
+     1
+    ],
+    "tags": [
+     {
+      "s": "базальт",
+      "t": "stone",
+      "dx": 250,
+      "dy": -150,
+      "at": 0.12,
+      "end": 0.62
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "seif_torch",
+      "at": 0.05,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 3.32,
+   "end": 5.9,
+   "say": "Возможно, она уже у тебя дома.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "dusk",
+    "cont": false,
+    "cam": [
+     "d0",
+     "d1"
+    ],
+    "loc": 6,
+    "open": 0,
+    "sl": 0,
+    "ch": 0,
+    "stone": 0,
+    "sfx": [
+     {
+      "file": "seif_wind",
+      "at": 0,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 5.9,
+   "end": 8,
+   "say": "Идею подсказал вулкан:",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "v0",
+     "v1"
+    ],
+    "loc": 1,
+    "near": 0,
+    "wind": [
+     0,
+     0.5,
+     0.5,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "seif_boom",
+      "at": 0,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 8,
+   "end": 10.94,
+   "say": "ветер тянет брызги лавы в тонкие нити.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "v1",
+     "v1"
+    ],
+    "loc": 1,
+    "near": 0,
+    "wind": [
+     0.5,
+     1,
+     0,
+     0.4
+    ],
+    "banner": "капля → нить",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 10.94,
+   "end": 13.959999999999999,
+   "say": "На Гавайях их зовут волосами богини.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "vh0",
+     "vh1"
+    ],
+    "loc": 1,
+    "near": 1,
+    "wind": 0.6,
+    "tags": [
+     {
+      "s": "застывшая лава",
+      "t": "hairs",
+      "dx": 150,
+      "dy": -420,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "banner": "волосы Пеле",
+    "bannerAt": 0.62,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 13.959999999999999,
+   "end": 16.020000000000003,
+   "say": "Люди собрали вулкан в печи:",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "f0",
+     "f0"
+    ],
+    "loc": 2,
+    "feed": 1,
+    "tap": 0,
+    "spin": 0,
+    "tags": [
+     {
+      "s": "базальт",
+      "t": "rocks",
+      "dx": -220,
+      "dy": -170,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_box",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "banan_thud",
+      "at": 0.45,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 16.020000000000003,
+   "end": 17.860000000000003,
+   "say": "полторы тысячи градусов,",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "f0",
+     "f1"
+    ],
+    "loc": 2,
+    "feed": 1,
+    "tap": 0,
+    "spin": 0,
+    "banner": "1500 °C",
+    "bannerAt": 0.1,
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 17.860000000000003,
+   "end": 20.020000000000003,
+   "say": "и камень течёт, как мёд.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "f1",
+     "f1"
+    ],
+    "loc": 2,
+    "feed": 1,
+    "tap": [
+     0,
+     1,
+     0.1,
+     0.6
+    ],
+    "spin": 0,
+    "sfx": [
+     {
+      "file": "seif_pour",
+      "at": 0.15,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 20.020000000000003,
+   "end": 22.44,
+   "say": "Струя падает на бешеные колёса.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "w0",
+     "w0"
+    ],
+    "loc": 2,
+    "feed": 1,
+    "tap": 1,
+    "spin": [
+     0,
+     1,
+     0.25,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "колёса",
+      "t": "wheel",
+      "dx": 60,
+      "dy": -360,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0,
+      "volume": 0.4
+     },
+     {
+      "file": "shield_hum",
+      "at": 0.4,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 22.44,
+   "end": 24.12,
+   "say": "Капли тянутся в нити,",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "w0",
+     "w1"
+    ],
+    "loc": 2,
+    "feed": 1,
+    "tap": 1,
+    "spin": 1,
+    "tags": [
+     {
+      "s": "нити",
+      "t": "thread",
+      "dx": -20,
+      "dy": -330,
+      "at": 0.4,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0,
+      "volume": 0.4
+     },
+     {
+      "file": "shield_whoosh",
+      "at": 0.1,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 24.12,
+   "end": 26.200000000000003,
+   "say": "в десять раз тоньше волоса.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "m0",
+     "m1"
+    ],
+    "loc": 3,
+    "air": 0,
+    "hair": [
+     0,
+     1,
+     0.02,
+     0.45
+    ],
+    "tags": [
+     {
+      "s": "волос",
+      "t": "hair",
+      "dx": -60,
+      "dy": -330,
+      "at": 0.12,
+      "end": 1
+     },
+     {
+      "s": "нити",
+      "t": "fib",
+      "dx": 150,
+      "dy": 330,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "chemodan_slide",
+      "at": 0.05,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 26.200000000000003,
+   "end": 28.240000000000002,
+   "say": "Но такая вата рассыпается.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "l0",
+     "l0"
+    ],
+    "loc": 4,
+    "cr": [
+     0,
+     1,
+     0.05,
+     1
+    ],
+    "noz": 0,
+    "mat": 0,
+    "out": 0,
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0.45,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 28.240000000000002,
+   "end": 29.860000000000003,
+   "say": "Поэтому на неё брызгают клей",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "l0",
+     "l1"
+    ],
+    "loc": 4,
+    "cr": 1,
+    "noz": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "mat": 0,
+    "out": 0,
+    "tags": [
+     {
+      "s": "клей",
+      "t": "glue",
+      "dx": 220,
+      "dy": -260,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_spit",
+      "at": 0.45,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 29.860000000000003,
+   "end": 31.680000000000003,
+   "say": "и запекают, как пирог.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "o0",
+     "o1"
+    ],
+    "loc": 4,
+    "cr": 1,
+    "noz": 1,
+    "mat": [
+     0.3,
+     1,
+     0,
+     0.75
+    ],
+    "out": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "chemodan_belt",
+      "at": 0,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 31.680000000000003,
+   "end": 33.6,
+   "say": "Вышел мягкий коврик.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "t0",
+     "t0"
+    ],
+    "loc": 5,
+    "bend": {
+     "k": [
+      0,
+      1,
+      -0.3,
+      0.45,
+      -0.12,
+      0
+     ],
+     "at": [
+      0.05,
+      0.24,
+      0.42,
+      0.58,
+      0.74,
+      0.9
+     ]
+    },
+    "tor": [
+     0,
+     1,
+     0.55,
+     1
+    ],
+    "fire": 0,
+    "rock": 0,
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 33.6,
+   "end": 34.84,
+   "say": "Его жгут горелкой:",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "t0",
+     "t1"
+    ],
+    "loc": 5,
+    "tor": 1,
+    "fire": [
+     0,
+     1,
+     0.15,
+     0.6
+    ],
+    "glow": [
+     0,
+     0.3,
+     0.3,
+     1
+    ],
+    "rock": 0,
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0.1,
+      "volume": 0.6
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 34.84,
+   "end": 37.2,
+   "say": "тысяча градусов — а он не горит.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "t1",
+     "t1"
+    ],
+    "loc": 5,
+    "tor": 1,
+    "fire": 1,
+    "glow": [
+     0.3,
+     1,
+     0,
+     0.6
+    ],
+    "rock": 0,
+    "banner": "1000 °C",
+    "bannerAt": 0.05,
+    "sfx": [
+     {
+      "file": "seif_torch",
+      "at": 0,
+      "volume": 0.6
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 37.2,
+   "end": 38.480000000000004,
+   "say": "Он же камень!",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "t1",
+     "t2"
+    ],
+    "loc": 5,
+    "tor": 1,
+    "fire": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "glow": [
+     1,
+     0,
+     0.1,
+     1
+    ],
+    "rock": [
+     0,
+     1,
+     0,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "он же",
+      "t": "rock5",
+      "dx": -60,
+      "dy": 300,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0.55,
+      "volume": 0.55
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 38.480000000000004,
+   "end": 40.260000000000005,
+   "say": "Догадался, где он прячется?",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "orbit": "mid",
+    "loc": 5,
+    "tor": 0,
+    "fire": 0,
+    "glow": 0,
+    "rock": 0,
+    "bend": 0,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 40.260000000000005,
+   "end": 41.480000000000004,
+   "say": "В стенах домов.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "d1",
+     "d1"
+    ],
+    "loc": 6,
+    "open": [
+     0,
+     1,
+     0.05,
+     0.9
+    ],
+    "sl": 0,
+    "ch": 0,
+    "stone": 0,
+    "sfx": [
+     {
+      "file": "chemodan_slide",
+      "at": 0.1,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 41.480000000000004,
+   "end": 42.9,
+   "say": "Это утеплитель!",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "d1",
+     "d2"
+    ],
+    "loc": 6,
+    "open": 1,
+    "sl": [
+     0,
+     5,
+     0,
+     0.9
+    ],
+    "ch": 0,
+    "stone": 0,
+    "banner": "каменная вата",
+    "bannerAt": 0.25,
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0.15,
+      "volume": 0.35
+     },
+     {
+      "file": "banan_thud",
+      "at": 0.45,
+      "volume": 0.35
+     },
+     {
+      "file": "banan_thud",
+      "at": 0.75,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 42.9,
+   "end": 43.980000000000004,
+   "say": "Греет не камень,",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "a0",
+     "a0"
+    ],
+    "loc": 3,
+    "air": 1,
+    "bub": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "warm": 0,
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 43.980000000000004,
+   "end": 46.120000000000005,
+   "say": "а воздух, запутанный в нитях.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "a0",
+     "a1"
+    ],
+    "loc": 3,
+    "air": 1,
+    "bub": 1,
+    "warm": [
+     0,
+     0.75,
+     0.2,
+     1
+    ],
+    "tags": [
+     {
+      "s": "воздух",
+      "t": "airb",
+      "dx": 40,
+      "dy": -360,
+      "at": 0.12,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_low",
+      "at": 0,
+      "volume": 0.2
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 46.120000000000005,
+   "end": 47.9,
+   "say": "Плита в ладонь держит тепло,",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "b0",
+     "b0"
+    ],
+    "loc": 7,
+    "br": 0,
+    "dim": 1,
+    "banner": "10 см",
+    "bannerAt": 0.25,
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0.1,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 47.9,
+   "end": 49.980000000000004,
+   "say": "почти как два метра кирпича.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "b0",
+     "b1"
+    ],
+    "loc": 7,
+    "br": [
+     0,
+     1,
+     0.05,
+     0.8
+    ],
+    "dim": 1,
+    "banner": "почти 2 метра",
+    "bannerAt": 0.45,
+    "sfx": [
+     {
+      "file": "shield_clank",
+      "at": 0.25,
+      "volume": 0.3
+     },
+     {
+      "file": "shield_clank",
+      "at": 0.5,
+      "volume": 0.3
+     },
+     {
+      "file": "shield_clank",
+      "at": 0.75,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 49.980000000000004,
+   "end": 52.32,
+   "say": "Но намокнет — и греть перестанет.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "r0",
+     "r0"
+    ],
+    "loc": 8,
+    "rain": [
+     0.2,
+     1,
+     0,
+     0.4
+    ],
+    "wet": [
+     0,
+     1,
+     0.1,
+     0.75
+    ],
+    "heat": 0,
+    "film": 0,
+    "tags": [
+     {
+      "s": "мокрая",
+      "t": "wetS",
+      "dx": -60,
+      "dy": 310,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_spit",
+      "at": 0.05,
+      "volume": 0.35
+     },
+     {
+      "file": "solpesh_water",
+      "at": 0.3,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 52.32,
+   "end": 54.22,
+   "say": "Поэтому её прячут под плёнку.",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "r0",
+     "r1"
+    ],
+    "loc": 8,
+    "rain": 1,
+    "wet": [
+     1,
+     0,
+     0.1,
+     0.7
+    ],
+    "heat": 0,
+    "film": [
+     0,
+     1,
+     0.1,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "плёнка",
+      "t": "film",
+      "dx": 90,
+      "dy": -300,
+      "at": 0.65,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "chemodan_slide",
+      "at": 0.1,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 54.22,
+   "end": 56.02,
+   "say": "Чем бы ты утеплил дом:",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "c0",
+     "c0"
+    ],
+    "loc": 6,
+    "open": 1,
+    "sl": 5,
+    "ch": [
+     0,
+     0.45,
+     0.2,
+     1
+    ],
+    "stone": 0,
+    "sfx": [
+     {
+      "file": "shield_whoosh",
+      "at": 0.3,
+      "volume": 0.2
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 56.02,
+   "end": 58.86,
+   "say": "каменной ватой, пенопластом или опилками?",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "c0",
+     "c1"
+    ],
+    "loc": 6,
+    "open": 1,
+    "sl": 5,
+    "ch": [
+     0.45,
+     1,
+     0,
+     0.62
+    ],
+    "stone": 0,
+    "tags": [
+     {
+      "s": "вата",
+      "t": "sW",
+      "dx": 0,
+      "dy": -190,
+      "at": 0.05,
+      "end": 1
+     },
+     {
+      "s": "пенопласт",
+      "t": "sF",
+      "dx": 0,
+      "dy": -190,
+      "at": 0.4,
+      "end": 1
+     },
+     {
+      "s": "опилки",
+      "t": "sO",
+      "dx": 0,
+      "dy": -190,
+      "at": 0.68,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0.05,
+      "volume": 0.35
+     },
+     {
+      "file": "banan_thud",
+      "at": 0.3,
+      "volume": 0.35
+     },
+     {
+      "file": "banan_thud",
+      "at": 0.6,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 58.86,
+   "end": 60.86,
+   "say": "Подпишись. И глянь под ноги:",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "s0",
+     "s1"
+    ],
+    "loc": 6,
+    "open": 1,
+    "sl": 5,
+    "ch": 1,
+    "stone": 1,
+    "sfx": [
+     {
+      "file": "shield_whoosh",
+      "at": 0.4,
+      "volume": 0.2
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 60.86,
+   "end": 63.330295,
+   "say": "вдруг там лежит…",
+   "props": {
+    "world": "kamvata",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "hE",
+     "h0"
+    ],
+    "loc": 0,
+    "melt": [
+     0,
+     0.45,
+     0.2,
+     1
+    ],
+    "grow": 0.1,
+    "sfx": [
+     {
+      "file": "shield_hum",
+      "at": 0.2,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 3.17,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/seif_wind.wav",
+   "at": 3.32,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 5.75,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/seif_boom.wav",
+   "at": 5.9,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 8,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 10.79,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 10.94,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 13.809999999999999,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_box.wav",
+   "at": 13.959999999999999,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 14.887,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/seif_torch.wav",
+   "at": 16.020000000000003,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/seif_pour.wav",
+   "at": 18.184000000000005,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 19.870000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_rise.wav",
+   "at": 20.020000000000003,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/shield_hum.wav",
+   "at": 20.988000000000003,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/shield_hum.wav",
+   "at": 22.44,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/shield_whoosh.wav",
+   "at": 22.608,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 23.970000000000002,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/chemodan_slide.wav",
+   "at": 24.224,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 26.050000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 27.118000000000002,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_spit.wav",
+   "at": 28.969,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 29.710000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/chemodan_belt.wav",
+   "at": 29.860000000000003,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 31.530000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 31.680000000000003,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/seif_torch.wav",
+   "at": 33.724000000000004,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/seif_torch.wav",
+   "at": 34.84,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 37.904,
+   "volume": 0.55
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 38.50000000000001,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 38.330000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 40.11000000000001,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/chemodan_slide.wav",
+   "at": 40.382000000000005,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 41.693000000000005,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 42.119,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 42.545,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 42.75,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_low.wav",
+   "at": 43.980000000000004,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 45.970000000000006,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 46.298,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_clank.wav",
+   "at": 48.42,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/shield_clank.wav",
+   "at": 48.94,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/shield_clank.wav",
+   "at": 49.46,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 49.830000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_spit.wav",
+   "at": 50.097,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/solpesh_water.wav",
+   "at": 50.682,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/chemodan_slide.wav",
+   "at": 52.51,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 54.07,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_whoosh.wav",
+   "at": 54.76,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 56.162000000000006,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 56.872,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 57.724000000000004,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 58.71,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_whoosh.wav",
+   "at": 59.66,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 60.71,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_hum.wav",
+   "at": 61.354059,
+   "volume": 0.3
+  }
+ ],
+ "music": null,
+ "accent": "#FF3D8B",
+ "keys": [],
+ "palette": null,
+ "ambience": [],
+ "captionStyle": "word",
+ "wide": false,
+ "brand": true
+}
