@@ -201,7 +201,7 @@ export function build(scene, sky) {
       const sn = q.sn ?? 0, hy = (q.hy ?? 0) + 14 * Math.pow(1 - cl(1 - (q.lift ?? 0)), 1.0) * (q.lift ? 1 : 0), step = q.step ?? 0, fl = q.fl ?? sn, fh = q.fh ?? sn;
       poleG.visible = (q.pole ?? 1) > 0.5; slabs.position.z = q.zc ?? ZF; SB.forEach(([m, k]) => { const h = cl(sn - 0.15 - k); m.visible = h > 0.02; m.scale.y = Math.max(0.02, h); }); cap0.position.y = sn; top0.position.y = sn - 0.03;
       const ord = [0, 1, 2, 3], feet = ord.map((i) => { const u = cl(step - i); if (u <= 0) return fl; const up = (q.hy ?? 0) - 1.15; return u < 0.45 ? lerp(fl, Math.max(up, fh), sm(u / 0.45)) : lerp(Math.max(up, fh), fh, sm((u - 0.65) / 0.35)); });
-      mounds.forEach((m, i) => { const u = sm(cl((cl(step - i) - 0.3) / 0.35)), h = fh - sn; m.visible = u > 0.01 && h > 0.05; m.position.y = sn; m.scale.set(0.5 + 0.5 * u, Math.max(0.01, h * u), 0.5 + 0.5 * u); });
+      mounds.forEach((m, i) => { const u = sm(cl((cl(step - i) - 0.3) / 0.35)), h = fh - sn; const kk = (0.5 + 0.5 * u) * sm(cl(h / 0.7)); m.visible = u > 0.01 && kk > 0.02; m.position.y = sn; m.scale.set(kk, Math.max(0.01, h * u), kk); });
       home.g.position.y = hy; home.set(hy, feet, q.ski ?? 0, q.crush ?? 0, (q.leg ?? 1) > 0.5);
       const dz = q.dz, on = dz !== undefined && dz < 60; dozer.g.visible = on; push.visible = on && (q.pushOn ?? 0) > 0.5; if (on) { dozer.g.position.set(dz, sn, q.dzz ?? 0); dozer.roll(q.spin ?? dz); push.position.set(dz - 3.6, sn + 0.35, q.dzz ?? 0); }
       rope0.visible = on && (q.rope ?? 0) > 0.05; if (rope0.visible) link(rope0, [dz + 1.8, sn + 1.0, 0], [lerp(dz + 1.8, -4.6, sm(q.rope)), lerp(sn + 1.0, hy + 0.3, sm(q.rope)), 0]);
