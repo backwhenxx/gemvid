@@ -1,0 +1,28 @@
+name: Проверка ударений
+on:
+  workflow_dispatch:
+    inputs:
+      episodes:
+        description: "Эпизоды через пробел (нужен voice.txt; если есть voice.mp3 — проверит и запись)"
+        required: true
+permissions:
+  contents: write
+jobs:
+  stress:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - uses: actions/cache@v4
+        with: {path: "~/.cache/huggingface", key: stress-hf-1}
+      - run: sudo apt-get install -y -q ffmpeg >/dev/null 2>&1 || true
+      - run: pip install -q torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install -q "transformers<4.50" librosa silero-stress ruaccent
+      - run: python3 scripts/stress_ai.py ${{ inputs.episodes }} 2>&1 | grep -v Warning | tee stress_report.txt
+      - run: |
+          git config user.name "gemvid-bot"; git config user.email "actions@github.com"
+          for e in ${{ inputs.episodes }}; do git add -f episodes/$e/stress.json || true; done
+          mkdir -p out; cp stress_report.txt out/stress_report.txt; git add -f out/stress_report.txt
+          git commit -m "Ударения: проверка [skip ci]" && for i in 1 2 3 4; do git pull --rebase -q -X theirs && git push -q && break; sleep 4; done
