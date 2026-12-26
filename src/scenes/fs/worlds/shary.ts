@@ -153,6 +153,8 @@ export function build(scene, sky) {
   for (let i = 0; i < 7; i++) { const c = new THREE.CatmullRomCurve3([[0, 0, 0], [3, 0.5, 0], [6, 0, 0], [9, 0.4, 0]].map((p) => new THREE.Vector3(...p))), m = new THREE.Mesh(new THREE.TubeGeometry(c, 20, 0.09, 5), windM); m.userData = {y: 0.2 + i * 1.15, z: -4 + (i * 3.7) % 8, o: hash3(i, 5, 5), noLine: true}; L1.add(m); wl.push(m); }
   // ценник и монеты
   const priceG = new THREE.Group(); L1.add(priceG); { const cents = [25, 10, 1], rr = [1.42, 1.05, 1.12]; let y = -3; const role = ['zinc', 'zinc', 'cent']; [[-2.2, 8.6, 0], [1.4, 9.6, 1], [4.4, 7.8, 2]].forEach(([x, z, i]) => { cyl(rr[i] * 1.0, rr[i] * 1.0, 0.22, role[i], x, -2.86, z, {parent: priceG, seg: 28}); cyl(rr[i] * 0.8, rr[i] * 0.8, 0.06, role[i], x, -2.72, z, {parent: priceG, seg: 28}); }); }
+  // гранулы пластика — сырьё шаров
+  const gran = inst(L1, new THREE.CylinderGeometry(0.3, 0.3, 0.42, 9), ballM, 190); { const r = rnd(77); for (let i = 0; i < 190; i++) { const a = r() * 6.283, d = Math.pow(r(), 0.7), h = i < 90 ? (1 - d) * 1.1 : 0; put(gran, i, 0.8 + Math.cos(a) * d * 5.6, -2.76 + h, 10 + Math.sin(a) * d * 3.4, 1, r() * 3, r() * 6, r() * 3); } }
   // вёдра по 10 литров
   const pails = []; [[-17.5, -14], [0, -17], [17.5, -14]].forEach(([x, z]) => { const g = new THREE.Group(); g.position.set(x, 0, z); L1.add(g); g.userData.x = x;
     add(new THREE.CylinderGeometry(8.2, 6, 16, 28, 1, true), 'zinc', 0, 5, 0, {parent: g, mat: {smooth: true, side: THREE.DoubleSide, metal: 0.2, rough: 0.5}}); cyl(6, 6, 0.3, 'zinc', 0, -2.8, 0, {parent: g, seg: 28}); add(new THREE.TorusGeometry(8.25, 0.32, 8, 36), 'zinc', 0, 13, 0, {parent: g, rot: [Math.PI / 2, 0, 0]}); add(new THREE.TorusGeometry(7.2, 0.18, 6, 36), 'zinc', 0, 5.2, 0, {parent: g, rot: [Math.PI / 2, 0, 0]});
@@ -202,7 +204,7 @@ export function build(scene, sky) {
       const ev = q.ev ?? 0; pufs.forEach((s) => { const u = ((t * 0.22 + s.userData.o) % 1 + 1) % 1; s.visible = ev > 0.02; s.position.set(s.userData.x + u * 1.6, 0.6 + u * 7.5, s.userData.z); s.scale.set(2.2 + u * 3.2, 2.8 + u * 4, 1); s.material.opacity = 0.5 * ev * Math.sin(Math.PI * u); });
       capG.visible = cap > 0.005; capG.position.x = lerp(74, -9.2, cap);
     } else if (loc === 1) {
-      const op = q.op ?? 0; lidH.rotation.y = -op * 2.0; wi.visible = op > 0.01; hero.position.set(q.hx ?? 0, 0, 0);
+      gran.visible = (q.gran ?? 0) > 0.5; const op = q.op ?? 0; lidH.rotation.y = -op * 2.0; wi.visible = op > 0.01; hero.position.set(q.hx ?? 0, 0, 0);
       const w = q.wind ?? 0, e = q.emp ?? 0; empty.visible = e > 0 && w < 0.995; const ww = sm(w); empty.position.set(7.4 + 26 * ww * ww, 3.4 * Math.abs(Math.sin(ww * 5)) * ww * 1.6, -1.5 - 6 * ww); empty.rotation.z = -ww * 14;
       wl.forEach((m) => { const u = ((t * 0.8 + m.userData.o) % 1 + 1) % 1; m.visible = (q.gust ?? 0) > 0.02; m.position.set(-16 + u * 30, m.userData.y, m.userData.z); }); windM.opacity = 0.7 * (q.gust ?? 0);
       priceG.visible = (q.coin ?? 0) > 0.01; priceG.position.y = lerp(9, 0, sm(q.coin ?? 0));
