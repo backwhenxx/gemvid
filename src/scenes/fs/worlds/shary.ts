@@ -75,9 +75,9 @@ export function build(scene, sky) {
   const L0 = G[0];
   { // разрез берега и дна
     const KK = {add: (g, r, x, y, z, o = {}) => add(g, r, x, y, z, Object.assign({parent: L0}, o))};
-    const B = [bank, (x) => bank(x) - 1.3, (x) => Math.min(bank(x) - 2.6, -11.6 + 0.4 * Math.sin(x * 0.3)), (x) => -15 + 0.5 * Math.sin(x * 0.17), () => -30];
+    const B = [bank, (x) => bank(x) - 1.3, (x) => Math.min(bank(x) - 2.6, lerp(-1.2, -11.6, sm((x + 17) / 13)) + 0.4 * Math.sin(x * 0.3)), (x) => lerp(-6.6, -15, sm((x + 18) / 14)) + 0.5 * Math.sin(x * 0.17), () => -30];
     cutFace(KK, ['soil', 'clay', 'sand', 'rock'], (k, x) => B[k](x), -60, 80, [], 0);
-    const r = rnd(5); for (let i = 0; i < 46; i++) { const x = -20 + r() * 44, y = -11 - r() * 9; add(blob(0.25 + r() * 0.4, i, 0.2, 1.4, 1.2, 0.8, 0.4, 0), i % 2 ? 'pebble' : 'stone', x, y, 0.05, {parent: L0, cast: false}); }
+    const r = rnd(5); for (let i = 0; i < 100; i++) { const x = i < 60 ? -20 + r() * 44 : -26 + r() * 14, y = i < 60 ? -11.5 - r() * 9 : 1.6 - r() * 9 - Math.max(0, x + 16) * 1.3; add(blob(0.25 + r() * 0.4, i, 0.2, 1.4, 1.2, 0.8, 0.4, 0), i % 2 ? 'pebble' : 'stone', x, y, 0.05, {parent: L0, cast: false}); }
     grid(L0, -60, 150, 0, -110, 3, (x, z) => (x < BX1 + 2 && x > BX0 - 1.5 ? bank(x) - 0.25 : bedH(x, z)) - 0.02, (x, y, z) => (y > 2.6 ? tc.set('#c9b27c').lerp(C3('#93a45c'), vnoise(x * 0.2 + 40, 1, z * 0.2 + 60)) : tc.set('#b89f78').lerp(C3('#96805f'), vnoise(x * 0.25 + 50, 2, z * 0.25 + 70))));
   }
   // бетонная облицовка берега: плита со швами, парапет, дорога
@@ -127,7 +127,7 @@ export function build(scene, sky) {
   // крышка
   const capG = new THREE.Group(); L0.add(capG); { for (let i = 0; i < 11; i++) box(9.6, 0.5, 98, i % 2 ? 'capM' : 'slab', 5 + i * 9.8, 0.55, -50, {parent: capG, r: 0.1}); for (let i = 0; i < 11; i++) for (let j = 0; j < 9; j++) box(8.4, 0.22, 0.5, 'capL', 5 + i * 9.8, 0.88, -5 - j * 11, {parent: capG, r: 0.06, cast: false}); }
   // трещины/лужа на дне при сливе
-  const pud = add(new THREE.CircleGeometry(7, 18).rotateX(-Math.PI / 2), 'wet', 11, BED + 0.52, -26, {parent: L0, cast: false}); pud.scale.set(1.5, 1, 0.9);
+  const pud = add(new THREE.CircleGeometry(7, 18).rotateX(-Math.PI / 2), 'wet', 11, BED + 0.52, -26, {parent: L0, cast: false}); pud.scale.set(1.5, 1, 0.9); { const p = pud.geometry.attributes.position; for (let i = 1; i < p.count; i++) { const k = 0.6 + 0.7 * vnoise(p.getX(i) * 0.35 + 9, 1, p.getZ(i) * 0.35 + 9); p.setX(i, p.getX(i) * k); p.setZ(i, p.getZ(i) * k); } }
 
   // ═════ 1 — шар крупно
   const L1 = G[1];
@@ -135,7 +135,7 @@ export function build(scene, sky) {
   { const n = 1500, im = inst(L1, ballG, ballM, n); let k = 0; for (let j = 0; j < 25; j++) for (let i = 0; i < 60; i++) put(im, k++, (i - 30) * 6.1 + (j % 2) * 3.05, -7.4 + 0.5 * hash3(i, j, 1), -37 - j * 5.3, 3); const d = new THREE.Mesh(new THREE.PlaneGeometry(500, 150).rotateX(-Math.PI / 2), deckM); d.position.set(0, -8, -108); L1.add(d); }
   hillsAt(L1, -178, '#b9a670', '#8f9c5e', 46, 30, -8);
   { const r = rnd(8), im = inst(L1, new THREE.BoxGeometry(1, 1, 1).translate(0, 0.5, 0), towerM, 30, false); for (let i = 0; i < 30; i++) { const x = -60 + i * 4.4 + r() * 2, k = Math.exp(-((x - 14) ** 2) / 420); put(im, i, x * 0.8 + 4, -4, -168 - r() * 6, [2.6 + r() * 1.4, 7 + 14 * k * (0.35 + r() * 0.75), 3]); } im.receiveShadow = false; }
-  [[-6.4, 10.5], [9.6, 13], [1.8, 15.5], [-15, 24], [16, 30], [-5, 34], [7, 42], [-20, 45], [24, 47]].forEach(([x, z]) => add(new THREE.SphereGeometry(3, 28, 20), 'ballB', x, 0, z, {parent: L1, material: ballM}));
+  [[-9.6, 8.5], [10.8, 9.5], [-16, 24], [17, 29], [-11, 42], [12, 47], [-24, 46], [27, 45]].forEach(([x, z]) => add(new THREE.SphereGeometry(3, 28, 20), 'ballB', x, 0, z, {parent: L1, material: ballM}));
   const RB = 3, hero = new THREE.Group(); L1.add(hero);
   const shM = (side) => new THREE.MeshStandardMaterial({color: side === THREE.BackSide ? '#565c69' : '#262a32', roughness: 0.4, side});
   const half = (parent, front) => { // полушарие ±z
@@ -152,7 +152,7 @@ export function build(scene, sky) {
   const windM = new THREE.MeshBasicMaterial({color: '#ffffff', transparent: true, opacity: 0.75, depthWrite: false}), wl = [];
   for (let i = 0; i < 7; i++) { const c = new THREE.CatmullRomCurve3([[0, 0, 0], [3, 0.5, 0], [6, 0, 0], [9, 0.4, 0]].map((p) => new THREE.Vector3(...p))), m = new THREE.Mesh(new THREE.TubeGeometry(c, 20, 0.09, 5), windM); m.userData = {y: 0.2 + i * 1.15, z: -4 + (i * 3.7) % 8, o: hash3(i, 5, 5), noLine: true}; L1.add(m); wl.push(m); }
   // ценник и монеты
-  const priceG = new THREE.Group(); L1.add(priceG); { const cents = [25, 10, 1], rr = [1.42, 1.05, 1.12]; let y = -3; const role = ['zinc', 'zinc', 'cent']; [[5.6, 1.6, 0], [7.9, 3.4, 1], [4.0, 4.6, 2]].forEach(([x, z, i]) => { cyl(rr[i] * 1.0, rr[i] * 1.0, 0.22, role[i], x, -2.86, z, {parent: priceG, seg: 28}); cyl(rr[i] * 0.8, rr[i] * 0.8, 0.06, role[i], x, -2.72, z, {parent: priceG, seg: 28}); }); }
+  const priceG = new THREE.Group(); L1.add(priceG); { const cents = [25, 10, 1], rr = [1.42, 1.05, 1.12]; let y = -3; const role = ['zinc', 'zinc', 'cent']; [[-2.2, 8.6, 0], [1.4, 9.6, 1], [4.4, 7.8, 2]].forEach(([x, z, i]) => { cyl(rr[i] * 1.0, rr[i] * 1.0, 0.22, role[i], x, -2.86, z, {parent: priceG, seg: 28}); cyl(rr[i] * 0.8, rr[i] * 0.8, 0.06, role[i], x, -2.72, z, {parent: priceG, seg: 28}); }); }
   // вёдра по 10 литров
   const pails = []; [[-17.5, -14], [0, -17], [17.5, -14]].forEach(([x, z]) => { const g = new THREE.Group(); g.position.set(x, 0, z); L1.add(g); g.userData.x = x;
     add(new THREE.CylinderGeometry(8.2, 6, 16, 28, 1, true), 'zinc', 0, 5, 0, {parent: g, mat: {smooth: true, side: THREE.DoubleSide, metal: 0.2, rough: 0.5}}); cyl(6, 6, 0.3, 'zinc', 0, -2.8, 0, {parent: g, seg: 28}); add(new THREE.TorusGeometry(8.25, 0.32, 8, 36), 'zinc', 0, 13, 0, {parent: g, rot: [Math.PI / 2, 0, 0]}); add(new THREE.TorusGeometry(7.2, 0.18, 6, 36), 'zinc', 0, 5.2, 0, {parent: g, rot: [Math.PI / 2, 0, 0]});
@@ -193,7 +193,7 @@ export function build(scene, sky) {
       if (fall.visible) { for (let i = 0; i < NP; i++) { const [a, b, c, d] = fs_[i], u = ((t * 0.55 + a) % 1 + 1) % 1; const on = b < po; let x, y;
         if (u < 0.3) { const k = u / 0.3; x = lerp(-13.9, -12.3, k); y = lerp(6.3, bank(-12.3) + 0.55, k * k); } else { const k = (u - 0.3) / 0.7, e = Math.pow(k, 0.85); x = lerp(-12.3, SHX + 0.7, e); y = Math.max(lvl + 0.15, bank(x) + 0.55) + 0.75 * Math.abs(Math.sin(k * 9 + d * 6)) * (1 - k) * d; }
         const sp = lerp(0.9, 5.2, sm(u)); put(fall, i, x, y + (c * 0.5) * (1 - u), Math.min(-0.5, -4.6 + (c - 0.5) * 2 * sp), on ? R : 1e-5, u * 14 + d * 6, 0, d * 6); } fall.instanceMatrix.needsUpdate = true; }
-      const br = q.br ?? 0, cx = q.cl ?? 0, bad = q.bad ?? 0; dots.visible = br > 0.01; clo.visible = cx > 0.01;
+      const br = q.br ?? 0, cx = q.cl ?? 0, bad = q.bad ?? 0; dots.visible = br > 0.01; clo.visible = cx > 0.01 && br > 0.01;
       if (dots.visible) { for (let i = 0; i < ND; i++) { const [x, y, f] = DP[i], X = x + 0.25 * Math.sin(t * 0.7 + f), Y = y + 0.2 * Math.sin(t * 0.9 + f * 2), a = sm((br * 1.6 - (i * 0.37 % 1) * 0.6)), b = sm(bad * 1.8 - (i * 0.61 % 1) * 0.8);
         put(dots, i, X, Y, 0.35, 0.2 * a * (1 + 0.5 * b) + 1e-5); dots.setColorAt(i, tc.copy(cB).lerp(cBad, b));
         const h = sm(cx * 1.7 - (i * 0.83 % 1) * 0.7), ox = 0.75 * Math.cos(f * 3), oy = 0.6 * Math.sin(f * 3); put(clo, i, X + ox * (1 - b), lerp(1.6, Y + oy * (1 - b), h), 0.38, (h > 0.01 ? 0.2 : 0) * (1 - b * 0.98) + 1e-5); clo.setColorAt(i, cCl); }
