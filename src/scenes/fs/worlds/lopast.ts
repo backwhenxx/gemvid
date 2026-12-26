@@ -109,7 +109,7 @@ export function build(scene, sky) {
     const rot = grp(g); rot.position.set(0, HY, 1.45);
     add(new THREE.SphereGeometry(0.52, 16, 12), 'nac', 0, 0, 0, {parent: rot, mat: {smooth: true}}).scale.set(1, 1, 1.25);
     const bl = []; for (let i = 0; i < 3; i++) { const arm = grp(rot); arm.rotation.z = i * Math.PI * 2 / 3;
-      const m = new THREE.Mesh(bladeGeo(), new THREE.MeshStandardMaterial({color: '#ffffff', vertexColors: true, roughness: 0.9})); m.castShadow = true; m.receiveShadow = true; arm.add(m); paint(m, 0, 0, 0); bl.push(m); }
+      const m = new THREE.Mesh(bladeGeo(), new THREE.MeshStandardMaterial({color: '#ffffff', vertexColors: true, roughness: 0.9, transparent: true})); m.castShadow = true; m.receiveShadow = true; arm.add(m); paint(m, 0, 0, 0); bl.push(m); }
     const u = {uS: {value: 0}, uB: {value: 0}, uG: {value: 0}, uR: {value: 0}, uA: {value: 0}};
     const disc = new THREE.Mesh(new THREE.CircleGeometry(LB, 72), new THREE.ShaderMaterial({uniforms: u, transparent: true, depthWrite: false, side: THREE.DoubleSide,
       vertexShader: 'varying vec2 vP; void main(){ vP = position.xy; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }', fragmentShader: DISC_FS}));
@@ -201,7 +201,7 @@ export function build(scene, sky) {
       const hero = o.kind === 'hero', a = base * (man && o.ph ? 0 : 1) + (man && o.ph ? W * t : 0) + o.ph; o.rot.rotation.z = -a;
       const s = hero ? S : 0;
       o.bl.forEach((m, i) => { const dark = i === 0 && (pb > 0 || red > 0); paint(m, hero ? Math.max(i === 0 ? pb : 0, allb) : 0, hero && i === 0 ? red : 0, hero && i === 0 ? heat : 0);
-        const op = dark && !allb ? 1 : 1 - 0.95 * s; m.material.transparent = op < 0.99; m.material.opacity = op; m.material.depthWrite = op > 0.6; m.userData.noLine = op < 0.6; m.castShadow = op > 0.5; });
+        const op = dark && !allb ? 1 : 1 - 0.95 * s; m.material.opacity = op; m.material.depthWrite = op > 0.6; m.userData.noLine = op < 0.6; m.castShadow = op > 0.5; });
       o.disc.visible = s > 0.01; o.u.uS.value = s; o.u.uB.value = hero && !allb && (pb > 0.5 || red > 0.5) ? 1 : 0; o.u.uG.value = allb; o.u.uR.value = red; o.u.uA.value = Math.PI / 2 - a;
     }
     const ar = q.arc ?? 0; arcM.visible = dot.visible = ar > 0 && man; if (arcM.visible) { const n = Math.min(AN, Math.max(0, Math.floor(q.ang / 360 * AN))); arcM.geometry.setDrawRange(0, n * 6); const a = Math.PI / 2 - q.ang * Math.PI / 180; dot.position.set(Math.cos(a) * (LB + 0.27), HY + Math.sin(a) * (LB + 0.27), RZ + 0.15); }
