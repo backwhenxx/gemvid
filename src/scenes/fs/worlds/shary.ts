@@ -27,22 +27,22 @@ export const T = {
   ball: [0, 3.2, 3], inW: [0.6, 1.9, 0.4], empty: [7.5, 3, 0], bucket: [0, 12, -12], tag1: [-7, 26, 5.2], tag2: [7, 14, 5.2], mk: [0, 29, 5.4], gl: [-4, 4, 0],
 };
 export const CAMS = {
-  h0: {pos: [2.5, 5.2, 25], look: [-5.2, 0.2, -5], fov: 46}, h1: {pos: [6, 6.5, 30], look: [-2.5, 0.3, -8], fov: 46},
+  h0: {pos: [-3.5, 7.6, 24], look: [-10.6, 1.6, -5], fov: 48}, h1: {pos: [3, 9, 33], look: [-5.4, 0.6, -8], fov: 48},
   h2: {pos: [5, 13, 38], look: [0, 1, -18], fov: 50},
   u0: {pos: [2.5, 0.6, 21], look: [1.2, -3.4, 0], fov: 44}, u1: {pos: [2, -0.2, 19], look: [1.2, -3.8, 0], fov: 44},
-  dr: {pos: [10, 13, 38], look: [5, -4.5, -18], fov: 50},
+  dr: {pos: [12, 12, 38], look: [5, -6, -18], fov: 50},
   cp0: {pos: [2, 24, 44], look: [10, -4, -22], fov: 52}, cp1: {pos: [0, 20, 40], look: [9, -4, -22], fov: 52},
   f0: {pos: [4, 4.5, 24], look: [-1, -1, -8], fov: 48}, f1: {pos: [6, 17, 42], look: [5, -2, -22], fov: 50}, u2: {pos: [3, 1.6, 24], look: [1.6, -2.6, -1], fov: 46},
   u3: {pos: [4, 4.6, 29], look: [2.6, -0.6, -8], fov: 46},
-  b0: {pos: [3, 8, 33], look: [1.3, 2.0, 0], fov: 38}, b1: {pos: [2, 9, 30], look: [1.3, 2.2, 0], fov: 38},
-  k0: {pos: [2, 9, 36], look: [0.5, 2.4, 0], fov: 38}, k1: {pos: [8, 26, 96], look: [0, 6.0, -8], fov: 44},
-  g0: {pos: [2, 9.5, 30], look: [0, 2.2, 0], fov: 40}, g1: {pos: [0.6, 8.6, 27], look: [0, 2.6, 0], fov: 40},
-  q0: {pos: [6, 13, 60], look: [-1, 11, 0], fov: 48}, q1: {pos: [0, 15, 66], look: [0, 12.5, 0], fov: 48}, q2: {pos: [-8, 19, 88], look: [0, 19, 0], fov: 48},
+  b0: {pos: [3, 10, 35], look: [1.3, -1.6, 0], fov: 38}, b1: {pos: [2, 10.5, 32], look: [0.9, -1.4, 0], fov: 38},
+  k0: {pos: [2, 11, 38], look: [0.5, -1.6, 0], fov: 38}, k1: {pos: [6, 38, 100], look: [0, -1, -4], fov: 44},
+  g0: {pos: [2, 11, 37], look: [0, -1.2, 0], fov: 40}, g1: {pos: [0.6, 10, 33], look: [0, -0.8, 0], fov: 40},
+  q0: {pos: [34, 22, 58], look: [-2, 11, 0], fov: 48}, q1: {pos: [32, 25, 68], look: [0, 12, 0], fov: 48}, q2: {pos: [40, 32, 96], look: [0, 19, 0], fov: 48},
   cover: {pos: [4, 12, 34], look: [-1, -1.5, -14], fov: 50},
 };
 
 export function build(scene, sky) {
-  const K = makeKit(scene, {ballB: '#23262d', slab: '#cfc8ba', dry: '#c9b27c', dry2: '#a9a566', chap: '#7f9658', hillA: '#c2ac7c', hillB: '#a99f8a', cat: '#e8a92e', catD: '#b97f1c', capM: '#b9bfb4', capL: '#8f978d',
+  const K = makeKit(scene, {ballB: '#23262d', clay: '#c39269', soil: '#7d6450', slab: '#cfc8ba', dry: '#c9b27c', dry2: '#a9a566', chap: '#7f9658', hillA: '#c2ac7c', hillB: '#a99f8a', cat: '#e8a92e', catD: '#b97f1c', capM: '#b9bfb4', capL: '#8f978d',
     palmT: '#9a7a5a', palmL: '#5f9a56', zinc: '#a9b4bd', price: '#f6ecd2', cent: '#c9824a', wet: '#4f9fd6', cityA: '#c6cbd6', cityB: '#aab4c6', sunC: '#fff0b0', shellIn: '#4a4f5a', plant: '#8fa85e'});
   const {add, box, cyl, cloud, M, blob} = K;
   const sun = scene.children.find((o) => o.isDirectionalLight && o.castShadow);
@@ -87,8 +87,8 @@ export function build(scene, sky) {
     for (let i = 0; i < 12; i++) box(0.18, 0.04, 2.6, 'white', -18.6, TOPY + 0.42, -4 - i * 8, {parent: L0, r: 0.01, cast: false});
     for (let i = 0; i < 9; i++) palm(L0, -25 - (i % 2) * 3, TOPY, -6 - i * 9.5, 7 + (i * 1.7) % 3, i); }
   // дальний берег, холмы, город в дымке
-  hillsAt(L0, -108, '#b9a670', '#8f9c5e', 26, 30, 4); { const h2 = hillsAt(L0, -210, '#b7ad9a', '#a3a593', 62, 70, 2); h2.receiveShadow = false; }
-  { const r = rnd(8), bg = new THREE.BoxGeometry(1, 1, 1).translate(0, 0.5, 0), im = inst(L0, bg, towerM, 46, false); for (let i = 0; i < 46; i++) { const u = i / 46, x = -34 + u * 74 + r() * 3, k = Math.exp(-((x - 6) ** 2) / 260); put(im, i, x, 3, -101 - r() * 6, [2.4 + r() * 2, 4 + 26 * k * (0.5 + r() * 0.6) + r() * 3, 2.6]); } im.receiveShadow = false; }
+  hillsAt(L0, -104, '#b9a670', '#8f9c5e', 13, 30, 4); { const h2 = hillsAt(L0, -210, '#b7ad9a', '#a3a593', 62, 70, 2); h2.receiveShadow = false; }
+  { const r = rnd(8), bg = new THREE.BoxGeometry(1, 1, 1).translate(0, 0.5, 0), im = inst(L0, bg, towerM, 46, false); for (let i = 0; i < 46; i++) { const u = i / 46, x = -34 + u * 74 + r() * 3, k = Math.exp(-((x - 6) ** 2) / 260); put(im, i, x * 0.8 + 6, 9, -132 - r() * 8, [1.7 + r() * 1.2, 5 + 13 * k * (0.35 + r() * 0.75) + r() * 2, 2.2]); } im.receiveShadow = false; }
   { const r = rnd(3), im = inst(L0, blob(1, 4, 0.2, 1.4, 1.2, 0.8, 1.1, 0), M('chap'), 130); for (let i = 0; i < 130; i++) { const far = i < 90; const x = far ? -40 + r() * 120 : -30 - r() * 22, z = far ? -99 - r() * 8 : -2 - r() * 80; put(im, i, x, (far ? 4.4 : TOPY) + 0.3, z, 0.7 + r() * 1.3, 0, r() * 6); } }
   // самосвал: кузов поднят, внутри шары
   const truck = new THREE.Group(); truck.position.set(-16.6, TOPY + 0.28, -4.6); L0.add(truck);
@@ -120,7 +120,7 @@ export function build(scene, sky) {
   const cB = C3('#eaf7ff'), cCl = C3('#b8e04a'), cBad = C3('#ff4a35');
   // лучи солнца в воде
   const rayM = new THREE.MeshBasicMaterial({color: '#fff2b8', transparent: true, opacity: 0.3, depthWrite: false, side: THREE.DoubleSide}), rays = [];
-  for (let i = 0; i < 6; i++) { const w = 0.7 + 0.5 * (i % 3), x = -4.5 + i * 2.7, s = new THREE.Shape(); s.moveTo(x, 0); s.lineTo(x + w, 0); s.lineTo(x + w * 1.9 + 3.4, -8.6); s.lineTo(x + 3.0, -8.6); s.closePath(); const m = new THREE.Mesh(new THREE.ShapeGeometry(s), rayM); m.position.z = 0.06; m.renderOrder = 4; m.userData.noLine = true; L0.add(m); rays.push(m); }
+  for (let i = 0; i < 6; i++) { const w = 0.7 + 0.5 * (i % 3), x = -4.5 + i * 2.7, s = new THREE.Shape(); s.moveTo(x, 0); s.lineTo(x + w, 0); s.lineTo(x + w * 1.9 + 3.6, -9.2); s.lineTo(x + 3.2, -9.2); s.closePath(); const m = new THREE.Mesh(new THREE.ShapeGeometry(s), rayM); m.position.z = 0.06; m.renderOrder = 4; m.userData.noLine = true; L0.add(m); rays.push(m); }
   // пар
   const pufT = (() => { const cv = document.createElement('canvas'); cv.width = cv.height = 64; const g = cv.getContext('2d'), gr = g.createRadialGradient(32, 32, 2, 32, 32, 31); gr.addColorStop(0, 'rgba(255,255,255,0.9)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(cv); })();
   const pufs = []; for (let i = 0; i < 26; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({map: pufT, transparent: true, depthWrite: false, opacity: 0})); s.userData = {x: -2 + hash3(i, 1, 1) * 18, z: -2 - hash3(i, 2, 1) * 22, o: hash3(i, 3, 1), noLine: true}; s.renderOrder = 8; L0.add(s); pufs.push(s); }
@@ -131,10 +131,11 @@ export function build(scene, sky) {
 
   // ═════ 1 — шар крупно
   const L1 = G[1];
-  box(300, 3, 46, 'slab', 0, -4.5, -10, {parent: L1, r: 0.2}); for (let i = -4; i < 5; i++) box(0.25, 0.05, 46, 'concreteCut', i * 26 + 13, -2.99, -10, {parent: L1, r: 0.01, cast: false});
+  box(300, 3, 120, 'slab', 0, -4.5, 27, {parent: L1, r: 0.2}); for (let i = -4; i < 5; i++) box(0.25, 0.05, 120, 'concreteCut', i * 26 + 13, -2.99, 27, {parent: L1, r: 0.01, cast: false});
   { const n = 1500, im = inst(L1, ballG, ballM, n); let k = 0; for (let j = 0; j < 25; j++) for (let i = 0; i < 60; i++) put(im, k++, (i - 30) * 6.1 + (j % 2) * 3.05, -7.4 + 0.5 * hash3(i, j, 1), -37 - j * 5.3, 3); const d = new THREE.Mesh(new THREE.PlaneGeometry(500, 150).rotateX(-Math.PI / 2), deckM); d.position.set(0, -8, -108); L1.add(d); }
-  hillsAt(L1, -168, '#b9a670', '#8f9c5e', 46, 30, -8);
-  { const r = rnd(8), im = inst(L1, new THREE.BoxGeometry(1, 1, 1).translate(0, 0.5, 0), towerM, 30, false); for (let i = 0; i < 30; i++) { const x = -60 + i * 4.4 + r() * 2, k = Math.exp(-((x - 14) ** 2) / 420); put(im, i, x, -6, -166 - r() * 5, [4 + r() * 2, 9 + 30 * k * (0.5 + r() * 0.6), 4]); } im.receiveShadow = false; }
+  hillsAt(L1, -178, '#b9a670', '#8f9c5e', 46, 30, -8);
+  { const r = rnd(8), im = inst(L1, new THREE.BoxGeometry(1, 1, 1).translate(0, 0.5, 0), towerM, 30, false); for (let i = 0; i < 30; i++) { const x = -60 + i * 4.4 + r() * 2, k = Math.exp(-((x - 14) ** 2) / 420); put(im, i, x * 0.8 + 4, -4, -168 - r() * 6, [2.6 + r() * 1.4, 7 + 14 * k * (0.35 + r() * 0.75), 3]); } im.receiveShadow = false; }
+  [[-6.4, 10.5], [9.6, 13], [1.8, 15.5], [-15, 24], [16, 30], [-5, 34], [7, 42], [-20, 45], [24, 47]].forEach(([x, z]) => add(new THREE.SphereGeometry(3, 28, 20), 'ballB', x, 0, z, {parent: L1, material: ballM}));
   const RB = 3, hero = new THREE.Group(); L1.add(hero);
   const shM = (side) => new THREE.MeshStandardMaterial({color: side === THREE.BackSide ? '#565c69' : '#262a32', roughness: 0.4, side});
   const half = (parent, front) => { // полушарие ±z
@@ -157,7 +158,7 @@ export function build(scene, sky) {
     add(new THREE.CylinderGeometry(8.2, 6, 16, 28, 1, true), 'zinc', 0, 5, 0, {parent: g, mat: {smooth: true, side: THREE.DoubleSide, metal: 0.2, rough: 0.5}}); cyl(6, 6, 0.3, 'zinc', 0, -2.8, 0, {parent: g, seg: 28}); add(new THREE.TorusGeometry(8.25, 0.32, 8, 36), 'zinc', 0, 13, 0, {parent: g, rot: [Math.PI / 2, 0, 0]}); add(new THREE.TorusGeometry(7.2, 0.18, 6, 36), 'zinc', 0, 5.2, 0, {parent: g, rot: [Math.PI / 2, 0, 0]});
     add(new THREE.CircleGeometry(7.95, 32).rotateX(-Math.PI / 2), 'wet', 0, 12, 0, {parent: g, material: new THREE.MeshBasicMaterial({color: '#6cc0ea'})}); add(new THREE.TorusGeometry(8.2, 0.2, 6, 30, Math.PI), 'dark', 0, 13, 0, {parent: g, rot: [-1.15, 0, 0]}); pails.push(g); });
   // стакан
-  const glassG = new THREE.Group(); glassG.position.set(-4.2, -3, 0.5); L1.add(glassG);
+  const glassG = new THREE.Group(); glassG.position.set(-3.2, -3, 0.5); L1.add(glassG);
   { const gm = new THREE.MeshBasicMaterial({color: '#e9f6fb', transparent: true, opacity: 0.22, depthWrite: false, side: THREE.DoubleSide}); const g1 = add(new THREE.CylinderGeometry(2.5, 2.0, 8, 32, 1, true), 'white', 0, 4, 0, {parent: glassG, material: gm, cast: false, ro: 6}); g1.userData.noLine = true;
     add(new THREE.CylinderGeometry(2.3, 1.88, 5.6, 32), 'wet', 0, 3.15, 0, {parent: glassG, material: new THREE.MeshBasicMaterial({color: '#7cc7ec', transparent: true, opacity: 0.72, depthWrite: false}), ro: 5, cast: false}); const tp = add(new THREE.CircleGeometry(2.3, 32).rotateX(-Math.PI / 2), 'wet', 0, 5.97, 0, {parent: glassG, material: new THREE.MeshBasicMaterial({color: '#c4e9f8'}), cast: false});
     add(new THREE.TorusGeometry(2.5, 0.09, 6, 40), 'white', 0, 8, 0, {parent: glassG, rot: [Math.PI / 2, 0, 0], cast: false}); cyl(2.0, 2.0, 0.35, 'ice', 0, 0.18, 0, {parent: glassG, seg: 32}); }
