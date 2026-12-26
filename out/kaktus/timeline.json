@@ -1,0 +1,2911 @@
+{
+ "fps": 30,
+ "durationInFrames": 2008,
+ "base": "ep/kaktus",
+ "voice": "voice.mp3",
+ "words": [
+  {
+   "text": "Оно",
+   "start": 0,
+   "end": 0.36
+  },
+  {
+   "text": "выпивает",
+   "start": 0.36,
+   "end": 0.88
+  },
+  {
+   "text": "семьсот",
+   "start": 0.88,
+   "end": 1.44
+  },
+  {
+   "text": "пятьдесят",
+   "start": 1.44,
+   "end": 2
+  },
+  {
+   "text": "литров",
+   "start": 2,
+   "end": 2.34
+  },
+  {
+   "text": "за",
+   "start": 2.34,
+   "end": 2.56
+  },
+  {
+   "text": "один",
+   "start": 2.56,
+   "end": 2.78
+  },
+  {
+   "text": "ливень.",
+   "start": 2.78,
+   "end": 3.3
+  },
+  {
+   "text": "Собери",
+   "start": 3.42,
+   "end": 3.78
+  },
+  {
+   "text": "такое",
+   "start": 3.78,
+   "end": 4.04
+  },
+  {
+   "text": "сам.",
+   "start": 4.04,
+   "end": 4.44
+  },
+  {
+   "text": "Сажаешь",
+   "start": 4.74,
+   "end": 5.12
+  },
+  {
+   "text": "в",
+   "start": 5.12,
+   "end": 5.26
+  },
+  {
+   "text": "пустыне",
+   "start": 5.26,
+   "end": 5.7
+  },
+  {
+   "text": "дерево.",
+   "start": 5.7,
+   "end": 6.22
+  },
+  {
+   "text": "Оно",
+   "start": 6.38,
+   "end": 6.6
+  },
+  {
+   "text": "сохнет:",
+   "start": 6.6,
+   "end": 7.16
+  },
+  {
+   "text": "вода",
+   "start": 7.4,
+   "end": 7.76
+  },
+  {
+   "text": "улетает",
+   "start": 7.76,
+   "end": 8.2
+  },
+  {
+   "text": "через",
+   "start": 8.2,
+   "end": 8.54
+  },
+  {
+   "text": "листья.",
+   "start": 8.54,
+   "end": 9.04
+  },
+  {
+   "text": "Поэтому",
+   "start": 9.22,
+   "end": 9.58
+  },
+  {
+   "text": "листья",
+   "start": 9.58,
+   "end": 10.22
+  },
+  {
+   "text": "—",
+   "start": 10.22,
+   "end": 10.22
+  },
+  {
+   "text": "долой!",
+   "start": 10.22,
+   "end": 10.7
+  },
+  {
+   "text": "Но",
+   "start": 11,
+   "end": 11.24
+  },
+  {
+   "text": "листья",
+   "start": 11.24,
+   "end": 11.9
+  },
+  {
+   "text": "—",
+   "start": 11.9,
+   "end": 12.08
+  },
+  {
+   "text": "это",
+   "start": 12.08,
+   "end": 12.26
+  },
+  {
+   "text": "кухня.",
+   "start": 12.26,
+   "end": 12.72
+  },
+  {
+   "text": "Без",
+   "start": 12.98,
+   "end": 13.28
+  },
+  {
+   "text": "них",
+   "start": 13.28,
+   "end": 13.56
+  },
+  {
+   "text": "дерево",
+   "start": 13.56,
+   "end": 13.98
+  },
+  {
+   "text": "голодает.",
+   "start": 13.98,
+   "end": 14.62
+  },
+  {
+   "text": "Поэтому",
+   "start": 14.84,
+   "end": 15.24
+  },
+  {
+   "text": "красишь",
+   "start": 15.24,
+   "end": 15.72
+  },
+  {
+   "text": "ствол",
+   "start": 15.72,
+   "end": 16
+  },
+  {
+   "text": "в",
+   "start": 16,
+   "end": 16.2
+  },
+  {
+   "text": "зелёный:",
+   "start": 16.2,
+   "end": 16.7
+  },
+  {
+   "text": "теперь",
+   "start": 16.84,
+   "end": 17.26
+  },
+  {
+   "text": "солнце",
+   "start": 17.26,
+   "end": 17.7
+  },
+  {
+   "text": "ловит",
+   "start": 17.7,
+   "end": 18.04
+  },
+  {
+   "text": "он.",
+   "start": 18.04,
+   "end": 18.2
+  },
+  {
+   "text": "Но",
+   "start": 18.44,
+   "end": 18.64
+  },
+  {
+   "text": "дождя",
+   "start": 18.64,
+   "end": 19.06
+  },
+  {
+   "text": "нет",
+   "start": 19.06,
+   "end": 19.26
+  },
+  {
+   "text": "месяцами,",
+   "start": 19.26,
+   "end": 20.04
+  },
+  {
+   "text": "а",
+   "start": 20.22,
+   "end": 20.44
+  },
+  {
+   "text": "лужи",
+   "start": 20.44,
+   "end": 20.74
+  },
+  {
+   "text": "быстро",
+   "start": 20.74,
+   "end": 21.12
+  },
+  {
+   "text": "высыхают.",
+   "start": 21.12,
+   "end": 21.78
+  },
+  {
+   "text": "Поэтому",
+   "start": 21.94,
+   "end": 22.42
+  },
+  {
+   "text": "корни",
+   "start": 22.42,
+   "end": 22.92
+  },
+  {
+   "text": "—",
+   "start": 22.92,
+   "end": 22.92
+  },
+  {
+   "text": "не",
+   "start": 22.92,
+   "end": 23.2
+  },
+  {
+   "text": "вглубь,",
+   "start": 23.2,
+   "end": 23.74
+  },
+  {
+   "text": "а",
+   "start": 23.76,
+   "end": 23.9
+  },
+  {
+   "text": "вширь,",
+   "start": 23.9,
+   "end": 24.46
+  },
+  {
+   "text": "на",
+   "start": 24.52,
+   "end": 24.64
+  },
+  {
+   "text": "глубине",
+   "start": 24.64,
+   "end": 25.02
+  },
+  {
+   "text": "ладони.",
+   "start": 25.02,
+   "end": 25.48
+  },
+  {
+   "text": "Ливень!",
+   "start": 25.82,
+   "end": 26.46
+  },
+  {
+   "text": "Ствол",
+   "start": 26.46,
+   "end": 26.88
+  },
+  {
+   "text": "напился",
+   "start": 26.88,
+   "end": 27.4
+  },
+  {
+   "text": "—",
+   "start": 27.4,
+   "end": 27.4
+  },
+  {
+   "text": "и",
+   "start": 27.4,
+   "end": 27.82
+  },
+  {
+   "text": "лопнул.",
+   "start": 27.82,
+   "end": 28.3
+  },
+  {
+   "text": "Поэтому",
+   "start": 28.3,
+   "end": 28.96
+  },
+  {
+   "text": "—",
+   "start": 28.96,
+   "end": 28.96
+  },
+  {
+   "text": "складки,",
+   "start": 28.96,
+   "end": 29.8
+  },
+  {
+   "text": "как",
+   "start": 29.82,
+   "end": 29.96
+  },
+  {
+   "text": "у",
+   "start": 29.96,
+   "end": 30.1
+  },
+  {
+   "text": "гармошки:",
+   "start": 30.1,
+   "end": 30.72
+  },
+  {
+   "text": "пьёт",
+   "start": 30.86,
+   "end": 31.3
+  },
+  {
+   "text": "—",
+   "start": 31.3,
+   "end": 31.44
+  },
+  {
+   "text": "раздувается,",
+   "start": 31.44,
+   "end": 32.18
+  },
+  {
+   "text": "жажда",
+   "start": 32.42,
+   "end": 32.94
+  },
+  {
+   "text": "—",
+   "start": 32.94,
+   "end": 32.94
+  },
+  {
+   "text": "сжимается.",
+   "start": 32.94,
+   "end": 33.74
+  },
+  {
+   "text": "Но",
+   "start": 34.1,
+   "end": 34.24
+  },
+  {
+   "text": "теперь",
+   "start": 34.24,
+   "end": 34.6
+  },
+  {
+   "text": "в",
+   "start": 34.6,
+   "end": 34.74
+  },
+  {
+   "text": "нём",
+   "start": 34.74,
+   "end": 34.92
+  },
+  {
+   "text": "тонны",
+   "start": 34.92,
+   "end": 35.44
+  },
+  {
+   "text": "воды.",
+   "start": 35.44,
+   "end": 35.78
+  },
+  {
+   "text": "Он",
+   "start": 35.98,
+   "end": 36.24
+  },
+  {
+   "text": "гнётся,",
+   "start": 36.24,
+   "end": 36.7
+  },
+  {
+   "text": "как",
+   "start": 36.78,
+   "end": 36.96
+  },
+  {
+   "text": "варёная",
+   "start": 36.96,
+   "end": 37.4
+  },
+  {
+   "text": "макаронина.",
+   "start": 37.4,
+   "end": 38.1
+  },
+  {
+   "text": "Поэтому",
+   "start": 38.34,
+   "end": 38.74
+  },
+  {
+   "text": "внутрь",
+   "start": 38.74,
+   "end": 39.34
+  },
+  {
+   "text": "—",
+   "start": 39.34,
+   "end": 39.34
+  },
+  {
+   "text": "деревянные",
+   "start": 39.34,
+   "end": 40
+  },
+  {
+   "text": "прутья,",
+   "start": 40,
+   "end": 40.46
+  },
+  {
+   "text": "как",
+   "start": 40.56,
+   "end": 40.68
+  },
+  {
+   "text": "арматура.",
+   "start": 40.68,
+   "end": 41.3
+  },
+  {
+   "text": "Но",
+   "start": 41.66,
+   "end": 41.86
+  },
+  {
+   "text": "бочку",
+   "start": 41.86,
+   "end": 42.18
+  },
+  {
+   "text": "воды",
+   "start": 42.18,
+   "end": 42.42
+  },
+  {
+   "text": "в",
+   "start": 42.42,
+   "end": 42.58
+  },
+  {
+   "text": "пустыне",
+   "start": 42.58,
+   "end": 42.98
+  },
+  {
+   "text": "хотят",
+   "start": 42.98,
+   "end": 43.36
+  },
+  {
+   "text": "все.",
+   "start": 43.36,
+   "end": 43.68
+  },
+  {
+   "text": "Её",
+   "start": 43.9,
+   "end": 44.2
+  },
+  {
+   "text": "грызут!",
+   "start": 44.2,
+   "end": 44.78
+  },
+  {
+   "text": "Поэтому",
+   "start": 44.86,
+   "end": 45.42
+  },
+  {
+   "text": "—",
+   "start": 45.42,
+   "end": 45.42
+  },
+  {
+   "text": "иголки.",
+   "start": 45.42,
+   "end": 46.18
+  },
+  {
+   "text": "Осталось",
+   "start": 46.3,
+   "end": 46.82
+  },
+  {
+   "text": "дышать.",
+   "start": 46.82,
+   "end": 47.52
+  },
+  {
+   "text": "Откроешь",
+   "start": 47.7,
+   "end": 48.16
+  },
+  {
+   "text": "поры",
+   "start": 48.16,
+   "end": 48.46
+  },
+  {
+   "text": "днём",
+   "start": 48.46,
+   "end": 48.86
+  },
+  {
+   "text": "—",
+   "start": 48.86,
+   "end": 49.08
+  },
+  {
+   "text": "вода",
+   "start": 49.08,
+   "end": 49.48
+  },
+  {
+   "text": "снова",
+   "start": 49.48,
+   "end": 49.78
+  },
+  {
+   "text": "улетит.",
+   "start": 49.78,
+   "end": 50.38
+  },
+  {
+   "text": "Поэтому",
+   "start": 50.5,
+   "end": 50.94
+  },
+  {
+   "text": "он",
+   "start": 50.94,
+   "end": 51.26
+  },
+  {
+   "text": "дышит",
+   "start": 51.26,
+   "end": 51.68
+  },
+  {
+   "text": "только",
+   "start": 51.68,
+   "end": 52.08
+  },
+  {
+   "text": "ночью.",
+   "start": 52.08,
+   "end": 52.58
+  },
+  {
+   "text": "Узнал?",
+   "start": 52.78,
+   "end": 53.24
+  },
+  {
+   "text": "Ты",
+   "start": 53.38,
+   "end": 53.64
+  },
+  {
+   "text": "собрал",
+   "start": 53.64,
+   "end": 54.02
+  },
+  {
+   "text": "кактус",
+   "start": 54.02,
+   "end": 54.56
+  },
+  {
+   "text": "сагуаро!",
+   "start": 54.56,
+   "end": 55.28
+  },
+  {
+   "text": "Двенадцать",
+   "start": 55.28,
+   "end": 55.82
+  },
+  {
+   "text": "метров,",
+   "start": 55.82,
+   "end": 56.44
+  },
+  {
+   "text": "пять",
+   "start": 56.44,
+   "end": 56.76
+  },
+  {
+   "text": "тонн.",
+   "start": 56.76,
+   "end": 57.2
+  },
+  {
+   "text": "А",
+   "start": 57.2,
+   "end": 57.62
+  },
+  {
+   "text": "первую",
+   "start": 57.62,
+   "end": 57.86
+  },
+  {
+   "text": "руку",
+   "start": 57.86,
+   "end": 58.12
+  },
+  {
+   "text": "отрастит",
+   "start": 58.12,
+   "end": 58.6
+  },
+  {
+   "text": "лет",
+   "start": 58.6,
+   "end": 58.8
+  },
+  {
+   "text": "через",
+   "start": 58.8,
+   "end": 59.16
+  },
+  {
+   "text": "семьдесят.",
+   "start": 59.16,
+   "end": 59.96
+  },
+  {
+   "text": "Что",
+   "start": 59.96,
+   "end": 60.14
+  },
+  {
+   "text": "тут",
+   "start": 60.14,
+   "end": 60.36
+  },
+  {
+   "text": "главное:",
+   "start": 60.36,
+   "end": 60.76
+  },
+  {
+   "text": "гармошка,",
+   "start": 61.02,
+   "end": 61.64
+  },
+  {
+   "text": "иголки",
+   "start": 61.92,
+   "end": 62.42
+  },
+  {
+   "text": "или",
+   "start": 62.42,
+   "end": 62.76
+  },
+  {
+   "text": "ночное",
+   "start": 62.76,
+   "end": 63.16
+  },
+  {
+   "text": "дыхание?",
+   "start": 63.16,
+   "end": 63.68
+  },
+  {
+   "text": "Подпишись",
+   "start": 64.02,
+   "end": 64.66
+  },
+  {
+   "text": "—",
+   "start": 64.66,
+   "end": 64.66
+  },
+  {
+   "text": "и",
+   "start": 64.66,
+   "end": 64.94
+  },
+  {
+   "text": "жди",
+   "start": 64.94,
+   "end": 65.2
+  },
+  {
+   "text": "ливня.",
+   "start": 65.2,
+   "end": 65.54
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fs",
+   "start": 0,
+   "end": 3.34,
+   "say": "Оно выпивает семьсот пятьдесят литров за один ливень.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "storm",
+    "cont": false,
+    "orbit": "hook",
+    "H": 8,
+    "R": [
+     0.5,
+     0.88,
+     0.1,
+     0.95
+    ],
+    "pl": [
+     0.2,
+     0.045,
+     0.1,
+     0.95
+    ],
+    "rain": 1,
+    "wet": 0.8,
+    "pud": 1,
+    "hook": {
+     "lines": [
+      "ВЫПИВАЕТ",
+      "*750 ЛИТРОВ*",
+      "ЗА ЛИВЕНЬ"
+     ],
+     "y": 230
+    },
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.3
+     },
+     {
+      "file": "kaktus_rain",
+      "at": 0,
+      "volume": 0.5
+     },
+     {
+      "file": "shield_rise",
+      "at": 0.25,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 3.34,
+   "end": 4.66,
+   "say": "Собери такое сам.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 1330,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "put0",
+     "put0"
+    ],
+    "H": 3.6,
+    "R": 0.3,
+    "pl": 0,
+    "gr": 0,
+    "tree": 1,
+    "lv": 1,
+    "br": 1,
+    "lift": [
+     7,
+     3,
+     0,
+     1
+    ],
+    "banner": "собери сам",
+    "bannerAt": 0.1,
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0.2,
+      "volume": 0.2
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 4.66,
+   "end": 6.3,
+   "say": "Сажаешь в пустыне дерево.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "put0",
+     "put1"
+    ],
+    "H": 3.6,
+    "R": 0.3,
+    "pl": 0,
+    "gr": 0,
+    "tree": 1,
+    "lv": 1,
+    "br": 1,
+    "lift": [
+     3,
+     0,
+     0,
+     0.45
+    ],
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0.42,
+      "volume": 0.6
+     },
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.2
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 6.3,
+   "end": 9.14,
+   "say": "Оно сохнет: вода улетает через листья.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "cr0",
+     "cr1"
+    ],
+    "H": 3.6,
+    "R": 0.3,
+    "pl": 0,
+    "gr": 0,
+    "tree": 1,
+    "lv": 1,
+    "br": 1,
+    "vap": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "wilt": [
+     0,
+     1,
+     0.15,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "вода уходит",
+      "t": "crown",
+      "dx": 60,
+      "dy": -420,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_gas",
+      "at": 0.1,
+      "volume": 0.35
+     },
+     {
+      "file": "banan_wave",
+      "at": 0.4,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 9.14,
+   "end": 10.92,
+   "say": "Поэтому листья — долой!",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "cr1",
+     "put1"
+    ],
+    "H": 3.6,
+    "R": 0.3,
+    "pl": 0,
+    "gr": 0,
+    "tree": 1,
+    "lv": 1,
+    "br": 1,
+    "wilt": 1,
+    "fall": [
+     0,
+     1,
+     0.25,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "banan_wave",
+      "at": 0.3,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 10.92,
+   "end": 12.9,
+   "say": "Но листья — это кухня.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "pile0",
+     "pile1"
+    ],
+    "H": 4.6,
+    "R": 0.3,
+    "pl": 0,
+    "gr": 0,
+    "tree": 1,
+    "lv": 1,
+    "br": 0,
+    "wilt": 1,
+    "fall": 1,
+    "tags": [
+     {
+      "s": "кухня дерева",
+      "t": "pile",
+      "dx": 40,
+      "dy": 330,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_click",
+      "at": 0.3,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 12.9,
+   "end": 14.76,
+   "say": "Без них дерево голодает.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "hung0",
+     "hung1"
+    ],
+    "H": 5,
+    "R": [
+     0.32,
+     0.26
+    ],
+    "pl": 0,
+    "gr": 0,
+    "pale": [
+     0,
+     1,
+     0,
+     0.8
+    ],
+    "bn": [
+     0,
+     0.75,
+     0.1,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "shield_low",
+      "at": 0.1,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 14.76,
+   "end": 16.76,
+   "say": "Поэтому красишь ствол в зелёный:",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "gr0",
+     "gr0"
+    ],
+    "H": 6,
+    "R": 0.38,
+    "pl": 0,
+    "gr": [
+     0,
+     1,
+     0.15,
+     0.95
+    ],
+    "bn": [
+     0.3,
+     0,
+     0,
+     0.6
+    ],
+    "sfx": [
+     {
+      "file": "banan_wave",
+      "at": 0.1,
+      "volume": 0.35
+     },
+     {
+      "file": "shield_rise",
+      "at": 0.2,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 16.76,
+   "end": 18.360000000000003,
+   "say": "теперь солнце ловит он.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "gr0",
+     "gr1"
+    ],
+    "H": 6,
+    "R": 0.38,
+    "pl": 0,
+    "ray": [
+     0,
+     1,
+     0.05,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "ствол вместо листьев",
+      "t": "trunk",
+      "dx": 120,
+      "dy": -330,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_click",
+      "at": 0.15,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.3,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.45,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 18.360000000000003,
+   "end": 20.14,
+   "say": "Но дождя нет месяцами,",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "dry0",
+     "dry0"
+    ],
+    "loc": 1,
+    "H": 6,
+    "R": 0.36,
+    "pl": 0,
+    "pale": [
+     0,
+     0.5
+    ],
+    "rd": 1,
+    "tags": [
+     {
+      "s": "сухо",
+      "t": "deep",
+      "dx": 240,
+      "dy": -120,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 20.14,
+   "end": 21.860000000000003,
+   "say": "а лужи быстро высыхают.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "dry0",
+     "dry1"
+    ],
+    "loc": 1,
+    "H": 6,
+    "R": 0.36,
+    "pl": 0,
+    "pale": 0.5,
+    "rd": 1,
+    "pud": {
+     "k": [
+      0,
+      1,
+      0
+     ],
+     "at": [
+      0,
+      0.25,
+      1
+     ]
+    },
+    "wd": {
+     "k": [
+      0,
+      0.45,
+      0
+     ],
+     "at": [
+      0,
+      0.25,
+      1
+     ]
+    },
+    "wet": {
+     "k": [
+      0,
+      0.6,
+      0
+     ],
+     "at": [
+      0,
+      0.25,
+      1
+     ]
+    },
+    "vap": [
+     0,
+     1,
+     0.35,
+     0.6
+    ],
+    "vlow": 1,
+    "sfx": [
+     {
+      "file": "banan_splash",
+      "at": 0.05,
+      "volume": 0.3
+     },
+     {
+      "file": "banan_gas",
+      "at": 0.4,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 21.860000000000003,
+   "end": 24.44,
+   "say": "Поэтому корни — не вглубь, а вширь,",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "root0",
+     "root1"
+    ],
+    "loc": 1,
+    "H": 6,
+    "R": 0.38,
+    "pl": 0,
+    "rd": [
+     1,
+     0,
+     0.1,
+     0.45
+    ],
+    "rw": [
+     0,
+     1,
+     0.4,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "shield_low",
+      "at": 0.1,
+      "volume": 0.3
+     },
+     {
+      "file": "shield_dig",
+      "at": 0.45,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 24.44,
+   "end": 25.740000000000002,
+   "say": "на глубине ладони.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "rootM0",
+     "rootM1"
+    ],
+    "loc": 1,
+    "H": 6,
+    "R": 0.38,
+    "pl": 0,
+    "rw": 1,
+    "wd": [
+     0,
+     0.3,
+     0.2,
+     0.8
+    ],
+    "suck": [
+     0,
+     1,
+     0.3,
+     0.7
+    ],
+    "tags": [
+     {
+      "s": "всего 8 см",
+      "t": "wide",
+      "dx": -150,
+      "dy": 360,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "banner": "до 30 метров вширь",
+    "bannerAt": 0.35,
+    "sfx": [
+     {
+      "file": "nasos_water",
+      "at": 0.1,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 25.740000000000002,
+   "end": 26.380000000000003,
+   "say": "Ливень!",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "storm",
+    "cont": false,
+    "cam": [
+     "fl0",
+     "fl0"
+    ],
+    "H": 7,
+    "R": [
+     0.45,
+     0.55
+    ],
+    "pl": 0,
+    "rain": 1,
+    "wet": 0.8,
+    "pud": 1,
+    "sfx": [
+     {
+      "file": "kaktus_rain",
+      "at": 0,
+      "volume": 0.6
+     },
+     {
+      "file": "kaktus_thunder",
+      "at": 0,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 26.380000000000003,
+   "end": 28.220000000000002,
+   "say": "Ствол напился — и лопнул.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "storm",
+    "cont": true,
+    "cam": [
+     "fl0",
+     "fl1"
+    ],
+    "H": 7,
+    "R": [
+     0.55,
+     0.98,
+     0,
+     0.62
+    ],
+    "pl": 0,
+    "rain": 1,
+    "wet": 0.8,
+    "pud": 1,
+    "crack": [
+     0,
+     1,
+     0.62,
+     0.7
+    ],
+    "jet": [
+     0,
+     1,
+     0.64,
+     0.72
+    ],
+    "sfx": [
+     {
+      "file": "kaktus_rain",
+      "at": 0,
+      "volume": 0.5
+     },
+     {
+      "file": "shield_rise",
+      "at": 0.05,
+      "volume": 0.35
+     },
+     {
+      "file": "shield_burst",
+      "at": 0.6,
+      "volume": 0.55
+     },
+     {
+      "file": "banan_splash",
+      "at": 0.66,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 28.220000000000002,
+   "end": 30.78,
+   "say": "Поэтому — складки, как у гармошки:",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "cap0",
+     "cap1"
+    ],
+    "H": 2,
+    "cap": 1,
+    "R": {
+     "k": [
+      0.8,
+      0.8,
+      0.62
+     ],
+     "at": [
+      0,
+      0.2,
+      0.9
+     ]
+    },
+    "pl": {
+     "k": [
+      0,
+      0,
+      0.2
+     ],
+     "at": [
+      0,
+      0.2,
+      0.9
+     ]
+    },
+    "tags": [
+     {
+      "s": "складки",
+      "t": "pleat",
+      "dx": 170,
+      "dy": -330,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "kaktus_accord",
+      "at": 0.25,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 30.78,
+   "end": 32.34,
+   "say": "пьёт — раздувается,",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "storm",
+    "cont": false,
+    "cam": [
+     "ac0",
+     "ac0"
+    ],
+    "H": 8,
+    "R": [
+     0.52,
+     0.9,
+     0.05,
+     0.9
+    ],
+    "pl": [
+     0.2,
+     0.04,
+     0.05,
+     0.9
+    ],
+    "rain": 1,
+    "wet": 0.8,
+    "pud": 1,
+    "sfx": [
+     {
+      "file": "kaktus_rain",
+      "at": 0,
+      "volume": 0.45
+     },
+     {
+      "file": "kaktus_accord",
+      "at": 0.1,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 32.34,
+   "end": 34.02,
+   "say": "жажда — сжимается.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "ac0",
+     "ac1"
+    ],
+    "H": 8,
+    "R": [
+     0.9,
+     0.5,
+     0.05,
+     0.9
+    ],
+    "pl": [
+     0.04,
+     0.22,
+     0.05,
+     0.9
+    ],
+    "sfx": [
+     {
+      "file": "kaktus_accord",
+      "at": 0.1,
+      "volume": 0.35
+     },
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.2
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 34.02,
+   "end": 35.9,
+   "say": "Но теперь в нём тонны воды.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "bend0",
+     "bend0"
+    ],
+    "H": 8,
+    "R": 0.86,
+    "pl": 0.045,
+    "bn": [
+     0,
+     0.12
+    ],
+    "wet": 0.4,
+    "pud": 0.6,
+    "banner": "5 тонн",
+    "bannerAt": 0.45,
+    "bannerSize": 90,
+    "sfx": [
+     {
+      "file": "shield_low",
+      "at": 0.4,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 35.9,
+   "end": 38.260000000000005,
+   "say": "Он гнётся, как варёная макаронина.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "bend0",
+     "bend1"
+    ],
+    "H": 8,
+    "R": 0.86,
+    "pl": 0.045,
+    "bn": {
+     "k": [
+      0.12,
+      1.3,
+      1.75,
+      1.65
+     ],
+     "at": [
+      0,
+      0.5,
+      0.8,
+      1
+     ]
+    },
+    "wet": 0.4,
+    "pud": 0.6,
+    "sfx": [
+     {
+      "file": "kaktus_creak",
+      "at": 0.05,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 38.260000000000005,
+   "end": 40.480000000000004,
+   "say": "Поэтому внутрь — деревянные прутья,",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "rib0",
+     "rib1"
+    ],
+    "H": 8,
+    "R": 0.74,
+    "pl": 0.09,
+    "op": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "rb": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "seif_clunk",
+      "at": 0.35,
+      "volume": 0.35
+     },
+     {
+      "file": "seif_clunk",
+      "at": 0.55,
+      "volume": 0.35
+     },
+     {
+      "file": "seif_clunk",
+      "at": 0.75,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 40.480000000000004,
+   "end": 41.58,
+   "say": "как арматура.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "cap1",
+     "cap0"
+    ],
+    "H": 2,
+    "cap": 1,
+    "R": 0.74,
+    "pl": 0.12,
+    "rb": [
+     0.15,
+     1,
+     0,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "прутья кольцом",
+      "t": "rodC",
+      "dx": 150,
+      "dy": -360,
+      "at": 0.3,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "seif_clunk",
+      "at": 0.15,
+      "volume": 0.35
+     },
+     {
+      "file": "seif_clunk",
+      "at": 0.4,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 41.58,
+   "end": 43.82,
+   "say": "Но бочку воды в пустыне хотят все.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "orbit": "mid",
+    "H": 8,
+    "R": 0.74,
+    "pl": 0.09,
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.2
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 43.82,
+   "end": 44.78,
+   "say": "Её грызут!",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "bite0",
+     "bite1"
+    ],
+    "H": 8,
+    "R": 0.74,
+    "pl": 0.09,
+    "bite": [
+     0,
+     1.05,
+     0,
+     0.95
+    ],
+    "sfx": [
+     {
+      "file": "kaktus_crunch",
+      "at": 0.02,
+      "volume": 0.6
+     },
+     {
+      "file": "kaktus_crunch",
+      "at": 0.3,
+      "volume": 0.6
+     },
+     {
+      "file": "kaktus_crunch",
+      "at": 0.6,
+      "volume": 0.6
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 44.78,
+   "end": 46.22,
+   "say": "Поэтому — иголки.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "sm0",
+     "sp1"
+    ],
+    "H": 8,
+    "R": 0.74,
+    "pl": 0.12,
+    "sp": [
+     0,
+     1,
+     0,
+     0.7
+    ],
+    "sfx": [
+     {
+      "file": "kaktus_prick",
+      "at": 0.05,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 46.22,
+   "end": 49,
+   "say": "Осталось дышать. Откроешь поры днём —",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "po0",
+     "po0"
+    ],
+    "H": 8,
+    "R": 0.74,
+    "pl": 0.09,
+    "sp": 1,
+    "pv": 1,
+    "po": [
+     0,
+     1,
+     0.5,
+     0.85
+    ],
+    "tags": [
+     {
+      "s": "поры",
+      "t": "pore",
+      "dx": 200,
+      "dy": -360,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "banan_gas",
+      "at": 0.55,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 49,
+   "end": 50.42,
+   "say": "вода снова улетит.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "po0",
+     "po1"
+    ],
+    "H": 8,
+    "R": [
+     0.74,
+     0.66
+    ],
+    "pl": [
+     0.09,
+     0.13
+    ],
+    "sp": 1,
+    "pv": 1,
+    "po": 1,
+    "pvap": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "sfx": [
+     {
+      "file": "banan_gas",
+      "at": 0,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 50.42,
+   "end": 52.7,
+   "say": "Поэтому он дышит только ночью.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": [
+     "night"
+    ],
+    "cont": false,
+    "cam": [
+     "po1",
+     "nt0"
+    ],
+    "H": 8,
+    "R": 0.7,
+    "pl": 0.1,
+    "sp": 1,
+    "pv": 1,
+    "po": [
+     0,
+     1,
+     0.05,
+     0.3
+    ],
+    "air": [
+     0,
+     1,
+     0.15,
+     0.4
+    ],
+    "night": 1,
+    "sfx": [
+     {
+      "file": "kaktus_night",
+      "at": 0,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 52.7,
+   "end": 53.300000000000004,
+   "say": "Узнал?",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": [
+     "night",
+     "morning"
+    ],
+    "cont": false,
+    "cam": [
+     "end0",
+     "end0"
+    ],
+    "H": [
+     8,
+     9
+    ],
+    "R": 0.7,
+    "pl": 0.12,
+    "sp": 1,
+    "ss": 0.7,
+    "night": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.2
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 53.300000000000004,
+   "end": 55.2,
+   "say": "Ты собрал кактус сагуаро!",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": [
+     "morning",
+     "golden"
+    ],
+    "cont": true,
+    "cam": [
+     "end0",
+     "end1"
+    ],
+    "H": [
+     9,
+     10.5
+    ],
+    "R": 0.7,
+    "pl": 0.12,
+    "sp": 1,
+    "ss": 0.7,
+    "fam": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "arm": [
+     0,
+     1.4,
+     0.05,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "kaktus_grow",
+      "at": 0.05,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 55.2,
+   "end": 57.120000000000005,
+   "say": "Двенадцать метров, пять тонн.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "end1",
+     "end1"
+    ],
+    "H": [
+     10.5,
+     12,
+     0,
+     0.4
+    ],
+    "R": 0.72,
+    "pl": 0.12,
+    "sp": 1,
+    "ss": 0.7,
+    "fam": 1,
+    "arm": 1.4,
+    "rul": [
+     0,
+     1,
+     0.05,
+     0.6
+    ],
+    "banner": "12 метров · 5 тонн",
+    "bannerAt": 0.3,
+    "sfx": [
+     {
+      "file": "nasos_click",
+      "at": 0.1,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.25,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.4,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.55,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 57.120000000000005,
+   "end": 59.88,
+   "say": "А первую руку отрастит лет через семьдесят.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "arm0",
+     "arm1"
+    ],
+    "H": 10,
+    "R": 0.7,
+    "pl": 0.12,
+    "sp": 1,
+    "ss": 0.7,
+    "fam": 1,
+    "only": 1,
+    "arm": [
+     0,
+     0.66,
+     0.15,
+     0.95
+    ],
+    "banner": "через 70 лет",
+    "bannerAt": 0.55,
+    "tags": [
+     {
+      "s": "первая рука",
+      "t": "arm",
+      "dx": -60,
+      "dy": 330,
+      "at": 0.6,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "kaktus_grow",
+      "at": 0.15,
+      "volume": 0.45
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 59.88,
+   "end": 63.94,
+   "say": "Что тут главное: гармошка, иголки или ночное дыхание?",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "q0",
+     "q1"
+    ],
+    "H": 12,
+    "R": {
+     "k": [
+      0.6,
+      0.84,
+      0.68
+     ],
+     "at": [
+      0,
+      0.35,
+      0.7
+     ]
+    },
+    "pl": {
+     "k": [
+      0.17,
+      0.05,
+      0.12
+     ],
+     "at": [
+      0,
+      0.35,
+      0.7
+     ]
+    },
+    "sp": 1,
+    "ss": 0.7,
+    "fam": 1,
+    "arm": 1.4,
+    "banner": "гармошка\nиголки\nили ночное дыхание?",
+    "bannerAt": 0.25,
+    "bannerSize": 54,
+    "sfx": [
+     {
+      "file": "nasos_click",
+      "at": 0.3,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.5,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.65,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 63.94,
+   "end": 66.90737,
+   "say": "Подпишись — и жди ливня.",
+   "props": {
+    "world": "kaktus",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 230,
+    "tod": [
+     "golden",
+     "storm"
+    ],
+    "cont": false,
+    "orbit": "fin",
+    "H": 12,
+    "R": 0.62,
+    "pl": 0.16,
+    "sp": 1,
+    "ss": 0.7,
+    "fam": 1,
+    "arm": 1.4,
+    "rain": [
+     0,
+     1,
+     0.4,
+     0.85
+    ],
+    "wet": [
+     0,
+     0.8,
+     0.4,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.2
+     },
+     {
+      "file": "kaktus_thunder",
+      "at": 0.45,
+      "volume": 0.5
+     },
+     {
+      "file": "kaktus_rain",
+      "at": 0.5,
+      "volume": 0.5
+     }
+    ],
+    "events": {}
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 0.02,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 3.19,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_whoosh.wav",
+   "at": 3.604,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 5.3488,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 4.66,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 6.1499999999999995,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_gas.wav",
+   "at": 6.584,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/banan_wave.wav",
+   "at": 7.436,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/banan_wave.wav",
+   "at": 9.674,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 10.77,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 11.514,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 12.75,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_low.wav",
+   "at": 13.086,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 14.61,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_wave.wav",
+   "at": 14.96,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_rise.wav",
+   "at": 15.16,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 17,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 17.240000000000002,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 17.480000000000004,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 18.210000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 18.360000000000003,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/banan_splash.wav",
+   "at": 20.226,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/banan_gas.wav",
+   "at": 20.828000000000003,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 21.710000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_low.wav",
+   "at": 22.118000000000002,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/shield_dig.wav",
+   "at": 23.021,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 24.290000000000003,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_water.wav",
+   "at": 24.57,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 25.590000000000003,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/kaktus_rain.wav",
+   "at": 25.740000000000002,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/kaktus_thunder.wav",
+   "at": 25.740000000000002,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/kaktus_rain.wav",
+   "at": 26.380000000000003,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/shield_rise.wav",
+   "at": 26.472,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_burst.wav",
+   "at": 27.484,
+   "volume": 0.55
+  },
+  {
+   "file": "sfx/banan_splash.wav",
+   "at": 27.594400000000004,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 28.070000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/kaktus_accord.wav",
+   "at": 28.860000000000003,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 30.630000000000003,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/kaktus_rain.wav",
+   "at": 30.78,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/kaktus_accord.wav",
+   "at": 30.936,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 32.190000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/kaktus_accord.wav",
+   "at": 32.508,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 32.34,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 33.870000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_low.wav",
+   "at": 34.772,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/kaktus_creak.wav",
+   "at": 36.018,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 38.11000000000001,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/seif_clunk.wav",
+   "at": 39.037000000000006,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/seif_clunk.wav",
+   "at": 39.481,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/seif_clunk.wav",
+   "at": 39.925000000000004,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 40.330000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/seif_clunk.wav",
+   "at": 40.645,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/seif_clunk.wav",
+   "at": 40.92,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 41.6,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 41.43,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_whoosh.wav",
+   "at": 41.58,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 43.67,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/kaktus_crunch.wav",
+   "at": 43.8392,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/kaktus_crunch.wav",
+   "at": 44.108000000000004,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/kaktus_crunch.wav",
+   "at": 44.396,
+   "volume": 0.6
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 44.63,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/kaktus_prick.wav",
+   "at": 44.852000000000004,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 46.07,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_gas.wav",
+   "at": 47.749,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/banan_gas.wav",
+   "at": 49,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 50.27,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/kaktus_night.wav",
+   "at": 50.42,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 52.550000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_whoosh.wav",
+   "at": 52.7,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/kaktus_grow.wav",
+   "at": 53.395,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 55.392,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 55.68000000000001,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 55.968,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 56.256,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 56.970000000000006,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/kaktus_grow.wav",
+   "at": 57.534000000000006,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 59.730000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 61.098,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 61.91,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 62.519,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 63.96,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 63.79,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_whoosh.wav",
+   "at": 63.94,
+   "volume": 0.2
+  },
+  {
+   "file": "sfx/kaktus_thunder.wav",
+   "at": 65.2753165,
+   "volume": 0.5
+  },
+  {
+   "file": "sfx/kaktus_rain.wav",
+   "at": 65.423685,
+   "volume": 0.5
+  }
+ ],
+ "music": null,
+ "accent": "#FF3D8B",
+ "keys": [],
+ "palette": null,
+ "ambience": [],
+ "captionStyle": "word",
+ "wide": false,
+ "brand": true
+}
