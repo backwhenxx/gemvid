@@ -123,7 +123,7 @@ export function build(scene, sky) {
   for (let i = 0; i < 6; i++) { const w = 0.7 + 0.5 * (i % 3), x = -4.5 + i * 2.7, s = new THREE.Shape(); s.moveTo(x, 0); s.lineTo(x + w, 0); s.lineTo(x + w * 1.9 + 3.6, -9.2); s.lineTo(x + 3.2, -9.2); s.closePath(); const m = new THREE.Mesh(new THREE.ShapeGeometry(s), rayM); m.position.z = 0.06; m.renderOrder = 4; m.userData.noLine = true; L0.add(m); rays.push(m); }
   // пар
   const pufT = (() => { const cv = document.createElement('canvas'); cv.width = cv.height = 64; const g = cv.getContext('2d'), gr = g.createRadialGradient(32, 32, 2, 32, 32, 31); gr.addColorStop(0, 'rgba(255,255,255,0.9)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(cv); })();
-  const pufs = []; for (let i = 0; i < 26; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({map: pufT, transparent: true, depthWrite: false, opacity: 0})); s.userData = {x: -2 + hash3(i, 1, 1) * 18, z: -2 - hash3(i, 2, 1) * 22, o: hash3(i, 3, 1), noLine: true}; s.renderOrder = 8; L0.add(s); pufs.push(s); }
+  const pufs = []; for (let i = 0; i < 26; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({map: pufT, transparent: true, depthWrite: false, opacity: 0})); s.userData = {x: -0.5 + hash3(i, 1, 1) * 11, z: -1.5 - hash3(i, 2, 1) * 26, o: hash3(i, 3, 1), noLine: true}; s.renderOrder = 8; L0.add(s); pufs.push(s); }
   // крышка
   const capG = new THREE.Group(); L0.add(capG); { for (let i = 0; i < 11; i++) box(9.6, 0.5, 98, i % 2 ? 'capM' : 'slab', 5 + i * 9.8, 0.55, -50, {parent: capG, r: 0.1}); for (let i = 0; i < 11; i++) for (let j = 0; j < 9; j++) box(8.4, 0.22, 0.5, 'capL', 5 + i * 9.8, 0.88, -5 - j * 11, {parent: capG, r: 0.06, cast: false}); }
   // трещины/лужа на дне при сливе
@@ -201,7 +201,7 @@ export function build(scene, sky) {
         const h = sm(cx * 1.7 - (i * 0.83 % 1) * 0.7), ox = 0.75 * Math.cos(f * 3), oy = 0.6 * Math.sin(f * 3); put(clo, i, X + ox * (1 - b), lerp(1.6, Y + oy * (1 - b), h), 0.38, (h > 0.01 ? 0.2 : 0) * (1 - b * 0.98) + 1e-5); clo.setColorAt(i, cCl); }
         for (const m of [dots, clo]) { m.instanceMatrix.needsUpdate = true; m.instanceColor.needsUpdate = true; } }
       const ray = q.ray ?? 0; rayM.opacity = 0.3 * ray; rays.forEach((m, i) => { m.visible = ray > 0.01; m.position.x = 0.35 * Math.sin(t * 0.5 + i); m.position.y = lvl; });
-      const ev = q.ev ?? 0; pufs.forEach((s) => { const u = ((t * 0.22 + s.userData.o) % 1 + 1) % 1; s.visible = ev > 0.02; s.position.set(s.userData.x + u * 1.6, 0.6 + u * 7.5, s.userData.z); s.scale.set(2.2 + u * 3.2, 2.8 + u * 4, 1); s.material.opacity = 0.5 * ev * Math.sin(Math.PI * u); });
+      const ev = q.ev ?? 0; pufs.forEach((s) => { const u = ((t * 0.22 + s.userData.o) % 1 + 1) % 1; s.visible = ev > 0.02; s.position.set(s.userData.x + u * 1.6, 0.6 + u * 7.5, s.userData.z); s.scale.set(2.2 + u * 3.2, 2.8 + u * 4, 1); s.material.opacity = 0.3 * ev * Math.sin(Math.PI * u); });
       capG.visible = cap > 0.005; capG.position.x = lerp(74, -9.2, cap);
     } else if (loc === 1) {
       gran.visible = (q.gran ?? 0) > 0.5; const op = q.op ?? 0; lidH.rotation.y = -op * 2.0; wi.visible = op > 0.01; hero.position.set(q.hx ?? 0, 0, 0);
