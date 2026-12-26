@@ -3575,5 +3575,1825 @@
    "url": "https://cdn.freesound.org/previews/705/705151_2397507-hq.mp3",
    "l": "cc0"
   }
+ ],
+ "train": [
+  {
+   "id": "c1e0e74b-8832-403c-9633-286bb6e63e42",
+   "t": "Train passing by in the Wirikuta Desert (Mexico, SLP)",
+   "d": 154.2,
+   "by": "felix.blume",
+   "tags": "Desert,Mexico,SLP,Train,Wirikuta,blume,contact,desert",
+   "url": "https://cdn.freesound.org/previews/166/166086_1661766-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "3924a595-4ca1-406a-8385-8ade5a6c2c5a",
+   "t": "Train passing by",
+   "d": 54.3,
+   "by": "Soundkrampf",
+   "tags": "locomotive,pass,passenger-train,passing,rail,rail-road,rail-way,railroad",
+   "url": "https://cdn.freesound.org/previews/237/237327_3435865-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "76e04d99-dc92-48a6-956a-22fade693557",
+   "t": "Train passing by and horning in Romania (Bacau). Close recording.",
+   "d": 90.5,
+   "by": "felix.blume",
+   "tags": "Bacau,blume,felix,horn,horning,OMO36-01T014,pass,passing",
+   "url": "https://cdn.freesound.org/previews/219/219833_1661766-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "33db23c4-417d-4d2b-ac42-3c8720f4eff5",
+   "t": "Long-haul train passing by very fast.wav",
+   "d": 12,
+   "by": "dersinnsspace",
+   "tags": "fast,field-recording,high,long-haul,passenger-train,rail,railway,speed",
+   "url": "https://cdn.freesound.org/previews/417/417660_8224400-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "5a9f6f8a-5d46-4e96-a7e4-07646f4fd1c0",
+   "t": "Train passing by in Florida",
+   "d": 281.2,
+   "by": "felix.blume",
+   "tags": "Florida,Train,USA,aca,blume,canaveral,close,felix",
+   "url": "https://cdn.freesound.org/previews/613/613130_1661766-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "fa0e5a8c-0fd1-4566-a214-cc17c0bcc550",
+   "t": "freight train pass fast short heavy rail track clacks.flac",
+   "d": 24.6,
+   "by": "kyles",
+   "tags": "clacks,fast,freight,heavy,pass,rail,track,train",
+   "url": "https://cdn.freesound.org/previews/455/455775_612689-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "f1fc311a-acd3-4a41-8e18-40caec6fb476",
+   "t": "Train Pass By.wav",
+   "d": 19,
+   "by": "DjangoAltona",
+   "tags": "pass,passing,stereo,train",
+   "url": "https://cdn.freesound.org/previews/103/103025_1743164-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "271f2df5-07df-450d-bce7-9af9397d1e61",
+   "t": "India Train Ride (Train passing by, Voices, Whistle, sounds inside while riding, Train stopping)",
+   "d": 152.8,
+   "by": "Alcappuccino",
+   "tags": "Diesel,Engine,India,Locomotive,Motor,Passing,Public,Ride",
+   "url": "https://cdn.freesound.org/previews/263/263639_4536481-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "8efe6010-bacc-4bfb-8a7f-9e6982595d09",
+   "t": "Astoria NYC - Elevated train passes above, water droplets",
+   "d": 55.5,
+   "by": "flood-mix",
+   "tags": "elevated,metro,mta,passes,station,subway,train",
+   "url": "https://cdn.freesound.org/previews/413/413387_7723777-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "ce10828f-b168-4fd0-8de3-5c370874b87d",
+   "t": "Distant Train Passing",
+   "d": 36.5,
+   "by": "simgo",
+   "tags": "distance,field-recording,passenger-train,rail,rail-road,rail-way,railroad,railway",
+   "url": "https://cdn.freesound.org/previews/380/380671_5734792-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "98ac1cba-894c-4702-937d-2c3442676681",
+   "t": "Train passing at high speed",
+   "d": 12.3,
+   "by": "Sandermotions",
+   "tags": "electric-train,passenger-train,passing,rail,rail-road,rail-way,riding,speed",
+   "url": "https://cdn.freesound.org/previews/530/530296_1402315-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "1d8c2373-8394-4cb6-ab3f-071bb5bb5df0",
+   "t": "Train Passing",
+   "d": 20.7,
+   "by": "Fission9",
+   "tags": "carriage,electric,pass,passenger,passing,public,station,train",
+   "url": "https://cdn.freesound.org/previews/502/502935_9395330-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "ba161fcf-32ef-45f3-8d59-ff99dc3c771e",
+   "t": "Train passing",
+   "d": 21.4,
+   "by": "indieground",
+   "tags": "France,announcement,crowd,field-recording,noise,platform,rail,railway",
+   "url": "https://cdn.freesound.org/previews/395/395932_2735146-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "43880dff-69fd-4b88-8fc5-2d1b777554a0",
+   "t": "Steam train passing by.wav",
+   "d": 31.7,
+   "by": "Stek59",
+   "tags": "Bad,Baltic,Doberan,Molly,Sea,locomotive,rail-road,steam",
+   "url": "https://cdn.freesound.org/previews/578/578759_9065275-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "d066b074-1a10-43e3-8a80-3b9b647c7ceb",
+   "t": "train-passing-very-close.aif",
+   "d": 81.8,
+   "by": "jascha23",
+   "tags": "binaural,train",
+   "url": "https://cdn.freesound.org/previews/82/82170_146317-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "19a17701-8f6b-400c-a498-d7485fd0819b",
+   "t": "Freight Train Passing By",
+   "d": 121.7,
+   "by": "sv650nut",
+   "tags": "locomotive,passenger-train,rail,railroad,railway,train",
+   "url": "https://cdn.freesound.org/previews/404/404155_4391973-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "01274f35-8d09-4397-85c5-45795191bc6b",
+   "t": "freight train passing",
+   "d": 235.8,
+   "by": "rifualk",
+   "tags": "PNW,cargo,clatter,engine,freight,freight-train,general-noise,horn",
+   "url": "https://cdn.freesound.org/previews/613/613467_2968542-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "6208129c-1776-4181-8514-dd132df74587",
+   "t": "Interdimensional Train Pass 2.wav",
+   "d": 17.5,
+   "by": "DeVern",
+   "tags": "Futuristic,Interdimensional,digital,effect,electric,flashback,future,lo-fi",
+   "url": "https://cdn.freesound.org/previews/427/427664_2866779-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "f18c896b-35ef-465b-b642-ec0dd9c5a0e8",
+   "t": "Train passing really close in Romania, Bacau.",
+   "d": 37.8,
+   "by": "felix.blume",
+   "tags": "blume,felix,field-recording,microphone,MS,OMO36-01T007,passenger,rail",
+   "url": "https://cdn.freesound.org/previews/237/237470_1661766-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "723f590c-3255-4274-b432-5fd4f419bb5f",
+   "t": "Inside tunnel trains passing overhead, Helsinki -4.wav",
+   "d": 8.3,
+   "by": "jakobhandersen",
+   "tags": "tunnel,rumble,passing,train,Helsinki",
+   "url": "https://cdn.freesound.org/previews/482/482191_1068580-hq.mp3",
+   "l": "cc0"
+  }
+ ],
+ "crack": [
+  {
+   "id": "a315897a-9772-4353-b65f-e787a847d2cc",
+   "t": "Ice Cracks",
+   "d": 92.4,
+   "by": "karlis.stigis",
+   "tags": "Ice,cracking,cracks,frozen,winter",
+   "url": "https://cdn.freesound.org/previews/168/168712_853134-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "d0d5da51-a072-45ae-9e30-4b85a4404bcb",
+   "t": "Ice Crack 5.wav",
+   "d": 3.5,
+   "by": "ecfike",
+   "tags": "break,crack,foley,ice,ice-crack,melt",
+   "url": "https://cdn.freesound.org/previews/177/177217_2337290-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "f0e06f5e-62d8-4c80-91c1-6b92b60f4b73",
+   "t": "Ice Crack 9.wav",
+   "d": 2.4,
+   "by": "ecfike",
+   "tags": "break,crack,foley,ice,ice-crack,melt",
+   "url": "https://cdn.freesound.org/previews/177/177219_2337290-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "8307d942-2c51-4140-83dc-206e58359f69",
+   "t": "Ice Crack 3.wav",
+   "d": 3.7,
+   "by": "ecfike",
+   "tags": "break,crack,foley,ice,ice-crack,melt",
+   "url": "https://cdn.freesound.org/previews/177/177211_2337290-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "bf163725-7ac1-4d89-b5e3-d8e44fa0ce40",
+   "t": "Ice Crack 6.wav",
+   "d": 3.3,
+   "by": "ecfike",
+   "tags": "break,crack,foley,ice,ice-crack,melt",
+   "url": "https://cdn.freesound.org/previews/177/177216_2337290-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "ea33aaae-0977-44bd-b455-ab73205da0c2",
+   "t": "Ice Crack 1",
+   "d": 1.1,
+   "by": "j_p_higgins",
+   "tags": "cold,crack,cracking,frozen,ice,melt,snap",
+   "url": "https://cdn.freesound.org/previews/262/262635_3175560-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "f535b5ca-a7af-4e1c-accc-6e294c6f1309",
+   "t": "Ice Crack 4",
+   "d": 10.3,
+   "by": "j_p_higgins",
+   "tags": "cold,crack,cracking,frozen,ice,melt,snap",
+   "url": "https://cdn.freesound.org/previews/262/262632_3175560-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "7a990a30-5d2a-4f28-bfbb-68138be526fb",
+   "t": "Ice Crack 4.wav",
+   "d": 7,
+   "by": "ecfike",
+   "tags": "break,crack,foley,ice,ice-crack,melt",
+   "url": "https://cdn.freesound.org/previews/177/177210_2337290-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "3727718c-564f-43b2-8995-d4695a69d762",
+   "t": "Ice Crack 2",
+   "d": 1.7,
+   "by": "j_p_higgins",
+   "tags": "cold,crack,cracking,frozen,ice,melt,snap",
+   "url": "https://cdn.freesound.org/previews/262/262634_3175560-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "66bce6d2-216d-4628-9316-79453da970d5",
+   "t": "Ice Crack 1.wav",
+   "d": 8,
+   "by": "ecfike",
+   "tags": "break,crack,foley,ice,ice-crack,melt",
+   "url": "https://cdn.freesound.org/previews/177/177213_2337290-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "abb38523-ecfb-4211-ac21-8bda8ead3118",
+   "t": "Ice Crack 3",
+   "d": 2.4,
+   "by": "j_p_higgins",
+   "tags": "cold,crack,cracking,frozen,ice,melt,snap",
+   "url": "https://cdn.freesound.org/previews/262/262633_3175560-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "d06f946f-6292-423a-ad06-f8715af433ad",
+   "t": "ice cracking crushed.flac",
+   "d": 216.3,
+   "by": "kyles",
+   "tags": "cracking,crushed,ice",
+   "url": "https://cdn.freesound.org/previews/452/452242_612689-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "f3274f07-cf0e-40b9-ad82-ed3af179f730",
+   "t": "ice cracks medium2.flac",
+   "d": 44.5,
+   "by": "kyles",
+   "tags": "cracks,ice,medium",
+   "url": "https://cdn.freesound.org/previews/452/452247_612689-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "7f979608-4b2b-4ad3-8d08-2fe672ae2f12",
+   "t": "ice cracks medium3.flac",
+   "d": 89.8,
+   "by": "kyles",
+   "tags": "cracks,ice,medium",
+   "url": "https://cdn.freesound.org/previews/452/452248_612689-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "22aab4c6-98cd-4b7b-a2be-3680cdc44099",
+   "t": "ice cracks medium4.flac",
+   "d": 115.3,
+   "by": "kyles",
+   "tags": "cracks,ice,medium",
+   "url": "https://cdn.freesound.org/previews/452/452249_612689-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "cbd05ae0-c4c8-4226-9976-f5183e989cc7",
+   "t": "ice cracking breaking up on river styrofoam squeaking awesome great detail2 stereo XY.flac",
+   "d": 1163,
+   "by": "kyles",
+   "tags": "XY,awesome,breaking,cracking,detail,great,ice,river",
+   "url": "https://cdn.freesound.org/previews/637/637608_612689-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "b140c250-0e56-45e8-a654-c643f3091578",
+   "t": "ice cracking breaking up on river styrofoam squeaking awesome great detail2 center.flac",
+   "d": 1163,
+   "by": "kyles",
+   "tags": "awesome,breaking,center,cracking,detail,great,ice,river",
+   "url": "https://cdn.freesound.org/previews/637/637607_612689-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "97a4dd1b-5075-41c7-9f2c-3e0368d9e85e",
+   "t": "ice cracks small5.flac",
+   "d": 94.8,
+   "by": "kyles",
+   "tags": "cracks,ice,small",
+   "url": "https://cdn.freesound.org/previews/452/452259_612689-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "82b7b751-1af1-48e6-b6e0-1c8baef445aa",
+   "t": "ice cracking breaking up on river styrofoam squeaking awesome great detail1 center.flac",
+   "d": 233.3,
+   "by": "kyles",
+   "tags": "awesome,breaking,center,cracking,detail,great,ice,river",
+   "url": "https://cdn.freesound.org/previews/637/637605_612689-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "a368d31c-68d3-4e31-8221-c5bdf0828fe0",
+   "t": "ice cracks medium brittle.flac",
+   "d": 15.2,
+   "by": "kyles",
+   "tags": "brittle,cracks,ice,medium",
+   "url": "https://cdn.freesound.org/previews/452/452245_612689-hq.mp3",
+   "l": "cc0"
+  }
+ ],
+ "rocks": [
+  {
+   "id": "3ca6287d-e47f-4c9a-941f-d61b6b533eb3",
+   "t": "Rocks falling over rocks, over a steep hill, like a cliff.flac",
+   "d": 27.5,
+   "by": "gfrog",
+   "tags": "cliff,dirt,gravel,land,rocks,sand",
+   "url": "https://cdn.freesound.org/previews/190/190505_401105-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "c066b9ea-031c-4559-8235-62941eb37841",
+   "t": "rock falling 010.wav",
+   "d": 0.7,
+   "by": "yottasounds",
+   "tags": "falling,rocks,rubble",
+   "url": "https://cdn.freesound.org/previews/232/232137_3249786-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "959ca29d-75b3-4aac-9a18-548448c834fe",
+   "t": "rock falls with cracking.mp3",
+   "d": 5.9,
+   "by": "SoundCollectah",
+   "tags": "branches,cracks,dry,falls,hit,rock",
+   "url": "https://cdn.freesound.org/previews/157/157804_1868848-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "2717ab36-cc4c-43ec-932f-e8891dc5fa7d",
+   "t": "rock falls with ambience BG sound.mp3",
+   "d": 1.7,
+   "by": "SoundCollectah",
+   "tags": "ambience,falling,hit,rock",
+   "url": "https://cdn.freesound.org/previews/158/158468_1868848-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "80120ed5-ac8f-4824-80fe-88572aa20fba",
+   "t": "G43-06-Rocks Fall in Heavy Slide.wav",
+   "d": 49.4,
+   "by": "craigsmith",
+   "tags": "Vintage,Optical,Earth,Nature",
+   "url": "https://cdn.freesound.org/previews/438/438685_2524442-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "30c74361-c69a-43a8-9009-4808aca1155a",
+   "t": "G43-07-Rocks Fall in Quarry.wav",
+   "d": 72.7,
+   "by": "craigsmith",
+   "tags": "Optical,Rocks,Rolling,Vintage",
+   "url": "https://cdn.freesound.org/previews/438/438686_2524442-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "fd116077-6462-4a96-9edb-eac76e68bbfc",
+   "t": "Cicadas at Broken Rock Falls 2016-06-11 5:12 p.m.",
+   "d": 115.5,
+   "by": "dan_keck",
+   "tags": "17-year,Brood-V,cicada,cicadas,Hocking-County,Hocking-Hills,Hocking-Hills-State-Park,Logan-Ohio",
+   "url": "https://cdn.freesound.org/previews/347/347607_6312861-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "8dce4ae4-e217-41fd-bf62-5e230686ea92",
+   "t": "rocks falling on rock and brik",
+   "d": 116.1,
+   "by": "charleswassner",
+   "tags": "carriere,pierre,rock",
+   "url": "https://cdn.freesound.org/previews/610/610088_10475987-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "3bb6fd08-7432-4cc3-b0e4-48409e8d1844",
+   "t": "Gravel Impacts and Falls.wav",
+   "d": 12.8,
+   "by": "lolamadeus",
+   "tags": "debris,fall,fine,gravel,rock,sand,stone,stones",
+   "url": "https://cdn.freesound.org/previews/179/179341_544580-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "758a13e9-fdcf-4cba-a31c-afe05a824014",
+   "t": "Rocks Crumbling from room or cave",
+   "d": 38.6,
+   "by": "ALLANZ10D",
+   "tags": "falling-rockscracking-wallsfield-recordingolympusmp3caveroomcrack-effect,rocks,rocks-crumble",
+   "url": "https://cdn.freesound.org/previews/155/155934_2425857-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "66ce2b92-65ed-482f-a0d3-0ae552d43b56",
+   "t": "Stones Falling",
+   "d": 4.2,
+   "by": "iwanPlays",
+   "tags": "break,breaking,brick,bricks,crush,crushing,dirt,dirty",
+   "url": "https://cdn.freesound.org/previews/567/567251_7108319-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "2e87bdb9-a128-46c0-bec9-242cf06b064e",
+   "t": "Dropping Rocks",
+   "d": 4.2,
+   "by": "iwanPlays",
+   "tags": "break,breaking,brick,bricks,crush,crushing,dirt,dirty",
+   "url": "https://cdn.freesound.org/previews/567/567250_7108319-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "2bd41d58-6e7a-44d3-bccc-b4d462670973",
+   "t": "rcok falls 01.mp3",
+   "d": 1.3,
+   "by": "SoundCollectah",
+   "tags": "falling,hit,rock",
+   "url": "https://cdn.freesound.org/previews/157/157802_1868848-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "198bec23-49c8-42e9-8802-d4ef6112927c",
+   "t": "Brick on soil.wav",
+   "d": 3.9,
+   "by": "deleted_user_2104797",
+   "tags": "brick,drop,earth,fall,falling,floor,ground,hit",
+   "url": "https://cdn.freesound.org/previews/325/325268_2104797-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "7845f525-6a06-48d3-8ccd-8364eeed2624",
+   "t": "avl05.wav",
+   "d": 6.1,
+   "by": "blaukreuz",
+   "tags": "avalanche,destruction,fall,rock,rubble,slide,stone",
+   "url": "https://cdn.freesound.org/previews/162/162674_623488-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "a1e576c0-039d-429e-8bb4-68b024d01767",
+   "t": "rock lands on metal.aiff",
+   "d": 4.6,
+   "by": "SoundCollectah",
+   "tags": "crash,drop,fall,hit,land,metal,rock,stone",
+   "url": "https://cdn.freesound.org/previews/109/109358_1868848-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "7a8eee8e-7133-46ae-9db6-fa90cfec372c",
+   "t": "rcok falls in to sand.mp3",
+   "d": 0.9,
+   "by": "SoundCollectah",
+   "tags": "falling,hit,rock,sand,thumb-sound",
+   "url": "https://cdn.freesound.org/previews/158/158466_1868848-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "44ad84ba-60fd-48e0-b152-ff08b749edb6",
+   "t": "LakeWavesOct25th2015.WAV",
+   "d": 93.9,
+   "by": "kvgarlic",
+   "tags": "autumn,field-recording,lake,nature,peaceful,water,waves",
+   "url": "https://cdn.freesound.org/previews/326/326097_1050391-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "66a58a4c-9275-4874-89db-e717df199970",
+   "t": "Brick dropped on other bricks",
+   "d": 3.4,
+   "by": "jackthemurray",
+   "tags": "Brick,Brick-dropped-on-other-bricks,bricks,cement,debris,dropped,fall,heavy",
+   "url": "https://cdn.freesound.org/previews/429/429402_5618682-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "8e80ddcf-07d6-48be-b720-f2788471d365",
+   "t": "Rocks Falling.wav",
+   "d": 2.7,
+   "by": "MTJohnson",
+   "tags": "falling,rocks,stone",
+   "url": "https://cdn.freesound.org/previews/426/426318_8522109-hq.mp3",
+   "l": "cc0"
+  }
+ ],
+ "dig": [
+  {
+   "id": "a4e025bd-cbff-4d9a-ab66-11e6514c092a",
+   "t": "Shovel_dirt.wav",
+   "d": 9.1,
+   "by": "dr19",
+   "tags": "dig,digging,dirt,earth,ground,roots,shovel,shovelling",
+   "url": "https://cdn.freesound.org/previews/353/353907_5984825-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "422358f8-4b10-4756-9600-859e98a3d120",
+   "t": "metal shovel into icy snow",
+   "d": 34.8,
+   "by": "jobel0092",
+   "tags": "dig,digging,dirt,field-recording,gravel,ground,icy,metal",
+   "url": "https://cdn.freesound.org/previews/268/268056_2795042-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "38a27676-916f-4967-a88a-562488220e32",
+   "t": "Digging a Hole and Shovelling Soil/Dirt",
+   "d": 25.9,
+   "by": "Ali_6868",
+   "tags": "dig,digging,digging-a-hole,dirt,earth,ground,hole,planting",
+   "url": "https://cdn.freesound.org/previews/384/384361_984733-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "f1dfd9db-829f-498b-981b-b31c28836360",
+   "t": "Shovel in dirt",
+   "d": 10.8,
+   "by": "RavenWolfProds",
+   "tags": "foley,shovel,field-recording,dirt,digging,audiodrama,AudioDramaHub",
+   "url": "https://cdn.freesound.org/previews/503/503672_9619518-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "c8e26951-7fb7-4c90-a5fa-4b50aec0a486",
+   "t": "Digging in wet course sand (2)",
+   "d": 0.7,
+   "by": "f3bbbo",
+   "tags": "dig,digging,dirt,earth,gravel,ground,sand,shovel",
+   "url": "https://cdn.freesound.org/previews/651/651293_13486200-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "b0f0a8bf-d2d5-4061-acad-2955c6129c49",
+   "t": "Excavation.mp3",
+   "d": 189.9,
+   "by": "gerardhadders",
+   "tags": "Brushing,Digging,Scraping,Shovelling",
+   "url": "https://cdn.freesound.org/previews/133/133424_2383596-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "3372c87f-b90f-4806-9a88-54076c7ed19c",
+   "t": "Bird With Cool Call.mp3",
+   "d": 47.6,
+   "by": "dominictreis",
+   "tags": "bird,birdsong,call,chirp,cool,singing,song,tweet",
+   "url": "https://cdn.freesound.org/previews/343/343493_5058825-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "f6018169-d954-4138-a7c9-4f1ac5c3913d",
+   "t": "Shovel.wav",
+   "d": 1.5,
+   "by": "abstraktgeneriert",
+   "tags": "agaxly,outdoor,mud,ground,dirt,stone,dig,shovel",
+   "url": "https://cdn.freesound.org/previews/213/213005_3610778-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "2ed8561e-5d68-432d-9663-80690b3c189f",
+   "t": "Digging v1.wav",
+   "d": 47.2,
+   "by": "wormletter",
+   "tags": "digging,dirt,gravel,shovel",
+   "url": "https://cdn.freesound.org/previews/513/513866_774227-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "1c859edc-99e6-45b3-8344-ec4787892550",
+   "t": "Shovelling Dirt.mp3",
+   "d": 13.7,
+   "by": "Yin_Yang_Jake007",
+   "tags": "Dig,Digging,Dirt,Garden,Gardening,Grave,Gravel,Outside",
+   "url": "https://cdn.freesound.org/previews/415/415303_7919598-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "1f765683-754a-432c-baf7-a8b45fd4a622",
+   "t": "Shovel in boulder digging.wav",
+   "d": 45.9,
+   "by": "Vampirella17",
+   "tags": "boulder,didding,shovel,working",
+   "url": "https://cdn.freesound.org/previews/82/82434_1276308-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "e20b0666-5d1b-40cd-8a75-e786a82bb9a2",
+   "t": "Digging in wet course sand (1)",
+   "d": 0.4,
+   "by": "f3bbbo",
+   "tags": "dig,digging,dirt,earth,gravel,ground,sand,shovel",
+   "url": "https://cdn.freesound.org/previews/651/651292_13486200-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "0272aefc-00bb-45dd-8940-6c3005992f70",
+   "t": "Digging20200426-125956_01.wav",
+   "d": 5,
+   "by": "szegvari",
+   "tags": "dig,digging,dirt,earth,field,field-recording,ground,sand",
+   "url": "https://cdn.freesound.org/previews/515/515087_2282212-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "3f4501af-f385-4668-b60a-51571332b6b0",
+   "t": "Shovel - Sand/Gravel/Snow",
+   "d": 1.1,
+   "by": "Bricklover",
+   "tags": "dig,shovel,shoveling,snow",
+   "url": "https://cdn.freesound.org/previews/560/560957_8919922-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "d7149f50-f66d-4db8-90ec-8c27c26cf67a",
+   "t": "shovel.flac",
+   "d": 27.8,
+   "by": "cognito perceptu",
+   "tags": "construction,digging,shovel,street,urban,workers",
+   "url": "https://cdn.freesound.org/previews/18/18770_57789-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "5d256bdd-4299-4c8f-8452-d20a26baa2aa",
+   "t": "digging into mud.wav",
+   "d": 27.5,
+   "by": "Stefan21100190",
+   "tags": "OWI,dig,digging,dirt,ground,mud,muddy,shovel",
+   "url": "https://cdn.freesound.org/previews/593/593113_12589965-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "3e26a32c-ace0-47ae-8469-6e654c2d0c80",
+   "t": "Pick axe striking rocks #1.m4a",
+   "d": 15.6,
+   "by": "guyburns",
+   "tags": "dig,Field-recording,pick-axe,rock,shovel",
+   "url": "https://cdn.freesound.org/previews/558/558414_5454234-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "ad6fe4af-e9ba-4d8b-b505-89ca2ef71089",
+   "t": "Snow Shoveling.wav",
+   "d": 95.9,
+   "by": "crowcountingman",
+   "tags": "digging,shovel,snow,winter,work",
+   "url": "https://cdn.freesound.org/previews/615/615841_10727842-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "2879abbe-f8a9-4073-95fc-e6c83d191e17",
+   "t": "9 shovel.wav",
+   "d": 22.4,
+   "by": "14FPanskaBenesova_Barbora",
+   "tags": "CZ,Czech,Pansk,Panska",
+   "url": "https://cdn.freesound.org/previews/420/420051_8374679-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "5b047a50-a044-48a4-b027-5367b5eed026",
+   "t": "Digging dirt cu variations 06.mp3",
+   "d": 132.5,
+   "by": "TRP",
+   "tags": "digging,dirt,shovel",
+   "url": "https://cdn.freesound.org/previews/574/574881_97550-hq.mp3",
+   "l": "cc0"
+  }
+ ],
+ "glass": [
+  {
+   "id": "dda52f56-93f9-446f-8dd8-f89c3e8dc757",
+   "t": "Glass Break 1.wav",
+   "d": 1.8,
+   "by": "mccormick_iain",
+   "tags": "burst,glass,shatter",
+   "url": "https://cdn.freesound.org/previews/371/371094_6901532-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "40de470c-548f-4bcb-869d-7a585971a6e9",
+   "t": "Glass Breaking, Peaked mic, distortion.wav",
+   "d": 14.2,
+   "by": "issalcake",
+   "tags": "break,distortion,glass,peak,scary,shatter,smash,strange",
+   "url": "https://cdn.freesound.org/previews/115/115922_1282583-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "be301ec2-88a4-4810-97b5-a9a9c3045194",
+   "t": "Glass Breaking",
+   "d": 2.2,
+   "by": "ToxicFilmzSRsounds",
+   "tags": "breaking,glass,shatter",
+   "url": "https://cdn.freesound.org/previews/378/378568_7020227-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "0b1dc3d9-784a-4227-a15c-f39f020f699f",
+   "t": "glass break",
+   "d": 6.2,
+   "by": "nick121087",
+   "tags": "break,breaking,glass,shatter",
+   "url": "https://cdn.freesound.org/previews/232/232176_3840537-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "6dff364f-e7a8-4fe4-97cb-6258c1d8c8e8",
+   "t": "ZXAudiocraft - Glass - Break 017.wav",
+   "d": 3.5,
+   "by": "zxaudiocraft",
+   "tags": "breaking,broken,debris,glass,shatter,smash,smashing",
+   "url": "https://cdn.freesound.org/previews/521/521340_11532980-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "4509fa09-6a33-42ed-bd0d-f9555faae829",
+   "t": "glass breaking in reverse",
+   "d": 2.8,
+   "by": "sgarrison2127",
+   "tags": "glass,shatter,reverse,distorted",
+   "url": "https://cdn.freesound.org/previews/176/176575_2977210-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "9d967b1a-9c92-4434-9832-c19b10b2c9b9",
+   "t": "ZXAudiocraft - Glass - Break 005.wav",
+   "d": 1.8,
+   "by": "zxaudiocraft",
+   "tags": "breaking,broken,debris,glass,shatter,smash,smashing",
+   "url": "https://cdn.freesound.org/previews/521/521341_11532980-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "f3b124b9-49a4-4666-96d2-372a43197d21",
+   "t": "glass break 2.wav",
+   "d": 1.2,
+   "by": "mccormick_iain",
+   "tags": "broken,glass,smash",
+   "url": "https://cdn.freesound.org/previews/371/371093_6901532-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "751c0ca5-4013-4f70-a7b4-e4ca2e91ae75",
+   "t": "Glass Break 001.wav",
+   "d": 2.2,
+   "by": "VSokorelos",
+   "tags": "break,fall,falling,floor,glass,iekdelta",
+   "url": "https://cdn.freesound.org/previews/346/346173_6146418-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "bd10f199-a37d-4e5c-8566-ce5d1b687a68",
+   "t": "glass break 4.wav",
+   "d": 1.1,
+   "by": "mccormick_iain",
+   "tags": "broken,glass,shatter",
+   "url": "https://cdn.freesound.org/previews/371/371091_6901532-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "e19140b6-4021-476e-bc41-d6800e1d82a6",
+   "t": "Glass break",
+   "d": 15.4,
+   "by": "glock102020202",
+   "tags": "break,bulb,glass,light,pane,shatter,smash,window",
+   "url": "https://cdn.freesound.org/previews/394/394039_4074703-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "381e84cd-c85b-4796-a5e4-12a974e5b7e2",
+   "t": "glass breaking reversed",
+   "d": 19.6,
+   "by": "sgarrison2127",
+   "tags": "glass,high,pitch,reverse",
+   "url": "https://cdn.freesound.org/previews/176/176583_2977210-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "41255117-47bc-407c-8f8e-20b4d8ccc40e",
+   "t": "Glass Breaking Foley.wav",
+   "d": 656.6,
+   "by": "UlyssesAtSea",
+   "tags": "breaking,clinks,cracking,dropping,foley,glass,smashing",
+   "url": "https://cdn.freesound.org/previews/482/482033_8415786-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "bcb0e960-939e-4efd-95fa-049cf9f96bc9",
+   "t": "Distant Indoor Glass Breaking",
+   "d": 1.6,
+   "by": "BlondPanda",
+   "tags": "Bottle,Break,Collision,Destruction,Distant,Glass,Indoor,Physics",
+   "url": "https://cdn.freesound.org/previews/565/565182_8927049-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "6256efbf-f199-4d0c-b970-8d3bca5b7ce3",
+   "t": "Glass Break 002.wav",
+   "d": 3,
+   "by": "VSokorelos",
+   "tags": "break,fall,falling,floor,glass,iekdelta",
+   "url": "https://cdn.freesound.org/previews/346/346172_6146418-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "d61ac37b-d045-401b-885b-a03686865901",
+   "t": "ZXAudiocraft - Glass - Break 003.wav",
+   "d": 2,
+   "by": "zxaudiocraft",
+   "tags": "smash,broken,smashing,breaking,shatter,glass,debris",
+   "url": "https://cdn.freesound.org/previews/521/521342_11532980-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "02fa7db2-c7e4-42dd-b0c4-5b64ad87cb68",
+   "t": "Glass breaks 3 variations Léo 06.mp3",
+   "d": 11.2,
+   "by": "TRP",
+   "tags": "break,glass,shatter,smash",
+   "url": "https://cdn.freesound.org/previews/574/574882_97550-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "e5583fbb-11fa-4f59-a22a-035ada7d89c2",
+   "t": "Glass Break 2",
+   "d": 1.1,
+   "by": "unfa",
+   "tags": "break,breaking,glass,rock,shards,smash",
+   "url": "https://cdn.freesound.org/previews/221/221532_1038806-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "8836348a-e297-4a73-b881-8c837a2740fb",
+   "t": "Glass, break, smash, shatte, crash.wav",
+   "d": 19.7,
+   "by": "FALL-E",
+   "tags": "AI-Generated,FALL-E,ai-generated,break,breaking,crash,fall-e,glass",
+   "url": "https://cdn.freesound.org/previews/702/702905_15101941-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "8325f586-2f90-41e9-b053-63716c038bc5",
+   "t": "glass breaks various 08.mp3",
+   "d": 10,
+   "by": "TRP",
+   "tags": "break,glass,window,smash",
+   "url": "https://cdn.freesound.org/previews/575/575211_97550-hq.mp3",
+   "l": "cc0"
+  }
+ ],
+ "click": [
+  {
+   "id": "8cfeb6dc-d11f-4d3e-ae03-05d0b119f4f5",
+   "t": "Light Switch Click On and Off",
+   "d": 4.1,
+   "by": "SomeoneCool15",
+   "tags": "Button,Casette,Click,Clock,Delay,Game,Lever,Light",
+   "url": "https://cdn.freesound.org/previews/423/423512_8326967-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "88d6dd16-dea4-4709-bd5e-b1813e4046d9",
+   "t": "Switch click 4.wav",
+   "d": 0.7,
+   "by": "deleted_user_2104797",
+   "tags": "button,click,flick,light,lightswitch,switch",
+   "url": "https://cdn.freesound.org/previews/164/164549_2104797-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "47f6fbf3-fbaa-44e8-8f96-fc87fa6e7171",
+   "t": "Switch click 5.wav",
+   "d": 0.6,
+   "by": "deleted_user_2104797",
+   "tags": "button,click,flick,light,lightswitch,switch",
+   "url": "https://cdn.freesound.org/previews/164/164553_2104797-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "56ec71a7-d482-429b-b826-f83153d36be6",
+   "t": "Hairdryer Blowing and Switches Clicking",
+   "d": 77.9,
+   "by": "qubodup",
+   "tags": "air,blow,blowing,breathing,button,click,device,dryer",
+   "url": "https://cdn.freesound.org/previews/50/50592_71257-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "852f17bd-9aff-4698-9962-29ed33ce2b29",
+   "t": "200127 light switch click on off buzz ring fluorescent close.wav",
+   "d": 124.1,
+   "by": "TRP",
+   "tags": "buzz,electrical,fluorescent,light,switch",
+   "url": "https://cdn.freesound.org/previews/566/566583_97550-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "5bf9a3fb-27fd-4ada-9255-13f165c61245",
+   "t": "Electric switch click clicking",
+   "d": 5.3,
+   "by": "kentspublicdomain",
+   "tags": "Electric,click,clicking,switch",
+   "url": "https://cdn.freesound.org/previews/476/476954_5583936-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "628cfdc7-e0e3-4f20-9452-7215708830b2",
+   "t": "Light Switch Click",
+   "d": 41.6,
+   "by": "handygaber",
+   "tags": "off,power,clicking,light,button,lamp,turn,switch",
+   "url": "https://cdn.freesound.org/previews/499/499771_3236898-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "b0d4a1ec-c9aa-4a6a-8ce0-13a546ed6792",
+   "t": "Rotary Dial Switch (Clicks).wav",
+   "d": 24,
+   "by": "Epease123",
+   "tags": "click,clicking,clicks,switch",
+   "url": "https://cdn.freesound.org/previews/626/626659_10360787-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "8bacb393-bc2a-4af1-ae22-539d4ff7b56d",
+   "t": "130111 light switches, clicks, dimmer slides, hotel London ON",
+   "d": 33.8,
+   "by": "TRP",
+   "tags": "click,light,switch",
+   "url": "https://cdn.freesound.org/previews/713/713997_97550-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "0b970684-bee0-4780-b2ee-6fb61c155797",
+   "t": "Switch Click (On/Off)",
+   "d": 2.1,
+   "by": "Juber101",
+   "tags": "click,effect,noise,noises",
+   "url": "https://cdn.freesound.org/previews/503/503819_10889983-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "a42513c8-550b-4b5d-9a70-4932444db6ea",
+   "t": "181115 Light switches clicks chains on off old house foley LONDON ON.flac",
+   "d": 91.3,
+   "by": "TRP",
+   "tags": "light,off,switch",
+   "url": "https://cdn.freesound.org/previews/571/571213_97550-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "efa77e6b-5452-459f-a012-d7a1bddf53eb",
+   "t": "Light switch, clicking on off, many different, 2011.wav",
+   "d": 34.2,
+   "by": "TRP",
+   "tags": "button,click,light-switch",
+   "url": "https://cdn.freesound.org/previews/577/577286_97550-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "0fda07aa-2c06-4128-b91a-c9cb0410853b",
+   "t": "Switch/Click noise",
+   "d": 6.7,
+   "by": "Nickisawsome74",
+   "tags": "ambient,button,click,echo,hi-tech,lightswitch,mechanical,press",
+   "url": "https://cdn.freesound.org/previews/667/667083_7738466-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "c5df4869-4452-4cf5-8520-6d382c226319",
+   "t": "Button 03.wav",
+   "d": 0.5,
+   "by": "JarredGibb",
+   "tags": "Button,button,click,flick,hi-tech,press,short,switch",
+   "url": "https://cdn.freesound.org/previews/219/219478_4056007-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "0490d36b-428b-478d-9c24-a6218dd72df1",
+   "t": "Button 04.wav",
+   "d": 0.4,
+   "by": "JarredGibb",
+   "tags": "Button,button,click,flick,hi-tech,press,short,switch",
+   "url": "https://cdn.freesound.org/previews/219/219477_4056007-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "a0279920-4145-49c3-aa2d-30cdf3c200fd",
+   "t": "Button 02.wav",
+   "d": 0.6,
+   "by": "JarredGibb",
+   "tags": "Button,button,click,flick,hi-tech,press,short,switch",
+   "url": "https://cdn.freesound.org/previews/219/219479_4056007-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "cb983b17-2d0e-46f2-81c3-187ff7612465",
+   "t": "SWITCH.wav",
+   "d": 2,
+   "by": "EricsSoundschmiede",
+   "tags": "button,click,pressing,switch",
+   "url": "https://cdn.freesound.org/previews/457/457410_1106446-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "87ed2e86-287f-4b7f-8083-b9777f049017",
+   "t": "Beep Space Button",
+   "d": 0.5,
+   "by": "GameAudio",
+   "tags": "button,click,game,hi-tech,interface,menu,option,press",
+   "url": "https://cdn.freesound.org/previews/220/220206_4100837-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "a659780b-cd82-45de-b978-a0b810ee76a3",
+   "t": "remote.wav",
+   "d": 5.6,
+   "by": "planetcomedy",
+   "tags": "button,click,control,off,press,pressing,remote,short",
+   "url": "https://cdn.freesound.org/previews/334/334137_5862131-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "aec7366f-7b4e-466f-8ce1-06a7298702d5",
+   "t": "old-radio-noise-findstation-switchoff-ukw.wav",
+   "d": 50.8,
+   "by": "DrNI",
+   "tags": "analog,buzz,effect,hum,kleinsuper,lofi,noise,radio",
+   "url": "https://cdn.freesound.org/previews/27/27511_154509-hq.mp3",
+   "l": "cc0"
+  }
+ ],
+ "chain": [
+  {
+   "id": "8b05e6f9-6db0-422d-88ac-c406fa8823ff",
+   "t": "Chain Rattling - 2",
+   "d": 9.7,
+   "by": "Roxis_Boy",
+   "tags": "Chain,Chain-Rattling,Chain-rattle,Chains,Metal,Owi,Rattle,iron",
+   "url": "https://cdn.freesound.org/previews/401/401621_7516983-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "ad42bae8-849b-49b4-9a4b-51edbdd79239",
+   "t": "Chain Rattling on Fence.wav",
+   "d": 11.3,
+   "by": "JarredGibb",
+   "tags": "96kHz,chain,fence,gibb,jarred,rattle",
+   "url": "https://cdn.freesound.org/previews/233/233139_4056007-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "10b442ed-47d5-4532-9aa5-0f49eaab1818",
+   "t": "Chain Rattling - 1",
+   "d": 9.7,
+   "by": "Roxis_Boy",
+   "tags": "Owi,Chain,Rattle,Metal,Chain-Rattling,iron,Chains,Chain-rattle",
+   "url": "https://cdn.freesound.org/previews/401/401622_7516983-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "fe2303cb-4be6-49ba-b967-fdf8f8a4e0cd",
+   "t": "chain-rattle-large.aif",
+   "d": 134.6,
+   "by": "alienistcog",
+   "tags": "chain,rattle",
+   "url": "https://cdn.freesound.org/previews/124/124397_296888-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "c5ad41e8-94b6-4365-958b-dec63362a20a",
+   "t": "ride inside mostly empty delivery truck heavy pothole chain rattles and back door open close.flac",
+   "d": 379.6,
+   "by": "kyles",
+   "tags": "back,chain,close,delivery,door,empty,heavy,inside",
+   "url": "https://cdn.freesound.org/previews/455/455823_612689-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "aa542a84-b2d5-4c57-a3dc-ab7ee7b4ca93",
+   "t": "Chain rattling",
+   "d": 2.5,
+   "by": "georgesavic",
+   "tags": "chain,metal,OWI,rattle",
+   "url": "https://cdn.freesound.org/previews/593/593458_11182796-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "0e5e7a6d-ae2c-4414-a99e-479ca8db1a5a",
+   "t": "chain-rattle-medium.aif",
+   "d": 166.5,
+   "by": "alienistcog",
+   "tags": "chain,rattle",
+   "url": "https://cdn.freesound.org/previews/124/124398_296888-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "f5b0588e-42c6-4c50-ab71-59d24cccc324",
+   "t": "Chains rattling mp3.mp3",
+   "d": 256,
+   "by": "MUFC101",
+   "tags": "field-recording,games,movies",
+   "url": "https://cdn.freesound.org/previews/508/508395_10926902-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "73506445-1fa4-4b28-8d5e-20fbfbc20a4d",
+   "t": "chains rattling and shifting, long.wav",
+   "d": 19.2,
+   "by": "vestibule-door",
+   "tags": "chain,chainlink,clinking,metal,metallic,movement,shaking",
+   "url": "https://cdn.freesound.org/previews/669/669690_14100561-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "cec91b27-327f-44b9-bcae-94e4bef9b5e5",
+   "t": "Plastic chains rattling",
+   "d": 39.7,
+   "by": "TheAcidRomance",
+   "tags": "chains,clank,crackle,drag,plastic,rain,rattle",
+   "url": "https://cdn.freesound.org/previews/824/824243_2362629-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "d13c2e4f-3665-4d14-9379-f82fb5229d44",
+   "t": "chain",
+   "d": 19.4,
+   "by": "nettimato",
+   "tags": "chain,chains,metal,rattle,rustle",
+   "url": "https://cdn.freesound.org/previews/387/387240_1815993-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "0d195da4-836e-448a-b9a4-6ecefc406cff",
+   "t": "Padlock Chain Lock Unlock",
+   "d": 48.8,
+   "by": "leonelmail",
+   "tags": "Metal,cell,chain,clang,clank,close,closing,door",
+   "url": "https://cdn.freesound.org/previews/330/330635_4437257-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "1069dc4c-0ca2-4348-92a6-7d8ebe158b4c",
+   "t": "metal on concrete",
+   "d": 12.1,
+   "by": "zaneclampett",
+   "tags": "chains,clink,concrete,metal,rattle,thud",
+   "url": "https://cdn.freesound.org/previews/263/263619_2492210-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "538b21c3-7cf8-4d46-a828-024c78cbc2a1",
+   "t": "Machinery Inside Top Of Windmill (Veendermolen in Roelofarendsveen).aif",
+   "d": 30.6,
+   "by": "RutgerMuller",
+   "tags": "chains,creak,creaking,creaky,crunch,crunching,crunchy,crush",
+   "url": "https://cdn.freesound.org/previews/148/148292_179538-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "e753ac95-6b93-4841-8afd-7ad0b6b6e17c",
+   "t": "CHAIN & LOCK ON FENCE SOUND.wav",
+   "d": 4.2,
+   "by": "metrostock99",
+   "tags": "chain,fence,gate,iron,lock,metal",
+   "url": "https://cdn.freesound.org/previews/345/345070_1256155-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "f6e3b188-1410-40e2-833f-e90b60cb4ba6",
+   "t": "chains rattling.wav",
+   "d": 21.5,
+   "by": "simosco",
+   "tags": "chains,clang,clattering,metal,metallic,rattle,rattling",
+   "url": "https://cdn.freesound.org/previews/235/235534_4258636-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "2d4ec4a0-6305-4486-a447-d3a6cced9e19",
+   "t": "Fence Rattle 1 Front.wav",
+   "d": 11.3,
+   "by": "Starvolt",
+   "tags": "Chain,Fence,Link,Rattle,Shake",
+   "url": "https://cdn.freesound.org/previews/189/189220_3263431-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "59a76e83-2d23-45be-8a6f-bd933cf60713",
+   "t": "chains.wav",
+   "d": 53,
+   "by": "wjoojoo",
+   "tags": "chain,chains,hit,impact,industrial,metal,metallic,percussion",
+   "url": "https://cdn.freesound.org/previews/538/538637_93137-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "7dcd4a51-92d9-4bd3-b905-e305bdda0802",
+   "t": "Squeaky Rattling Bike",
+   "d": 30.2,
+   "by": "EpicWizard",
+   "tags": "antique,bicycle,bike,bremen,chain,chaotic,click,crank",
+   "url": "https://cdn.freesound.org/previews/441/441256_2291325-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "6e1fbc10-76ae-43aa-9269-66d1d7dd6f9f",
+   "t": "Fence Rattle 2 Front.wav",
+   "d": 11.1,
+   "by": "Starvolt",
+   "tags": "Chain,Fence,Link,Rattle,Shake",
+   "url": "https://cdn.freesound.org/previews/189/189224_3263431-hq.mp3",
+   "l": "cc0"
+  }
+ ],
+ "coins": [
+  {
+   "id": "93cb42c3-9ac0-4fc6-a9ea-c1c84816d928",
+   "t": "coin drop on concrete",
+   "d": 1.5,
+   "by": "PetervH",
+   "tags": "cash,change,coin,coins,drop,jingle,money,tinkle",
+   "url": "https://cdn.freesound.org/previews/324/324760_5497409-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "5ae65b94-d34b-42e0-9cbc-bec2ea5b60ef",
+   "t": "Real Coin Drop",
+   "d": 0.2,
+   "by": "Rocotilos",
+   "tags": "coin,drop,pick,pickup,real,score",
+   "url": "https://cdn.freesound.org/previews/343/343462_1400623-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "ef74b76b-805f-46d1-9683-a457a99b5da5",
+   "t": "Coin Dropped",
+   "d": 0.3,
+   "by": "kermite607",
+   "tags": "clink,coin,coins,currency,dropped,metal,money",
+   "url": "https://cdn.freesound.org/previews/368/368203_3165091-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "7a7aa00f-8e0d-4f4a-a100-3d7c4e29c1fe",
+   "t": "coins dropping on ceramic plate.wav",
+   "d": 2.9,
+   "by": "tec_studio",
+   "tags": "cash,change,coin,money",
+   "url": "https://cdn.freesound.org/previews/362/362759_1431924-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "62b8da72-1890-4548-a39b-b7e04bb979aa",
+   "t": "Coin dropped on table 3",
+   "d": 1.5,
+   "by": "HoseNoseSounds",
+   "tags": "coin,coins,drop,dropped,dropping,table",
+   "url": "https://cdn.freesound.org/previews/510/510732_11159163-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "0bd343a5-9f04-442e-8e52-41c15b1a997a",
+   "t": "Coin dropped on table 4",
+   "d": 1.7,
+   "by": "HoseNoseSounds",
+   "tags": "coin,coins,drop,dropped,dropping,table",
+   "url": "https://cdn.freesound.org/previews/510/510731_11159163-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "697f47d0-ca66-471a-91b2-b40522e4cc68",
+   "t": "coin drop into coins",
+   "d": 6,
+   "by": "kinglseyzissou",
+   "tags": "cash,change,coin,coins,dime,drop,hit,money",
+   "url": "https://cdn.freesound.org/previews/435/435780_4379588-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "d46df0a1-6e66-4223-9235-e3c4d7b0ee3e",
+   "t": "Coin Drop 56391242808.wav",
+   "d": 1.5,
+   "by": "hello_flowers",
+   "tags": "coin,coin-drop,currency,money,yen",
+   "url": "https://cdn.freesound.org/previews/32/32518_199517-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "5fd0e9cc-e40c-4c8b-a772-75d6d6a327ed",
+   "t": "Coin dropped on table 1",
+   "d": 1.2,
+   "by": "HoseNoseSounds",
+   "tags": "coin,coins,drop,dropped,dropping,table",
+   "url": "https://cdn.freesound.org/previews/510/510734_11159163-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "5a36ad5b-ef9c-4caf-b45c-407ce9e052b7",
+   "t": "Coin dropped on table 2",
+   "d": 2.5,
+   "by": "HoseNoseSounds",
+   "tags": "coin,coins,drop,dropped,dropping,table",
+   "url": "https://cdn.freesound.org/previews/510/510733_11159163-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "17a8ef7a-3b25-45f0-bd67-a20ecaaf7fb0",
+   "t": "Coin Drop Into Pot 2",
+   "d": 0.9,
+   "by": "Mrguff",
+   "tags": "Coin,crash,Metallic",
+   "url": "https://cdn.freesound.org/previews/369/369701_2855293-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "c67c2e62-a3eb-4ecf-a642-5dd6da63a3f0",
+   "t": "COin Drop Sound.mp3",
+   "d": 1.6,
+   "by": "Djsash0990",
+   "tags": "10-coins,Coins-Drop,Coins-on-the-Flor",
+   "url": "https://cdn.freesound.org/previews/180/180954_3369729-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "f5e72ec1-4e9a-4d75-88af-dec7e35257ca",
+   "t": "Coins Dropped and Pickedup on TabletopX4.wav",
+   "d": 15.7,
+   "by": "jfreem3",
+   "tags": "coins,dropped,tabletop",
+   "url": "https://cdn.freesound.org/previews/108/108530_1795554-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "fd1f7ff6-7a18-41fd-8419-e2c8d24dad7c",
+   "t": "Single Gold Coin Drop on Others.wav",
+   "d": 0.7,
+   "by": "The_Frisbee_of_Peace",
+   "tags": "Drop,Fantasy,Gold,Gold-Coins,Medieval,Pirate,Pirates,Stereo",
+   "url": "https://cdn.freesound.org/previews/575/575577_6614920-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "473b0e72-b164-4602-8ec0-e1007b162b0a",
+   "t": "Coins Dropping",
+   "d": 7.3,
+   "by": "bwarpus99",
+   "tags": "coin,coins,money",
+   "url": "https://cdn.freesound.org/previews/443/443858_9034957-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "be4be556-8d2f-4913-8af1-cfc4818402af",
+   "t": "Coin drop 1.aif",
+   "d": 1.5,
+   "by": "BrodieSound",
+   "tags": "Coin,Money,Video-Game",
+   "url": "https://cdn.freesound.org/previews/267/267412_1166611-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "8e1bbf11-8ea3-493c-9596-8cfa799cf85c",
+   "t": "Coin drop on the ground",
+   "d": 33,
+   "by": "muy2149972",
+   "tags": "Coin,Drop,Money",
+   "url": "https://cdn.freesound.org/previews/586/586415_12834859-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "101ebdd9-cbe4-485d-99ac-e4979e8f1851",
+   "t": "Coin Drop 1.wav",
+   "d": 1.3,
+   "by": "Lynx_5969",
+   "tags": "Coin,Flip,Money,SFX",
+   "url": "https://cdn.freesound.org/previews/422/422671_7844747-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "b8d78a89-7cbf-4531-beda-756f291b6ee2",
+   "t": "Coin Drop Into Pot 1",
+   "d": 0.9,
+   "by": "Mrguff",
+   "tags": "Coin,crash,Metallic",
+   "url": "https://cdn.freesound.org/previews/369/369702_2855293-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "84b80949-a0c0-45fa-9182-113b95aeb6ce",
+   "t": "coin drop fast_1-2.aif",
+   "d": 5.5,
+   "by": "acrober",
+   "tags": "a,coin,dropping,table",
+   "url": "https://cdn.freesound.org/previews/86/86121_1275447-hq.mp3",
+   "l": "cc0"
+  }
+ ],
+ "whoosh": [
+  {
+   "id": "70ebf580-ce10-4215-831d-8dd6c65425ab",
+   "t": "digital_whoosh_soft.wav",
+   "d": 1,
+   "by": "ludvique",
+   "tags": "buzz,digital,electrical,whoosh",
+   "url": "https://cdn.freesound.org/previews/71/71852_1062668-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "22756dbc-3369-434b-8838-61c2d10cf7fe",
+   "t": "Whoosh_Simple_ER_SFX_1.wav",
+   "d": 7.1,
+   "by": "Alex_hears_things",
+   "tags": "air,long,soft,swish,swoosh,swosh,transition,whoosh",
+   "url": "https://cdn.freesound.org/previews/521/521044_2309965-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "850a5b59-5877-4ca2-8224-5174b23b3883",
+   "t": "Whoosh_Simple_ER_SFX_4.wav",
+   "d": 5.3,
+   "by": "Alex_hears_things",
+   "tags": "air,long,soft,swish,swoosh,swosh,transition,whoosh",
+   "url": "https://cdn.freesound.org/previews/521/521047_2309965-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "5b2460cc-e635-4e3a-9dbc-b0c768e9bd5f",
+   "t": "Whoosh_Simple_ER_SFX_3.wav",
+   "d": 6,
+   "by": "Alex_hears_things",
+   "tags": "air,long,soft,swhish,swish,swoosh,swosh,transition",
+   "url": "https://cdn.freesound.org/previews/521/521042_2309965-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "475a5b05-27a1-49ce-9789-f60d3735664b",
+   "t": "Whoosh_LargeVerb_ER_SFX_10.wav",
+   "d": 11.9,
+   "by": "Alex_hears_things",
+   "tags": "air,long,soft,swish,swoosh,swosh,transition,whoosh",
+   "url": "https://cdn.freesound.org/previews/521/521041_2309965-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "2242127b-80b9-449a-b9a3-8685ad7bf85a",
+   "t": "Swing 1_5",
+   "d": 0.9,
+   "by": "Joao_Janz",
+   "tags": "Boomy,Design,Fight,Foley,Heavy,Knife,Light,Punch",
+   "url": "https://cdn.freesound.org/previews/485/485250_9961300-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "bdc36531-11e1-43be-9a4b-b96417b48c57",
+   "t": "Whoosh_LargeVerb_ER_SFX_6.wav",
+   "d": 11.9,
+   "by": "Alex_hears_things",
+   "tags": "air,long,soft,swish,swoosh,swosh,transition,whoosh",
+   "url": "https://cdn.freesound.org/previews/521/521040_2309965-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "e8a7bc13-ca97-4b19-b3a6-757055c7777e",
+   "t": "Whoosh_LargeVerb_ER_SFX_8.wav",
+   "d": 11.2,
+   "by": "Alex_hears_things",
+   "tags": "air,long,soft,swish,swoosh,swosh,transition,whoosh",
+   "url": "https://cdn.freesound.org/previews/521/521038_2309965-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "cbed8615-a7fe-404b-88cf-ae37d31e3e9c",
+   "t": "Soft Swishes",
+   "d": 5.7,
+   "by": "deleted_user_6479820",
+   "tags": "swish,swoosh,whoosh,woosh",
+   "url": "https://cdn.freesound.org/previews/390/390388_6479820-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "638d2047-d3a6-4859-af37-3c2d4b6dc581",
+   "t": "Whoosh_LargeVerb_ER_SFX_7.wav",
+   "d": 11.2,
+   "by": "Alex_hears_things",
+   "tags": "air,long,soft,swish,swoosh,swosh,transition,whoosh",
+   "url": "https://cdn.freesound.org/previews/521/521039_2309965-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "e0b94270-7cfb-4793-ac71-883ce68facdc",
+   "t": "Whoosh_StutterMuted_ER_SFX_11.wav",
+   "d": 5.9,
+   "by": "Alex_hears_things",
+   "tags": "air,chop,chopped,choppy,long,soft,stutter,swish",
+   "url": "https://cdn.freesound.org/previews/521/521049_2309965-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "2b662149-1372-4cb6-9f8b-770e595b122b",
+   "t": "Whoosh_StutterMuted_ER_SFX_12.wav",
+   "d": 4.5,
+   "by": "theneedle.tv",
+   "tags": "chopped,swish,stutter,transition,whoosh,woosh,long,air",
+   "url": "https://cdn.freesound.org/previews/521/521048_2309965-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "27839d86-c0ed-4d7e-83fb-90e30a43b208",
+   "t": "Whoosh_StutterMuted_ER_SFX_13.wav",
+   "d": 5.2,
+   "by": "Alex_hears_things",
+   "tags": "air,chop,chopped,choppy,long,soft,stutter,swish",
+   "url": "https://cdn.freesound.org/previews/521/521050_2309965-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "544cf063-0b18-4b57-9e4b-949e9ebd9148",
+   "t": "Whoosh_StutterMuted_ER_SFX_15.wav",
+   "d": 5.9,
+   "by": "Alex_hears_things",
+   "tags": "air,chop,chopped,choppy,long,soft,stutter,swish",
+   "url": "https://cdn.freesound.org/previews/521/521051_2309965-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "ea2fbd04-bf23-408f-9ebf-7d510b35018e",
+   "t": "Whoosh_LargeVerb_ER_SFX_9.wav",
+   "d": 11.9,
+   "by": "theneedle.tv",
+   "tags": "swish,transition,whoosh,woosh,long,air,swoosh,swosh",
+   "url": "https://cdn.freesound.org/previews/521/521045_2309965-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "2daf113b-fcb8-40b8-a6ae-9aae319c2c13",
+   "t": "A simple voice saying Whoosh",
+   "d": 4,
+   "by": "LadyImperatrix",
+   "tags": "soft,sound-effect,voice,whoosh",
+   "url": "https://cdn.freesound.org/previews/620/620399_10089976-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "84da624a-0e5e-47ba-ba9a-72cae2e4b3de",
+   "t": "Swing 1_9",
+   "d": 0.7,
+   "by": "Joao_Janz",
+   "tags": "Boomy,Design,Fight,Foley,Heavy,Knife,Light,Punch",
+   "url": "https://cdn.freesound.org/previews/485/485275_9961300-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "4a28c24e-e059-4efc-8b91-d4bc74f21537",
+   "t": "Wooden Stick Swing 1_3",
+   "d": 0.5,
+   "by": "Joao_Janz",
+   "tags": "Boomy,Design,Fight,Foley,Heavy,Knife,Light,Punch",
+   "url": "https://cdn.freesound.org/previews/485/485276_9961300-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "7cb69ed6-bcae-42b2-8374-6d2f25f03553",
+   "t": "Wooden Stick Swing 1_5",
+   "d": 0.5,
+   "by": "Joao_Janz",
+   "tags": "Boomy,Design,Fight,Foley,Heavy,Knife,Light,Punch",
+   "url": "https://cdn.freesound.org/previews/485/485278_9961300-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "ab148751-673b-4716-88f5-2dcf8bc79e84",
+   "t": "Wooden Stick Swing 1_4",
+   "d": 0.6,
+   "by": "Joao_Janz",
+   "tags": "Boomy,Design,Fight,Foley,Heavy,Knife,Light,Punch",
+   "url": "https://cdn.freesound.org/previews/485/485279_9961300-hq.mp3",
+   "l": "cc0"
+  }
+ ],
+ "snow": [
+  {
+   "id": "4a04cc61-30c3-4854-8356-9024ce3043a5",
+   "t": "Walking in hard snow (crunching).WAV",
+   "d": 11,
+   "by": "DigPro120",
+   "tags": "crunch,crunching,footsteps,snow,walk,walking",
+   "url": "https://cdn.freesound.org/previews/639/639269_7414526-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "d89debf3-c911-416f-ae47-e7e8dfa555f2",
+   "t": "Close-micd Snow Steps.flac",
+   "d": 68.7,
+   "by": "billox30",
+   "tags": "Field-recording,crunch,snow,snow-crunch,steps,walking,walking-through-snow",
+   "url": "https://cdn.freesound.org/previews/175/175002_350703-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "14ba778e-e3a5-49e9-bb61-8cae1447cfa1",
+   "t": "sfx_snow_footstep-02.wav",
+   "d": 168.8,
+   "by": "bajko",
+   "tags": "boots,crunch,feet,foley,foot,footstep,footsteps,freeze",
+   "url": "https://cdn.freesound.org/previews/378/378055_2341984-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "8b7644c8-e9dc-4f54-bd13-87d992b97ed7",
+   "t": "Snow Walk",
+   "d": 8,
+   "by": "dtown1220",
+   "tags": "boots,cold,crunch,footstep,frost,ice,snow,step",
+   "url": "https://cdn.freesound.org/previews/263/263399_4689490-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "3a486fdf-e26b-45ae-a659-09ce6f43c3e9",
+   "t": "Graham Cracker Steps",
+   "d": 14.2,
+   "by": "newagesoup",
+   "tags": "close-field,cookie,cookie-crumble,cracker,crackers,crumble,crumbs,crunch",
+   "url": "https://cdn.freesound.org/previews/414/414310_4067257-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "56c0ecc7-1ec7-4aee-bd96-321996884695",
+   "t": "Walking in cold snow",
+   "d": 20.6,
+   "by": "eZZin",
+   "tags": "Walk,cold,crunch,feet,foot,footsteps,shoes,snow",
+   "url": "https://cdn.freesound.org/previews/683/683920_2175308-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "2e9cfc8b-2e56-419a-8ce7-5cbc6d686bef",
+   "t": "snow.wav",
+   "d": 25.2,
+   "by": "mannhawks",
+   "tags": "crunch,crunching,footsteps,snow,walk,walking",
+   "url": "https://cdn.freesound.org/previews/261/261615_2028587-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "d44622b3-5b4a-4368-8a57-9e11ad652f9a",
+   "t": "Loopable Walk Sounf",
+   "d": 8.1,
+   "by": "aidendudewow",
+   "tags": "ambience,crunch,feet,foley,foot,footstep,footsteps,forest",
+   "url": "https://cdn.freesound.org/previews/208/208522_2014625-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "15848b7b-5612-4f4d-b3e3-2dd80dcdb9a0",
+   "t": "snow block of snow igloo brick put down crunch or hit or pat (works at low level).wav",
+   "d": 0.6,
+   "by": "kyles",
+   "tags": "block,brick,crunch,down,igloo,put,snow",
+   "url": "https://cdn.freesound.org/previews/450/450848_612689-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "ce554da3-5fb4-4190-b319-942bdbec4dcf",
+   "t": "crunching snow.mp3",
+   "d": 29.8,
+   "by": "deia15",
+   "tags": "crunching,crunchy,footsteps,ice,snowy,walk,winter",
+   "url": "https://cdn.freesound.org/previews/91/91322_1357240-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "4a429fd8-a5e5-4eca-9856-f0d98a49d76d",
+   "t": "Footstep in the snow_04 [RAW]",
+   "d": 1,
+   "by": "cabled_mess",
+   "tags": "crunch,footstep,footsteps,frozen,raw,recording,snow,step",
+   "url": "https://cdn.freesound.org/previews/384/384424_5450487-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "a1d49325-6d9e-44c8-ad92-d5044c75ced4",
+   "t": "snow block of snow igloo brick put down crunch or hit or pat (works at low level).flac",
+   "d": 0.6,
+   "by": "kyles",
+   "tags": "block,brick,crunch,down,hit,igloo,or,pat",
+   "url": "https://cdn.freesound.org/previews/637/637821_612689-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "c1b72eb3-12de-42b2-b5f9-bdf83bca157c",
+   "t": "Footsteps in the deep snow.wav",
+   "d": 30.5,
+   "by": "tosha73",
+   "tags": "crunching,creaking,snow,ice,footsteps,crackling",
+   "url": "https://cdn.freesound.org/previews/496/496244_10725617-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "0efa2985-b3b2-48e0-8c41-02e9ee20ffd0",
+   "t": "Walking in Snow.flac",
+   "d": 52.4,
+   "by": "billox30",
+   "tags": "field-recording,footsteps,footsteps-in-snow,Snow,snow-crunch,walking,walking-in-snow,winter",
+   "url": "https://cdn.freesound.org/previews/175/175004_350703-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "c4914bb6-f3ab-4f55-8a7e-49bcd7368c70",
+   "t": "Snow Walk.wav",
+   "d": 41.5,
+   "by": "conradzbikowski",
+   "tags": "crunch,feet,foot,footstep,footsteps,ice,snow,step",
+   "url": "https://cdn.freesound.org/previews/262/262591_4919131-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "7ab11a2f-0004-4336-9cdd-6adb1eb8836c",
+   "t": "Footstep in the snow_03 [RAW]",
+   "d": 1.8,
+   "by": "cabled_mess",
+   "tags": "crunch,footstep,footsteps,frozen,raw,recording,snow,step",
+   "url": "https://cdn.freesound.org/previews/384/384421_5450487-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "2399d432-c468-48ac-ac91-77675fc44fa0",
+   "t": "FootSteps_SNW.wav",
+   "d": 47.1,
+   "by": "MHCerberus",
+   "tags": "crunch,foot-steps,running,snow,walking",
+   "url": "https://cdn.freesound.org/previews/141/141141_1467687-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "4baae413-9d76-4f43-b80c-855dcb878ed1",
+   "t": "walking through snow 1.m4a",
+   "d": 49.8,
+   "by": "EpicAllay",
+   "tags": "crunching,feet,footstep,footsteps,snow,step,steps,walk",
+   "url": "https://cdn.freesound.org/previews/615/615084_13313218-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "a9e7d165-7b04-4e38-8c10-5c317f32ae7f",
+   "t": "footsteps - ice 03.wav",
+   "d": 2,
+   "by": "Anthousai",
+   "tags": "cold,crunch,crunching,crunchy,feet,footstep,footsteps,ice",
+   "url": "https://cdn.freesound.org/previews/405/405632_5923045-hq.mp3",
+   "l": "cc0"
+  },
+  {
+   "id": "09280738-c905-4aa4-9bf2-6cd448fa97ef",
+   "t": "walking through dirt and snow on side of country road 1.m4a",
+   "d": 37.3,
+   "by": "EpicAllay",
+   "tags": "crunch,crunchy,dirt,feet,footstep,footsteps,snow,step",
+   "url": "https://cdn.freesound.org/previews/615/615085_13313218-hq.mp3",
+   "l": "cc0"
+  }
  ]
 }
