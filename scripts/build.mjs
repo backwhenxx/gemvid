@@ -348,7 +348,7 @@ scenes.forEach((s, i) => {
   if (s.type === 'gauge') sfx.push({file: 'sfx/tuk.wav', at: s.start + 0.1, volume: 0.3});
   if (s.type === 'number') sfx.push({file: 'sfx/ding.wav', at: s.start + Math.min((s.end - s.start) * 0.55, 1.4), volume: 0.3});
   if (s.type === 'physics2d' || s.type === 'physics3d') sfx.push({file: 'sfx/pop.wav', at: s.start + 0.6, volume: 0.25});
-  (s.props.sfx ?? []).forEach((c) => sfx.push({file: `sfx/${c.file}.wav`, at: s.start + c.at * (s.end - s.start), volume: c.volume ?? 0.35}));
+  (s.props.sfx ?? []).forEach((c) => sfx.push({file: c.file.startsWith('kit/') ? `${c.file}.wav` : `sfx/${c.file}.wav`, at: s.start + c.at * (s.end - s.start), volume: c.volume ?? 0.35}));
 });
 
 // живые звуки и фон из Openverse (CC0 / общественное достояние)
