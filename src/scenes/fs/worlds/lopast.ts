@@ -11,7 +11,7 @@ const TZ = -4, HY = 14, RZ = TZ + 1.45, LB = 8, W = 0.9;
 export const T = {
   tip: [0, HY + LB, RZ], hub: [0, HY, RZ + 0.5], disc: [3.4, HY + 3.4, RZ], edge: [5.4, HY + 5.4, RZ], black: [0.1, HY + 5, RZ + 0.1],
   whiteB: [-4.3, HY - 2.5, RZ + 0.1], can: [1.35, 0.62, 13.2], bandA: [0, HY + 3.4, RZ + 0.1], roofH: [-3.4, 4.4, 10], turb4: [5, 15, -14],
-  feathers: [0, 2.0, 7], field: [-7, 0.4, -18],
+  feathers: [0, 2.0, 7], field: [-6, 0.9, -14],
 };
 const C0 = [0, HY, RZ];
 export const ORBITS = {
@@ -46,14 +46,14 @@ export const CAMS = {
   nl2: {pos: [6, 31, 25], look: [0.2, 12.2, -3.2], fov: 42},
   sa0: {pos: [-10, 7, 36], look: [0, 11.6, -3], fov: 42},
   sa1: {pos: [-7, 8, 33], look: [0, 12, -3], fov: 42},
-  can0: {pos: [3.4, 1.5, 17.6], look: [0.5, 2.6, 6], fov: 46},
-  can1: {pos: [2.9, 1.35, 16.6], look: [0.4, 2.7, 6], fov: 46},
-  many0: {pos: [-14, 9, 44], look: [-1, 9.5, -12], fov: 42},
-  many1: {pos: [-10, 9.5, 41], look: [-0.5, 10, -12], fov: 42},
+  can0: {pos: [3.3, 2.0, 20.4], look: [0.9, 2.5, 8], fov: 46},
+  can1: {pos: [3.0, 1.9, 19.4], look: [0.85, 2.5, 8], fov: 46},
+  many0: {pos: [-12, 11, 60], look: [-1, 9, -10], fov: 42},
+  many1: {pos: [-6, 11.5, 56], look: [0, 9, -10], fov: 42},
   heat0: {pos: [7, 13, 27], look: [0, 14.6, -2.6], fov: 42},
   heat1: {pos: [4.4, 14.6, 22], look: [0, 16.2, -2.6], fov: 42},
-  home0: {pos: [2.6, 4.6, 32], look: [0.8, 8.4, 0], fov: 46},
-  home1: {pos: [1.4, 5, 29.5], look: [0.8, 8.8, 0], fov: 46},
+  home0: {pos: [1.4, 5, 38], look: [-0.6, 8, 0], fov: 46},
+  home1: {pos: [0.6, 5.2, 35.5], look: [-0.7, 8.2, 0], fov: 46},
   cover: {pos: [4, 11, 33], look: [0, 12.2, -3], fov: 42},
 };
 
@@ -71,7 +71,7 @@ const CW = new THREE.Color('#fbf8f0'), CB = new THREE.Color('#23262d'), CR = new
 function paint(b, pb, red, heat) { // краска ползёт от корня к кончику
   const key = `${pb.toFixed(3)}_${red.toFixed(3)}_${heat.toFixed(3)}`; if (b.userData.key === key) return; b.userData.key = key;
   const Y = b.geometry.userData.Y, c = b.geometry.attributes.color, lim = lerp(0.2, LB + 0.2, pb);
-  for (let i = 0; i < Y.length; i++) { const y = Y[i]; tmp.copy(CW); if (pb > 0 && y <= lim) tmp.copy(CB).lerp(CH, heat * 0.75 * sm((y - 0.5) / 2));
+  for (let i = 0; i < Y.length; i++) { const y = Y[i]; tmp.copy(CW); if (pb > 0 && y <= lim) tmp.copy(CB).lerp(CH, heat * 0.5 * sm((y - 0.5) / 2));
     if (red > 0) { const L = lerp(2, LB, red); if (y <= L && ((y > 2.4 && y < 4.2) || (y > 5.6 && y < 7.4))) tmp.copy(CR); }
     c.setXYZ(i, tmp.r, tmp.g, tmp.b); }
   c.needsUpdate = true;
@@ -149,15 +149,15 @@ export function build(scene, sky) {
   // ── 2: Голландия — порт и поля, пёстрый фон
   const nl = grp();
   { const n = 1024, c = document.createElement('canvas'); c.width = c.height = n; const g = c.getContext('2d'), r = rnd(21); const col = ['#93b860', '#2f4636', '#d9cd86', '#5d6b45', '#e9e4d4', '#3b4038', '#a8c46e', '#7a5a42', '#2c3b34', '#c9d08a'];
-    let y = 0; while (y < n) { const h = 52 + r() * 46; let x = 0; while (x < n) { const w = 46 + r() * 90; g.fillStyle = col[Math.floor(r() * col.length)]; g.fillRect(x, y, w + 1, h + 1); x += w; } g.fillStyle = '#5a93b0'; g.fillRect(0, y - 5, n, 10); y += h; }
+    let y = 0; while (y < n) { const h = 34 + r() * 26; let x = 0; while (x < n) { const w = 28 + r() * 48; g.fillStyle = col[Math.floor(r() * col.length)]; g.fillRect(x, y, w + 1, h + 1); x += w; } g.fillStyle = '#5a93b0'; g.fillRect(0, y - 5, n, 10); y += h; }
     const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
     add(new THREE.PlaneGeometry(190, 190), 'white', 0, 0, -45, {parent: nl, rot: [-Math.PI / 2, 0, 0], cast: false, material: new THREE.MeshStandardMaterial({map: t, roughness: 1})}); }
   { const r = rnd(33), cs = ['c1', 'c2', 'c3', 'c4', 'c5']; // контейнерный двор
-    box(26, 0.12, 15, 'yard', -9, 0.35, -27, {parent: nl, r: 0.02, cast: false}); box(18, 0.12, 12, 'yard', 13, 0.35, -15, {parent: nl, r: 0.02, cast: false});
+    box(26, 0.12, 15, 'yard', -9, 0.35, -19, {parent: nl, r: 0.02, cast: false}); box(18, 0.12, 12, 'yard', 14, 0.35, -10, {parent: nl, r: 0.02, cast: false});
     const stack = (x, z) => { const h = 1 + Math.floor(r() * 3); for (let k = 0; k < h; k++) box(2.4, 0.56, 0.7, cs[Math.floor(r() * 5)], x, 0.7 + k * 0.58, z, {parent: nl, r: 0.02}); };
-    for (let i = 0; i < 9; i++) for (let j = 0; j < 9; j++) if (r() < 0.86) stack(-20.4 + i * 2.8, -33.4 + j * 1.55); for (let i = 0; i < 6; i++) for (let j = 0; j < 7; j++) if (r() < 0.86) stack(6 + i * 2.8, -20 + j * 1.6);
-    for (const [x, z] of [[-14, -11], [-9.5, -13], [-15, -16]]) { cyl(1.9, 1.9, 1.8, 'c4', x, 0.95, z, {parent: nl, seg: 20}); cyl(1.7, 1.9, 0.25, 'tin', x, 1.98, z, {parent: nl, seg: 20}); }
-    for (let i = 0; i < 90; i++) { const x = lerp(-45, 45, r()), z = lerp(-75, 6, r()); if ((x > -24 && x < 24 && z > -36 && z < -6) || Math.hypot(x, z + 4) < 5) continue; const s = 0.8 + r() * 0.9; add(blob(s, 700 + i, 0.2, 1.4), r() < 0.6 ? 'forest' : 'pine', x, s * 0.6, z, {parent: nl}); } }
+    for (let i = 0; i < 9; i++) for (let j = 0; j < 9; j++) if (r() < 0.86) stack(-20.4 + i * 2.8, -25.4 + j * 1.55); for (let i = 0; i < 6; i++) for (let j = 0; j < 7; j++) if (r() < 0.86) stack(7 + i * 2.8, -15 + j * 1.6);
+    for (const [x, z] of [[-13, -6], [-8.5, -8], [-13.5, -1.5]]) { cyl(1.9, 1.9, 1.8, 'c4', x, 0.95, z, {parent: nl, seg: 20}); cyl(1.7, 1.9, 0.25, 'tin', x, 1.98, z, {parent: nl, seg: 20}); }
+    for (let i = 0; i < 90; i++) { const x = lerp(-45, 45, r()), z = lerp(-75, 6, r()); if ((x > -24 && x < 24 && z > -29 && z < 1) || Math.hypot(x, z + 4) < 5) continue; const s = 0.8 + r() * 0.9; add(blob(s, 700 + i, 0.2, 1.4), r() < 0.6 ? 'forest' : 'pine', x, s * 0.6, z, {parent: nl}); } }
   turbine(nl, -24, 0, -46, 1, 1.4, 'hero'); turbine(nl, 22, 0, -44, 1, 2.6, 'hero');
 
   // ── 3: ЮАР — рыжая степь и столовые горы
@@ -172,14 +172,14 @@ export function build(scene, sky) {
   const can = grp(sa); can.position.set(1.35, 0, 13.2);
   cyl(0.5, 0.5, 0.95, 'tin', 0, 0.55, 0, {parent: can, seg: 24, open: true, mat: {smooth: true, side: THREE.DoubleSide}}); cyl(0.515, 0.515, 0.42, 'qred', 0, 0.52, 0, {parent: can, seg: 24, open: true, mat: {smooth: true}}); cyl(0.47, 0.47, 0.05, 'qred', 0, 0.9, 0, {parent: can, seg: 24, cast: false});
   add(new THREE.TorusGeometry(0.5, 0.03, 8, 28), 'tinIn', 0, 1.03, 0, {parent: can, rot: [Math.PI / 2, 0, 0]}); add(new THREE.TorusGeometry(0.55, 0.018, 6, 24, Math.PI), 'tinIn', 0, 0.86, 0, {parent: can, rot: [0.5, 0, 0]});
-  { const w = grp(sa); w.position.set(-0.35, 0.16, 13.9); w.rotation.y = 0.5; cyl(0.15, 0.15, 0.8, 'qred', 0, 0, 0, {parent: w, rot: [0, 0, Math.PI / 2], seg: 14}); cyl(0.025, 0.025, 0.5, 'tinIn', 0.45, 0, 0.24, {parent: w, rot: [Math.PI / 2, 0, 0], seg: 6}); cyl(0.05, 0.05, 0.7, 'woodDark', 0.45, 0, 0.8, {parent: w, rot: [Math.PI / 2, 0, 0], seg: 8}); }
+  { const w = grp(sa); w.position.set(2.35, 0.16, 13.9); w.rotation.y = 0.5; cyl(0.15, 0.15, 0.8, 'qred', 0, 0, 0, {parent: w, rot: [0, 0, Math.PI / 2], seg: 14}); cyl(0.025, 0.025, 0.5, 'tinIn', 0.45, 0, 0.24, {parent: w, rot: [Math.PI / 2, 0, 0], seg: 6}); cyl(0.05, 0.05, 0.7, 'woodDark', 0.45, 0, 0.8, {parent: w, rot: [Math.PI / 2, 0, 0], seg: 8}); }
 
   // ── 4: дом у ветряка (на норвежской земле не стоим — своя лужайка)
   const ho = grp(); const S4 = (x, z) => sm((-z - 16) / 20) * (1.5 + 2 * vnoise(x * 0.07, 2, z * 0.07)) + sm((Math.abs(x) - 16) / 12) * (1 + 1.5 * vnoise(x * 0.09, 8, z * 0.09));
   land(ho, S4, 'grass', -100, 100, -70, 80, 1.6);
   hills({add: (g, r, x, y, z, o) => add(g, r, x, y, z, {...o, parent: ho})}, 'hillMid', -68, -150, (x, z) => 1.5 + 15 * sm((-z - 68) / 50) * (0.5 + 0.5 * Math.sin(x * 0.05 + 2)) + 2 * vnoise(x * 0.1, 3, z * 0.1), 5);
   { const g = grp(ho); g.position.set(-3.6, 0.05, 11.5); g.scale.setScalar(0.72); g.rotation.y = 0.25; house(K, 0, -2.2, 2.2, {parent: g}); }
-  { const n0 = scene.children.length; fir(-9.5, 0, 8, 1.5); fir(-8.2, 0, 3.5, 1.2); tree(7.2, 0, 12, 1.7, 0.95, 5); tree(9.5, 0, 6, 1.8, 1.0, 9); for (const [x, z] of [[-14, -6], [-18, -14], [14, -10], [19, -4], [-24, -8], [24, -16]]) fir(x, S4(x, z), z, 1.3); for (const o of scene.children.slice(n0)) ho.add(o); }
+  { const n0 = scene.children.length; fir(-9.5, 0, 8, 1.5); fir(-8.2, 0, 3.5, 1.2); tree(5.0, 0, 8, 1.7, 0.95, 5); tree(9.5, 0, 6, 1.8, 1.0, 9); for (const [x, z] of [[-14, -6], [-18, -14], [14, -10], [19, -4], [-24, -8], [24, -16]]) fir(x, S4(x, z), z, 1.3); for (const o of scene.children.slice(n0)) ho.add(o); }
   for (let i = 0; i < 11; i++) { box(0.14, 0.8, 0.08, 'white', -0.4 + i * 0.62, 0.4, 16, {parent: ho, r: 0.02}); } for (const y of [0.28, 0.58]) box(6.6, 0.08, 0.06, 'white', 2.7, y, 15.92, {parent: ho, r: 0.01});
 
   const clouds = [cloud(sky, -26, 34, -95, 3.6, 51), cloud(sky, 20, 42, -105, 4.2, 52), cloud(sky, 48, 30, -90, 3.0, 53), cloud(sky, -58, 28, -88, 3.0, 54), cloud(sky, 2, 27, -115, 2.6, 55)];
@@ -203,7 +203,7 @@ export function build(scene, sky) {
     }
     const ar = q.arc ?? 0; arcM.visible = dot.visible = ar > 0 && man; if (arcM.visible) { const n = Math.min(AN, Math.max(0, Math.floor(q.ang / 360 * AN))); arcM.geometry.setDrawRange(0, n * 6); const a = Math.PI / 2 - q.ang * Math.PI / 180; dot.position.set(Math.cos(a) * (LB + 0.27), HY + Math.sin(a) * (LB + 0.27), RZ + 0.15); }
     feG.visible = loc < 2 && fe > 0.01; FE.forEach((g, i) => { const k = sm(fe - i); g.visible = k > 0.02; g.scale.setScalar(Math.max(0.01, k)); });
-    const d = q.drift ?? -1; drift.visible = d >= 0; if (d >= 0) { drift.position.set(-1.6 + 1.5 * Math.sin(d * 5), lerp(18.4, 9.6, d), 14.5); drift.rotation.set(0.5 + 0.3 * Math.sin(d * 5), 0.4, -1.0 + 0.8 * Math.sin(d * 5 + 1.2)); }
+    const d = q.drift ?? -1; drift.visible = d >= 0; if (d >= 0) { drift.position.set(-1.6 + 1.5 * Math.sin(d * 5), lerp(18.4, 9.6, d), 14.5); drift.rotation.set(-0.35 + 0.2 * Math.sin(d * 5), -0.3, -0.35 + 0.6 * Math.sin(d * 5 + 1.2)); }
     clouds.forEach((g, i) => { g.userData.x0 ??= g.position.x; g.position.x = g.userData.x0 + t * (0.2 + 0.05 * i); });
   };
   animate({t: 0});
