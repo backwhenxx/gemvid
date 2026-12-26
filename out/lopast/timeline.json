@@ -1,0 +1,1933 @@
+{
+ "fps": 30,
+ "durationInFrames": 1807,
+ "base": "ep/lopast",
+ "voice": "voice.mp3",
+ "words": [
+  {
+   "text": "Одну",
+   "start": 0,
+   "end": 0.5
+  },
+  {
+   "text": "лопасть",
+   "start": 0.5,
+   "end": 0.9
+  },
+  {
+   "text": "покрасили",
+   "start": 0.9,
+   "end": 1.44
+  },
+  {
+   "text": "в",
+   "start": 1.44,
+   "end": 1.68
+  },
+  {
+   "text": "чёрный",
+   "start": 1.68,
+   "end": 2.06
+  },
+  {
+   "text": "—",
+   "start": 2.06,
+   "end": 2.28
+  },
+  {
+   "text": "и",
+   "start": 2.28,
+   "end": 2.42
+  },
+  {
+   "text": "птиц",
+   "start": 2.42,
+   "end": 2.78
+  },
+  {
+   "text": "стало",
+   "start": 2.78,
+   "end": 3.04
+  },
+  {
+   "text": "гибнуть",
+   "start": 3.04,
+   "end": 3.42
+  },
+  {
+   "text": "на",
+   "start": 3.42,
+   "end": 3.78
+  },
+  {
+   "text": "семьдесят",
+   "start": 3.78,
+   "end": 4.173333333333333
+  },
+  {
+   "text": "два",
+   "start": 4.173333333333333,
+   "end": 4.566666666666666
+  },
+  {
+   "text": "процента",
+   "start": 4.566666666666666,
+   "end": 4.96
+  },
+  {
+   "text": "меньше!",
+   "start": 4.96,
+   "end": 5.44
+  },
+  {
+   "text": "Но",
+   "start": 5.78,
+   "end": 6.24
+  },
+  {
+   "text": "как",
+   "start": 6.24,
+   "end": 6.64
+  },
+  {
+   "text": "краска",
+   "start": 6.64,
+   "end": 7.02
+  },
+  {
+   "text": "спасает",
+   "start": 7.02,
+   "end": 7.54
+  },
+  {
+   "text": "орла?",
+   "start": 7.54,
+   "end": 8
+  },
+  {
+   "text": "Ветряк",
+   "start": 8.34,
+   "end": 8.92
+  },
+  {
+   "text": "кажется",
+   "start": 8.92,
+   "end": 9.32
+  },
+  {
+   "text": "ленивым.",
+   "start": 9.32,
+   "end": 9.98
+  },
+  {
+   "text": "А",
+   "start": 10.42,
+   "end": 10.5
+  },
+  {
+   "text": "кончик",
+   "start": 10.5,
+   "end": 10.86
+  },
+  {
+   "text": "лопасти",
+   "start": 10.86,
+   "end": 11.36
+  },
+  {
+   "text": "пробегает",
+   "start": 11.36,
+   "end": 12.02
+  },
+  {
+   "text": "двести",
+   "start": 12.02,
+   "end": 12.35
+  },
+  {
+   "text": "пятьдесят",
+   "start": 12.35,
+   "end": 12.68
+  },
+  {
+   "text": "метров",
+   "start": 12.68,
+   "end": 13.5
+  },
+  {
+   "text": "за",
+   "start": 13.5,
+   "end": 13.72
+  },
+  {
+   "text": "оборот.",
+   "start": 13.72,
+   "end": 14.14
+  },
+  {
+   "text": "Это",
+   "start": 14.46,
+   "end": 14.82
+  },
+  {
+   "text": "больше",
+   "start": 14.82,
+   "end": 15.14
+  },
+  {
+   "text": "двухсот",
+   "start": 15.14,
+   "end": 15.66
+  },
+  {
+   "text": "километров",
+   "start": 15.66,
+   "end": 16.28
+  },
+  {
+   "text": "в",
+   "start": 16.28,
+   "end": 16.52
+  },
+  {
+   "text": "час!",
+   "start": 16.52,
+   "end": 16.82
+  },
+  {
+   "text": "Три",
+   "start": 17.12,
+   "end": 17.4
+  },
+  {
+   "text": "белые",
+   "start": 17.4,
+   "end": 17.8
+  },
+  {
+   "text": "лопасти",
+   "start": 17.8,
+   "end": 18.3
+  },
+  {
+   "text": "сливаются",
+   "start": 18.3,
+   "end": 18.9
+  },
+  {
+   "text": "в",
+   "start": 18.9,
+   "end": 19.12
+  },
+  {
+   "text": "прозрачный",
+   "start": 19.12,
+   "end": 19.76
+  },
+  {
+   "text": "круг.",
+   "start": 19.76,
+   "end": 20.02
+  },
+  {
+   "text": "Птица",
+   "start": 20.36,
+   "end": 20.86
+  },
+  {
+   "text": "летит",
+   "start": 20.86,
+   "end": 21.36
+  },
+  {
+   "text": "прямо",
+   "start": 21.36,
+   "end": 21.68
+  },
+  {
+   "text": "в",
+   "start": 21.68,
+   "end": 21.86
+  },
+  {
+   "text": "него.",
+   "start": 21.86,
+   "end": 22.18
+  },
+  {
+   "text": "Покрасить",
+   "start": 22.54,
+   "end": 23.14
+  },
+  {
+   "text": "все",
+   "start": 23.14,
+   "end": 23.36
+  },
+  {
+   "text": "три?",
+   "start": 23.36,
+   "end": 23.66
+  },
+  {
+   "text": "Круг",
+   "start": 23.98,
+   "end": 24.16
+  },
+  {
+   "text": "просто",
+   "start": 24.16,
+   "end": 24.68
+  },
+  {
+   "text": "станет",
+   "start": 24.68,
+   "end": 25.02
+  },
+  {
+   "text": "серым.",
+   "start": 25.02,
+   "end": 25.4
+  },
+  {
+   "text": "А",
+   "start": 25.72,
+   "end": 25.88
+  },
+  {
+   "text": "одна",
+   "start": 25.88,
+   "end": 26.18
+  },
+  {
+   "text": "чёрная",
+   "start": 26.18,
+   "end": 26.74
+  },
+  {
+   "text": "—",
+   "start": 26.74,
+   "end": 26.74
+  },
+  {
+   "text": "мелькает.",
+   "start": 26.74,
+   "end": 27.56
+  },
+  {
+   "text": "И",
+   "start": 27.8,
+   "end": 28.02
+  },
+  {
+   "text": "круг",
+   "start": 28.02,
+   "end": 28.2
+  },
+  {
+   "text": "видно!",
+   "start": 28.2,
+   "end": 28.64
+  },
+  {
+   "text": "Проверили",
+   "start": 28.64,
+   "end": 29.46
+  },
+  {
+   "text": "в",
+   "start": 29.46,
+   "end": 29.56
+  },
+  {
+   "text": "Норвегии.",
+   "start": 29.56,
+   "end": 30.34
+  },
+  {
+   "text": "Четыре",
+   "start": 30.34,
+   "end": 30.88
+  },
+  {
+   "text": "белых",
+   "start": 30.88,
+   "end": 31.34
+  },
+  {
+   "text": "ветряка:",
+   "start": 31.34,
+   "end": 32.08
+  },
+  {
+   "text": "восемнадцать",
+   "start": 32.08,
+   "end": 32.86
+  },
+  {
+   "text": "погибших",
+   "start": 32.86,
+   "end": 33.44
+  },
+  {
+   "text": "птиц.",
+   "start": 33.44,
+   "end": 34
+  },
+  {
+   "text": "Четыре",
+   "start": 34,
+   "end": 34.56
+  },
+  {
+   "text": "покрашенных",
+   "start": 34.56,
+   "end": 35.36
+  },
+  {
+   "text": "—",
+   "start": 35.36,
+   "end": 35.79
+  },
+  {
+   "text": "шесть.",
+   "start": 35.79,
+   "end": 36.22
+  },
+  {
+   "text": "А",
+   "start": 36.22,
+   "end": 36.46
+  },
+  {
+   "text": "в",
+   "start": 36.46,
+   "end": 36.56
+  },
+  {
+   "text": "Голландии",
+   "start": 36.56,
+   "end": 37.06
+  },
+  {
+   "text": "не",
+   "start": 37.06,
+   "end": 37.26
+  },
+  {
+   "text": "сработало:",
+   "start": 37.26,
+   "end": 38.06
+  },
+  {
+   "text": "лопасть,",
+   "start": 38.28,
+   "end": 38.78
+  },
+  {
+   "text": "похоже,",
+   "start": 38.88,
+   "end": 39.24
+  },
+  {
+   "text": "терялась",
+   "start": 39.34,
+   "end": 39.84
+  },
+  {
+   "text": "на",
+   "start": 39.84,
+   "end": 40
+  },
+  {
+   "text": "пёстром",
+   "start": 40,
+   "end": 40.42
+  },
+  {
+   "text": "фоне.",
+   "start": 40.42,
+   "end": 40.78
+  },
+  {
+   "text": "В",
+   "start": 41.06,
+   "end": 41.22
+  },
+  {
+   "text": "Южной",
+   "start": 41.22,
+   "end": 41.64
+  },
+  {
+   "text": "Африке",
+   "start": 41.64,
+   "end": 42.1
+  },
+  {
+   "text": "взяли",
+   "start": 42.1,
+   "end": 42.48
+  },
+  {
+   "text": "красный.",
+   "start": 42.48,
+   "end": 43.08
+  },
+  {
+   "text": "Две",
+   "start": 43.08,
+   "end": 43.6
+  },
+  {
+   "text": "полосы,",
+   "start": 43.6,
+   "end": 44.26
+  },
+  {
+   "text": "двадцать",
+   "start": 44.26,
+   "end": 44.7
+  },
+  {
+   "text": "четыре",
+   "start": 44.7,
+   "end": 45.14
+  },
+  {
+   "text": "килограмма",
+   "start": 45.14,
+   "end": 45.72
+  },
+  {
+   "text": "краски",
+   "start": 45.72,
+   "end": 46.18
+  },
+  {
+   "text": "—",
+   "start": 46.18,
+   "end": 46.18
+  },
+  {
+   "text": "и",
+   "start": 46.18,
+   "end": 46.6
+  },
+  {
+   "text": "минус",
+   "start": 46.6,
+   "end": 47.1
+  },
+  {
+   "text": "восемьдесят",
+   "start": 47.1,
+   "end": 47.480000000000004
+  },
+  {
+   "text": "три",
+   "start": 47.480000000000004,
+   "end": 47.86
+  },
+  {
+   "text": "процента!",
+   "start": 47.86,
+   "end": 48.5
+  },
+  {
+   "text": "Почему",
+   "start": 48.72,
+   "end": 49.18
+  },
+  {
+   "text": "же",
+   "start": 49.18,
+   "end": 49.4
+  },
+  {
+   "text": "везде",
+   "start": 49.4,
+   "end": 49.68
+  },
+  {
+   "text": "белые?",
+   "start": 49.68,
+   "end": 50.2
+  },
+  {
+   "text": "Тёмная",
+   "start": 50.46,
+   "end": 50.92
+  },
+  {
+   "text": "лопасть",
+   "start": 50.92,
+   "end": 51.48
+  },
+  {
+   "text": "сильнее",
+   "start": 51.48,
+   "end": 52.06
+  },
+  {
+   "text": "греется,",
+   "start": 52.06,
+   "end": 52.6
+  },
+  {
+   "text": "и",
+   "start": 52.6,
+   "end": 52.98
+  },
+  {
+   "text": "нужно",
+   "start": 52.98,
+   "end": 53.28
+  },
+  {
+   "text": "разрешение.",
+   "start": 53.28,
+   "end": 53.96
+  },
+  {
+   "text": "А",
+   "start": 54.2,
+   "end": 54.42
+  },
+  {
+   "text": "ты",
+   "start": 54.42,
+   "end": 54.58
+  },
+  {
+   "text": "бы",
+   "start": 54.58,
+   "end": 54.86
+  },
+  {
+   "text": "согласился",
+   "start": 54.86,
+   "end": 55.38
+  },
+  {
+   "text": "на",
+   "start": 55.38,
+   "end": 55.58
+  },
+  {
+   "text": "полосатый",
+   "start": 55.58,
+   "end": 56.08
+  },
+  {
+   "text": "ветряк",
+   "start": 56.08,
+   "end": 56.44
+  },
+  {
+   "text": "у",
+   "start": 56.44,
+   "end": 56.58
+  },
+  {
+   "text": "дома?",
+   "start": 56.58,
+   "end": 56.8
+  },
+  {
+   "text": "Подпишись.",
+   "start": 57.2,
+   "end": 57.7
+  },
+  {
+   "text": "А",
+   "start": 57.7,
+   "end": 58.12
+  },
+  {
+   "text": "ведь",
+   "start": 58.12,
+   "end": 58.36
+  },
+  {
+   "text": "всего-то…",
+   "start": 58.36,
+   "end": 58.68
+  }
+ ],
+ "scenes": [
+  {
+   "type": "fs",
+   "start": 0,
+   "end": 2.1999999999999997,
+   "say": "Одну лопасть покрасили в чёрный —",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "hook0",
+     "hook1"
+    ],
+    "loc": 0,
+    "wk": 0.6,
+    "pb": [
+     0,
+     1,
+     0,
+     0.85
+    ],
+    "fe": 18,
+    "banner": "Одна лопасть",
+    "bannerAt": 0.12,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "shield_roll",
+      "at": 0.25,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 2.1999999999999997,
+   "end": 5.7,
+   "say": "и птиц стало гибнуть на семьдесят два процента меньше!",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "hook1",
+     "hook2"
+    ],
+    "loc": 0,
+    "wk": 0.6,
+    "pb": 1,
+    "fe": [
+     18,
+     5,
+     0.25,
+     0.8
+    ],
+    "banner": "−72 % погибших птиц",
+    "bannerAt": 0.42,
+    "sfx": [
+     {
+      "file": "nasos_click",
+      "at": 0.45,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.55,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.65,
+      "volume": 0.3
+     },
+     {
+      "file": "shield_low",
+      "at": 0.75,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 5.7,
+   "end": 8.26,
+   "say": "Но как краска спасает орла?",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "fea0",
+     "fea1"
+    ],
+    "loc": 0,
+    "wk": 0.6,
+    "pb": 1,
+    "drift": [
+     0.05,
+     0.75
+    ],
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 8.26,
+   "end": 10.34,
+   "say": "Ветряк кажется ленивым.",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "wide0",
+     "wide1"
+    ],
+    "loc": 0,
+    "wk": 0.7,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 10.34,
+   "end": 14.38,
+   "say": "А кончик лопасти пробегает двести пятьдесят метров за оборот.",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "front0",
+     "front1"
+    ],
+    "loc": 0,
+    "ang": {
+     "h": [
+      [
+       0,
+       1,
+       0,
+       358,
+       91,
+       91
+      ]
+     ]
+    },
+    "arc": 1,
+    "banner": "250 м за оборот",
+    "bannerAt": 0.5,
+    "sfx": [
+     {
+      "file": "shield_ticks",
+      "at": 0.05,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.95,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 14.38,
+   "end": 17.040000000000003,
+   "say": "Это больше двухсот километров в час!",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "tip0",
+     "tip1"
+    ],
+    "loc": 0,
+    "wk": 2.6,
+    "banner": "больше 200 км/ч",
+    "bannerAt": 0.25,
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "shield_whoosh",
+      "at": 0.3,
+      "volume": 0.35
+     },
+     {
+      "file": "shield_whoosh",
+      "at": 0.68,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 17.040000000000003,
+   "end": 20.28,
+   "say": "Три белые лопасти сливаются в прозрачный круг.",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "sm0",
+     "sm1"
+    ],
+    "loc": 0,
+    "wk": 3,
+    "smear": [
+     0,
+     1,
+     0.25,
+     0.75
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.3,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 20.28,
+   "end": 22.46,
+   "say": "Птица летит прямо в него.",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "bird0",
+     "bird1"
+    ],
+    "loc": 0,
+    "wk": 3,
+    "smear": 1,
+    "banner": "глазами птицы",
+    "bannerAt": 0.05,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.45
+     },
+     {
+      "file": "shield_low",
+      "at": 0.6,
+      "volume": 0.4
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 22.46,
+   "end": 23.900000000000002,
+   "say": "Покрасить все три?",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "all0",
+     "all1"
+    ],
+    "loc": 0,
+    "wk": 1.5,
+    "allb": [
+     0.001,
+     1,
+     0,
+     0.75
+    ],
+    "sfx": [
+     {
+      "file": "shield_roll",
+      "at": 0.1,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 23.900000000000002,
+   "end": 25.64,
+   "say": "Круг просто станет серым.",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "all1",
+     "all1"
+    ],
+    "loc": 0,
+    "wk": 3,
+    "allb": 1,
+    "smear": [
+     0,
+     1,
+     0,
+     0.45
+    ],
+    "sfx": [
+     {
+      "file": "shield_no",
+      "at": 0.5,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 25.64,
+   "end": 27.720000000000002,
+   "say": "А одна чёрная — мелькает.",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "one0",
+     "one1"
+    ],
+    "loc": 0,
+    "wk": 3,
+    "pb": 1,
+    "smear": 1,
+    "sfx": [
+     {
+      "file": "shield_whoosh",
+      "at": 0.05,
+      "volume": 0.3
+     },
+     {
+      "file": "shield_whoosh",
+      "at": 0.5,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 27.720000000000002,
+   "end": 28.560000000000002,
+   "say": "И круг видно!",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "one1",
+     "one2"
+    ],
+    "loc": 0,
+    "wk": 3,
+    "pb": 1,
+    "smear": 1,
+    "banner": "облетай!",
+    "bannerAt": 0.35,
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0.1,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 28.560000000000002,
+   "end": 30.26,
+   "say": "Проверили в Норвегии.",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "orbit": "mid",
+    "loc": 0,
+    "wk": 0.8,
+    "pb": 1,
+    "banner": "остров Смёла",
+    "bannerAt": 0.3,
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.3
+     },
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 30.26,
+   "end": 33.92,
+   "say": "Четыре белых ветряка: восемнадцать погибших птиц.",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "four0",
+     "four1"
+    ],
+    "loc": 1,
+    "wk": 0.8,
+    "pb": 0,
+    "fe": [
+     0,
+     18,
+     0.2,
+     0.85
+    ],
+    "banner": "4 белых: 18 птиц",
+    "bannerAt": 0.42,
+    "sfx": [
+     {
+      "file": "nasos_click",
+      "at": 0.3,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.39,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.48,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.5700000000000001,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.6599999999999999,
+      "volume": 0.25
+     },
+     {
+      "file": "nasos_click",
+      "at": 0.75,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 33.92,
+   "end": 36.14,
+   "say": "Четыре покрашенных — шесть.",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "four1",
+     "four1"
+    ],
+    "loc": 1,
+    "wk": 0.8,
+    "pb": [
+     0,
+     1,
+     0,
+     0.35
+    ],
+    "fe": [
+     18,
+     6,
+     0.3,
+     0.75
+    ],
+    "banner": "4 с чёрной: 6 птиц",
+    "bannerAt": 0.5,
+    "sfx": [
+     {
+      "file": "shield_roll",
+      "at": 0.02,
+      "volume": 0.3
+     },
+     {
+      "file": "shield_low",
+      "at": 0.7,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 36.14,
+   "end": 38.2,
+   "say": "А в Голландии не сработало:",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "nl0",
+     "nl1"
+    ],
+    "loc": 2,
+    "wk": 0.9,
+    "pb": 1,
+    "banner": "Голландия: без эффекта",
+    "bannerAt": 0.35,
+    "bannerSize": 54,
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.25
+     },
+     {
+      "file": "shield_no",
+      "at": 0.7,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 38.2,
+   "end": 40.980000000000004,
+   "say": "лопасть, похоже, терялась на пёстром фоне.",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "nl1",
+     "nl2"
+    ],
+    "loc": 2,
+    "wk": 0.9,
+    "pb": 1,
+    "smear": [
+     0,
+     0.7,
+     0.1,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "пёстрый фон",
+      "t": "field",
+      "dx": 120,
+      "dy": 250,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 40.980000000000004,
+   "end": 43,
+   "say": "В Южной Африке взяли красный.",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "sa0",
+     "sa1"
+    ],
+    "loc": 3,
+    "wk": 0.6,
+    "red": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.25
+     },
+     {
+      "file": "shield_roll",
+      "at": 0.4,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 43,
+   "end": 46.1,
+   "say": "Две полосы, двадцать четыре килограмма краски —",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "can0",
+     "can1"
+    ],
+    "loc": 3,
+    "wk": 0.7,
+    "red": 1,
+    "banner": "24 кг краски",
+    "bannerAt": 0.4,
+    "sfx": [
+     {
+      "file": "banan_thud",
+      "at": 0.1,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 46.1,
+   "end": 48.64,
+   "say": "и минус восемьдесят три процента!",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "orbit": "fin",
+    "loc": 3,
+    "wk": 0.8,
+    "red": 1,
+    "banner": "−83 %",
+    "bannerAt": 0.3,
+    "bannerSize": 96,
+    "sfx": [
+     {
+      "file": "banan_whoosh",
+      "at": 0,
+      "volume": 0.35
+     },
+     {
+      "file": "shield_low",
+      "at": 0.5,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 48.64,
+   "end": 50.38,
+   "say": "Почему же везде белые?",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "many0",
+     "many1"
+    ],
+    "loc": 0,
+    "wk": 0.8,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 50.38,
+   "end": 54.120000000000005,
+   "say": "Тёмная лопасть сильнее греется, и нужно разрешение.",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "heat0",
+     "heat1"
+    ],
+    "loc": 0,
+    "ang": 0,
+    "pb": 1,
+    "heat": [
+     0,
+     1,
+     0.1,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "греется сильнее",
+      "t": "black",
+      "dx": 290,
+      "dy": -40,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "shield_rise",
+      "at": 0.1,
+      "volume": 0.3
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 54.120000000000005,
+   "end": 57.120000000000005,
+   "say": "А ты бы согласился на полосатый ветряк у дома?",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "home0",
+     "home1"
+    ],
+    "loc": 4,
+    "wk": 0.7,
+    "red": 1,
+    "banner": "Согласился бы?",
+    "bannerAt": 0.5,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.25
+     }
+    ],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 57.120000000000005,
+   "end": 57.620000000000005,
+   "say": "Подпишись.",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "home1",
+     "home1"
+    ],
+    "loc": 4,
+    "wk": 0.7,
+    "red": 1,
+    "sfx": [],
+    "events": {}
+   }
+  },
+  {
+   "type": "fs",
+   "start": 57.620000000000005,
+   "end": 60.230000000000004,
+   "say": "А ведь всего-то…",
+   "props": {
+    "world": "lopast",
+    "post": {
+     "bloom": 0.18
+    },
+    "bannerY": 230,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "hook0",
+     "hook0"
+    ],
+    "loc": 0,
+    "wk": 0.6,
+    "pb": 0,
+    "fe": 18,
+    "sfx": [
+     {
+      "file": "nasos_wind",
+      "at": 0,
+      "volume": 0.35
+     }
+    ],
+    "events": {}
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 3.775,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 4.125,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 4.475,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/shield_low.wav",
+   "at": 4.825,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 5.55,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 5.7,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 8.11,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 8.26,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 10.19,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_ticks.wav",
+   "at": 10.542,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 14.178,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 14.23,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_whoosh.wav",
+   "at": 14.38,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_whoosh.wav",
+   "at": 15.178,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_whoosh.wav",
+   "at": 16.1888,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 16.890000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_rise.wav",
+   "at": 18.012,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 20.130000000000003,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 20.28,
+   "volume": 0.45
+  },
+  {
+   "file": "sfx/shield_low.wav",
+   "at": 21.588,
+   "volume": 0.4
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 22.310000000000002,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_roll.wav",
+   "at": 22.604,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_no.wav",
+   "at": 24.770000000000003,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 25.490000000000002,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_whoosh.wav",
+   "at": 25.744,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/shield_whoosh.wav",
+   "at": 26.68,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/banan_whoosh.wav",
+   "at": 27.804000000000002,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 28.580000000000002,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 28.410000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_whoosh.wav",
+   "at": 28.560000000000002,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 28.560000000000002,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 30.110000000000003,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 31.358,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 31.6874,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 32.0168,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 32.3462,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 32.6756,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/nasos_click.wav",
+   "at": 33.005,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/shield_roll.wav",
+   "at": 33.964400000000005,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/shield_low.wav",
+   "at": 35.474000000000004,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 35.99,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_whoosh.wav",
+   "at": 36.14,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/shield_no.wav",
+   "at": 37.582,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 38.2,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 40.830000000000005,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_whoosh.wav",
+   "at": 40.980000000000004,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/shield_roll.wav",
+   "at": 41.788000000000004,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 42.85,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_thud.wav",
+   "at": 43.31,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 46.120000000000005,
+   "volume": 0.32
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 45.95,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/banan_whoosh.wav",
+   "at": 46.1,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/shield_low.wav",
+   "at": 47.370000000000005,
+   "volume": 0.35
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 48.49,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 48.64,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 50.230000000000004,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/shield_rise.wav",
+   "at": 50.754000000000005,
+   "volume": 0.3
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 53.970000000000006,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 54.120000000000005,
+   "volume": 0.25
+  },
+  {
+   "file": "sfx/whoosh.wav",
+   "at": 57.470000000000006,
+   "volume": 0.22
+  },
+  {
+   "file": "sfx/nasos_wind.wav",
+   "at": 57.620000000000005,
+   "volume": 0.35
+  }
+ ],
+ "music": null,
+ "accent": "#FF3D8B",
+ "keys": [],
+ "palette": null,
+ "ambience": [],
+ "captionStyle": "word",
+ "wide": false,
+ "brand": true
+}
