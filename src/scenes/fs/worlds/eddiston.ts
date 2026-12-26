@@ -26,29 +26,29 @@ export const T = {
   newT: [9.6, 13, -7], mortar: [1.5, YB + 0.95, ZT + 1.6], bed: [6, BED + 0.6, -2],
 };
 export const CAMS = {
-  hookE: {pos: [4.2, 6.6, 15.6], look: [0, 3.2, ZT], fov: 50},
-  m0: {pos: [3, 5, 21], look: [0, 2.9, ZT], fov: 50},
-  m1: {pos: [-2.5, 4.4, 20], look: [0.6, 2.7, ZT], fov: 50},
-  wreck: {pos: [2.5, 2.2, 21], look: [1.8, 0.2, ZT], fov: 50},
-  b0: {pos: [-3, 3.4, 17.5], look: [0, 2.4, ZT], fov: 50},
-  b1: {pos: [4, 4.6, 18], look: [0, 3.5, ZT], fov: 50},
-  can: {pos: [3.4, 8.6, 5.5], look: [0, 7.9, ZT], fov: 48},
-  burn: {pos: [-3.6, 3.2, 20], look: [0, 2.6, ZT], fov: 50},
-  st0: {pos: [3.6, 8.2, 6.6], look: [0.2, 1.0, ZT + 0.6], fov: 46},
-  st1: {pos: [2.6, 9.4, 4.4], look: [0.2, 1.1, ZT + 0.4], fov: 46},
-  st2: {pos: [3.8, 5.8, 5.6], look: [0.5, 1.2, ZT + 0.8], fov: 46},
-  tide: {pos: [-2.4, 5.8, 10.5], look: [0, 1.3, ZT], fov: 48},
-  mix: {pos: [0.6, 5.6, 10.5], look: [0, 2.5, ZT], fov: 48},
-  oak0: {pos: [-4, 4.4, 20], look: [0, 2.6, ZT], fov: 50},
-  oak1: {pos: [2, 3.4, 19], look: [-0.4, 2.4, ZT], fov: 50},
-  age: {pos: [6.5, 5.6, 20], look: [0, 3.5, ZT], fov: 50},
-  rock0: {pos: [-3, 1.6, 17], look: [-0.4, 0.4, ZT], fov: 50},
-  rock1: {pos: [-5, -0.8, 13], look: [-1.9, -1.0, ZT + 1], fov: 50},
-  off: {pos: [4.5, 4.6, 26], look: [4.6, 2.6, ZT], fov: 54},
-  stump: {pos: [2.2, 5.6, 9.5], look: [0.1, 1.6, ZT], fov: 48},
+  hookE: {pos: [4.2, 6.6, 15.6], look: [0, 3.2, -4], fov: 50},
+  m0: {pos: [3, 5, 21], look: [0, 2.9, -4], fov: 50},
+  m1: {pos: [-2.5, 4.4, 20], look: [0.6, 2.7, -4], fov: 50},
+  wreck: {pos: [2.5, 2.2, 21], look: [1.8, 0.2, -4], fov: 50},
+  b0: {pos: [-3, 3.4, 17.5], look: [0, 2.4, -4], fov: 50},
+  b1: {pos: [4, 4.6, 18], look: [0, 3.5, -4], fov: 50},
+  can: {pos: [3.4, 8.6, 5.5], look: [0, 7.9, -4], fov: 48},
+  burn: {pos: [-3.6, 3.2, 20], look: [0, 2.6, -4], fov: 50},
+  st0: {pos: [3.6, 8.2, 6.6], look: [0.2, 1.0, -3.4], fov: 46},
+  st1: {pos: [2.6, 9.4, 4.4], look: [0.2, 1.1, -3.6], fov: 46},
+  st2: {pos: [3.8, 5.8, 5.6], look: [0.5, 1.2, -3.2], fov: 46},
+  tide: {pos: [-2.4, 5.8, 10.5], look: [0, 1.3, -4], fov: 48},
+  mix: {pos: [0.6, 5.6, 10.5], look: [0, 2.5, -4], fov: 48},
+  oak0: {pos: [-4, 4.4, 20], look: [0, 2.6, -4], fov: 50},
+  oak1: {pos: [2, 3.4, 19], look: [-0.4, 2.4, -4], fov: 50},
+  age: {pos: [6.5, 5.6, 20], look: [0, 3.5, -4], fov: 50},
+  rock0: {pos: [-3, 1.6, 17], look: [-0.4, 0.4, -4], fov: 50},
+  rock1: {pos: [-5, -0.8, 13], look: [-1.9, -1.0, -3], fov: 50},
+  off: {pos: [4.5, 4.6, 26], look: [4.6, 2.6, -4], fov: 54},
+  stump: {pos: [2.2, 5.6, 9.5], look: [0.1, 1.6, -4], fov: 48},
   new0: {pos: [5.5, 5.4, 27], look: [4.6, 3.4, -5.5], fov: 54},
   new1: {pos: [9, 7.5, 31], look: [5.4, 6.4, -6], fov: 54},
-  cover: {pos: [-2, 3.4, 17.5], look: [0, 3.2, ZT], fov: 50},
+  cover: {pos: [-2, 3.4, 17.5], look: [0, 3.2, -4], fov: 50},
 };
 export const ORBITS = {hook: {c: [0, 3.2, ZT], r: [23.5, 20.3], h: [7, 3.4], a: [-62, 12], fov: [54, 50]}};
 
@@ -217,7 +217,7 @@ export function build(scene, sky) {
     // дуб
     { const k = q.oak ?? 0; oak.visible = k > 0.01; oak.scale.set(lerp(1.0, 1, k), Math.max(0.01, sm(cl(k * 1.6))), 1); crown.scale.setScalar(Math.max(0.01, sm(cl(k * 1.5 - 0.3)))); crown.rotation.z = 0.03 * Math.sin(t * 1.5); }
     // брызги
-    { const sp = q.sp ?? 0, H = q.sh ?? 6; spM.visible = sp > 0.001 && sp < 0.999; if (spM.visible) { spr.forEach((s, i) => { const u = cl((sp - s.d) / (1 - s.d)), y = 4 * u * (1 - u) * H * s.v, r = 1.7 + (0.4 + 3.4 * s.o) * u, sc = s.s * (u > 0 && u < 1 ? 1 : 0) * Math.min(1, 6 * u) * Math.min(1, 5 * (1 - u)) * (H / 7); vP.set(Math.cos(s.a) * r - 0.4, 0.4 + y, Math.min(-0.3, ZT + Math.sin(s.a) * r * 0.85)); eu.set(i + 3 * u, i, 2 * u); mt.compose(vP, qI.setFromEuler(eu), vS.setScalar(Math.max(0.001, sc))); spM.setMatrixAt(i, mt); }); spM.instanceMatrix.needsUpdate = true; } }
+    { const sp = q.sp ?? 0, H = q.sh ?? 6; spM.visible = sp > 0.001 && sp < 0.999; if (spM.visible) { spr.forEach((s, i) => { const u = cl((sp - s.d) / (1 - s.d)), y = 4 * u * (1 - u) * H * s.v, r = 1.7 + (0.6 + 5.2 * s.o * (1.25 - s.v)) * u, sc = s.s * (u > 0 && u < 1 ? 1 : 0) * Math.min(1, 6 * u) * Math.min(1, 5 * (1 - u)) * (H / 7); vP.set(Math.cos(s.a) * r - 0.4, 0.4 + y, Math.min(-0.3, ZT + Math.sin(s.a) * r * 0.85)); eu.set(i + 3 * u, i, 2 * u); mt.compose(vP, qI.setFromEuler(eu), vS.setScalar(Math.max(0.001, sc))); spM.setMatrixAt(i, mt); }); spM.instanceMatrix.needsUpdate = true; } }
     { const up = q.up ?? 0; sheet.visible = up > 0.02; if (sheet.visible) { const p = shG.attributes.position; for (let i = 0; i <= NU; i++) { const a = Math.PI + lerp(-1.65, 1.35, i / NU), ed = Math.sin(Math.PI * i / NU); for (let j = 0; j <= NV; j++) { const top = 7.6 * up * (0.35 + 0.65 * ed) * (0.9 + 0.12 * Math.sin(i * 1.9 + t * 3)), h = j / NV * top, r = prof(Math.max(0, h)) + 0.1 + 0.35 * ed * Math.exp(-h / 1.2) + 1.5 * up * ed * Math.pow(j / NV, 5); p.setXYZ(i * (NV + 1) + j, Math.cos(a) * r, h - 0.3, Math.sin(a) * r); } } p.needsUpdate = true; shG.computeVertexNormals(); } }
     // цепь
     { const ch = q.ch ?? 0; chain.visible = ch > 0.01; const tens = ch > 0.3 && ch < 0.8 ? 1 : 0; chain.position.set(0.5 + 0.02 * tens * Math.sin(t * 22), CUT * HC + 0.32 + (ch < 0.3 ? 8 * (1 - sm(ch / 0.3)) : ch > 0.8 ? 10 * sm((ch - 0.8) / 0.2) : 0), 1.0); }
