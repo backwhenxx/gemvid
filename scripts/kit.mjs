@@ -7,17 +7,20 @@ const Q = {wind: 'wind blowing', rain: 'rain falling', thunder: 'thunder', river
 const wait = (s) => new Promise((r) => setTimeout(r, s * 1000));
 fs.mkdirSync('research/kit', {recursive: true});
 if (process.argv[2] === 'list') {
-  const out = {};
+  const F = 'research/kit/list.json';
+  const out = fs.existsSync(F) ? JSON.parse(fs.readFileSync(F, 'utf8')) : {};
+  let stop = false;
   for (const [k, q] of Object.entries(Q)) {
+    if (out[k]?.length || stop) continue;
     for (let n = 0; n < 4; n++) {
       const r = await fetch(`https://api.openverse.org/v1/audio/?q=${encodeURIComponent(q)}&license=cc0,pdm&page_size=20`, {headers: UA});
-      if (r.status === 429) { console.log('429', k, r.headers.get('retry-after')); await wait(Math.min(90, Number(r.headers.get('retry-after')) || 30)); continue; }
+      if (r.status === 429) { console.log('429', k, r.headers.get('retry-after')); if (Number(r.headers.get('retry-after')) > 90) { stop = true; break; } await wait(Number(r.headers.get('retry-after')) || 30); continue; }
       out[k] = ((await r.json()).results ?? []).map((x) => ({id: x.id, t: x.title, d: Math.round((x.duration ?? 0) / 100) / 10, by: x.creator, tags: (x.tags ?? []).slice(0, 8).map((y) => y.name).join(','), url: x.url, l: x.license}));
       break;
     }
     await wait(1.5);
   }
-  fs.writeFileSync('research/kit/list.json', JSON.stringify(out, null, 1));
+  fs.writeFileSync(F, JSON.stringify(out, null, 1));
 } else {
   const pick = JSON.parse(fs.readFileSync('research/kit/pick.json', 'utf8'));
   fs.mkdirSync('public/kit', {recursive: true});
