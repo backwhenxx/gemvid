@@ -180,9 +180,9 @@ export function build(scene, sky) {
   const pourG = new THREE.CylinderGeometry(1.15, 1.45, 1, 20, 20, true).translate(0, 0.5, 0); pourG.setAttribute('dp', new THREE.Float32BufferAttribute(new Float32Array(pourG.attributes.position.count), 1));
   const pour = new THREE.Mesh(pourG, pourM); pour.position.set(-0.5, 0, -7); scene.add(pour);
   const foam = []; for (let i = 0; i < 12; i++) foam.push(add(blob(0.75, 70 + i, 0.2, 1.4, 1.2, 0.7, 1.2), 'foam', 0, 0, 0, {cast: false, mat: {emissive: true, ei: 0.3}}));
-  const pitT = (() => { const cv = document.createElement('canvas'); cv.width = 128; cv.height = 84; const g = cv.getContext('2d'); g.fillStyle = '#5fae4e'; g.fillRect(0, 0, 128, 84); g.fillStyle = '#6fbd5a'; for (let i = 0; i < 4; i++) g.fillRect(i * 32, 0, 16, 84); g.strokeStyle = '#f6fbf2'; g.lineWidth = 5; g.strokeRect(6, 6, 116, 72); g.beginPath(); g.moveTo(64, 6); g.lineTo(64, 78); g.stroke(); g.beginPath(); g.arc(64, 42, 13, 0, 7); g.stroke(); g.strokeRect(6, 24, 16, 36); g.strokeRect(106, 24, 16, 36); const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 16; return t; })();
-  const FP = []; for (let z = -1; z > -82; z -= 0.96) for (let x = -34; x < 34; x += 1.3) { if (base(x - 0.6, z) < 3.7 && base(x + 0.6, z) < 3.7) FP.push([x, z]); }
-  const pit = inst(new THREE.PlaneGeometry(1.2, 0.84).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({map: pitT, roughness: 1}), FP.length, false); pit.userData.noLine = true;
+  const pitT = (() => { const cv = document.createElement('canvas'); cv.width = 128; cv.height = 84; const g = cv.getContext('2d'); g.fillStyle = '#5fae4e'; g.fillRect(0, 0, 128, 84); g.fillStyle = '#6fbd5a'; for (let i = 0; i < 4; i++) g.fillRect(i * 32, 0, 16, 84); g.strokeStyle = '#f6fbf2'; g.lineWidth = 4; g.strokeRect(12, 11, 104, 62); g.beginPath(); g.moveTo(64, 11); g.lineTo(64, 73); g.stroke(); g.beginPath(); g.arc(64, 42, 13, 0, 7); g.stroke();  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 16; return t; })();
+  const FP = []; for (let z = -1; z > -82; z -= 0.96) for (let x = -34; x < 34; x += 1.3) { if (base(x - 0.6, z) < 3.7 && base(x + 0.6, z) < 3.7 && !boats.some((B) => Math.abs(B.x - x) < 1.9 && Math.abs(B.z - z) < 1.45) && !(x > 7.2 && Math.abs(z + 5) < 1.5)) FP.push([x, z]); }
+  const pit = inst(new THREE.PlaneGeometry(1.3, 0.96).rotateX(-Math.PI / 2), new THREE.MeshStandardMaterial({map: pitT, roughness: 1}), FP.length, false); pit.userData.noLine = true;
 
   function animate(q) {
     const t = q.t ?? 0, lvl = q.lvl ?? 4.2, er = q.er ?? 1, cw = q.cw ?? -20.5, fl = q.fl ?? 0, up = q.up ?? 0, gr = q.gr ?? 0, mw = q.mw ?? 0;
@@ -200,7 +200,7 @@ export function build(scene, sky) {
     const ra = q.rain ?? 0; rain.visible = ra > 0.01; if (rain.visible) { RP.forEach(([x, z, o, b], i) => { const g0 = Math.max(b, lvl), H = 30, u = ((t * 0.95 + o) % 1 + 1) % 1, y = g0 + H * (1 - u); put(rain, i, x - u * 1.5, y + 0.75, z, hash3(i, 7, 7) < ra ? 1 : 1e-4, 0, 0, -0.05); }); rain.instanceMatrix.needsUpdate = true; }
     const po = q.po ?? 0, by = Math.max(lvl, 0); pour.visible = po > 0.01; const bot = lerp(36, by - 0.2, cl(po * 1.6)), topY = 40 - 0; pour.position.y = bot; pour.scale.set(0.35 + 0.65 * po, topY - bot, 0.35 + 0.65 * po);
     foam.forEach((m, i) => { const a = i / 12 * 6.283 + t * 0.4, k = cl((po - 0.6) / 0.25); m.visible = k > 0.01; const w = 1 + 0.18 * Math.sin(t * 6 + i * 1.7); m.position.set(-0.5 + Math.cos(a) * 1.75, by + 0.1, -7 + Math.sin(a) * 1.75); m.scale.setScalar(Math.max(0.01, k * w)); });
-    const ff = q.ff ?? 0; pit.visible = ff > 0.002; if (pit.visible) { FP.forEach(([x, z], i) => { const k = sm((ff * 96 + z) / 9); put(pit, i, x, lvl + 0.95 + (1 - k) * 2.2, z, Math.max(1e-4, k)); }); pit.instanceMatrix.needsUpdate = true; }
+    const ff = q.ff ?? 0; pit.visible = ff > 0.002; if (pit.visible) { FP.forEach(([x, z], i) => { const k = sm((ff * 96 + z) / 9); put(pit, i, x, lvl + 0.3 + (1 - k) * 0.9, z, Math.max(1e-4, k)); }); pit.instanceMatrix.needsUpdate = true; }
   }
   return {animate, wins: K.wins, lamps: K.lamps};
 }
