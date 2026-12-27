@@ -25,12 +25,12 @@ const PX = 5.0, PY = 2.3, PZ = -13, PR = 2.62; // стоящий самолёт
 
 export const T = {
   canal: [-9.6, 2.6, 0], boat: [-10.8, 5.2, -4], pump: [-0.9, -2.6, 0.5], pipe: [-4.2, 2.5, 0.6], ditch: [11.8, -0.6, 0.1], tunnel: [3.2, -4.4, 0], win: [2.2, 2.6, -5.2], wheel: [2.6, 0.7, -5.6],
-  gate: [-17, 8.4, -9.5], steam: [-5.6, 7.2, -6.4], wreck: [6.4, 1.6, -5], tower: [16.5, 24, -44], sale: [6.9, 2.4, -4.5], fleet: [6, 6, -16], field: [3, 0.2, -4],
+  gate: [-17, 8.4, -9.5], steam: [-5.6, 7.2, -6.4], wreck: [6.4, 1.6, -5], tower: [16.5, 24, -44], sale: [6.9, 2.4, -4.5], fleet: [6, 6, -16], field: [1.6, 3.2, -6],
 };
 export const ORBITS = {hook: {c: [1.8, 0.9, -8], r: [33, 30], h: [10, 6.5], a: [40, -4], fov: 48}};
 export const CAMS = {
   h0: {pos: [23.01, 10.9, 17.28], look: [1.8, 0.9, -8], fov: 48},
-  b0: {pos: [-1, 6.2, 31], look: [-3.6, 2.7, -6], fov: 52}, b1: {pos: [-2, 5, 29], look: [-3.3, 2.5, -6], fov: 52},
+  b0: {pos: [-1, 6.2, 31], look: [-2.9, 2.9, -6], fov: 56}, b1: {pos: [-2, 5, 29], look: [-3.0, 2.7, -6], fov: 55},
   p0: {pos: [0.4, 1.8, 17], look: [-1.4, -0.3, -1], fov: 48}, p1: {pos: [1.2, 1.2, 12.5], look: [0.1, -0.5, -1], fov: 48},
   s0: {pos: [2.6, 2.5, 33], look: [1.4, -4.6, -2], fov: 50}, s1: {pos: [2.2, 3.5, 34], look: [1.2, -4.4, -2], fov: 50},
   m1: {pos: [12.5, 7.5, 21], look: [8.6, -1.4, -8], fov: 50}, y1: {pos: [10.5, 3.4, 13], look: [2.8, 0.7, -8], fov: 50},
@@ -72,7 +72,7 @@ const hullGeo = (L, B, H, sheer) => { const n = 12, P = [], I = [], R = [[-1, 1]
   const m = R.length; for (let i = 0; i < n; i++) for (let j = 0; j < m - 1; j++) { const a = i * m + j, b = a + 1, c = a + m, d = c + 1; I.push(a, b, c, b, d, c); } for (let i = 0; i < n; i++) { const a = i * m, b = a + m - 1, c = a + m, d = c + m - 1; I.push(a, c, b, b, c, d); } for (let j = 1; j < m - 1; j++) I.push(0, j + 1, j);
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setIndex(I); return g; };
 const triG = (a, b, c) => { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute([...a, ...b, ...c], 3)); return g; };
-const yachtGeo = (hex) => mergeGeometries([tint(hullGeo(4.2, 1.5, 0.75, 0.25), hex), tint(new THREE.BoxGeometry(1.5, 0.4, 0.8).translate(-0.3, 0.95, 0), '#fbf6ec'), tint(new THREE.CylinderGeometry(0.05, 0.07, 5.6, 6).translate(0.35, 3.5, 0), '#a8774f'), tint(triG([0.25, 6.1, 0], [0.25, 1.35, 0], [-1.95, 1.45, 0.3]), '#fffdf6'), tint(triG([0.45, 5.6, 0], [2.0, 1.1, 0], [0.5, 1.3, 0.25]), '#f3e6cf')]);
+const yachtGeo = (hex) => mergeGeometries([tint(hullGeo(4.2, 1.5, 0.75, 0.25), hex), tint(new THREE.BoxGeometry(1.5, 0.4, 0.8).translate(-0.3, 0.95, 0), '#fbf6ec'), tint(new THREE.CylinderGeometry(0.05, 0.07, 5.6, 6).translate(0.35, 3.5, 0), '#a8774f'), tint(triG([0.25, 6.1, 0], [0.25, 1.35, 0], [-1.15, 1.45, 1.75]), '#fffdf6'), tint(triG([0.45, 5.6, 0], [2.0, 1.1, 0], [0.75, 1.3, 1.3]), '#f3e6cf')]);
 const sailG = (w, h, x, y) => { const g = new THREE.PlaneGeometry(w, h, 4, 3), p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, 0.28 * w * (1 - (p.getX(i) / (w / 2)) ** 2) * 0.6 + 0.12 * h * (1 - (p.getY(i) / (h / 2)) ** 2)); g.rotateY(Math.PI / 2); return g.translate(x, y, 0); };
 const shipGeo = (f1, f2) => { const L = [tint(hullGeo(7.6, 2.2, 1.5, 0.55), '#7a4d31'), tint(hullGeo(7.7, 2.26, 0.4, 0.5).translate(0, 0.95, 0), '#d9a441'), tint(new THREE.BoxGeometry(1.9, 1.0, 1.7).translate(-2.7, 2.2, 0), '#8c5a38'), tint(new THREE.BoxGeometry(1.2, 0.6, 1.3).translate(2.4, 1.95, 0), '#8c5a38'), tint(new THREE.CylinderGeometry(0.05, 0.1, 2.6, 6).rotateZ(-1.15).translate(4.4, 2.5, 0), '#6e4a33')];
   for (const [x, h] of [[-2.2, 5.2], [0.1, 7.2], [2.2, 6]]) { L.push(tint(new THREE.CylinderGeometry(0.07, 0.12, h, 6).translate(x, 1.4 + h / 2, 0), '#6e4a33')); L.push(tint(sailG(h * 0.42, h * 0.36, x + 0.1, 1.4 + h * 0.4), '#f4ead2')); L.push(tint(sailG(h * 0.32, h * 0.26, x + 0.1, 1.4 + h * 0.76), '#fbf4e2')); L.push(tint(new THREE.BoxGeometry(0.9, 0.24, 0.05).translate(x - 0.45, 1.45 + h, 0), f1)); L.push(tint(new THREE.BoxGeometry(0.9, 0.2, 0.05).translate(x - 0.45, 1.23 + h, 0), f2)); }
