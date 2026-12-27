@@ -1,0 +1,797 @@
+{
+ "title": "Озеро каждый год уходит под землю. Дыры не заткнуть",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "parts": 12,
+ "tail": 0.4,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "Озеро",
+   "*исчезает*"
+  ],
+  "sub": "каждый год",
+  "fs": {
+   "world": "cerknica",
+   "tod": "day",
+   "post": {
+    "bloom": 0.16
+   },
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "lvl": 2.6,
+   "fl": 1,
+   "sw": 1,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Это озеро каждый год уходит под землю!",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "h0",
+     "h1"
+    ],
+    "lvl": [
+     4.2,
+     1.1
+    ],
+    "fl": 1,
+    "sw": 1,
+    "cw": [
+     -20.5,
+     -19.6
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А потом возвращается за три дня.",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "h1",
+     "h2"
+    ],
+    "lvl": {
+     "k": [
+      1.1,
+      0.3,
+      4.2
+     ],
+     "at": [
+      0,
+      0.25,
+      1
+     ]
+    },
+    "fl": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "sw": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "cw": {
+     "k": [
+      -19.6,
+      0.2
+     ],
+     "at": [
+      0.05,
+      0.45
+     ]
+    },
+    "up": {
+     "k": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "at": [
+      0.2,
+      0.4,
+      0.6,
+      0.9
+     ]
+    },
+    "banner": "за 3 дня",
+    "bannerAt": 0.4,
+    "bannerSize": 96,
+    "sfx": [
+     {
+      "file": "kit/splash",
+      "at": 0.3,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Собери такое сам. Налей в долину воды.",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "b0",
+     "b1"
+    ],
+    "vil": 0,
+    "er": 0,
+    "lvl": {
+     "k": [
+      -1,
+      -1,
+      4.2
+     ],
+     "at": [
+      0,
+      0.42,
+      1
+     ]
+    },
+    "po": {
+     "k": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "at": [
+      0.2,
+      0.42,
+      0.88,
+      1
+     ]
+    },
+    "sfx": [
+     {
+      "file": "kit/pour",
+      "at": 0.4,
+      "volume": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но дно тут из известняка, и дождь проел в нём дыры.",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": [
+     "morning",
+     "storm",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "b1",
+     "e1"
+    ],
+    "vil": 0,
+    "er": [
+     0,
+     1,
+     0.38,
+     0.95
+    ],
+    "lvl": [
+     4.2,
+     3.7,
+     0.6,
+     1
+    ],
+    "rain": {
+     "k": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "at": [
+      0.08,
+      0.25,
+      0.75,
+      0.95
+     ]
+    },
+    "fl": [
+     0,
+     1,
+     0.6,
+     0.95
+    ],
+    "cw": -20.5,
+    "tags": [
+     {
+      "s": "известняк",
+      "t": "lime",
+      "dx": -60,
+      "dy": -330,
+      "at": 0.12,
+      "end": 0.6
+     }
+    ],
+    "sfx": [
+     {
+      "file": "kit/rain",
+      "at": 0.25,
+      "volume": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода утекает в пещеры, как из ванны.",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "e1",
+     "v1"
+    ],
+    "lvl": [
+     3.7,
+     1.5
+    ],
+    "fl": 1,
+    "sw": [
+     0,
+     1,
+     0,
+     0.3
+    ],
+    "vil": 0,
+    "camDur": 0.9,
+    "cw": [
+     -20.5,
+     -19.4
+    ],
+    "sfx": [
+     {
+      "file": "kit/drip",
+      "at": 0.35,
+      "volume": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Через месяц сухо.",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "v1",
+     "v2"
+    ],
+    "lvl": [
+     1.5,
+     -1,
+     0,
+     0.85
+    ],
+    "fl": [
+     1,
+     0,
+     0.6,
+     1
+    ],
+    "sw": [
+     1,
+     0,
+     0.3,
+     0.7
+    ],
+    "vil": 0,
+    "cw": [
+     -19.4,
+     -20.5
+    ],
+    "banner": "3–4 недели",
+    "bannerAt": 0.2,
+    "bannerSize": 92
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И там, где плавали лодки, косят сено.",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "s0",
+     "s1"
+    ],
+    "lvl": -1,
+    "gr": 1,
+    "mw": [
+     0,
+     1,
+     0.12,
+     1
+    ],
+    "hy": [
+     0,
+     1,
+     0.25,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "kit/crickets",
+      "at": 0.3,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так заткни дыры! В шестьдесят девятом их перекрыли бетоном.",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "p0",
+     "p1"
+    ],
+    "lvl": {
+     "k": [
+      -1,
+      -1,
+      3.6
+     ],
+     "at": [
+      0,
+      0.5,
+      1
+     ]
+    },
+    "pl": [
+     0,
+     1,
+     0.02,
+     0.38
+    ],
+    "banner": "1969",
+    "bannerAt": 0.36,
+    "bannerSize": 100,
+    "tags": [
+     {
+      "s": "бетон",
+      "t": "plugT",
+      "dx": 170,
+      "dy": -270,
+      "at": 0.42,
+      "end": 0.95
+     }
+    ],
+    "sfx": [
+     {
+      "file": "kit/thud",
+      "at": 0.3,
+      "volume": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Озеро всё равно ушло: вода нашла другие щели.",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "p1",
+     "k1"
+    ],
+    "lvl": [
+     3.6,
+     -1,
+     0.25,
+     1
+    ],
+    "pl": 1,
+    "crk": [
+     0,
+     1,
+     0.08,
+     0.8
+    ],
+    "cw": [
+     -20.5,
+     -19.5
+    ],
+    "tags": [
+     {
+      "s": "щели",
+      "t": "crkT",
+      "dx": -190,
+      "dy": 250,
+      "at": 0.5,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому просто жди осени.",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": [
+     "day",
+     "storm"
+    ],
+    "cont": false,
+    "cam": [
+     "a0",
+     "a1"
+    ],
+    "lvl": -1,
+    "gr": 0.5
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ливни заливают пещеры доверху. Вниз воде больше некуда.",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "storm",
+    "cont": true,
+    "cam": [
+     "a1",
+     "u1"
+    ],
+    "lvl": -1,
+    "gr": 0.5,
+    "rain": {
+     "k": [
+      0,
+      1
+     ],
+     "at": [
+      0,
+      0.2
+     ]
+    },
+    "fl": {
+     "k": [
+      0,
+      1,
+      1,
+      0
+     ],
+     "at": [
+      0.1,
+      0.25,
+      0.5,
+      0.65
+     ]
+    },
+    "cw": [
+     -20.5,
+     0.2,
+     0.15,
+     0.92
+    ],
+    "camDur": 1,
+    "sfx": [
+     {
+      "file": "kit/thunder",
+      "at": 0.06,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И она бьёт вверх из-под земли!",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": [
+     "storm",
+     "storm",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "u1",
+     "h2"
+    ],
+    "lvl": {
+     "k": [
+      -1,
+      -0.3,
+      1.4
+     ],
+     "at": [
+      0,
+      0.35,
+      1
+     ]
+    },
+    "gr": 0.5,
+    "rain": [
+     1,
+     0,
+     0.1,
+     0.7
+    ],
+    "cw": 0.2,
+    "up": [
+     0,
+     1,
+     0.06,
+     0.4
+    ],
+    "sfx": [
+     {
+      "file": "kit/splash",
+      "at": 0.2,
+      "volume": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Три дня — и перед тобой двадцать шесть квадратных километров воды.",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "h2",
+     "z1"
+    ],
+    "lvl": [
+     1.4,
+     4.2,
+     0,
+     0.6
+    ],
+    "gr": [
+     0.5,
+     0,
+     0.2,
+     0.6
+    ],
+    "cw": 0.2,
+    "up": [
+     1,
+     0,
+     0.1,
+     0.45
+    ],
+    "camDur": 0.75,
+    "banner": "26 км² воды",
+    "bannerAt": 0.45,
+    "bannerSize": 92
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Больше трёх тысяч футбольных полей!",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "z1",
+     "z2"
+    ],
+    "lvl": 4.2,
+    "cw": 0.2,
+    "ff": [
+     0,
+     1,
+     0.02,
+     0.9
+    ],
+    "banner": "3600 полей",
+    "bannerAt": 0.35,
+    "bannerSize": 92
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это озеро Церкница в Словении.",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "l0",
+     "l1"
+    ],
+    "lvl": 4.2,
+    "cw": -1,
+    "banner": "Церкница\nСловения",
+    "bannerAt": 0.25,
+    "bannerSize": 80
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Купил бы там дом у воды?",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "d0",
+     "d0"
+    ],
+    "lvl": 4.2,
+    "cw": -1,
+    "tags": [
+     {
+      "s": "продаётся",
+      "t": "houseT",
+      "dx": -120,
+      "dy": -250,
+      "at": 0.3,
+      "end": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Только у какой: сегодняшней или завтрашней?",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "d0",
+     "d1"
+    ],
+    "lvl": [
+     4.2,
+     -1,
+     0.1,
+     0.95
+    ],
+    "gr": 0,
+    "fl": 0,
+    "sw": [
+     0,
+     1,
+     0.1,
+     0.3
+    ],
+    "cw": -20.5,
+    "sfx": [
+     {
+      "file": "kit/waves",
+      "at": 0.15,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. Ведь",
+   "props": {
+    "world": "cerknica",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "h0",
+     "h0"
+    ],
+    "lvl": 4.2,
+    "fl": 1,
+    "sw": [
+     0,
+     1
+    ],
+    "cw": -20.5
+   }
+  }
+ ]
+}
