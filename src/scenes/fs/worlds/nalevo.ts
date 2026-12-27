@@ -29,7 +29,7 @@ export const CAMS = {
   d0: {pos: [0, 20, 29], look: [0, 1, -1], fov: 48}, d1: {pos: [0, 17, 26], look: [0, 1.2, -1], fov: 48},
   f0: {pos: [0, 32, 46], look: [0, 0, -7], fov: 54}, f1: {pos: [0, 35, 44], look: [0, 0, -9], fov: 54},
   e0: {pos: [10, 24, 34], look: [3, 0, -6], fov: 52}, e1: {pos: [20.35, 11.6, 7.92], look: [2, 1.6, 3], fov: 50},
-  cover: {pos: [8, 6.4, 18], look: [1.4, 1.8, 1], fov: 46},
+  cover: {pos: [9, 7, 19], look: [3.4, 1.8, 1], fov: 46},
 };
 // пути: ломаные из отрезков и четвертей окружности
 const mkPath = (segs) => { const P = []; for (const g of segs) { if (g.a) { const n = Math.ceil(Math.hypot(g.b[0] - g.a[0], g.b[1] - g.a[1]) / 0.5); for (let i = 0; i < n; i++) P.push([lerp(g.a[0], g.b[0], i / n), lerp(g.a[1], g.b[1], i / n)]); } else { const n = 16; for (let i = 0; i < n; i++) { const w = lerp(g.w[0], g.w[1], i / n); P.push([g.c[0] + g.r * Math.cos(w), g.c[1] + g.r * Math.sin(w)]); } } }
@@ -101,7 +101,7 @@ export function build(scene, sky) {
       vec3 nn = normalize(cross(dFdx(vW), dFdy(vW))); float u = abs(nn.x) > .5 ? vW.z : vW.x; vec2 g = vec2(u / 1.72 + .5, (vW.y - .16) / ${FL}); vec2 f = fract(g), id = floor(g), w = min(fwidth(g), vec2(1.));
       float shop = 1. - step(1., g.y); vec2 lo = mix(vec2(.27, .24), vec2(.08, .14), shop), hi = mix(vec2(.73, .82), vec2(.92, .78), shop);
       float m = bxm(f.x, lo.x, hi.x, w.x * .7 + .01) * bxm(f.y, lo.y, hi.y, w.y * .7 + .01); m = mix(m, .3, smoothstep(.22, .5, max(w.x, w.y))) * step(abs(nn.y), .5);
-      float r = h2(id + floor(nn.xz * 3.)); vec3 gw = mix(vec3(.17, .25, .36), vec3(.42, .56, .68), r * .7); gw = mix(gw, vec3(.98, .80, .46), step(.86, r)); diffuseColor.rgb = mix(diffuseColor.rgb, gw, m * .92);
+      float r = h2(id + vec2(step(.5, abs(nn.x)) * 17., 3.)); vec3 gw = mix(vec3(.17, .25, .36), vec3(.42, .56, .68), r * .7); gw = mix(gw, vec3(.98, .80, .46), step(.86, r)); diffuseColor.rgb = mix(diffuseColor.rgb, gw, m * .92);
       float aw = shop * bxm(f.y, .82, .97, .02) * step(abs(nn.y), .5); diffuseColor.rgb = mix(diffuseColor.rgb, mix(vec3(.80, .28, .20), vec3(.20, .45, .42), step(.5, h2(floor(vec2(u / 5.2, 1.))))), aw);`); };
   { const m = new THREE.Mesh(mergeGeometries(walls), wm); m.castShadow = m.receiveShadow = true; m.frustumCulled = false; L0.add(m); const r = new THREE.Mesh(mergeGeometries(roofs), VM); r.castShadow = r.receiveShadow = true; r.frustumCulled = false; L0.add(r); }
   // разметка
@@ -156,6 +156,8 @@ export function build(scene, sky) {
   const cloudShed = (L, z) => { box(150, 9, 14, 'wall', 0, 4.5, z, {parent: L, r: 0.1}); box(152, 0.8, 15, 'metal', 0, 9.3, z, {parent: L, r: 0.1}); for (let i = 0; i < 17; i++) box(5, 5.4, 0.3, i % 4 === 1 ? 'dark' : 'steel2', -56 + i * 7, 2.7, z + 7.1, {parent: L, r: 0.05}); };
   K.P.steel2 = '#9fb0bd'; cloudShed(L3, -36); for (let i = 0; i < 9; i++) { box(4.6, 0.3, 2.6, 'glassDark', -32 + i * 8, 9.85, -36.5, {parent: L3, r: 0.05}); box(1.6, 1.2, 1.6, 'stone', -28 + i * 8, 10.3, -39.5, {parent: L3}); } cloudShed(L1, -268);
   let lk = null; const setLot = (go) => { if (lk === go) return; lk = go; for (let r = 0; r < NR; r++) for (let c = 0; c < NC; c++) { let z = -r * 6.4, k = r * NC + c; if (r < 3) { const a = cl(go * 1.9 - r * 0.22 - 0.05 * hash3(c, r, 1)); z += 62 * a * a; } put(lot, k, (c - (NC - 1) / 2) * 2.7, 0, z, 1, Math.PI); } lot.instanceMatrix.needsUpdate = true; };
+  for (let i = 0; i < 24; i++) box(1.9, 0.05, 0.18, 'yel', -46 + i * 4, 0.03, 5.2, {parent: L1, cast: false, r: 0.01}); for (let i = 0; i < 7; i++) { const x = -20 + i * 6.75; box(0.36, 0.05, 2.6, 'white', x, 0.03, 9.2, {parent: L1, cast: false, r: 0.01}); add(new THREE.CylinderGeometry(0.95, 0.95, 0.05, 3), 'white', x, 0.03, 11.1, {parent: L1, cast: false}); }
+  box(120, 0.24, 30, 'walk', 0, 0.12, 34.4, {parent: L3, cast: false, r: 0.05}); box(120, 0.2, 26, 'grass', 0, 0.2, 34.4, {parent: L3, cast: false, r: 0.05}); for (let i = 0; i < 17; i++) { const x = -20 + i * 2.5; add(blob(0.95 + 0.3 * hash3(i, 4, 4), i, 0.2, 1.6, 1.15, 0.85, 1), i % 2 ? 'leaf' : 'leaf2', x, 0.85, 23 + hash3(i, 5, 4), {parent: L3}); add(blob(0.5, i + 40, 0.2, 1.6), i % 3 ? 'red' : 'yel', x + 1.1, 0.5, 25.4 + hash3(i, 6, 4), {parent: L3}); }
   // десять грузовиков
   const FX = Array.from({length: 10}, (_, i) => (i - 4.5) * 2.75), FT_ = FX.map(() => truck(L3)), tr3 = [['red', 1], ['good', 9]]; K.P.good = '#35c65a';
   const str = FX.map((_, i) => [0, 1].map(() => add(new THREE.BoxGeometry(1, 0.06, 1), i ? 'good' : 'red', 0, 0.05, 0, {parent: L3, cast: false})));

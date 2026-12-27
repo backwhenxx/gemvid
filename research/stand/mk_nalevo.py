@@ -29,7 +29,7 @@ n('А направо повернул и поехал!',True,['q0','r0'],h=35.4,
 n('На одну машину выходит чуть больше литра в день. Копейки?',False,['j0','j1'],loc=2,jar=[0,1,.05,.72],jet=K([0,1,1,0],[0,.05,.7,.76]),banner='1,2 литра в день',bannerAt=.5,bannerSize=84,sfx=[('pour',.06,.8)])
 n('Умножь на сто тысяч машин и на триста дней.',False,['l0','l1'],['day','day','golden'],loc=1,banner='× 100 000 машин\n× 300 дней',bannerAt=.3,bannerSize=84)
 n('Получится куб топлива с одиннадцатиэтажный дом!',False,['c0','c1'],'golden',cu=[0,1,.05,.85],cn=4,c=lin(50,V,D[10]),tags=[tg('38 млн литров','cube',-20,-330,.55),tg('11 этажей','house',60,240,.7)],**city)
-n('Дальше страннее. Без ожидания водитель успевает больше.',True,['c1','p1'],['golden','day'],cu=1,tr=1,cn=1,c=dict(h=[[0,.3,30,42,3,8],[.3,1,42,42+9*D[11]*.7,8,9]]),pa=[0,1,.42,1],camDur=.6)
+n('Дальше страннее. Без ожидания водитель успевает больше.',True,['c1','p1'],['golden','day'],cu=1,tr=1,ew=1,cn=4,c=dict(h=[[0,1,round(50+V*D[10],3),round(50+V*D[10]+7.6*D[11],3),V,8]]),pa=[0,1,.4,1],camDur=.6)
 n('И тысяча сто грузовиков стали не нужны!',False,['l1','l1'],loc=1,go=[0,1,.1,1],banner='−1100 машин',bannerAt=.3,bannerSize=100,sfx=[('truck',.15,.9)])
 n('В Нью-Йорке левый поворот калечит людей втрое чаще правого.',False,['d0','d1'],'morning',tr=0,ew=0,dl=[0,.42,0,.3],dg=[0,1,.3,.95],h=dict(h=[[0,.45,20,35.4,8,0],[.45,1,35.4,35.4,0,0]]),bl=1,tags=[tg('налево: 3','cornerL',-40,-330,.55),tg('направо: 1','cornerR',30,-330,.88)],sfx=[('thud',.45,.8)])
 n('Налево им всё же можно, но только один раз из десяти.',False,['f0','f1'],'day',loc=3,fan=[0,1,.06,1],tags=[tg('9 направо','nine',0,-240,.6),tg('1 налево','one',60,-200,.6)])
@@ -37,6 +37,6 @@ n('Так ездит доставка в Америке.',True,['f1','f1'],'day'
 n('А ты бы поехал вокруг квартала? Или ждал бы до последнего?',False,['e0','e0'],'golden',h=35.4,bl=1,sm=.8,qu=1,cg=200,cn=1,c=lin(26,11,D[16]),cp=1,dr=K([0,1,1,0],[.03,.42,.5,.62]),dl=[0,1,.55,.85],**city)
 n('Подпишись. Ведь',True,['e0','e1'],['golden','day'],h=35.4,sm=0,qu=1,dl=[1,0,0,.3],**city)
 ep=dict(title='Эти грузовики не поворачивают налево. Экономят 38 млн литров',music=False,whisper='medium',captionStyle='word',autoOutro=False,stillPairs=False,parts=12,tail=.4,ambience=[],
- cover=dict(lines=['Им нельзя','*налево*'],sub='и это экономит 38 млн литров',fs=dict(world='nalevo',tod='day',post={'bloom':.16},cam=['cover','cover'],tr=1,ew=1,c=57,cn=3,sg=1,t=3)),scenes=S)
+ cover=dict(lines=['Им нельзя','*налево*'],sub='и это экономит 38 млн литров',fs=dict(world='nalevo',tod='day',post={'bloom':.16},cam=['cover','cover'],tr=1,ew=1,c=56.5,cn=3,sg=1,t=3)),scenes=S)
 json.dump(ep,open('episodes/nalevo/episode.json','w'),ensure_ascii=False,indent=1); json.dump(TM,open('research/stand/nalevo.times.json','w'))
 print(len(S),'планов',sum(not s['props']['cont'] for s in S)-1,'склеек')
