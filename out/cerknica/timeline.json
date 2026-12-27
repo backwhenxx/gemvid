@@ -749,13 +749,6 @@
       1
      ]
     },
-    "sfx": [
-     {
-      "file": "kit/pour",
-      "at": 0.4,
-      "volume": 0.7
-     }
-    ],
     "events": {}
    }
   },
@@ -954,13 +947,6 @@
      1,
      0.25,
      1
-    ],
-    "sfx": [
-     {
-      "file": "kit/crickets",
-      "at": 0.3,
-      "volume": 0.5
-     }
     ],
     "events": {}
    }
