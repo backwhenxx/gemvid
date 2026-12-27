@@ -58,7 +58,7 @@ function simulate(kind, sag, secs) {
 }
 
 export const T = {
-  brg: [-2, -2.4, 0.6], grass: [-18.6, 1.0, 9.0], fl: [-3, -2.0, 0.5], rail: [2, -0.9, 0.8], rope: [17, 2.3, 0.6], cords: [19, 3.6, 0.4], car: [0, 5.5, 1], steel: [3, 0.6, -30],
+  brg: [-2, -2.4, 0.6], grass: [-18.6, 1.0, 9.0], fl: [-3, -2.0, 0.5], rail: [2, -0.9, 0.8], rope: [17, 2.3, 0.6], cords: [18.3, 3.1, 0.3], car: [0, 5.5, 1], steel: [3, 0.6, -30],
 };
 export const CAMS = {
   h0: {pos: [22, 9, 37], look: [0, -5, 0], fov: 52}, h1: {pos: [18, 4.5, 36], look: [0, -9.5, 2], fov: 52}, h2: {pos: [16, 2, 38], look: [0, -12, 5], fov: 52},
@@ -66,7 +66,7 @@ export const CAMS = {
   a0: {pos: [-15.2, 3.4, 10.5], look: [-16, 2.0, 0], fov: 38}, a1: {pos: [-15.6, 3.2, 9], look: [-16, 1.9, 0], fov: 38},
   p0: {pos: [-6.6, 4.4, 9.6], look: [-8, 1.55, 0], fov: 38}, p1: {pos: [-7.4, 3.5, 8.2], look: [-8, 1.6, 0], fov: 38},
   k0: {pos: [1.6, 5.4, 14], look: [0, 1.5, -1], fov: 40}, u0: {pos: [8.8, 3.6, 10.5], look: [8, 2.0, 0], fov: 38}, u1: {pos: [8.4, 3.2, 9.2], look: [8, 2.0, 0], fov: 38},
-  r0: {pos: [18.6, 5.0, 13.5], look: [17, 2.0, 0], fov: 38}, r1: {pos: [16.4, 4.2, 11.5], look: [16.8, 1.9, 0], fov: 38},
+  r0: {pos: [18.6, 5.0, 13.5], look: [17, 2.0, 0], fov: 38}, r1: {pos: [16.9, 4.3, 12.5], look: [17.2, 2.2, 0], fov: 38},
   c0: {pos: [8, 3.4, 21], look: [0, 5.4, 0], fov: 44}, c1: {pos: [5, 2.6, 19], look: [0, 5.7, 0], fov: 44},
   n0: {pos: [19, 6.5, 24], look: [2, -2.4, 0], fov: 48}, n1: {pos: [11, 5.2, 26], look: [0, -3.2, 0], fov: 48},
   d1: {pos: [10, 4.5, 28], look: [0, -8, 1], fov: 50}, w1: {pos: [8, 3.6, 24], look: [0, -2.6, 0], fov: 46},
@@ -216,7 +216,7 @@ export function build(scene, sky) {
   peaks(BACK, -116, -4, 50, 11, 22);
   const L1 = G[1], ST = [-16, -8, 0, 8, 17];
   field(L1, 900, 31, (r) => { const x = -30 + r() * 62, z = 9 - Math.pow(r(), 1.5) * 46; if (z > -3.2 && z < 3.4) return null; if (z >= 3.4) { if (z > 7) return null; return [x, gy(x, z), z, 0.4 + r() * 0.4]; } return [x, gy(x, z), z, 0.7 + r() * 0.8]; });
-  { const r = rnd(9), im = inst(L1, blob(1, 5, 0.25, 1.4, 1.2, 0.6, 1, 0), new THREE.MeshStandardMaterial({color: '#ffffff', flatShading: true, roughness: 1}), 110); for (let i = 0; i < 110; i++) { const x = -26 + r() * 54, z = 1.7 + r() * 1.1, s = 0.1 + r() * 0.24; put(im, i, x, gy(x, z) + 0.03, z, s, s, s, 0, r() * 3, 0); im.setColorAt(i, tc.set(['#b7a68c', '#9c9388', '#c7b594'][i % 3])); } }
+  { const r = rnd(9), im = inst(L1, blob(1, 5, 0.25, 1.4, 1.2, 0.6, 1, 0), new THREE.MeshStandardMaterial({color: '#ffffff', flatShading: true, roughness: 1}), 45); for (let i = 0; i < 45; i++) { const x = -26 + r() * 54, z = 1.7 + r() * 1.1, s = 0.1 + r() * 0.24; put(im, i, x, gy(x, z) + 0.03, z, s, s, s, 0, r() * 3, 0); im.setColorAt(i, tc.set(['#b7a68c', '#9c9388', '#c7b594'][i % 3])); } }
 
   bigs(L1, Array.from({length: 34}, (_, i) => { const x = -20.5 + i * 1.28 + (hash3(i, 1, 7) - 0.5) * 0.7; return [x, 0, 3.0 + 2.4 * hash3(i, 2, 7), 0.42 + 0.3 * hash3(i, 3, 7)]; }));
   // станция 1: одна травинка между двух колышков
