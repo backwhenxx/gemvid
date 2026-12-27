@@ -15,7 +15,7 @@ const le = (x) => -2.7 + 0.52 * x;
 const ch = (x) => (x < 3 ? lerp(4.1, 2.5, (x - X0) / (3 - X0)) : lerp(2.5, 0.95, (x - 3) / (XT - 3)));
 // сечения законцовки: [x, y, угол, передняя кромка z, хорда]
 const NT = 12;
-function tipSecs(e, b) {
+export function tipSecs(e, b) {
   const L = Math.max(0.02, LT * e), R = []; let x = XT, y = wy(XT);
   for (let i = 0; i <= NT; i++) {
     const u = i / NT, ph = 0.1 + b * 1.36 * sm(u / 0.5);
@@ -36,8 +36,8 @@ function fillLoft(arr, secs, sx) {
   const E = A[A.length - 1]; for (let j = 1; j < n - 1; j++) tri(E[0], E[j], E[j + 1]);
   return k;
 }
-const loftGeo = (secs, sx) => { const n = RING.length, a = new Float32Array(((secs.length - 1) * n * 2 + n - 2) * 9); fillLoft(a, secs, sx); const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(a, 3)); g.computeVertexNormals(); return g; };
-const mainSecs = () => { const R = []; for (let i = 0; i <= 9; i++) { const x = lerp(X0, XT, i / 9); R.push([x, wy(x), 0.1, le(x), ch(x)]); } return R; };
+export const loftGeo = (secs, sx) => { const n = RING.length, a = new Float32Array(((secs.length - 1) * n * 2 + n - 2) * 9); fillLoft(a, secs, sx); const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(a, 3)); g.computeVertexNormals(); return g; };
+export const mainSecs = () => { const R = []; for (let i = 0; i <= 9; i++) { const x = lerp(X0, XT, i / 9); R.push([x, wy(x), 0.1, le(x), ch(x)]); } return R; };
 
 const TP = tipAt(1, 1);
 export const T = {

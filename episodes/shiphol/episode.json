@@ -1,0 +1,744 @@
+{
+ "title": "Аэропорт стоит на дне озера. Выключим насосы",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "parts": 12,
+ "tail": 0.4,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "Аэропорт",
+   "на *дне озера*"
+  ],
+  "sub": "выключим насосы",
+  "fs": {
+   "world": "shiphol",
+   "tod": "day",
+   "post": {
+    "bloom": 0.16
+   },
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "lvl": -1.25,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот аэропорт стоит на дне озера!",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "h0",
+     "h0"
+    ],
+    "lvl": [
+     2.35,
+     -1.25,
+     0.3,
+     1
+    ],
+    "gw": [
+     0,
+     -2.2,
+     0.3,
+     1
+    ],
+    "orbit": "hook",
+    "hook": {
+     "lines": [
+      "АЭРОПОРТ",
+      "НА *ДНЕ*",
+      "ОЗЕРА"
+     ],
+     "y": 240,
+     "end": 0.92
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Лодки тут плывут выше самолётов.",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "b0",
+     "b1"
+    ],
+    "tags": [
+     {
+      "s": "канал",
+      "t": "canal",
+      "dx": 140,
+      "dy": -430,
+      "at": 0.2,
+      "end": 1
+     },
+     {
+      "s": "аэропорт",
+      "t": "field",
+      "dx": -20,
+      "dy": 330,
+      "at": 0.45,
+      "end": 1
+     }
+    ],
+    "banner": "−4 метра",
+    "bannerAt": 0.55,
+    "bannerSize": 92,
+    "lvl": -1.25,
+    "gw": -8.2
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сухо здесь только из-за насосов.",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "b1",
+     "p0"
+    ],
+    "tags": [
+     {
+      "s": "насос",
+      "t": "pump",
+      "dx": 250,
+      "dy": 260,
+      "at": 0.55,
+      "end": 1
+     }
+    ],
+    "lvl": -1.25,
+    "gw": -8.2,
+    "sfx": [
+     {
+      "file": "kit/river",
+      "at": 0.5,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Давай их выключим.",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "p0",
+     "p1"
+    ],
+    "pu": [
+     1,
+     0,
+     0.42,
+     0.7
+    ],
+    "im": [
+     0,
+     0
+    ],
+    "lvl": -1.25,
+    "gw": -8.2,
+    "sfx": [
+     {
+      "file": "kit/clank",
+      "at": 0.45,
+      "volume": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Первые сутки. Снизу сочится вода: сорок олимпийских бассейнов.",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "p1",
+     "s0"
+    ],
+    "pu": 0,
+    "im": 0,
+    "lvl": [
+     -1.25,
+     -0.9
+    ],
+    "gw": [
+     -8.2,
+     -3,
+     0.15,
+     1
+    ],
+    "se": [
+     0,
+     1,
+     0.1,
+     0.35
+    ],
+    "camDur": 0.45,
+    "po": [
+     0,
+     1,
+     0.6,
+     0.97
+    ],
+    "banner": "1-е сутки",
+    "bannerAt": 0.04,
+    "bannerEnd": 0.55,
+    "bannerSize": 92
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Через месяц канавы полны, поля раскисли.",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": [
+     "day",
+     "storm"
+    ],
+    "cont": true,
+    "cam": [
+     "s0",
+     "m1"
+    ],
+    "pu": 0,
+    "im": 0,
+    "lvl": [
+     -0.9,
+     0.06,
+     0.2,
+     0.9
+    ],
+    "gw": [
+     -3,
+     -0.1
+    ],
+    "se": [
+     1,
+     0,
+     0.3,
+     0.9
+    ],
+    "po": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "wet": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "rain": [
+     0,
+     1,
+     0.2,
+     0.5
+    ],
+    "camDur": 0.8,
+    "banner": "1 месяц",
+    "bannerAt": 0.12,
+    "bannerSize": 92,
+    "sfx": [
+     {
+      "file": "kit/rain",
+      "at": 0.25,
+      "volume": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Через год вода выше колена, и рейсов больше нет.",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": [
+     "storm",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "m1",
+     "y1"
+    ],
+    "pu": 0,
+    "im": 0,
+    "lvl": [
+     0.06,
+     0.62,
+     0,
+     0.8
+    ],
+    "gw": 0,
+    "wet": 1,
+    "rain": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "camDur": 0.8,
+    "banner": "1 год",
+    "bannerAt": 0.08,
+    "bannerSize": 92
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А лет через шесть озеро вернулось.",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "y1",
+     "l1"
+    ],
+    "pu": 0,
+    "im": 0,
+    "lvl": [
+     0.62,
+     2.35,
+     0.05,
+     0.9
+    ],
+    "gw": 0,
+    "wet": 1,
+    "banner": "6 лет",
+    "bannerAt": 0.3,
+    "bannerSize": 100
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода дошла до иллюминаторов!",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "l1",
+     "i1"
+    ],
+    "pu": 0,
+    "im": 0,
+    "lvl": 2.35,
+    "gw": 0,
+    "wet": 1,
+    "tags": [
+     {
+      "s": "окна",
+      "t": "win",
+      "dx": 60,
+      "dy": -330,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "kit/waves",
+      "at": 0.3,
+      "volume": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Озеро тут уже было. В шестнадцатом веке на нём бились двести пятьдесят кораблей.",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "o0",
+     "o1"
+    ],
+    "old": 1,
+    "lvl": 2.4,
+    "gw": 0,
+    "sh": 1,
+    "fi": [
+     0,
+     1,
+     0.3,
+     0.45
+    ],
+    "wa": 0.12,
+    "banner": "1573 год",
+    "bannerAt": 0.28,
+    "bannerSize": 92,
+    "sfx": [
+     {
+      "file": "kit/thud",
+      "at": 0.45,
+      "volume": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Оно росло с каждым штормом и однажды дошло до ворот Амстердама.",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": [
+     "golden",
+     "storm",
+     "storm"
+    ],
+    "cont": true,
+    "cam": [
+     "o1",
+     "g1"
+    ],
+    "old": 1,
+    "lvl": 2.4,
+    "gw": 0,
+    "sh": [
+     1,
+     0,
+     0.05,
+     0.3
+    ],
+    "fi": [
+     1,
+     0,
+     0,
+     0.12
+    ],
+    "wa": [
+     0.12,
+     0.75,
+     0.05,
+     0.4
+    ],
+    "er": [
+     0,
+     1,
+     0.2,
+     0.85
+    ],
+    "rain": [
+     0,
+     1,
+     0.1,
+     0.4
+    ],
+    "camDur": 0.85,
+    "tags": [
+     {
+      "s": "ворота города",
+      "t": "gate",
+      "dx": 150,
+      "dy": -190,
+      "at": 0.72,
+      "end": 1
+     }
+    ],
+    "sfx": [
+     {
+      "file": "kit/thunder",
+      "at": 0.2,
+      "volume": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тогда озеро решили выпить. Три паровые машины качали воду три года.",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "t0",
+     "t1"
+    ],
+    "ap": 0,
+    "st": 1,
+    "mud": 1,
+    "gw": [
+     0,
+     -2
+    ],
+    "lvl": [
+     2.4,
+     0.05,
+     0.3,
+     1
+    ],
+    "tags": [
+     {
+      "s": "паровой насос",
+      "t": "steam",
+      "dx": 200,
+      "dy": -170,
+      "at": 0.12,
+      "end": 0.5
+     }
+    ],
+    "banner": "3 года",
+    "bannerAt": 0.62,
+    "bannerSize": 100,
+    "sfx": [
+     {
+      "file": "kit/clank",
+      "at": 0.35,
+      "volume": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И открылось дно.",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "t1",
+     "d1"
+    ],
+    "ap": 0,
+    "st": 1,
+    "mud": 1,
+    "gw": [
+     -2,
+     -4
+    ],
+    "lvl": [
+     0.05,
+     -1.25,
+     0,
+     0.6
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Теперь на нём садятся самолёты.",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "a0",
+     "a1"
+    ],
+    "pl": 0,
+    "lp": [
+     0,
+     1
+    ],
+    "lvl": -1.25,
+    "gw": -8.2
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А насосы гудят каждую ночь.",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": [
+     "golden",
+     "night"
+    ],
+    "cont": true,
+    "cam": [
+     "a1",
+     "n1"
+    ],
+    "pl": 0,
+    "lp": 1,
+    "camDur": 0.75,
+    "lvl": -1.25,
+    "gw": -8.2
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Это Схипхол, Амстердам.",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "z0",
+     "z1"
+    ],
+    "banner": "Схипхол\nАмстердам",
+    "bannerAt": 0.12,
+    "bannerSize": 84,
+    "lvl": -1.25,
+    "gw": -8.2
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Купил бы дом на дне озера? Или вернул бы воду обратно?",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "q0",
+     "q1"
+    ],
+    "ap": 0,
+    "ho": 1,
+    "pu": {
+     "k": [
+      1,
+      1,
+      0
+     ],
+     "at": [
+      0,
+      0.45,
+      0.55
+     ]
+    },
+    "lvl": [
+     -1.25,
+     0.75,
+     0.5,
+     1
+    ],
+    "gw": [
+     -6,
+     0,
+     0.4,
+     0.7
+    ],
+    "tags": [
+     {
+      "s": "продаётся",
+      "t": "sale",
+      "dx": -30,
+      "dy": 190,
+      "at": 0.08,
+      "end": 0.55
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. Ведь",
+   "props": {
+    "world": "shiphol",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 130,
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "h0",
+     "h0"
+    ],
+    "lvl": [
+     1.7,
+     2.35
+    ],
+    "gw": 0,
+    "pu": 0,
+    "im": 0
+   }
+  }
+ ]
+}
