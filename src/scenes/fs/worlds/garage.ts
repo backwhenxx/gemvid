@@ -10,10 +10,10 @@ export const PHOTOS = ['garage/car', 'garage/wheel', 'garage/front'];
 export const T = {car: [0, 8.2, -7.6], wheel: [7.6, 9.6, -7.6], front: [-7.4, 9.4, -7.6], helmet: [-3.6, 4.6, -4.4]};
 export const ORBITS = {hook: {c: [0, 6.5, -6], r: [30, 24], h: [3, 1.5], a: [-34, 14], fov: 40}};
 export const CAMS = {
-  in0: {pos: [8, 7.4, 25], look: [0.4, 6.7, -6], fov: 40}, in1: {pos: [2.8, 7.6, 15.5], look: [0, 6.6, -7], fov: 40},
-  car0: {pos: [2.6, 7.9, 11.5], look: [0, 7.4, -7.7], fov: 38}, car1: {pos: [0.8, 8.4, 5.6], look: [0.1, 7.9, -7.7], fov: 36},
-  wheel0: {pos: [5, 9.4, 4], look: [7.2, 9.4, -7.7], fov: 36}, wheel1: {pos: [6.8, 9.6, 0], look: [7.6, 9.5, -7.7], fov: 34},
-  front0: {pos: [-4.5, 9.4, 4], look: [-7.2, 9.3, -7.7], fov: 36}, front1: {pos: [-6.6, 9.5, 0], look: [-7.4, 9.4, -7.7], fov: 34},
+  in0: {pos: [8.5, 7.0, 26], look: [0.6, 6.4, -6], fov: 41}, in1: {pos: [4.2, 7.4, 19], look: [0.2, 6.9, -7], fov: 40},
+  car0: {pos: [3.0, 7.6, 16.5], look: [0, 7.3, -7.7], fov: 39}, car1: {pos: [0.9, 8.0, 14.2], look: [0, 7.7, -7.7], fov: 39},
+  wheel0: {pos: [5.2, 9.2, 8.5], look: [7.4, 9.3, -7.7], fov: 36}, wheel1: {pos: [6.9, 9.5, 5.4], look: [7.6, 9.4, -7.7], fov: 36},
+  front0: {pos: [-5.2, 9.2, 8.5], look: [-7.4, 9.3, -7.7], fov: 36}, front1: {pos: [-6.9, 9.5, 5.4], look: [-7.6, 9.4, -7.7], fov: 36},
   desk0: {pos: [-8.4, 6.6, 6.5], look: [-2.2, 5.4, -5.2], fov: 42}, desk1: {pos: [-6.8, 6.0, 3.6], look: [-2.7, 5.0, -5], fov: 40},
   cover: {pos: [4, 8, 19], look: [0, 6.6, -7], fov: 40},
 };
@@ -26,6 +26,7 @@ export function build(scene, sky) {
   for (const s of [-1, 1]) bbox(0.8, 17, 34, plaster, scene, s * 15.5, 8.5, 8, {b: 0.02});
   for (let i = 0; i < 23; i++) bbox(1.3, 3.1, 0.25, i % 5 === 2 ? 'woodDark' : beam, scene, -15 + i * 1.36, 1.6, -7.9, {b: 0.05}); bbox(31, 0.3, 0.5, 'woodDark', scene, 0, 3.25, -7.8, {b: 0.06});
   for (const x of [-12.4, 12.4]) bbox(0.9, 17, 0.9, beam, scene, x, 8.5, -7.6, {b: 0.08}); for (let i = 0; i < 4; i++) bbox(31, 0.9, 0.8, beam, scene, 0, 15.6, -6 + i * 7, {b: 0.08});
+  for (let i = 0; i < 24; i++) bbox(31.4, 0.3, 1.66, i % 4 === 1 ? 'woodDark' : beam, scene, 0, 16.6, -7.8 + i * 1.7, {b: 0.05}); // дощатый потолок: неба в гараже не видно
   // ── фотографии: главная по центру, две по бокам
   H.photo('garage/car', scene, 0, 8.4, -7.85, {w: 7.2, crop: [0.08, 0.12, 0.86, 0.82]}); H.photo('garage/wheel', scene, 7.6, 9.6, -7.85, {w: 3.5, tone: 'old', rot: [0, 0, -0.012]}); H.photo('garage/front', scene, -7.6, 9.6, -7.85, {w: 3.5, tone: 'old', rot: [0, 0, 0.015]});
   // ── лампа на проводе прямо над главным снимком
