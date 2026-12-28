@@ -215,7 +215,7 @@ export class Pipeline {
   }
   mat(p) {
     if (!this.mats.has(p)) {
-      const u = { tDiffuse: { value: null }, tScene: { value: null }, tDepth: { value: null }, tNormal: { value: null }, uRes: { value: new THREE.Vector2(this.w, this.h) }, uTime: { value: 0 }, uNear: { value: this.near }, uFar: { value: this.far }, uS: { value: Math.min(this.w, this.h) / 1080 }, uSeed: { value: 0 } };
+      const u = { tDiffuse: { value: null }, tScene: { value: null }, tDepth: { value: null }, tNormal: { value: null }, tAux: { value: null }, uRes: { value: new THREE.Vector2(this.w, this.h) }, uTime: { value: 0 }, uNear: { value: this.near }, uFar: { value: this.far }, uS: { value: Math.min(this.w, this.h) / 1080 }, uSeed: { value: 0 } };
       for (const k in p.u) u[k] = { value: p.u[k] };
       const d = Object.assign({}, p.d || {}); if (d.RADIUS) d.RADIUS = Math.max(2, Math.round(d.RADIUS * Math.min(this.w, this.h) / 1080 * (p.half ? 0.5 : 1)));
       this.mats.set(p, new THREE.ShaderMaterial({ uniforms: u, defines: d, vertexShader: VERT, fragmentShader: COMMON + p.f, depthTest: false, depthWrite: false, toneMapped: false }));
@@ -232,13 +232,13 @@ export class Pipeline {
     // маска без контура (28.12): предметы слоя 1 (пламя) закрывают контуры того, что за ними
     if (scene.userData.maskMat) { const ac = r.autoClear, lm = camera.layers.mask; r.autoClear = false; camera.layers.set(1); scene.overrideMaterial = scene.userData.maskMat; r.render(scene, camera); camera.layers.mask = lm; r.autoClear = ac; }
     scene.overrideMaterial = null; sky.visible = true; scene.background = bg; scene.fog = fog;
-    let src = this.rtScene.texture, fi = 0, hi = 0;
+    let src = this.rtScene.texture, aux = null, fi = 0, hi = 0;
     passes.forEach((p, i) => {
       const m = this.mat(p), last = i === passes.length - 1;
       const dst = last ? null : (p.half ? this.half[hi++ % 2] : this.full[fi++ % 2]);
       m.uniforms.tDiffuse.value = src; m.uniforms.tScene.value = this.rtScene.texture; m.uniforms.tDepth.value = this.rtScene.depthTexture; m.uniforms.tNormal.value = this.rtNormal.texture; m.uniforms.uTime.value = time; if (m.uniforms.uTan) m.uniforms.uTan.value = Math.tan(camera.fov * Math.PI / 360);
-      this.q.material = m; r.setRenderTarget(dst); r.render(this.qs, this.qc);
-      if (dst) src = dst.texture;
+      m.uniforms.tAux.value = aux; this.q.material = m; r.setRenderTarget(dst); r.render(this.qs, this.qc);
+      if (p.aux) aux = dst.texture; else if (dst) src = dst.texture; // aux — боковая картинка (размытый фон), основная цепочка идёт мимо
     });
     r.setRenderTarget(null);
   }

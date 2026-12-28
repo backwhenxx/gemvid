@@ -1,0 +1,26 @@
+name: Версия three для стенда
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+# Кладёт в research/lab2 ту же версию three, что стоит на рендере, чтобы кадры и скорость на стенде совпадали с готовым роликом
+jobs:
+  vendor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --no-audit --no-fund --loglevel=error --ignore-scripts
+      - run: |
+          cp node_modules/three/build/three.module.js node_modules/three/build/three.core.js research/lab2/
+          cp node_modules/three/examples/jsm/utils/BufferGeometryUtils.js research/lab2/
+          cp node_modules/three/LICENSE research/lab2/LICENSE-THREE.txt
+          git config user.name "gemvid-bot"; git config user.email "actions@github.com"
+          git add research/lab2; git commit -m "lab2: three той же версии, что на рендере [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 3; done

@@ -278,7 +278,7 @@ const World: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
     const pipe = new Pipeline(gl, SW, SH, near, far, SS, v2);
     const passes = v2 ? passes2({fog: Wm.FOG, ...(Wm.GRADE ?? {}), ...(P.post ?? {}), dof: P.dof}) : makePasses();
     const mb = P.orbit ? MBLUR() : null;
-    if (mb) (passes as any[]).splice(v2 ? 2 : 1, 0, mb); // смаз движения только в сценах с облётом
+    if (mb) (passes as any[]).splice(v2 ? 3 : 1, 0, mb); // смаз движения только в сценах с облётом
     return {scene, sky, setTod, w, camera, pipe, passes, mb, prevYaw: null as null | number};
   }, []);
   useFrame(() => {

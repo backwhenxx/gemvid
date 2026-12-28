@@ -64,17 +64,29 @@ const ao = (o = {}) => ({half: true, u: {uTan: 0.36, uR: o.r ?? 0.9, uK: o.k ?? 
     for (int i=0;i<14;i++){ float a = float(i)*2.39996+rot, r = pr*sqrt((float(i)+.5)/14.); vec3 q = vp(vUv+vec2(cos(a), sin(a)*uRes.x/uRes.y)*r) - p; float d = length(q);
       s += max(dot(n, q)/max(d,1e-4) - .12, 0.) * smoothstep(R*2.2, R*.2, d); }
     gl_FragColor = vec4(vec3(clamp(1. - s/14.*uK*2.1, .22, 1.)), 1.); }`});
-// тень щелей + свечение ярких мест + «киношная» кривая
-const develop = (o = {}) => ({u: {uExp: o.exp ?? 1, uBloom: o.bloom ?? 0.16}, f: /* glsl */`
-  uniform float uExp, uBloom;
-  vec3 aces(vec3 x){ return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.); }
+// размытая тень щелей (в альфе) + свечение ярких мест (в цвете) — на половинном размере: так втрое быстрее (28.12)
+const soften = () => ({half: true, f: /* glsl */`
   vec3 br(vec2 uv, float l){ vec2 t = exp2(l)*.75/vec2(textureSize(tScene,0)); vec3 c = vec3(0.); for(int i=0;i<4;i++){ vec2 o = vec2(i<2?-1.:1., (i==0||i==2)?-1.:1.)*t; c += min(textureLod(tScene, uv+o, l).rgb, vec3(6.)); } return max(c*.25-.95, 0.); }
   void main(){ float d0 = linDepth(vUv), a = 0., w = 0.; vec2 t = 2./uRes;
     for(int y=-2;y<=2;y++) for(int x=-2;x<=2;x++){ vec2 q = vUv+vec2(float(x),float(y))*t; float k = exp(-abs(linDepth(q)-d0)/d0*90.); a += texture2D(tDiffuse, q).r*k; w += k; }
-    a /= max(w, 1e-4); vec3 c = texture2D(tScene, vUv).rgb; float l = luma(c);
+    gl_FragColor = vec4(sqrt(clamp((br(vUv,3.)*.3 + br(vUv,4.5)*.35 + br(vUv,6.)*.35)*.2, 0., 1.)), a/max(w, 1e-4)); }`, u: {}});
+// тень щелей + свечение + «киношная» кривая
+const develop = (o = {}) => ({u: {uExp: o.exp ?? 1, uBloom: o.bloom ?? 0.16}, f: /* glsl */`
+  uniform float uExp, uBloom;
+  vec3 aces(vec3 x){ return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.); }
+  void main(){ vec4 s = texture2D(tDiffuse, vUv); float a = s.a; vec3 c = texture2D(tScene, vUv).rgb; float l = luma(c);
     c *= mix(mix(vec3(.82,.86,1.)*a, vec3(1.), a), vec3(1.), smoothstep(.9, 2.2, l));
-    if (uBloom > 0.) c += (br(vUv,3.)*.3 + br(vUv,4.5)*.35 + br(vUv,6.)*.35)*uBloom*2.2;
+    c += s.rgb*s.rgb*5.*uBloom*2.2;
     c *= uExp; c = mix(clamp(c,0.,1.), aces(c*.92), .62); gl_FragColor = vec4(pow(c, vec3(1./2.2)), 1.); }`});
+// глубина резкости: размытие считается на половинном размере и подмешивается только там, где не в фокусе
+const COC = 'uniform float uFocus, uK, uMax; float cocAt(vec2 uv){ return clamp(abs(linDepth(uv)-uFocus)/uFocus*uK, 0., 1.); }';
+const blurHalf = (o) => ({half: true, aux: true, u: {uFocus: 20, uK: o.k, uMax: o.max}, f: COC + /* glsl */`
+  void main(){ float d = linDepth(vUv), coc = cocAt(vUv), r = coc*uMax*uS; if (r < .6) { gl_FragColor = texture2D(tDiffuse, vUv); return; } vec3 acc = vec3(0.); float n = 0.;
+    for(int i=0;i<26;i++){ float a = float(i)*2.39996, rr = r*sqrt((float(i)+.5)/26.); vec2 q = vUv+vec2(cos(a),sin(a))*rr/uRes; float d2 = linDepth(q), c2 = clamp(abs(d2-uFocus)/uFocus*uK,0.,1.);
+      float w = (d2 < d-.5 || c2 >= coc*.6) ? 1. : .25; if (c2 < .06) w = .02; acc += texture2D(tDiffuse, q).rgb*w; n += w; }
+    gl_FragColor = vec4(acc/n, 1.); }`});
+const focusMix = (o) => ({u: {uFocus: 20, uK: o.k, uMax: o.max}, f: COC + /* glsl */`
+  uniform sampler2D tAux; void main(){ float r = cocAt(vUv)*uMax*uS; gl_FragColor = vec4(mix(texture2D(tDiffuse, vUv).rgb, texture2D(tAux, vUv).rgb, smoothstep(.6, 2.2, r)), 1.); }`});
 
 const line = (o = {}) => ({u: {uOp: o.op, uF: new THREE.Vector2(...o.fog)}, f: /* glsl */`
   uniform float uOp; uniform vec2 uF;
@@ -83,8 +95,9 @@ const line = (o = {}) => ({u: {uOp: o.op, uF: new THREE.Vector2(...o.fog)}, f: /
 
 export const passes2 = (o = {}) => [
   ao({k: o.ao ?? 1.15}),
+  soften(),
   develop({bloom: o.bloom ?? 0.16, exp: o.exp ?? 0.97}),
   line({op: o.line ?? 0.42, fog: o.fog ?? [36, 170]}), // наш карандаш, но тонкий, цветом самого предмета и тающий вдали
-  ...(o.dof ? [P.tilt({focus: 20, k: o.dof, max: 13})] : []),
+  ...(o.dof ? [blurHalf({k: o.dof, max: 13}), focusMix({k: o.dof, max: 13})] : []),
   P.finish({sat: 1.05, con: 1.06, sh: [0.0, 0.006, 0.028], hi: [0.026, 0.012, -0.014], canvas: 0, vig: 0.16, grain: 0}),
 ];
