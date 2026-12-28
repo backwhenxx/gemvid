@@ -1,0 +1,811 @@
+{
+ "title": "Твоё окно плавало. По озеру из жидкого металла",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "stillPairs": false,
+ "parts": 12,
+ "tail": 0.4,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "Твоё окно",
+   "*плавало*"
+  ],
+  "sub": "по озеру из жидкого металла",
+  "fs": {
+   "world": "olovo",
+   "tod": "day",
+   "post": {
+    "bloom": 0.16
+   },
+   "cam": [
+    "h1",
+    "h1"
+   ],
+   "loc": 0,
+   "s": 25,
+   "hero": 1,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Твоё окно когда-то плавало!",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "s": [
+     23,
+     25
+    ],
+    "hero": 1,
+    "hook": {
+     "lines": [
+      "ТВОЁ ОКНО",
+      "*ПЛАВАЛО*"
+     ],
+     "y": 300
+    },
+    "orbit": "hook"
+   }
+  },
+  {
+   "type": "fs",
+   "say": "По озеру из жидкого олова.",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "s": [
+     25,
+     27
+    ],
+    "hero": 1,
+    "tags": [
+     {
+      "s": "жидкое олово",
+      "t": "tin2",
+      "dx": -60,
+      "dy": 300,
+      "at": 0.35,
+      "end": 1
+     }
+    ],
+    "cam": [
+     "h1",
+     "h2"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сначала это был песок.",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": "morning",
+    "cont": false,
+    "loc": 0,
+    "s": [
+     -39,
+     -36
+    ],
+    "tags": [
+     {
+      "s": "песок",
+      "t": "sand",
+      "dx": -120,
+      "dy": -330,
+      "at": 0.15,
+      "end": 1
+     }
+    ],
+    "cam": [
+     "s0",
+     "s1"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Печь на полторы тысячи градусов плавит его двое суток.",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": [
+     "morning",
+     "golden"
+    ],
+    "cont": true,
+    "loc": 0,
+    "s": [
+     -36,
+     -15
+    ],
+    "banner": "1500 °C",
+    "bannerAt": 0.45,
+    "bannerSize": 110,
+    "cam": [
+     "s1",
+     "f1"
+    ],
+    "sfx": [
+     {
+      "file": "kit/fire",
+      "at": 0.4,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Стекло течёт, как мёд. Но как сделать его ровным?",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": [
+     "golden",
+     "day"
+    ],
+    "cont": true,
+    "loc": 0,
+    "s": [
+     -15,
+     -0.5
+    ],
+    "ph": 1.2,
+    "camDur": 0.7,
+    "cam": [
+     "f1",
+     "p1"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Раньше катали валом и шлифовали с двух сторон.",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": "golden",
+    "cont": false,
+    "loc": 1,
+    "rl": [
+     0,
+     1,
+     0.02,
+     0.42
+    ],
+    "sh1": [
+     1,
+     0,
+     0.2,
+     0.5
+    ],
+    "gr": [
+     0,
+     1,
+     0.5,
+     1
+    ],
+    "tags": [
+     {
+      "s": "вал",
+      "t": "roll",
+      "dx": -60,
+      "dy": -330,
+      "at": 0.05,
+      "end": 0.4
+     }
+    ],
+    "cam": [
+     "t0",
+     "t1"
+    ],
+    "sfx": [
+     {
+      "file": "kit/motor",
+      "at": 0.55,
+      "volume": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А теперь стеклу дают не стол, а озеро!",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": [
+     "golden",
+     "day"
+    ],
+    "cont": true,
+    "loc": 1,
+    "rl": 1,
+    "sh1": 0,
+    "gr": 1,
+    "lake": [
+     0,
+     1,
+     0,
+     0.7
+    ],
+    "pr": [
+     0,
+     1,
+     0.55,
+     1
+    ],
+    "cam": [
+     "t1",
+     "t2"
+    ],
+    "sfx": [
+     {
+      "file": "kit/pour",
+      "at": 0.3,
+      "volume": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Олово тяжелее, и стекло не тонет.",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": "day",
+    "cont": false,
+    "loc": 2,
+    "drop": [
+     0,
+     1,
+     0,
+     0.7
+    ],
+    "spr": [
+     0,
+     0.2,
+     0.7,
+     1
+    ],
+    "tags": [
+     {
+      "s": "стекло",
+      "t": "cGl",
+      "dx": 150,
+      "dy": -330,
+      "at": 0.55,
+      "end": 1
+     },
+     {
+      "s": "олово",
+      "t": "cTin",
+      "dx": -10,
+      "dy": 240,
+      "at": 0.1,
+      "end": 1
+     }
+    ],
+    "cam": [
+     "c0",
+     "c1"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Лента сама растекается до семи миллиметров.",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": "day",
+    "cont": true,
+    "loc": 2,
+    "drop": 1,
+    "spr": [
+     0.2,
+     1,
+     0,
+     0.75
+    ],
+    "rm": [
+     0,
+     1,
+     0.35,
+     0.75
+    ],
+    "banner": "7 мм",
+    "bannerAt": 0.7,
+    "bannerSize": 120,
+    "cam": [
+     "c1",
+     "c1"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но окну хватит четырёх.",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": "day",
+    "cont": true,
+    "loc": 2,
+    "drop": 1,
+    "spr": 1,
+    "rm": 1,
+    "m4": 1,
+    "thin": 0,
+    "banner": "нужно 4 мм",
+    "bannerAt": 0.2,
+    "bannerSize": 100,
+    "cam": [
+     "c1",
+     "c2"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому её тянут за кромки, как тесто.",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "s": [
+     8.6,
+     12.2
+    ],
+    "hero": 1,
+    "tags": [
+     {
+      "s": "зубчатый ролик",
+      "t": "teeth",
+      "dx": -60,
+      "dy": 290,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "cam": [
+     "r0",
+     "r1"
+    ],
+    "sfx": [
+     {
+      "file": "kit/chain",
+      "at": 0.1,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но на воздухе олово покроется грязной коркой.",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": [
+     "day",
+     "dusk"
+    ],
+    "cont": true,
+    "loc": 0,
+    "s": [
+     12.2,
+     15
+    ],
+    "hero": 1,
+    "dirt": [
+     0,
+     1,
+     0.1,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "грязная корка",
+      "t": "crust",
+      "dx": -40,
+      "dy": 300,
+      "at": 0.5,
+      "end": 1
+     }
+    ],
+    "cam": [
+     "r1",
+     "r2"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому вместо воздуха тут азот.",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": [
+     "dusk",
+     "day"
+    ],
+    "cont": true,
+    "loc": 0,
+    "s": [
+     15,
+     18
+    ],
+    "hero": 1,
+    "dirt": [
+     1,
+     0,
+     0.2,
+     0.9
+    ],
+    "n2": [
+     0,
+     1,
+     0,
+     0.25
+    ],
+    "tags": [
+     {
+      "s": "азот",
+      "t": "n2",
+      "dx": -60,
+      "dy": -260,
+      "at": 0.2,
+      "end": 1
+     }
+    ],
+    "cam": [
+     "r2",
+     "r3"
+    ],
+    "sfx": [
+     {
+      "file": "kit/wind",
+      "at": 0.1,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Через пятьдесят метров стекло твердеет прямо на плаву.",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": "day",
+    "cont": true,
+    "loc": 0,
+    "s": [
+     18,
+     47
+    ],
+    "hero": 1,
+    "n2": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "banner": "50 метров",
+    "bannerAt": 0.5,
+    "bannerSize": 100,
+    "cam": [
+     "r3",
+     "l2"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но остынет быстро — и лопнет!",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": "dusk",
+    "cont": false,
+    "loc": 3,
+    "coo": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "cr": [
+     0,
+     1,
+     0.35,
+     0.68
+    ],
+    "sh": [
+     0,
+     1,
+     0.68,
+     1
+    ],
+    "cam": [
+     "k0",
+     "k1"
+    ],
+    "sfx": [
+     {
+      "file": "kit/crack",
+      "at": 0.4,
+      "volume": 0.6
+     },
+     {
+      "file": "kit/glass",
+      "at": 0.68,
+      "volume": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому дальше — сто метров печи.",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": "golden",
+    "cont": false,
+    "loc": 0,
+    "s": [
+     62,
+     150
+    ],
+    "hero": 1,
+    "banner": "100 метров",
+    "bannerAt": 0.35,
+    "bannerSize": 100,
+    "cam": [
+     "l0",
+     "l1"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Резак —",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": [
+     "golden",
+     "day"
+    ],
+    "cont": true,
+    "loc": 0,
+    "s": [
+     150,
+     157.6
+    ],
+    "hero": 1,
+    "cut": [
+     0,
+     1,
+     0.3,
+     1
+    ],
+    "tags": [],
+    "cam": [
+     "l1",
+     "l2"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и лист стоит в твоей комнате.",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": "day",
+    "cont": false,
+    "loc": 4,
+    "cam": [
+     "w0",
+     "w1"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А олово он помнит: под особой лампой одна сторона светится.",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": [
+     "day",
+     "dusk",
+     "night"
+    ],
+    "cont": true,
+    "loc": 4,
+    "li": [
+     0,
+     1,
+     0.1,
+     0.45
+    ],
+    "uv": [
+     0,
+     1,
+     0.5,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "сторона, что лежала на олове",
+      "t": "pane",
+      "dx": 60,
+      "dy": -420,
+      "at": 0.72,
+      "end": 1
+     }
+    ],
+    "cam": [
+     "w1",
+     "w3"
+    ],
+    "sfx": [
+     {
+      "file": "kit/click",
+      "at": 0.5,
+      "volume": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Какая у тебя: к улице или к комнате?",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": "night",
+    "cont": true,
+    "loc": 4,
+    "li": 1,
+    "uv": 1,
+    "sd": [
+     0,
+     1,
+     0.3,
+     0.5
+    ],
+    "sd2": [
+     0,
+     1,
+     0.6,
+     0.8
+    ],
+    "tags": [
+     {
+      "s": "к улице?",
+      "t": "out",
+      "dx": 100,
+      "dy": -330,
+      "at": 0.35,
+      "end": 1
+     },
+     {
+      "s": "к комнате?",
+      "t": "inn",
+      "dx": -60,
+      "dy": 330,
+      "at": 0.65,
+      "end": 1
+     }
+    ],
+    "cam": [
+     "w3",
+     "w2"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись. И знай:",
+   "props": {
+    "world": "olovo",
+    "post": {
+     "bloom": 0.16
+    },
+    "bannerY": 150,
+    "tod": "day",
+    "cont": false,
+    "loc": 0,
+    "s": [
+     21,
+     23
+    ],
+    "hero": 1,
+    "cam": [
+     "h0b",
+     "h0a"
+    ]
+   }
+  }
+ ]
+}
