@@ -14,7 +14,7 @@ export const T = {
   crater: [0.6, 3.4, 2.05], water: [8, 2.4, 2.1], dust: [8, 4.95, 2.1], fibre: [23.6, 4.1, 0.6], coat: [38.5, 3.4, 1.4], fridge: [47.6, 3.0, 1.2], ship: [56.4, 3.2, 1.2],
   wall: [40, 5.6, 5.0], pipe: [40, 5.4, 2.0], steelship: [6, 3.5, 34], motor: [2.6, 4.7, 1.0], ice: [-2, 1.8, 3.1], junk: [0.5, 2.6, 0.5],
 };
-export const ORBITS = {hook: {c: [0, 3.1, 0], r: [21, 18.5], h: [1.2, 2.8], a: [-34, 28], fov: 40}};
+export const ORBITS = {hook: {c: [0, 3.1, 0], r: [21, 18.5], h: [1.2, 2.8], a: [-12, 30], fov: 40}};
 export const CAMS = {
   a0: {pos: [8.2, 5.6, 14.5], look: [0.5, 2.9, 0.5], fov: 40}, a1: {pos: [5.6, 4.8, 13.4], look: [0.8, 2.7, 1.2], fov: 40},
   c0: {pos: [-3.0, 5.4, 17.5], look: [-7.4, 2.7, 0], fov: 40}, c1: {pos: [-3.6, 5.8, 18.5], look: [-7.2, 2.4, 0.6], fov: 40},
@@ -24,9 +24,9 @@ export const CAMS = {
   s0: {pos: [55.5, 8, 34], look: [52, 4.3, 0], fov: 40}, s1: {pos: [50, 6.4, 30.5], look: [52, 4.3, 0], fov: 40},
   o0: {pos: [98, 20, 38], look: [24, 0, 0], fov: 42}, o1: {pos: [126, 40, 74], look: [12, 0, 4], fov: 42},
   r0: {pos: [84, 10, 52], look: [46, 1, 26], fov: 40}, e2: {pos: [118, 28, 62], look: [14, -3, 0], fov: 42},
-  r1: {pos: [74, 8, 47], look: [45, 1, 24], fov: 40}, g2: {pos: [104, 17, 72], look: [6, 4, 0], fov: 42},
+  r1: {pos: [74, 8, 47], look: [45, 1, 24], fov: 40}, g2: {pos: [106, 17, 74], look: [12, 4, 0], fov: 42},
   t0: {pos: [19, 10, 36], look: [2, 2.5, 8], fov: 42}, w0: {pos: [72, 12.5, 23], look: [41, 2.2, 0], fov: 40}, w1: {pos: [63, 9.5, 15], look: [41, 2.2, 0], fov: 40},
-  g0: {pos: [122, 28, 66], look: [8, 3, 0], fov: 42}, g1: {pos: [112, 17, 78], look: [6, 4, 0], fov: 42},
+  g0: {pos: [122, 28, 66], look: [8, 3, 0], fov: 42}, g1: {pos: [112, 17, 78], look: [11, 4, 0], fov: 42},
   l0: {pos: [21, 8.6, 26], look: [0, 0.8, 0], fov: 40}, l1: {pos: [15, 7.6, 19], look: [0.8, 2.6, 0], fov: 40}, l2: {pos: [11.5, 7.2, 13], look: [2.0, 3.6, 0], fov: 40},
   n0: {pos: [17, 7, 22], look: [0, 0.6, 0], fov: 40}, n1: {pos: [20, 6, 24], look: [0, 0.6, 0], fov: 40},
   d0: {pos: [12, 4.6, 19.5], look: [0, 1.9, 0], fov: 42}, d1: {pos: [5, 3.4, 17], look: [0.3, 1.8, 0], fov: 42},
@@ -61,19 +61,20 @@ export function build(scene, sky) {
     [[-120, -330, 120, 150], [10, -380, 135, 190], [135, -320, 100, 140], [-250, -340, 110, 130], [260, -360, 125, 160], [70, -300, 66, 90], [-55, -290, 58, 90]].forEach(([x, z, h, r], k) => { const g = new THREE.ConeGeometry(r, h, 26, 12).toNonIndexed(), p = g.attributes.position, col = []; const f = (a, b, c) => vnoise(a * 0.035 + k * 9, b * 0.05, c * 0.035) - 0.5;
       for (let i = 0; i < p.count; i++) { const a = p.getX(i), b = p.getY(i), c = p.getZ(i), q = 1 + 0.75 * f(a, b, c); p.setXYZ(i, a * q, b + h * 0.16 * f(c, a, b), c * q); }
       for (let i = 0; i < p.count; i += 3) { const y = (p.getY(i) + p.getY(i + 1) + p.getY(i + 2)) / 3 / h + 0.5, w = y + 0.22 * f(p.getX(i) * 2, y * 60, p.getZ(i) * 2), cc = w > 0.45 ? c2 : w < 0.2 ? c3 : c1; for (let j = 0; j < 3; j++) col.push(cc.r, cc.g, cc.b); }
-      g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.computeVertexNormals(); const e = new THREE.Mesh(g, mt); e.position.set(x, h / 2 - 6, z); NAT.add(e); }); }
+      g.setAttribute('color', new THREE.Float32BufferAttribute(col, 3)); g.computeVertexNormals(); const e = new THREE.Mesh(g, mt); e.position.set(x, h / 2 - 6, z); e.rotation.y = 0.9 + k * 1.7; NAT.add(e); }); }
   { const n0 = scene.children.length, r = rnd(12); for (let i = 0; i < 95; i++) { const x = (r() - 0.5) * 300, z = -74 - r() * 60; if (land(x, z) > 1) K.fir(x, land(x, z) - 0.6, z, 2.4 + r() * 2); } scene.children.slice(n0).forEach((c) => NAT.add(c)); }
   const clouds = [cloud(sky, -260, 250, -900, 34, 51), cloud(sky, 220, 330, -950, 40, 52), cloud(sky, 460, 210, -860, 26, 53), cloud(sky, -520, 190, -820, 30, 54), cloud(sky, 20, 190, -1000, 24, 55)];
 
   // ════ ВЕРСТАК
-  for (let i = 0; i < 6; i++) H.bbox(104, 0.7, 2.95, 'wood', S0, 22, -0.36, -6.5 + i * 3.0, {b: 0.07}); H.bbox(104, 1.6, 0.6, 'woodDark', S0, 22, -1.5, 9.4); for (const x of [-26, 10, 45, 70]) H.bbox(1.6, 16, 1.6, 'woodDark', S0, x, -8.5, 8);
+  for (let i = 0; i < 9; i++) H.bbox(104, 0.7, 2.95, 'wood', S0, 22, -0.36, -6.5 + i * 3.0, {b: 0.07}); H.bbox(104, 1.6, 0.6, 'woodDark', S0, 22, -1.5, 18.4); for (const x of [-26, 10, 45, 70]) H.bbox(1.6, 16, 1.6, 'woodDark', S0, x, -8.5, 16.5);
   const block = (w, h, d, m, p, x, y, z) => H.bbox(w, h, d, m, p, x, y + h / 2, z, {b: 0.16});
   block(5, 6, 4, pyk, S0, 0, 0, 0);
   const frost = (x, z, n, seed, R) => { const r = rnd(seed), L = []; for (let i = 0; i < n; i++) { const g = blob(0.14 + r() * 0.26, seed + i, 0.4, 1.5, 1, 0.7, 1, 0); const a = r() * 6.28, q = R * (0.75 + 0.5 * r()); g.translate(x + Math.cos(a) * q, 0.12, z + Math.sin(a) * q * 0.8); L.push(g); } H.add(mergeGeometries(L), pbr('#e8f5fb', 0, 0.25, {flatShading: true}), S0); };
-  frost(0, 0, 26, 31, 4.1); frost(-7.4, 0, 12, 32, 4.4);
+  frost(0, 0, 26, 31, 4.1); frost(-7.4, 0, 12, 32, 4.4); frost(35.4, 9.6, 14, 33, 2.6);
   { const p = [[3.4, 7.2], [-2.6, 7.6], [-10.5, 6.6], [13.2, 6.4], [20.6, 6.2], [35.9, 4.9], [41.5, 6.2], [47, 7.4]]; p.forEach(([x, z], i) => { const g = H.grp(S0, x, 0, z); g.rotation.y = i * 1.3; if (i % 3 === 0) { H.bbox(3.2, 0.5, 0.75, 'woodDark', g, 0, 0.27, 0); H.bbox(1.1, 0.9, 1.1, 'steel', g, 1.6, 0.47, 0, {b: 0.08}); } // молоток
       else if (i % 3 === 1) { H.turned([[0, 0.02], [0.85, 0.02], [0.95, 0.1], [0.95, 1.1], [0.88, 1.1], [0.86, 0.14], [0, 0.12]], 'copper', g); H.rod(0.84, 0.7, new THREE.MeshStandardMaterial({color: '#c99a5e', roughness: 1}), g, 0, 0.62, 0); } // миска опилок
       else { H.rod(0.09, 3.6, 'glass', g, 0, 0.16, 0, 'x'); H.rod(0.05, 1.7, 'red', g, -0.8, 0.16, 0, 'x'); H.add(new THREE.SphereGeometry(0.16, 16, 12), 'red', g, -1.8, 0.18, 0); H.bbox(4.2, 0.1, 0.6, 'white', g, 0, 0.05, 0); } }); } // термометр
+  [[50.2, 8.2, 0.3, 0], [53.0, 8.0, -0.2, 0], [51.7, 8.1, 0.05, 0.66], [54.6, 10.2, 0.9, 0], [49.4, 11.4, -0.5, 0]].forEach(([x, z, r, y]) => { H.bbox(2.6, 0.62, 1.0, 'steel', S0, x, 0.32 + y, z, {b: 0.1}).rotation.y = r; }); // стальные слитки перед весами
   // пуля: гильзы нет, только латунная пуля
   const mkBullet = () => { const g = H.grp(S0), e = H.grp(g); H.turned([[0, 0], [0.3, 0], [0.33, 0.06], [0.33, 0.75], [0.3, 1.0], [0.2, 1.25], [0.08, 1.38], [0, 1.4]], 'copper', e, 0, -0.7, 0); return g; };
   const B1 = mkBullet(), B2 = mkBullet(), HIT1 = V([0.6, 3.4, 2.1]), HIT2 = V([-7.2, 3.5, 2.1]), UP = V([0, 1, 0]);
@@ -117,7 +118,7 @@ export function build(scene, sky) {
 
   // ════ ОКЕАН. Авианосец: 1 ед. = 6 м, длина 100, стены 2 ед. (12 м)
   const sea = H.water(2600, 2000, S1, 0, 0, -500, {color: '#1f6f93', f: 0.42, a: 0.05});
-  const SHIP = H.grp(S1), sagL = [], sagY = (x, s) => s * (1.6 - 7.5 * (x / 50) ** 2);
+  const SHIP = H.grp(S1), sagL = [], sagY = (x, s) => s * (2.4 - 11 * (x / 50) ** 2);
   const tube = (x0, x1, seg, p, solid) => { const s = new THREE.Shape([[-7.5, -4], [7.5, -4], [7.5, 6.6], [-7.5, 6.6]].map((a) => new THREE.Vector2(...a))); if (!solid) s.holes.push(new THREE.Path([[-5.5, 0.7], [-5.5, 4.6], [5.5, 4.6], [5.5, 0.7]].map((a) => new THREE.Vector2(...a)))); const g = new THREE.ExtrudeGeometry(s, {depth: x1 - x0, steps: seg, bevelEnabled: false}); g.rotateY(Math.PI / 2); g.translate(x0, 0, 0); const e = new THREE.Mesh(g, [solid ? hullM : M.cut, hullM]); e.castShadow = e.receiveShadow = true; p.add(e); return e; };
   const main = tube(-50, 40, 60, SHIP), bow = H.grp(SHIP), bowT = tube(40.03, 44, 3, bow), prow = tube(44.02, 52, 8, bow, true); { const p = prow.geometry.attributes.position; for (let i = 0; i < p.count; i++) { const u = (p.getX(i) - 44) / 8; p.setZ(i, p.getZ(i) * (1 - 0.72 * u ** 2.2)); if (p.getY(i) < 0) p.setX(i, p.getX(i) - 2.5 * u); } prow.geometry.computeVertexNormals(); }
   const defo = (m) => sagL.push({m, b: m.geometry.attributes.position.array.slice()}); defo(main);
@@ -134,7 +135,7 @@ export function build(scene, sky) {
   const slotRing = [-5, -2.5, 0, 2.5, 5].map((z) => H.rod(0.3, 0.16, 'steel', hold, 40.1, 5.6, z, 'x'));
   // торпеда: пенный след, столб воды, вмятина
   const TX = 4, wake = H.add(new THREE.PlaneGeometry(1, 1).rotateX(-Math.PI / 2).translate(0, 0, 0.5), new THREE.MeshBasicMaterial({color: '#e9f7fb', transparent: true, opacity: 0.75, depthWrite: false}), S1, TX, 0.25, 0, {cast: false}); wake.userData.noLine = true; const torpedo = H.grp(S1, TX, 0.15, 0); H.turned([[0, -1.6], [0.18, -1.5], [0.4, -0.9], [0.42, 1.0], [0.3, 1.45], [0, 1.6]], greyD, torpedo, 0, 0, 0, {rot: [-Math.PI / 2, 0, 0]});
-  const spr = Array.from({length: 150}, (_, i) => ({vx: (hs(i, 5) - 0.5) * 13, vy: 6 + 19 * hs(i, 6) ** 1.4, vz: 0.5 + hs(i, 7) * 8, s: 0.09 + hs(i, 8) * 0.2})), sprI = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 1), pbr('#eef9fd', 0, 0.3), 150); sprI.frustumCulled = false; sprI.castShadow = true; S1.add(sprI); const mist = H.vapor(S1, TX, 0.5, 9, {s: 5, n: 12, op: 0.7, v: 0.3});
+  const spr = Array.from({length: 150}, (_, i) => ({vx: (hs(i, 5) - 0.5) * 13, vy: 6 + 19 * hs(i, 6) ** 1.4, vz: 0.3 + hs(i, 7) * 4.5, s: 0.09 + hs(i, 8) * 0.2})), sprI = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 1), pbr('#eef9fd', 0, 0.3), 150); sprI.frustumCulled = false; sprI.castShadow = true; S1.add(sprI); const mist = H.vapor(S1, TX, 0.5, 9, {s: 5, n: 12, op: 0.7, v: 0.3});
   const dent = H.add(blob(1.5, 9, 0.3, 1.6, 1.25, 0.95, 0.12, 2), pbr('#8fa9b2', 0, 0.8, {flatShading: true}), SHIP, TX, 1.6, 7.45);
   const refS = carrier(S1, 38); refS.position.set(0, -0.9, 27); refS.traverse((e) => { e.userData.noLine = false; });
   [[-150, -240, 26], [120, -330, 34], [-20, -420, 30], [-260, -160, 20]].forEach(([x, z, s], i) => H.add(blob(s, 21 + i, 0.3, 1.5, 1.3, 0.75, 1, 2), pbr('#dcecf4', 0, 0.55, {flatShading: true}), S1, x, 1, z));
@@ -163,7 +164,7 @@ export function build(scene, sky) {
   // полёт пули: k<hit — летит, потом отскок и лежит на столе
   const bullet = (g, tr, k, hit, from, H0, to, up, tumble) => { const d = v1.copy(H0).sub(from).normalize(); tr.visible = k > 0.001 && k < hit; if (k < hit) { const u = k / hit; g.position.lerpVectors(from, H0, u); g.position.addScaledVector(d, -0.75); g.quaternion.setFromUnitVectors(UP, d); tr.position.copy(g.position).addScaledVector(d, -3.1); tr.quaternion.setFromUnitVectors(UP, d); }
     else { const u = Math.min(1, (k - hit) / (1 - hit)), e = 1 - (1 - u) ** 1.6; g.position.lerpVectors(H0, to, e); g.position.y = lerp(H0.y, to.y, u * u) + up * 4 * u * (1 - u); g.quaternion.setFromUnitVectors(UP, d); D.rotation.set((1 - u) * tumble + Math.PI / 2, 0.8 * u, (1 - u) * 2); g.quaternion.slerp(D.quaternion, sm(u * 3)); } g.visible = k > 0.001; };
-  const FR1 = V([3.4, 4.0, 9.6]), TO1 = V([2.6, 0.34, 6.0]), FR2 = V([-3.5, 4.4, 19]), TO2 = V([-5.4, 0.34, -5.5]);
+  const FR1 = V([0.5, 3.6, 6.2]), TO1 = V([2.6, 0.34, 6.0]), FR2 = V([-3.5, 4.4, 19]), TO2 = V([-5.4, 0.34, -5.5]);
 
   const animate = (q) => {
     const t = q.t ?? 0, set = Math.round(q.set ?? 0), dt = Math.max(0, 1); [S0, S1, S2, S3].forEach((g, i) => (g.visible = i === set)); NAT.visible = set === 0 || set === 2; if (set === 0) { NAT.position.set(20, -20, -30); NAT.scale.setScalar(1.6); } else { NAT.position.set(0, 0, 0); NAT.scale.setScalar(1); }
@@ -184,7 +185,7 @@ export function build(scene, sky) {
     }
     if (set === 1) {
       const s = sm(q.sag ?? 0); sagL.forEach(({m, b}) => { if (m.userData.s === s) return; m.userData.s = s; const p = m.geometry.attributes.position; for (let i = 0; i < p.count; i++) p.array[i * 3 + 1] = b[i * 3 + 1] + sagY(b[i * 3], s); p.needsUpdate = true; m.geometry.computeVertexNormals(); });
-      riders.forEach((g) => { g.position.y = g.userData.by + sagY(g.userData.bx, s); g.rotation.z = Math.atan(-s * 15 * g.userData.bx / 2500); });
+      riders.forEach((g) => { g.position.y = g.userData.by + sagY(g.userData.bx, s); g.rotation.z = Math.atan(-s * 22 * g.userData.bx / 2500); });
       const o = sm(q.open ?? 0); bow.position.set(6 * o + 40 * o * o, 0, -70 * o * o); bow.visible = o < 0.999; hold.visible = o > 0.001; hold.position.y = 0;
       SHIP.position.y = 0.12 * Math.sin(t * 0.7); const cd = q.cold ?? 0; coldF(t * 0.12, cd); slotRing.forEach((e) => (e.visible = true));
       const g = q.go ?? 0; { const u = g, x = -20 + 46 * u + 110 * u * u, y = 6.82 + 30 * Math.max(0, u - 0.42) ** 1.5; fly.g.visible = u < 0.995; fly.g.position.set(x, y, 2.4); fly.g.rotation.z = 0.22 * sm((u - 0.4) / 0.2); fly.pr.rotation.x = t * 23; }
