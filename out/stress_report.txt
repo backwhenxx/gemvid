@@ -1,6 +1,5 @@
-[0;93m2026-12-28 09:50:58.984488414 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 4476.95it/s]
-=== motor
-  · словари расходятся: метка трёхсо́т, есть и трё́хсот
-  решить вручную (словарь, правило): нет спорных слов
-  🔊 48.0 с: слышно «трё́хсот», нужно «трёхсо́т» (уверенность 1.00)
+[0;93m2026-12-28 21:16:59.330779497 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 4420.02it/s]
+=== ledkor
+  ⚠ без метки, словари спорят: дерева → дерева́ / де́рева
+  решить вручную (словарь, правило): дерева
