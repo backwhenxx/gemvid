@@ -1,7 +1,5 @@
-[0;93m2026-12-28 02:08:29.969235736 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 9577.49it/s]
-=== zapah
-  ⚠ без метки, словари спорят: стены → сте́ны / стены́
-  · словари расходятся: метка трё́хэтажный, есть и трёхэта́жный
-  ⚠ без метки, словари спорят: далеко → далеко́ / дале́ко
-  решить вручную (словарь, правило): стены, далеко
+[0;93m2026-12-28 03:16:24.305584211 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 6344.75it/s]
+=== olovo
+  ⚠ без метки, словари спорят: печи → пе́чи / печи́
+  решить вручную (словарь, правило): печи
