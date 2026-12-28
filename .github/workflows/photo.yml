@@ -1,0 +1,38 @@
+name: Свободные фото
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "search (лист вариантов) или get (скачать выбранные)"
+        required: true
+        default: "search"
+      tag:
+        description: "search: имя листа, get: папка эпизода"
+        required: true
+      arg:
+        description: "search: запросы через |, get: имя=File:Название.jpg через |"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  photo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - env:
+          MODE: ${{ inputs.mode }}
+          TAG: ${{ inputs.tag }}
+          ARG: ${{ inputs.arg }}
+        run: |
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+          node scripts/photo.mjs "$MODE" "$TAG" "$ARG"
+          git config user.name "gemvid-bot"; git config user.email "actions@github.com"
+          mkdir -p research/photo public/photo; git add research/photo public/photo; git commit -m "Фото: $TAG [skip ci]" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 3; done
