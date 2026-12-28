@@ -14,6 +14,7 @@ import {camBetween, Pose} from '../../lib/camPath';
 import {Pipeline, P as POST} from './post';
 const MBLUR = () => POST.mblur();
 import {makeRig, passes as makePasses} from './look';
+import {makeRig2, passes2} from './look2';
 import * as teplo from './worlds/teplo';
 import * as yama from './worlds/yama';
 import * as kolodec from './worlds/kolodec';
@@ -199,11 +200,12 @@ import * as zershar from './worlds/zershar';
 import * as sekvoya from './worlds/sekvoya';
 import * as zapah from './worlds/zapah';
 import * as olovo from './worlds/olovo';
+import * as motor from './worlds/motor';
 
 const {fontFamily: ROUND} = loadFont('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: SERIF} = loadSerif('italic', {weights: ['400'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: HOOK} = loadHook('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
-const WORLDS: Record<string, any> = {olovo, zapah, sekvoya, zershar, nalevo, shiphol, cerknica, ichu, shary, eddiston, kaktus, kamvata, lopast, halley, yolka, kauchuk, telezoloto, shlyupka, shield, banan, zagib, seif, solpesh, chemodan, nasos, flip, plavmost, snegboln, mose, pesok, soloma, lopnula, semena, burzhuyka, snegshuba, prosadka, vspyat, ostrova, stuk, parabola, shirdi, ondol, gazgolder, lednik, vodovorot, volny, prilivy, livni, teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, fontany, funikuler, polder, dok, razvod, akveduk, kolokola, kolesa, peshchery, meteority, kesson, snegpushka, gaes, paternoster, avsezd, seysmo, taran, kran, gorki, kanatka, nizina, kruche, skaly, holod, dyry, kyariz, neftbak, solbash, zimnik, kopenhill, gigant, podlodki, dyuny, izverzh, gory, vodmost, avtobashnya, batiskaf, kering, pilatus, vint, angary, geyzery, flagi, sneg, drevnie, patoka, centralia, zanzibar, tulpan, svinvoyna, lestnicy, pereezd, poezda, zhara, shiplift, zir, fan, kompost, solnduh, banya, peigneur, pivo, takoma, muka, vajont, grad, smerchi, holodilnik, tuman, badgir, samovar, teplica, sietl, smrad, citicorp, salton, kuron, molnii, veter, pustyni, skachki, piza, nyos, choluteca, rayon, pnevmo, silachi, kamni};
+const WORLDS: Record<string, any> = {motor, olovo, zapah, sekvoya, zershar, nalevo, shiphol, cerknica, ichu, shary, eddiston, kaktus, kamvata, lopast, halley, yolka, kauchuk, telezoloto, shlyupka, shield, banan, zagib, seif, solpesh, chemodan, nasos, flip, plavmost, snegboln, mose, pesok, soloma, lopnula, semena, burzhuyka, snegshuba, prosadka, vspyat, ostrova, stuk, parabola, shirdi, ondol, gazgolder, lednik, vodovorot, volny, prilivy, livni, teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, fontany, funikuler, polder, dok, razvod, akveduk, kolokola, kolesa, peshchery, meteority, kesson, snegpushka, gaes, paternoster, avsezd, seysmo, taran, kran, gorki, kanatka, nizina, kruche, skaly, holod, dyry, kyariz, neftbak, solbash, zimnik, kopenhill, gigant, podlodki, dyuny, izverzh, gory, vodmost, avtobashnya, batiskaf, kering, pilatus, vint, angary, geyzery, flagi, sneg, drevnie, patoka, centralia, zanzibar, tulpan, svinvoyna, lestnicy, pereezd, poezda, zhara, shiplift, zir, fan, kompost, solnduh, banya, peigneur, pivo, takoma, muka, vajont, grad, smerchi, holodilnik, tuman, badgir, samovar, teplica, sietl, smrad, citicorp, salton, kuron, molnii, veter, pustyni, skachki, piza, nyos, choluteca, rayon, pnevmo, silachi, kamni};
 // размер кадра берётся из композиции: Short 1080×1920, Long 1920×1080
 const SS = 2;
 const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
@@ -211,7 +213,7 @@ const ease = (x: number) => x * x * (3 - 2 * x);
 // число или [от, до] или [от, до, p0, p1] — меняется на участке сцены p0..p1
 const range = (v: any, p: number, d = 0) => (Array.isArray(v) ? v[0] + (v[1] - v[0]) * ease(clamp01(v.length > 2 ? (p - v[2]) / Math.max(1e-6, v[3] - v[2]) : p)) : v ?? d);
 // всё числовое в props (кроме служебного) уходит в мир как параметр кадра
-const RESERVED = new Set(['orbit', 'hook', 'fovK', 'camDur', 'bannerAt', 'bannerEnd', 'bannerY', 'bannerSize', 'rank', 'rankAt', 'rankKeep', 'rankOut', 'rankY', 'rankSize', 'meterIn', 'meterOut', 'meterY', 'clock', 'days', 'daysEnd']);
+const RESERVED = new Set(['orbit', 'hook', 'dof', 'focus', 'fovK', 'camDur', 'bannerAt', 'bannerEnd', 'bannerY', 'bannerSize', 'rank', 'rankAt', 'rankKeep', 'rankOut', 'rankY', 'rankSize', 'meterIn', 'meterOut', 'meterY', 'clock', 'days', 'daysEnd']);
 const isNum = (v: any) => typeof v === 'number' || (Array.isArray(v) && v.length > 0 && v.every((x) => typeof x === 'number'));
 
 // камера мира может быть функцией глобального времени t (едет вместе с движущимся предметом)
@@ -266,14 +268,17 @@ const World: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
     const scene = new THREE.Scene();
     const sky = new THREE.Group();
     scene.add(sky);
-    const setTod = makeRig(scene, sky);
+    const v2 = Wm.LOOK === 2; // «Сплав 2» (28.12): включает сам мир — export const LOOK = 2
+    const setTod = v2 ? makeRig2(scene, sky, gl, Wm) : makeRig(scene, sky);
     const w = Wm.build(scene, sky);
     const near = Wm.NEAR ?? 3;
     const camera = new THREE.PerspectiveCamera(40, SW / SH, near, 600);
-    const pipe = new Pipeline(gl, SW, SH, near, 600, SS);
-    const passes = makePasses();
+    const far = Wm.FAR ?? 600;
+    camera.far = far;
+    const pipe = new Pipeline(gl, SW, SH, near, far, SS, v2);
+    const passes = v2 ? passes2({fog: Wm.FOG, ...(Wm.GRADE ?? {}), ...(P.post ?? {}), dof: P.dof}) : makePasses();
     const mb = P.orbit ? MBLUR() : null;
-    if (mb) (passes as any[]).splice(1, 0, mb); // смаз движения только в сценах с облётом
+    if (mb) (passes as any[]).splice(v2 ? 2 : 1, 0, mb); // смаз движения только в сценах с облётом
     return {scene, sky, setTod, w, camera, pipe, passes, mb, prevYaw: null as null | number};
   }, []);
   useFrame(() => {
@@ -310,6 +315,7 @@ const World: React.FC<{P: any; life: number; t0: number}> = ({P, life, t0}) => {
       }
     }
     S.w.animate(q);
+    if (P.dof) for (const ps of S.passes as any[]) if (ps.u.uFocus !== undefined) S.pipe.mat(ps).uniforms.uFocus.value = (P.focus ? range(P.focus, p) : c.dist); // резкость — на главном предмете
     if (S.mb) {
       // смаз по горизонтали ∝ скорости поворота камеры (выдержка 180°), не больше 70 px
       const o = typeof P.orbit === 'string' ? Wm.ORBITS[P.orbit] : P.orbit;

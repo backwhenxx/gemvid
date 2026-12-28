@@ -198,12 +198,13 @@ export const P = {
 
 export class Pipeline {
   // ss — сверхвыборка: сцена рисуется в ss× (сглаживание граней), а постобработка идёт в 1× (дёшево)
-  constructor(renderer, w, h, near, far, ss = 1) {
+  constructor(renderer, w, h, near, far, ss = 1, mip = false) {
     this.r = renderer; this.w = w; this.h = h; this.near = near; this.far = far;
     const W2 = Math.round(w * ss), H2 = Math.round(h * ss);
     const dt = new THREE.DepthTexture(W2, H2); dt.type = THREE.UnsignedIntType;
     this.rtScene = new THREE.WebGLRenderTarget(W2, H2, { type: THREE.HalfFloatType, depthTexture: dt });
     this.rtScene.texture.minFilter = this.rtScene.texture.magFilter = THREE.LinearFilter;
+    if (mip) { this.rtScene.texture.generateMipmaps = true; this.rtScene.texture.minFilter = THREE.LinearMipmapLinearFilter; } // для свечения в «Сплаве 2»
     this.rtNormal = new THREE.WebGLRenderTarget(w, h);
     const mk = (k) => { const t = new THREE.WebGLRenderTarget(Math.round(w * k), Math.round(h * k)); t.texture.minFilter = t.texture.magFilter = THREE.LinearFilter; return t; };
     this.full = [mk(1), mk(1)]; this.half = [mk(0.5), mk(0.5)];
@@ -235,7 +236,7 @@ export class Pipeline {
     passes.forEach((p, i) => {
       const m = this.mat(p), last = i === passes.length - 1;
       const dst = last ? null : (p.half ? this.half[hi++ % 2] : this.full[fi++ % 2]);
-      m.uniforms.tDiffuse.value = src; m.uniforms.tScene.value = this.rtScene.texture; m.uniforms.tDepth.value = this.rtScene.depthTexture; m.uniforms.tNormal.value = this.rtNormal.texture; m.uniforms.uTime.value = time;
+      m.uniforms.tDiffuse.value = src; m.uniforms.tScene.value = this.rtScene.texture; m.uniforms.tDepth.value = this.rtScene.depthTexture; m.uniforms.tNormal.value = this.rtNormal.texture; m.uniforms.uTime.value = time; if (m.uniforms.uTan) m.uniforms.uTan.value = Math.tan(camera.fov * Math.PI / 360);
       this.q.material = m; r.setRenderTarget(dst); r.render(this.qs, this.qc);
       if (dst) src = dst.texture;
     });
