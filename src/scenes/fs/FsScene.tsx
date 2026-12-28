@@ -1,9 +1,10 @@
 // Фирменный стиль «Сплав» (17.11): один компонент для всех новых миров.
 // В episode.json: "type": "fs", props: {world, cam: [a, b], tod: [a, b] | "golden", <параметры мира числами или [от, до]>, tags, banner…}
 // Рендер внутри идёт в 2× (сверхвыборка) — убирает рябь тонких граней и карандашных линий.
-import React, {useMemo} from 'react';
+import React, {useEffect, useMemo, useState} from 'react';
 import * as THREE from 'three';
-import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, cancelRender, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {hasPhotos, loadPhotos} from './photo';
 import {ThreeCanvas} from '@remotion/three';
 import {useFrame, useThree} from '@react-three/fiber';
 import {loadFont} from '@remotion/google-fonts/Comfortaa';
@@ -201,11 +202,12 @@ import * as sekvoya from './worlds/sekvoya';
 import * as zapah from './worlds/zapah';
 import * as olovo from './worlds/olovo';
 import * as motor from './worlds/motor';
+import * as garage from './worlds/garage';
 
 const {fontFamily: ROUND} = loadFont('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: SERIF} = loadSerif('italic', {weights: ['400'], subsets: ['cyrillic', 'latin']});
 const {fontFamily: HOOK} = loadHook('normal', {weights: ['700'], subsets: ['cyrillic', 'latin']});
-const WORLDS: Record<string, any> = {motor, olovo, zapah, sekvoya, zershar, nalevo, shiphol, cerknica, ichu, shary, eddiston, kaktus, kamvata, lopast, halley, yolka, kauchuk, telezoloto, shlyupka, shield, banan, zagib, seif, solpesh, chemodan, nasos, flip, plavmost, snegboln, mose, pesok, soloma, lopnula, semena, burzhuyka, snegshuba, prosadka, vspyat, ostrova, stuk, parabola, shirdi, ondol, gazgolder, lednik, vodovorot, volny, prilivy, livni, teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, fontany, funikuler, polder, dok, razvod, akveduk, kolokola, kolesa, peshchery, meteority, kesson, snegpushka, gaes, paternoster, avsezd, seysmo, taran, kran, gorki, kanatka, nizina, kruche, skaly, holod, dyry, kyariz, neftbak, solbash, zimnik, kopenhill, gigant, podlodki, dyuny, izverzh, gory, vodmost, avtobashnya, batiskaf, kering, pilatus, vint, angary, geyzery, flagi, sneg, drevnie, patoka, centralia, zanzibar, tulpan, svinvoyna, lestnicy, pereezd, poezda, zhara, shiplift, zir, fan, kompost, solnduh, banya, peigneur, pivo, takoma, muka, vajont, grad, smerchi, holodilnik, tuman, badgir, samovar, teplica, sietl, smrad, citicorp, salton, kuron, molnii, veter, pustyni, skachki, piza, nyos, choluteca, rayon, pnevmo, silachi, kamni};
+const WORLDS: Record<string, any> = {garage, motor, olovo, zapah, sekvoya, zershar, nalevo, shiphol, cerknica, ichu, shary, eddiston, kaktus, kamvata, lopast, halley, yolka, kauchuk, telezoloto, shlyupka, shield, banan, zagib, seif, solpesh, chemodan, nasos, flip, plavmost, snegboln, mose, pesok, soloma, lopnula, semena, burzhuyka, snegshuba, prosadka, vspyat, ostrova, stuk, parabola, shirdi, ondol, gazgolder, lednik, vodovorot, volny, prilivy, livni, teplo, yama, kolodec, prud, glub, derev, vodopad, mosty, sosul, ozera, iglu, nebo, pech, bashni, pogreb, zheloba, shov, krylo, merzlota, vodbash, katok, karst, lift, karery, aisberg, volna, kratery, plotiny, geyser, shar, ledokol, gradirnya, vetryak, truby, teleskop, korabli, piramidy, metroglub, gcans, gidrant, koshglaz, eskalator, kachalka, basseyny, stadiony, tonneli, rakety, mayaki, fontany, funikuler, polder, dok, razvod, akveduk, kolokola, kolesa, peshchery, meteority, kesson, snegpushka, gaes, paternoster, avsezd, seysmo, taran, kran, gorki, kanatka, nizina, kruche, skaly, holod, dyry, kyariz, neftbak, solbash, zimnik, kopenhill, gigant, podlodki, dyuny, izverzh, gory, vodmost, avtobashnya, batiskaf, kering, pilatus, vint, angary, geyzery, flagi, sneg, drevnie, patoka, centralia, zanzibar, tulpan, svinvoyna, lestnicy, pereezd, poezda, zhara, shiplift, zir, fan, kompost, solnduh, banya, peigneur, pivo, takoma, muka, vajont, grad, smerchi, holodilnik, tuman, badgir, samovar, teplica, sietl, smrad, citicorp, salton, kuron, molnii, veter, pustyni, skachki, piza, nyos, choluteca, rayon, pnevmo, silachi, kamni};
 // размер кадра берётся из композиции: Short 1080×1920, Long 1920×1080
 const SS = 2;
 const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
@@ -432,12 +434,23 @@ export const FsScene: React.FC<SceneProps> = ({scene, durationInFrames, life: li
   const frame = useCurrentFrame();
   const {width: SW, height: SH} = useVideoConfig();
   const life = lifeIn ?? Math.max(1, durationInFrames - 10);
+  // настоящие фото мира (export const PHOTOS) должны загрузиться до первого кадра
+  const photos: string[] = WORLDS[P.world ?? 'teplo'].PHOTOS ?? [];
+  const [ready, setReady] = useState(() => hasPhotos(photos));
+  const [hold] = useState(() => (ready ? null : delayRender('фото ' + photos.join(' '))));
+  useEffect(() => {
+    if (hold === null) return;
+    loadPhotos(photos, staticFile).then(() => setReady(true)).catch((e) => cancelRender(e));
+  }, []);
+  useEffect(() => {
+    if (ready && hold !== null) continueRender(hold);
+  }, [ready]);
   const bIn = clamp01((frame - (P.bannerAt ?? 0) * life) / 8);
   const bOut = 1 - clamp01((frame - (P.bannerEnd ?? 1) * life + 8) / 8);
   return (
     <AbsoluteFill>
       <ThreeCanvas width={SW} height={SH} camera={{fov: 40, position: [0, 3, 30], near: 3, far: 600}} gl={{preserveDrawingBuffer: true, antialias: false}}>
-        <World P={P} life={life} t0={scene.start ?? 0} />
+        {ready ? <World P={P} life={life} t0={scene.start ?? 0} /> : null}
       </ThreeCanvas>
       <Tags P={P} life={life} t0={scene.start ?? 0} />
       {P.rank !== undefined ? (

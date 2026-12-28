@@ -1,6 +1,7 @@
 // @ts-nocheck
 // Детали главного предмета для «Сплава 2»: металл, стекло, срез, болты, пружины, потоки. Природа вокруг — по-прежнему из kit.ts.
 import * as THREE from 'three';
+import {photoTexture} from './photo';
 
 export const CUT = '#c8372b', CUT2 = '#e0962a', CUT3 = '#3f7fa6'; // фирменные цвета среза: главный, второй, третий — одинаковы во всех роликах
 const V2 = (p) => p.map((a) => new THREE.Vector2(...a));
@@ -86,5 +87,13 @@ export function makeHero(scene) {
   // k 0..1 — ход; side: 1 вправо, -1 влево; far — насколько далеко увезти (подбирать, чтобы в конце хода была за краем)
   const slide = (plugs, k, o = {}) => { const a = Math.min(1, k / 0.35), b = Math.max(0, (k - 0.2) / 0.8), e = (x) => x * x * (3 - 2 * x), s = o.side ?? 1, g0 = o.gap ?? 1.6;
     plugs.forEach((g) => { g.visible = k < 0.999; g.position.set(s * (g0 * e(a) + (o.far ?? 10) * e(b)), (o.lift ?? 0.5) * e(a), g0 * e(a) * 0.9 - (o.back ?? 3) * e(b)); }); };
-  return {M, slide, add, grp, turned, qcut, plate, bbox, rod, ring, hose, spring, bolts, flow, water, fire, vapor};
+  // настоящее фото: frame 'wood' (рамка с паспарту на стену) | 'card' (карточка с белым полем) | 'none'. w — ширина снимка, центр группы = центр снимка, смотрит на +z
+  const photo = (name, p, x, y, z, o = {}) => { const g = grp(p, x, y, z), t = photoTexture(name, o), w = o.w ?? 4, h = w / t.userData.ar, k = w / 4;
+    const pm = new THREE.MeshStandardMaterial({map: t, color: '#8f8f8f', roughness: 0.85, metalness: 0, envMapIntensity: 0.4, emissive: '#ffffff', emissiveMap: t, emissiveIntensity: o.glow ?? 0.34}); const f = o.frame ?? 'wood';
+    const im = add(new THREE.PlaneGeometry(w, h), pm, g, 0, 0, 0.09 * k, {cast: false}); im.userData.photo = true;
+    if (f === 'card') bbox(w + 0.34 * k, h + 0.34 * k, 0.05 * k, new THREE.MeshStandardMaterial({color: '#f3ecdc', roughness: 0.9}), g, 0, 0, 0.03 * k);
+    if (f === 'wood') { bbox(w + 0.7 * k, h + 0.7 * k, 0.06 * k, new THREE.MeshStandardMaterial({color: '#efe6d2', roughness: 0.95}), g, 0, 0, 0.02 * k); const b = 0.24 * k, W = w + 0.7 * k, H2 = h + 0.7 * k, d = 0.26 * k;
+      bbox(W + b * 2, b, d, 'woodDark', g, 0, H2 / 2 + b / 2, d / 2 - 0.02); bbox(W + b * 2, b, d, 'woodDark', g, 0, -H2 / 2 - b / 2, d / 2 - 0.02); bbox(b, H2, d, 'woodDark', g, -W / 2 - b / 2, 0, d / 2 - 0.02); bbox(b, H2, d, 'woodDark', g, W / 2 + b / 2, 0, d / 2 - 0.02); }
+    g.userData = {w, h}; if (o.rot) g.rotation.set(...o.rot); return g; };
+  return {M, photo, slide, add, grp, turned, qcut, plate, bbox, rod, ring, hose, spring, bolts, flow, water, fire, vapor};
 }

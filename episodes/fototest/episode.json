@@ -1,0 +1,34 @@
+{
+ "title": "Проверка фото",
+ "music": false,
+ "captionStyle": "word",
+ "autoOutro": false,
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Камера заезжает в старый гараж.",
+   "props": {
+    "world": "garage",
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "in0",
+     "in1"
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И подъезжает к настоящей фотографии.",
+   "props": {
+    "world": "garage",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "in1",
+     "car1"
+    ]
+   }
+  }
+ ]
+}

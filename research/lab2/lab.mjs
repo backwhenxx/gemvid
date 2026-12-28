@@ -17,7 +17,7 @@ const w = +(C ?? 540), h = Math.round(w * 16 / 9), worlds = [...new Set(list.map
 // из FsScene берём те же функции движения, чтобы не расходилось с рендером
 const src = fs.readFileSync(`${ROOT}/src/scenes/fs/FsScene.tsx`, 'utf8'), cut = (a, b) => src.slice(src.indexOf(a), src.indexOf(b));
 fs.writeFileSync(`${out}/m.ts`, `// @ts-nocheck
-import * as THREE from 'three'; import {camBetween} from '${ROOT}/src/lib/camPath'; import {Pipeline} from '${ROOT}/src/scenes/fs/post'; import {makeRig, passes} from '${ROOT}/src/scenes/fs/look'; import {makeRig2, passes2} from '${ROOT}/src/scenes/fs/look2';
+import * as THREE from 'three'; import {camBetween} from '${ROOT}/src/lib/camPath'; import {Pipeline} from '${ROOT}/src/scenes/fs/post'; import {makeRig, passes} from '${ROOT}/src/scenes/fs/look'; import {makeRig2, passes2} from '${ROOT}/src/scenes/fs/look2'; import {loadPhotos} from '${ROOT}/src/scenes/fs/photo';
 ${worlds.map((x) => `import * as ${x} from '${ROOT}/src/scenes/fs/worlds/${x}';`).join('\n')}
 const W = {${worlds.join(',')}};
 ${cut('const clamp01', '// камера мира может быть').replace(/: any|: number|: string/g, '')}
@@ -28,11 +28,11 @@ window.shot = ({P, p, t, life}) => { const Wm = W[P.world], v2 = Wm.LOOK === 2, 
   const td = Array.isArray(P.tod) ? P.tod : [P.tod ?? 'day'], x = p * (td.length - 1), i = Math.min(Math.max(0, td.length - 2), Math.floor(x)); S.tod(td[i], td[i + 1] ?? td[i], td.length > 1 ? ease(x - i) : 0, S.w.lamps, S.w.wins);
   const q = {t}; for (const k of Object.keys(P)) { const v = P[k]; if (!RESERVED.has(k) && !k.endsWith('Dur') && isNum(v)) q[k] = range(v, clamp01(p / (P[k + 'Dur'] ?? 1))); if (v && Array.isArray(v.h)) q[k] = pathVal(v, p, life / 30); if (v && Array.isArray(v.k)) { const at = v.at ?? v.k.map((_, i) => i / (v.k.length - 1)); let i = 0; while (i < v.k.length - 2 && p > at[i + 1]) i++; q[k] = v.k[i] + (v.k[i + 1] - v.k[i]) * ease(clamp01((p - at[i]) / Math.max(1e-6, at[i + 1] - at[i]))); } }
   S.w.animate(q); if (P.dof) for (const z of S.ps) if (z.u.uFocus !== undefined) S.pipe.mat(z).uniforms.uFocus.value = P.focus ? range(P.focus, p) : c.dist; S.pipe.render(S.scene, cam, S.sky, S.ps, t, true); return gl.domElement.toDataURL('image/jpeg', 0.92); };
-window.READY = 1;`);
+Promise.all(Object.values(W).map((x) => loadPhotos(x.PHOTOS ?? [], (f) => '/' + f))).then(() => { window.READY = 1; }, (e) => { console.log('error ' + e); });`);
 const alias = {three: `${ROOT}/research/lab2/three.module.js`, 'three/examples/jsm/utils/BufferGeometryUtils.js': `${ROOT}/research/lab2/BufferGeometryUtils.js`};
 await esbuild.build({entryPoints: [`${out}/m.ts`], bundle: true, format: 'esm', outfile: `${out}/m.js`, alias, logLevel: 'error'});
 fs.writeFileSync(`${out}/index.html`, '<!doctype html><style>body{margin:0}</style><script type=module src=m.js></script>');
-const srv = http.createServer((q, r) => { const f = out + (q.url === '/' ? '/index.html' : q.url.split('?')[0]); if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, {'content-type': f.endsWith('js') ? 'text/javascript' : 'text/html'}); r.end(fs.readFileSync(f)); }).listen(0);
+const srv = http.createServer((q, r) => { const f = q.url.startsWith('/photo/') ? path.join(ROOT, 'public', path.normalize(decodeURIComponent(q.url))) : out + (q.url === '/' ? '/index.html' : q.url.split('?')[0]); if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, {'content-type': f.endsWith('js') ? 'text/javascript' : f.endsWith('jpg') ? 'image/jpeg' : 'text/html'}); r.end(fs.readFileSync(f)); }).listen(0);
 const b = await chromium.launch({executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox', '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']}), pg = await b.newPage({viewport: {width: w, height: h}}); let bad = 0;
 pg.on('pageerror', (e) => { bad++; console.log('ОШИБКА', String(e).slice(0, 500)); }); pg.on('console', (m) => { if (/error|THREE/i.test(m.text()) && !/404/.test(m.text())) console.log(m.text().slice(0, 700)); });
 await pg.goto(`http://localhost:${srv.address().port}/`); await pg.waitForFunction(() => window.READY, null, {timeout: 60000}); fs.readdirSync(out).filter((f) => /^f\d+\.jpg$/.test(f)).forEach((f) => fs.unlinkSync(`${out}/${f}`));
