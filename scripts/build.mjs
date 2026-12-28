@@ -54,10 +54,13 @@ if (PART || MERGE) {
     const b = Math.floor((N * (i + 1)) / n) - 1;
     console.log(`[${slug}] часть ${i + 1}/${n}: кадры ${a}–${b}`);
     let lastPct = -10;
+    // вкладка иногда виснет на первом кадре тяжёлой 3D-сцены — повторить кусок, а не ронять весь ролик
+    for (let k = 1; ; k++) {
+     try {
     await renderMedia({
       composition, serveUrl, codec: 'h264', crf: 18, x264Preset: 'veryfast', muted: true, frameRange: [a, b],
       outputLocation: path.join(partsDir, `part_${String(i).padStart(2, '0')}.mp4`), inputProps,
-      chromiumOptions: {gl: 'swangle'}, concurrency: Math.max(1, os.cpus().length), timeoutInMilliseconds: 180000,
+      chromiumOptions: {gl: 'swangle'}, concurrency: Math.max(1, os.cpus().length - (k > 1 ? 2 : 0)), timeoutInMilliseconds: 420000,
       onProgress: ({progress}) => {
         const p = Math.floor(progress * 100);
         if (p >= lastPct + 10) {
@@ -66,6 +69,9 @@ if (PART || MERGE) {
         }
       },
     });
+     break;
+     } catch (e) { if (k >= 3) throw e; lastPct = -10; console.log(`[${slug}] часть ${i + 1}: сбой, повтор ${k + 1}: ${String(e).slice(0, 160)}`); }
+    }
     process.exit(0);
   }
   // --merge: видео-куски встык, звук отдельным проходом (без отрисовки кадров), громкость, обложка, превью
