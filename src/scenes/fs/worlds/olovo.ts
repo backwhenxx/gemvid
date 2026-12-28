@@ -50,8 +50,8 @@ export function build(scene, sky) {
 
   // ── олово: зеркало с отражением стены, полос света и горячей ленты; грязная корка по uDirt
   const uT = {value: 0};
-  const tinM = (o = {}) => new THREE.ShaderMaterial({uniforms: {uT, uDirt: {value: 0}, uHot: {value: o.hot ?? 1}, uWz: {value: o.wz ?? -4.2}, uOff: {value: 0}}, vertexShader: VS, fragmentShader: `varying vec3 vN, vW, vL; uniform float uT, uDirt, uHot, uWz, uOff; ${NOI}
-    void main(){ vec2 p = vec2(vW.x + uOff, vW.z); vec3 v = normalize(vW - cameraPosition); vec3 n = normalize(vec3((fb(p*.9 + uT*.12)-.5)*.10, 1., (fb(p*.9 + 31. - uT*.1)-.5)*.10)); vec3 r = reflect(v, n);
+  const tinM = (o = {}) => new THREE.ShaderMaterial({uniforms: {uT, uDirt: {value: 0}, uHot: {value: o.hot ?? 1}, uWz: {value: o.wz ?? -4.2}, uOff: {value: 0}, uEdge: {value: 1000}}, vertexShader: VS, fragmentShader: `varying vec3 vN, vW, vL; uniform float uT, uDirt, uHot, uWz, uOff, uEdge; ${NOI}
+    void main(){ if(vL.x > uEdge + .035*sin(vL.z*9. + uT*3.) + .02*sin(vL.z*23.)) discard; vec2 p = vec2(vW.x + uOff, vW.z); vec3 v = normalize(vW - cameraPosition); vec3 n = normalize(vec3((fb(p*.9 + uT*.12)-.5)*.10, 1., (fb(p*.9 + 31. - uT*.1)-.5)*.10)); vec3 r = reflect(v, n);
       vec3 c; float t = (uWz - vW.z)/min(r.z, -1e-3); float h = t*r.y, wx = p.x + t*r.x;
       vec3 ceil_ = mix(vec3(.24,.30,.38), vec3(.50,.59,.69), smoothstep(.2,.95,r.y)); float st = smoothstep(.17,.13,abs(fract((p.x + r.x/max(r.y,.1)*7.)*.17 + .12*sin(vW.z*1.3 + uT*.3))-.5)); ceil_ = mix(ceil_, vec3(1.0,1.04,1.08), st*.8);
       vec3 wall = mix(vec3(.62,.27,.17), vec3(.30,.17,.15), smoothstep(0.,3.2,h)); wall *= .8 + .35*step(.12, abs(fract(wx/3.)-.5));
@@ -224,8 +224,8 @@ export function build(scene, sky) {
       const rl = q.rl ?? 0, gr = q.gr ?? 0, lake = q.lake ?? 0, x = lerp(-5.2, 6.6, rl); rollR.position.set(x, 1.36 + sm(lake * 3) * 7, 0); rollR.rotation.z = -x / 0.95; rollR.visible = lake < 0.33;
       const Lx = lerp(2.6, 11.6, cl(rl * 1.02)), hs = lerp(1.0, 0.42, rl), p = slabG.attributes.position; for (let i = 0; i < p.count; i++) { const a = slab0[i * 3], b = slab0[i * 3 + 1], c = slab0[i * 3 + 2], wx = -5.8 + (a + 0.5) * Lx, be = 1 - 0.1 * Math.pow(Math.abs(c * 2), 4) - 0.08 * Math.pow(Math.abs(a * 2), 8), wv = (1 - (gr > 0 ? cl((lerp(-7, 8, gr) - wx) * 0.8) : 0)) * 0.12 * (Math.sin(wx * 2.7) + Math.sin(c * 11 + wx)); const front = cl((wx - x + 0.6) * 1.2) * (1 - rl) * 0.45; p.setXYZ(i, wx, b > 0 ? -0.13 + hs + wv + front * Math.cos(c * 3) : -0.13, c * 5.4 * be); } p.needsUpdate = true; slabG.computeVertexNormals();
       slabM.uniforms.uH.value = q.sh1 ?? 1; slabM.uniforms.uC.value = gr > 0 ? 1 : 0; slabM.uniforms.uX.value = lerp(-7, 8, gr); slab.position.set(0, sm(lake * 2.6) * 15, -sm(lake * 2.4) * 3); slab.visible = lake < 0.4; const gd = cl(gr * 9) * (1 - cl(lake * 5));
-      discs.forEach((g, i) => { g.visible = gd > 0.001; g.position.set(lerp(-8.4, 6.4, gr) + (i ? 1.9 : 0), lerp(9, 0.52, sm(gd)), (i ? -1.25 : 1.25) + 0.5 * Math.sin(t * 2 + i)); g.rotation.y = (i ? -1 : 1) * t * 5; });
-      const lv = sm(cl((lake - 0.2) / 0.35)); lk.visible = lv > 0.002; lk.scale.set(12.8, 1, 6.8); lk.position.set(0, lerp(-0.12, 0.32, lv), 0); rim.forEach((m) => { m.visible = lake > 0.001; const g = sm(cl(lake / 0.3)) * 1.53 + 0.001; m.scale.y = g / 0.8; m.position.y = -0.95 + g / 2; });
+      discs.forEach((g, i) => { g.visible = gd > 0.001; g.position.set(lerp(-8.4, 6.4, gr) + (i ? 1.9 : 0), lerp(17, 0.52, sm(gd)), (i ? -1.25 : 1.25) + 0.5 * Math.sin(t * 2 + i)); g.rotation.y = (i ? -1 : 1) * t * 5; });
+      const lv = sm(cl((lake - 0.2) / 0.35)); lk.visible = lv > 0.002; lk.scale.set(12.8, 1, 6.8); lk.position.set(0, lerp(-0.06, 0.32, lv), 0); lkM.uniforms.uEdge.value = lv > 0.999 ? 1000 : lerp(-0.56, 0.6, lv); rim.forEach((m) => { m.visible = lake > 0.001; const g = sm(cl(lake / 0.3)) * 1.53 + 0.001; m.scale.y = g / 0.8; m.position.y = -0.95 + g / 2; });
       const pr = q.pr ?? 0; nr.visible = pr > 0.002; const px = lerp(0.4, 11.4, sm(pr)); nr.scale.set(px, 0.24, lerp(1.6, 4.4, sm(pr))); nr.position.set(-5.9 + px / 2, 0.42, 0);
     } else if (loc === 2) {
       const dr = q.drop ?? 0, sp = q.spr ?? 0, th = q.thin ?? 0, E = lerp(1.5, 3.5, sm(sp)), h = lerp(lerp(4.6, 7 * MM, sm(sp)), 4 * MM, sm(th)), f = sm(cl(dr / 0.35) ), rise = sm(cl((dr - 0.2) / 0.8)), e = lerp(1.1, E, rise > 0 ? 1 : 1);
@@ -233,7 +233,7 @@ export function build(scene, sky) {
       secG.attributes.position.needsUpdate = true; secG.computeVertexNormals(); secB.visible = rise > 0.001; const fade = 1 - cl((sp - 0.05) / 0.3); const y1 = 12, y0 = lerp(12, 0.05, f), yT = lerp(12.2, 1.5, 1 - fade); strm.visible = f > 0.01 && fade > 0.01; { const yt = lerp(1.0, 12, fade), yb = Math.min(y0, yt - 0.01); strm.scale.set(1, yt - yb, 1); strm.position.set(0, (yt + yb) / 2, -0.6); }
       mark.visible = (q.rm ?? 0) > 0.01; mark.position.y = h * 0.86 + 0.05; rul.position.y = lerp(-9, -0.35, sm(q.rm ?? 0)); rul.visible = (q.rm ?? 0) > 0.01; mk4.visible = (q.m4 ?? 0) > 0.5;
     } else if (loc === 3) {
-      const cr = q.cr ?? 0, sh = q.sh ?? 0; crM.uniforms.uH.value = lerp(0.3, 0.0, q.coo ?? 0); seams.forEach(({e, d}) => { const k = cl((cr * 8.5 - d) / 1.1); e.visible = k > 0.01 && sh < 0.5; e.scale.set(k, 1, 1); });
+      const cr = q.cr ?? 0, sh = q.sh ?? 0; crM.uniforms.uH.value = lerp(0.3, 0.0, q.coo ?? 0); seams.forEach(({e, d}) => { const k = cl((cr * 8.5 - d) / 1.1); e.visible = k > 0.01 && sh < 0.03; e.scale.set(k, 1, 1); });
       shards.forEach(({m, c, r, k}) => { const o = sm(cl(sh * 1.2)), fall = Math.max(0, sh - 0.2); m.position.set(c[0] + (c[0] + 1.2) * 0.42 * o, 0 + 1.5 * k * Math.sin(Math.PI * cl(sh)) * (1 + r[0]) + 0.02, c[1] + (c[1] - 0.6) * 0.42 * o); m.rotation.set(r[0] * 1.5 * o, r[1] * 0.8 * o, r[2] * 1.5 * o); });
       for (let i = 0; i < NC; i++) { const a = CO[i], u = (a[0] + t * 0.35) % 1; put(colI, i, lerp(-12, 12, u), a[2] + 0.3 * Math.sin(u * 9 + i), a[1], a[3] * Math.min(1, u * 9, (1 - u) * 9) + 0.001, undefined, undefined, t + i, i, 0); } colI.instanceMatrix.needsUpdate = true;
     } else if (loc === 4) {
