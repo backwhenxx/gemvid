@@ -26,7 +26,7 @@ on:
       parts:
         description: "На сколько кусков резать рендер (длинные ролики — до 20)"
         required: false
-        default: "6"
+        default: "10"
   push:
     branches: [main]
     paths:
@@ -42,7 +42,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  PARTS: ${{ inputs.parts || '6' }}
+  PARTS: ${{ inputs.parts || '10' }}
 
 jobs:
   # 1) подготовка: озвучка → тайминги, звуки, модели → timeline.json (или режимы проверки целиком)

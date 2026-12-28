@@ -12,7 +12,7 @@ export function makeRig2(scene, sky, gl, W = {}) {
   const span = W.SHADOW ?? 26, tg = W.SUNAT ?? [0, -2, -2];
   const sun = new THREE.DirectionalLight('#fff', 3); sun.target.position.set(...tg); scene.add(sun, sun.target); sun.castShadow = true;
   Object.assign(sun.shadow.camera, {left: -span, right: span, top: span, bottom: -span, near: 1, far: 120 + span * 2});
-  sun.shadow.mapSize.set(4096, 4096); sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.02 + span * 0.0012; sun.shadow.radius = 4;
+  sun.shadow.mapSize.set(3072, 3072); sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.02 + span * 0.0012; sun.shadow.radius = 4;
   const hemi = new THREE.HemisphereLight('#fff', '#888', 0.7); scene.add(hemi);
   const rim = new THREE.DirectionalLight('#dbe6f6', 1.5); rim.position.set(14, 9, -14); scene.add(rim);
   const mkU = () => ({top: {value: C('#5ea6e6')}, mid: {value: C('#f3e4cf')}, low: {value: C('#f6ead8')}, sd: {value: new THREE.Vector3(0, 1, 0)}, sc: {value: C('#fff')}, sk: {value: 0}});
@@ -64,17 +64,21 @@ const ao = (o = {}) => ({half: true, u: {uTan: 0.36, uR: o.r ?? 0.9, uK: o.k ?? 
     for (int i=0;i<14;i++){ float a = float(i)*2.39996+rot, r = pr*sqrt((float(i)+.5)/14.); vec3 q = vp(vUv+vec2(cos(a), sin(a)*uRes.x/uRes.y)*r) - p; float d = length(q);
       s += max(dot(n, q)/max(d,1e-4) - .12, 0.) * smoothstep(R*2.2, R*.2, d); }
     gl_FragColor = vec4(vec3(clamp(1. - s/14.*uK*2.1, .22, 1.)), 1.); }`});
+// уменьшенный кадр для свечения; битый пиксель (не число) гасится здесь, иначе он расползается чёрной кляксой на пол-экрана
+const shrink = () => ({mip: true, u: {}, f: /* glsl */`
+  void main(){ vec3 c = vec3(0.); float n = 0.; for(int i=0;i<4;i++){ vec3 s = texture2D(tScene, vUv+vec2(i<2?-.5:.5, (i==0||i==2)?-.5:.5)/uRes).rgb; float l = s.r+s.g+s.b; if (l >= 0. && l < 1e4) { c += min(s, vec3(6.)); n += 1.; } } gl_FragColor = vec4(c/max(n,1.), 1.); }`});
 // размытая тень щелей (в альфе) + свечение ярких мест (в цвете) — на половинном размере: так втрое быстрее (28.12)
 const soften = () => ({half: true, f: /* glsl */`
-  vec3 br(vec2 uv, float l){ vec2 t = exp2(l)*.75/vec2(textureSize(tScene,0)); vec3 c = vec3(0.); for(int i=0;i<4;i++){ vec2 o = vec2(i<2?-1.:1., (i==0||i==2)?-1.:1.)*t; c += min(textureLod(tScene, uv+o, l).rgb, vec3(6.)); } return max(c*.25-.95, 0.); }
+  uniform sampler2D tMip;
+  vec3 br(vec2 uv, float l){ vec2 t = exp2(l)*.75/vec2(textureSize(tMip,0)); vec3 c = vec3(0.); for(int i=0;i<4;i++){ vec2 o = vec2(i<2?-1.:1., (i==0||i==2)?-1.:1.)*t; c += min(textureLod(tMip, uv+o, l).rgb, vec3(6.)); } return max(c*.25-.95, 0.); }
   void main(){ float d0 = linDepth(vUv), a = 0., w = 0.; vec2 t = 2./uRes;
     for(int y=-2;y<=2;y++) for(int x=-2;x<=2;x++){ vec2 q = vUv+vec2(float(x),float(y))*t; float k = exp(-abs(linDepth(q)-d0)/d0*90.); a += texture2D(tDiffuse, q).r*k; w += k; }
-    gl_FragColor = vec4(sqrt(clamp((br(vUv,3.)*.3 + br(vUv,4.5)*.35 + br(vUv,6.)*.35)*.2, 0., 1.)), a/max(w, 1e-4)); }`, u: {}});
+    gl_FragColor = vec4(sqrt(clamp((br(vUv,1.)*.3 + br(vUv,2.5)*.35 + br(vUv,4.)*.35)*.2, 0., 1.)), a/max(w, 1e-4)); }`, u: {}});
 // тень щелей + свечение + «киношная» кривая
 const develop = (o = {}) => ({u: {uExp: o.exp ?? 1, uBloom: o.bloom ?? 0.16}, f: /* glsl */`
   uniform float uExp, uBloom;
   vec3 aces(vec3 x){ return clamp((x*(2.51*x+.03))/(x*(2.43*x+.59)+.14),0.,1.); }
-  void main(){ vec4 s = texture2D(tDiffuse, vUv); float a = s.a; vec3 c = texture2D(tScene, vUv).rgb; float l = luma(c);
+  void main(){ vec4 s = texture2D(tDiffuse, vUv); float a = s.a; vec3 c = texture2D(tScene, vUv).rgb; float l = luma(c); for(int i=0;i<4 && !(l >= 0. && l < 1e4);i++){ c = texture2D(tScene, vUv+vec2(i<2?-2.:2., (i==0||i==2)?-2.:2.)/uRes).rgb; l = luma(c); }
     c *= mix(mix(vec3(.82,.86,1.)*a, vec3(1.), a), vec3(1.), smoothstep(.9, 2.2, l));
     c += s.rgb*s.rgb*5.*uBloom*2.2;
     c *= uExp; c = mix(clamp(c,0.,1.), aces(c*.92), .62); gl_FragColor = vec4(pow(c, vec3(1./2.2)), 1.); }`});
@@ -94,7 +98,7 @@ const line = (o = {}) => ({u: {uOp: o.op, uF: new THREE.Vector2(...o.fog)}, f: /
     gl_FragColor = vec4(mix(c, c*c*.55, clamp(e*uOp*(1.-smoothstep(uF.x*.5, uF.y*.6, z)),0.,1.)), 1.); }`});
 
 export const passes2 = (o = {}) => [
-  ao({k: o.ao ?? 1.15}),
+  shrink(), ao({k: o.ao ?? 1.15}),
   soften(),
   develop({bloom: o.bloom ?? 0.16, exp: o.exp ?? 0.97}),
   line({op: o.line ?? 0.42, fog: o.fog ?? [36, 170]}), // наш карандаш, но тонкий, цветом самого предмета и тающий вдали

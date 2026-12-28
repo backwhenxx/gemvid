@@ -82,7 +82,7 @@ export function build(scene, sky) {
   // холодный слой газа у металла
   const film = H.add(new THREE.CylinderGeometry(0.96, 0.96, 0.09, 64, 1, false), new THREE.MeshBasicMaterial({color: '#58c4ff', transparent: true, opacity: 0, depthWrite: false}), E); film.userData.noLine = true;
   // банки с бензином
-  const jars = [[-4.9, 4.4], [-2.2, 5.4], [0.6, 5.7], [3.3, 5.2]].map(([x, z]) => { const g = H.grp(scene, x, BY, z); H.turned([[0, 0.02], [0.8, 0.02], [0.85, 0.08], [0.85, 1.9], [0.7, 2.1], [0.7, 2.3]], 'glass', g); H.turned([[0, 2.55], [0.76, 2.55], [0.8, 2.5], [0.8, 2.25]], 'white', g); const f = H.rod(0.78, 1.7, M.amber.clone(), g, 0, 0.92, 0, 'y', {seg: 48}); f.renderOrder = -1; return {g, f}; });
+  const jars = [[-3.8, 4.6], [-1.6, 5.4], [0.65, 5.7], [2.9, 5.3]].map(([x, z]) => { const g = H.grp(scene, x, BY, z); H.turned([[0, 0.02], [0.8, 0.02], [0.85, 0.08], [0.85, 1.9], [0.7, 2.1], [0.7, 2.3]], 'glass', g); H.turned([[0, 2.55], [0.76, 2.55], [0.8, 2.5], [0.8, 2.25]], 'white', g); const f = H.rod(0.78, 1.7, M.amber.clone(), g, 0, 0.92, 0, 'y', {seg: 48}); f.renderOrder = -1; return {g, f}; });
   const puff = [0, 1, 2].map((i) => H.vapor(scene, jars[i].g.position.x, BY + 2.5, jars[i].g.position.z, {s: 1.5, color: '#d9d2c8'}));
   // сковорода с каплей
   const pan = H.grp(scene, 15, BY, 3); H.turned([[0, 0.12], [2.0, 0.12], [2.2, 0.25], [2.6, 0.95], [2.72, 0.97], [2.72, 0.9], [2.3, 0.12], [2.1, 0], [0, 0]], 'black', pan); H.bbox(4.4, 0.24, 0.5, 'black', pan, 4.8, 0.9, 0); H.rod(0.27, 2.4, 'woodDark', pan, 7.2, 0.95, 0, 'x');

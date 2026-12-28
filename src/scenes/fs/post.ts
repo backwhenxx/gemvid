@@ -204,18 +204,19 @@ export class Pipeline {
     const dt = new THREE.DepthTexture(W2, H2); dt.type = THREE.UnsignedIntType;
     this.rtScene = new THREE.WebGLRenderTarget(W2, H2, { type: THREE.HalfFloatType, depthTexture: dt });
     this.rtScene.texture.minFilter = this.rtScene.texture.magFilter = THREE.LinearFilter;
-    if (mip) { this.rtScene.texture.generateMipmaps = true; this.rtScene.texture.minFilter = THREE.LinearMipmapLinearFilter; } // для свечения в «Сплаве 2»
+    if (mip) { const t = this.rtMip = new THREE.WebGLRenderTarget(Math.round(w / 2), Math.round(h / 2), { type: THREE.HalfFloatType, depthBuffer: false }); t.texture.generateMipmaps = true; t.texture.minFilter = THREE.LinearMipmapLinearFilter; t.texture.magFilter = THREE.LinearFilter; } // для свечения в «Сплаве 2»
     this.rtNormal = new THREE.WebGLRenderTarget(w, h);
     const mk = (k) => { const t = new THREE.WebGLRenderTarget(Math.round(w * k), Math.round(h * k)); t.texture.minFilter = t.texture.magFilter = THREE.LinearFilter; return t; };
     this.full = [mk(1), mk(1)]; this.half = [mk(0.5), mk(0.5)];
     this.q = new THREE.Mesh(new THREE.PlaneGeometry(2, 2)); this.q.frustumCulled = false; this.qs = new THREE.Scene(); this.qs.add(this.q);
     this.qc = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
+    this.pre = mip ? new THREE.MeshBasicMaterial({ colorWrite: false }) : null;
     this.nmat = new THREE.MeshNormalMaterial();
     this.mats = new Map();
   }
   mat(p) {
     if (!this.mats.has(p)) {
-      const u = { tDiffuse: { value: null }, tScene: { value: null }, tDepth: { value: null }, tNormal: { value: null }, tAux: { value: null }, uRes: { value: new THREE.Vector2(this.w, this.h) }, uTime: { value: 0 }, uNear: { value: this.near }, uFar: { value: this.far }, uS: { value: Math.min(this.w, this.h) / 1080 }, uSeed: { value: 0 } };
+      const u = { tDiffuse: { value: null }, tScene: { value: null }, tDepth: { value: null }, tNormal: { value: null }, tAux: { value: null }, tMip: { value: null }, uRes: { value: new THREE.Vector2(this.w, this.h) }, uTime: { value: 0 }, uNear: { value: this.near }, uFar: { value: this.far }, uS: { value: Math.min(this.w, this.h) / 1080 }, uSeed: { value: 0 } };
       for (const k in p.u) u[k] = { value: p.u[k] };
       const d = Object.assign({}, p.d || {}); if (d.RADIUS) d.RADIUS = Math.max(2, Math.round(d.RADIUS * Math.min(this.w, this.h) / 1080 * (p.half ? 0.5 : 1)));
       this.mats.set(p, new THREE.ShaderMaterial({ uniforms: u, defines: d, vertexShader: VERT, fragmentShader: COMMON + p.f, depthTest: false, depthWrite: false, toneMapped: false }));
@@ -224,7 +225,14 @@ export class Pipeline {
   }
   render(scene, camera, sky, passes, time, flatNormals) {
     const r = this.r;
-    r.setRenderTarget(this.rtScene); r.setClearColor(0x000000, 1); r.clear(); r.render(scene, camera);
+    r.setRenderTarget(this.rtScene); r.setClearColor(0x000000, 1); r.clear();
+    if (this.pre) { // сначала только глубина: дорогой свет считается один раз на пиксель, а не под каждой закрытой деталью
+      const hid = [], bg0 = scene.background, ac = r.autoClear, sm = r.shadowMap.autoUpdate; sky.visible = false; scene.background = null; r.autoClear = false; r.shadowMap.autoUpdate = false;
+      scene.traverse((o) => { if (!o.visible || !(o.isMesh || o.isSprite || o.isLine || o.isPoints)) return; const m = Array.isArray(o.material) ? o.material[0] : o.material; if (!o.isMesh || !m.isMeshStandardMaterial || m.side !== THREE.FrontSide || o.material.length || m.transparent || m.alphaTest > 0 || m.alphaMap || Object.hasOwn(m, 'onBeforeCompile')) { hid.push([o, o.layers.mask]); o.layers.mask = 0; } });
+      scene.overrideMaterial = this.pre; r.render(scene, camera); scene.overrideMaterial = null;
+      hid.forEach(([o, k]) => { o.layers.mask = k; }); sky.visible = true; scene.background = bg0; r.shadowMap.autoUpdate = sm;
+      r.render(scene, camera); r.autoClear = ac;
+    } else r.render(scene, camera);
     const bg = scene.background, fog = scene.fog; sky.visible = false; scene.background = null; scene.fog = null; this.nmat.flatShading = !!flatNormals; scene.overrideMaterial = this.nmat;
     const nl = []; scene.traverse((o) => { if (o.userData.noLine && o.visible) { nl.push(o); o.visible = false; } }); // без контура: полупрозрачный туман
     r.setRenderTarget(this.rtNormal); r.setClearColor(0x8080ff, 1); r.clear(); r.render(scene, camera);
@@ -235,10 +243,10 @@ export class Pipeline {
     let src = this.rtScene.texture, aux = null, fi = 0, hi = 0;
     passes.forEach((p, i) => {
       const m = this.mat(p), last = i === passes.length - 1;
-      const dst = last ? null : (p.half ? this.half[hi++ % 2] : this.full[fi++ % 2]);
+      const dst = last ? null : p.mip ? this.rtMip : (p.half ? this.half[hi++ % 2] : this.full[fi++ % 2]);
       m.uniforms.tDiffuse.value = src; m.uniforms.tScene.value = this.rtScene.texture; m.uniforms.tDepth.value = this.rtScene.depthTexture; m.uniforms.tNormal.value = this.rtNormal.texture; m.uniforms.uTime.value = time; if (m.uniforms.uTan) m.uniforms.uTan.value = Math.tan(camera.fov * Math.PI / 360);
-      m.uniforms.tAux.value = aux; this.q.material = m; r.setRenderTarget(dst); r.render(this.qs, this.qc);
-      if (p.aux) aux = dst.texture; else if (dst) src = dst.texture; // aux — боковая картинка (размытый фон), основная цепочка идёт мимо
+      m.uniforms.tAux.value = aux; m.uniforms.tMip.value = p.mip ? null : this.rtMip?.texture ?? null; this.q.material = m; r.setRenderTarget(dst); r.render(this.qs, this.qc);
+      if (p.mip) return; if (p.aux) aux = dst.texture; else if (dst) src = dst.texture; // aux — боковая картинка (размытый фон), основная цепочка идёт мимо
     });
     r.setRenderTarget(null);
   }
