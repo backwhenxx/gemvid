@@ -1264,7 +1264,7 @@
     "cont": false,
     "loc": 0,
     "s": [
-     104,
+     128,
      157.6
     ],
     "sDur": 0.86,
@@ -1445,7 +1445,7 @@
   {
    "file": "sfx/whoosh.wav",
    "at": 0.02,
-   "volume": 0.5521
+   "volume": 0.4992
   },
   {
    "file": "kit/fire.wav",
