@@ -17,7 +17,7 @@ const FZ = 2.6;
 export const T = {
   crown: [1.2, 19, 1], trunk: [1.1, 7, 0.6], house: [8.2, 21, -1.5], root: [4.6, -0.75, FZ + 0.1], fire: [3, 1.2, 1.5],
   bark: [0, 4.05, -1.0], wood: [-1.5, 4.05, -4.5], chr: [2.2, 0.5, -0.1], rul: [0.9, 4.2, -1],
-  seed: [0.3, 5.6, 0.9], rice: [3.0, 5.6, 0.9], litter: [-3.4, 2.6, 0.5], soil: [-3.0, -2.2, 0.5], tip: [0.35, 2.3, 0.6], tip2: [0.1, -2.6, 0.6], sprout: [0.3, 3.4, 0.9],
+  seed: [0.3, 5.6, 0.9], rice: [2.5, 5.6, 0.9], litter: [-3.4, 2.6, 0.5], soil: [-3.0, -2.2, 0.5], tip: [0.35, 2.3, 0.6], tip2: [0.1, -2.6, 0.6], sprout: [0.3, 3.4, 0.9],
   cone: [0.6, 0.4, 2.0], young: [-4.6, 1.6, 1.2], bush: [3.4, 0.9, 1.3], deadT: [7.2, 13, -11], torch: [0, 1.4, 1.8],
 };
 export const CAMS = {
@@ -69,7 +69,8 @@ export function build(scene, sky) {
   const flameM = new THREE.MeshBasicMaterial({vertexColors: true, fog: false});
   flameM.onBeforeCompile = (s) => { s.uniforms.uT = uT; s.vertexShader = 'uniform float uT;\n' + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n float ph = instanceMatrix[3].x * 2.3 + instanceMatrix[3].z * 1.7; float hy = position.y * position.y; transformed.x += hy * (.2 * sin(uT * 4.2 + ph + position.y * 2.5) + .08); transformed.z += hy * .12 * cos(uT * 3.4 + ph);'); };
   flameM.customProgramCacheKey = () => 'sekv-flame';
-  const flames = (n, parent) => { const m = inst(flameG, n, flameM, parent); m.castShadow = m.receiveShadow = false; m.userData.noLine = true; return m; };
+  const maskM = new THREE.MeshBasicMaterial({color: new THREE.Color().setRGB(0.5, 0.5, 1), fog: false}); maskM.onBeforeCompile = flameM.onBeforeCompile; maskM.customProgramCacheKey = () => 'sekv-mask'; scene.userData.maskMat = maskM;
+  const flames = (n, parent) => { const m = inst(flameG, n, flameM, parent); m.castShadow = m.receiveShadow = false; m.userData.noLine = true; m.layers.enable(1); return m; };
   const flick = (i, t) => 0.86 + 0.14 * Math.sin(t * (4 + (i % 5) * 0.7) + i * 1.9);
 
   // ── дым: мягкие пятна
@@ -190,7 +191,7 @@ export function build(scene, sky) {
   const ltB = box(24, 4.7, 9, 'twig', 0, 2.35, -5.1, {parent: L2, r: 0.05}); // тёмная подложка слоя
   const ash = inst(new THREE.IcosahedronGeometry(0.2, 0), 420, vm({vertexColors: false}), L2); { const r = rnd(66); for (let i = 0; i < 420; i++) { put(ash, i, lerp(-11, 11, r()), 0.02 + r() * 0.1, 0.05 - r() * 9, 0.7 + r() * 1.5, 0.5, 0.7 + r() * 1.2, 0, r() * 6); ash.setColorAt(i, c1.set(['#8d8883', '#b3ada6', '#5b5452', '#3a3533'][i % 4])); } }
   const seedA = new THREE.Mesh(seedG, vm()); seedA.castShadow = true; L2.add(seedA); const seedB = new THREE.Mesh(seedG, vm()); seedB.castShadow = true; L2.add(seedB);
-  const rice = add(new THREE.SphereGeometry(1, 10, 7), 'rice', 3.0, 5.35, 0.7, {parent: L2}); rice.scale.set(1.15, 0.36, 0.4); rice.rotation.set(0, 0.35, 0.06);
+  const rice = add(new THREE.SphereGeometry(1, 10, 7), 'rice', 2.5, 5.35, 0.7, {parent: L2}); rice.scale.set(1.15, 0.36, 0.4); rice.rotation.set(0, 0.35, 0.06);
   // корешок/росток: гибкая трубка, растёт длиной
   const NT = 34, mkRoot = (pts, w, role) => { const c = new THREE.CatmullRomCurve3(pts.map((p) => new THREE.Vector3(...p))), g = new THREE.BufferGeometry(), P = new Float32Array((NT + 1) * 7 * 3), I = []; for (let j = 0; j < NT; j++) for (let i = 0; i < 7; i++) { const a = j * 7 + i, b = j * 7 + (i + 1) % 7; I.push(a, b, a + 7, b, b + 7, a + 7); } g.setAttribute('position', new THREE.BufferAttribute(P, 3)); g.setIndex(I); const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({color: role, roughness: 1, flatShading: true, emissive: role, emissiveIntensity: 0.25})); m.frustumCulled = false; m.castShadow = true; L2.add(m);
     return {m, c, set: (u, wk = 1) => { m.visible = u > 0.01; if (!m.visible) return; for (let j = 0; j <= NT; j++) { const q = c.getPointAt(u * j / NT), t = c.getTangentAt(u * j / NT), n = new THREE.Vector3(-t.y, t.x, 0).normalize(), r = w * wk * (1 - 0.8 * Math.pow(j / NT, 2)); for (let i = 0; i < 7; i++) { const a = i / 7 * Math.PI * 2; P.set([q.x + n.x * Math.cos(a) * r, q.y + n.y * Math.cos(a) * r, q.z + Math.sin(a) * r], (j * 7 + i) * 3); } } g.attributes.position.needsUpdate = true; g.computeVertexNormals(); return c.getPointAt(u); }}; };
@@ -273,7 +274,7 @@ export function build(scene, sky) {
     } else {
       const c0 = n('cl'), op = n('op'), o1 = n('o1'); cones.forEach((c) => setCone(c, Math.max(c0 * (c.k ? 0.9 : 1), c.k === 2 ? o1 : 0, sm(cl(op * 1.5 - 0.07 * c.k)))));
       const fs = n('fs'), f1 = n('f1'); sd3.visible = fs + f1 > 0.001; if (sd3.visible) { SP3.forEach(([k, a, y, r, sp, b], i) => { const C = CONES[k], one = i < 26, u = one ? cl(f1 * 1.8 - r * 0.8) : cl(fs * 1.9 - r * 0.9), s = 0.36 * cl(u * 14) * (u >= 1 ? 0 : 1), R = 1.5 * C[3] + u * 3.4 * sp; put(sd3, i, C[0] + Math.cos(a) * R + Math.sin(u * 9 + b) * 0.5, C[1] + y * C[3] - 15 * Math.pow(u, 1.25), C[2] + 0.4 + Math.abs(Math.sin(a)) * R, Math.max(0.001, s), Math.max(0.001, s), Math.max(0.001, s), u * 9 + b, b, u * 7); }); sd3.instanceMatrix.needsUpdate = true; }
-      const hot = n('hot'); fl3.visible = hot > 0.01; if (fl3.visible) { P3.forEach(([x, z, s], i) => { const k = Math.max(0.001, s * flick(i, t)); put(fl3, i, x, -18 + 6.0 * sm(hot) - (i % 3) * 0.5, z, k * 1.15, k * 2.9, k * 1.15, 0, i); }); fl3.instanceMatrix.needsUpdate = true; } glow.position.set(0, -7, 7); glow.intensity = 90 * hot * (0.95 + 0.05 * Math.sin(t * 5));
+      const hot = n('hot'); fl3.visible = hot > 0.01; if (fl3.visible) { P3.forEach(([x, z, s], i) => { const k = Math.max(0.001, s * flick(i, t)); put(fl3, i, x, -18 + 6.0 * sm(hot) - (i % 3) * 0.5, z, k * 1.1, k * 2.5, k * 1.1, 0, i); }); fl3.instanceMatrix.needsUpdate = true; } glow.position.set(0, -7, 7); glow.intensity = 90 * hot * (0.95 + 0.05 * Math.sin(t * 5));
       sm3.forEach((m, i) => { const u = (t * 0.1 + i / 12) % 1; m.position.set((i % 2 ? 1 : -1) * (5 + 4 * hash3(i, 1, 1)), -8 + 18 * u, -3); m.scale.set(6 + 5 * u, 6 + 5 * u, 1); m.material.opacity = 0.3 * hot * Math.sin(Math.PI * u); });
     }
   };

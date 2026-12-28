@@ -228,6 +228,8 @@ export class Pipeline {
     const nl = []; scene.traverse((o) => { if (o.userData.noLine && o.visible) { nl.push(o); o.visible = false; } }); // без контура: полупрозрачный туман
     r.setRenderTarget(this.rtNormal); r.setClearColor(0x8080ff, 1); r.clear(); r.render(scene, camera);
     nl.forEach((o) => { o.visible = true; });
+    // маска без контура (28.12): предметы слоя 1 (пламя) закрывают контуры того, что за ними
+    if (scene.userData.maskMat) { const ac = r.autoClear, lm = camera.layers.mask; r.autoClear = false; camera.layers.set(1); scene.overrideMaterial = scene.userData.maskMat; r.render(scene, camera); camera.layers.mask = lm; r.autoClear = ac; }
     scene.overrideMaterial = null; sky.visible = true; scene.background = bg; scene.fog = fog;
     let src = this.rtScene.texture, fi = 0, hi = 0;
     passes.forEach((p, i) => {
