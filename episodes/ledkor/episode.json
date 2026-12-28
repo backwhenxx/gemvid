@@ -1,0 +1,613 @@
+{
+ "title": "Пуля отскочила ото льда. В него добавили опилки",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "parts": 12,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "ПУЛЯ ОТСКОЧИЛА",
+   "*ОТО ЛЬДА*"
+  ],
+  "sub": "из него хотели строить корабль",
+  "fs": {
+   "world": "ledkor",
+   "tod": "golden",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "set": 0,
+   "b1": 0.72,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "В этот лёд выстрелили из револьвера.",
+   "props": {
+    "world": "ledkor",
+    "tod": "day",
+    "cont": false,
+    "set": 0,
+    "orbit": "hook",
+    "b1": [
+     0,
+     0.36
+    ],
+    "hook": {
+     "lines": [
+      "ПУЛЯ",
+      "*ПРОТИВ ЛЬДА*"
+     ],
+     "y": 270,
+     "size": 104
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И пуля отскочила.",
+   "props": {
+    "world": "ledkor",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "a0",
+     "a1"
+    ],
+    "set": 0,
+    "b1": [
+     0.36,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "kit/thud",
+      "at": 0.36,
+      "volume": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Обычный лёд разлетается вдребезги.",
+   "props": {
+    "world": "ledkor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "a1",
+     "c1"
+    ],
+    "set": 0,
+    "b1": 1,
+    "b2": [
+     0,
+     0.95
+    ],
+    "camDur": 0.6,
+    "sfx": [
+     {
+      "file": "kit/glass",
+      "at": 0.4,
+      "volume": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А сюда добавили опилки. Всего четырнадцать процентов.",
+   "props": {
+    "world": "ledkor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "c1",
+     "j1"
+    ],
+    "set": 0,
+    "b1": 1,
+    "b2": [
+     0.95,
+     1
+    ],
+    "camDur": 0.55,
+    "saw": [
+     0,
+     1,
+     0.2,
+     0.95
+    ],
+    "banner": "14 % опилок",
+    "bannerAt": 0.55,
+    "tags": [
+     {
+      "s": "вода",
+      "t": "water",
+      "dx": -150,
+      "dy": 260,
+      "at": 0.6
+     }
+    ],
+    "sfx": [
+     {
+      "file": "kit/pour",
+      "at": 0.3,
+      "volume": 0.5
+     }
+    ],
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Трещина в чистом льду бежит насквозь.",
+   "props": {
+    "world": "ledkor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "j1",
+     "k1"
+    ],
+    "set": 0,
+    "b1": 1,
+    "b2": 1,
+    "saw": 1,
+    "camDur": 0.6,
+    "cr1": [
+     0,
+     1,
+     0.3,
+     0.98
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А тут упирается в волокно дерева и гаснет.",
+   "props": {
+    "world": "ledkor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "k1",
+     "k2"
+    ],
+    "set": 0,
+    "b1": 1,
+    "b2": 1,
+    "saw": 1,
+    "cr1": 1,
+    "camDur": 0.6,
+    "cr2": [
+     0,
+     1,
+     0.3,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "волокно",
+      "t": "fibre",
+      "dx": -160,
+      "dy": 330,
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И тает он медленно: опилки укрывают его, как шуба.",
+   "props": {
+    "world": "ledkor",
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": true,
+    "cam": [
+     "k2",
+     "m1"
+    ],
+    "set": 0,
+    "b1": 1,
+    "b2": 1,
+    "saw": 1,
+    "cr1": 1,
+    "cr2": 1,
+    "camDur": 0.6,
+    "mt": [
+     0,
+     0.9,
+     0.1,
+     1
+    ],
+    "tags": [
+     {
+      "s": "шуба из опилок",
+      "t": "coat",
+      "dx": -230,
+      "dy": -330,
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Зачем такой лёд? Шла война, и стали не хватало.",
+   "props": {
+    "world": "ledkor",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "r0",
+     "r1"
+    ],
+    "set": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Из него решили построить авианосец.",
+   "props": {
+    "world": "ledkor",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "r1",
+     "o0"
+    ],
+    "set": 1,
+    "go": [
+     0,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Шестьсот метров в длину.",
+   "props": {
+    "world": "ledkor",
+    "tod": [
+     "morning",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "o0",
+     "o1"
+    ],
+    "set": 1,
+    "go": [
+     0.35,
+     1
+    ],
+    "banner": "600 метров",
+    "bannerAt": 0.2,
+    "bannerSize": 96,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Стены — двенадцать метров, чтобы выдержать торпеду.",
+   "props": {
+    "world": "ledkor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "o1",
+     "t0"
+    ],
+    "set": 1,
+    "go": 1,
+    "camDur": 0.5,
+    "torp": [
+     0,
+     1,
+     0.12,
+     1
+    ],
+    "banner": "стены 12 метров",
+    "bannerAt": 0.1,
+    "bannerEnd": 0.6,
+    "sfx": [
+     {
+      "file": "kit/splash",
+      "at": 0.58,
+      "volume": 1
+     }
+    ],
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "На озере в Канаде собрали модель. Тысяча тонн!",
+   "props": {
+    "world": "ledkor",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "l0",
+     "l1"
+    ],
+    "set": 2,
+    "banner": "1000 тонн",
+    "bannerAt": 0.6,
+    "bannerSize": 96,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Всё лето её морозил один мотор. Всего одна лошадиная сила.",
+   "props": {
+    "world": "ledkor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "l1",
+     "l2"
+    ],
+    "set": 2,
+    "cool": [
+     0,
+     1,
+     0.2,
+     0.5
+    ],
+    "banner": "1 лошадиная сила",
+    "bannerAt": 0.6,
+    "sfx": [
+     {
+      "file": "kit/motor",
+      "at": 0.05,
+      "volume": 0.7
+     }
+    ],
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Значит, корабль бы растаял? Нет.",
+   "props": {
+    "world": "ledkor",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "g0",
+     "g1"
+    ],
+    "set": 1,
+    "go": 1,
+    "ref": 400
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Он бы прогнулся. Лёд под своим весом ползёт, как тёплая смола.",
+   "props": {
+    "world": "ledkor",
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": true,
+    "cam": [
+     "g1",
+     "g2"
+    ],
+    "set": 1,
+    "go": 1,
+    "ref": 400,
+    "sag": [
+     0,
+     1,
+     0.05,
+     0.85
+    ],
+    "sfx": [
+     {
+      "file": "kit/creak",
+      "at": 0.15,
+      "volume": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ему нужно минус шестнадцать, а это трубы и холодильники внутри.",
+   "props": {
+    "world": "ledkor",
+    "tod": [
+     "golden",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "g2",
+     "w1"
+    ],
+    "set": 1,
+    "go": 1,
+    "ref": 400,
+    "camDur": 0.55,
+    "sag": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "open": [
+     0,
+     1,
+     0.35,
+     0.8
+    ],
+    "cold": [
+     0,
+     1,
+     0.6,
+     0.8
+    ],
+    "banner": "нужно −16 °C",
+    "bannerAt": 0.12,
+    "bannerEnd": 0.6,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И тут посчитали: на них уйдёт больше стали, чем на обычный авианосец.",
+   "props": {
+    "world": "ledkor",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "s0",
+     "s1"
+    ],
+    "set": 0,
+    "b1": 1,
+    "b2": 1,
+    "saw": 1,
+    "cr1": 1,
+    "cr2": 1,
+    "mt": 0.9,
+    "sc": [
+     0,
+     1,
+     0.1,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "холодильники",
+      "t": "fridge",
+      "dx": 120,
+      "dy": 330,
+      "at": 0.45
+     },
+     {
+      "s": "авианосец",
+      "t": "ship",
+      "dx": -60,
+      "dy": -420,
+      "at": 0.72
+     }
+    ],
+    "sfx": [
+     {
+      "file": "kit/clank",
+      "at": 0.3,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Модель бросили. Она таяла три лета.",
+   "props": {
+    "world": "ledkor",
+    "tod": [
+     "day",
+     "golden",
+     "day",
+     "golden",
+     "day",
+     "dusk"
+    ],
+    "cont": false,
+    "cam": [
+     "n0",
+     "n1"
+    ],
+    "set": 2,
+    "on": 0,
+    "mm": [
+     0,
+     0.83,
+     0.12,
+     1
+    ],
+    "banner": "3 лета",
+    "bannerAt": 0.45,
+    "bannerSize": 96,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А её железо до сих пор лежит на дне озера.",
+   "props": {
+    "world": "ledkor",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "d0",
+     "d1"
+    ],
+    "set": 3,
+    "sfx": [
+     {
+      "file": "kit/bubbles",
+      "at": 0.1,
+      "volume": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ты бы вышел в океан на куске льда?",
+   "props": {
+    "world": "ledkor",
+    "tod": "dusk",
+    "cont": false,
+    "cam": [
+     "e0",
+     "e1"
+    ],
+    "set": 1,
+    "ref": 400,
+    "go": [
+     0.1,
+     0.8
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись!",
+   "props": {
+    "world": "ledkor",
+    "tod": "dusk",
+    "cont": true,
+    "cam": [
+     "e1",
+     "e2"
+    ],
+    "set": 1,
+    "ref": 400,
+    "go": [
+     0.8,
+     1
+    ]
+   }
+  }
+ ]
+}
