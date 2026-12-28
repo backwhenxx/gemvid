@@ -25,7 +25,7 @@ export const MATS = () => ({
   concrete: pbr('#f2ece0', 0, 0.92, {bump: 'conc', bk: 0.8}), wood: pbr('#e2b07c', 0, 0.68, {bump: 'wood', bk: 2.2}), woodDark: pbr('#a87a58', 0, 0.7, {bump: 'wood', bk: 0.8}),
   red: pbr('#c23b2c', 0.25, 0.32, {phys: 1, clearcoat: 0.8, clearcoatRoughness: 0.15}), yellow: pbr('#f0a51c', 0.25, 0.34, {phys: 1, clearcoat: 0.7, clearcoatRoughness: 0.18}), blue: pbr('#2f6fb0', 0.25, 0.34, {phys: 1, clearcoat: 0.7, clearcoatRoughness: 0.18}), green: pbr('#3f7d55', 0.25, 0.36, {phys: 1, clearcoat: 0.7, clearcoatRoughness: 0.18}), white: pbr('#f3efe6', 0.05, 0.4),
   cut: pbr(CUT, 0.05, 0.5, {side: 2}), cut2: pbr(CUT2, 0.05, 0.5, {side: 2}), cut3: pbr(CUT3, 0.05, 0.5, {side: 2}),
-  glass: pbr('#dff0f6', 0.1, 0.05, {transparent: true, opacity: 0.26, depthWrite: false, side: 2}), amber: pbr('#e58a0c', 0.05, 0.15, {emissive: '#7a3c00', emissiveIntensity: 0.6}), oil: pbr('#d8921c', 0.1, 0.12, {emissive: '#5a3000', emissiveIntensity: 0.5}),
+  glass: pbr('#dff0f6', 0.1, 0.05, {transparent: true, opacity: 0.13, depthWrite: false, side: 2}), amber: pbr('#d97a06', 0.05, 0.2, {emissive: '#6a2e00', emissiveIntensity: 0.5}), oil: pbr('#d8921c', 0.1, 0.12, {emissive: '#5a3000', emissiveIntensity: 0.5}),
 });
 
 export function makeHero(scene) {

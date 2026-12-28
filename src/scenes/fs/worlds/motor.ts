@@ -14,7 +14,7 @@ export const T = {
   piston: [0.45, 1.9, 0.45], crown: [0.5, 2.55, 0.4], ring: [0.97, 2.3, 0.02], fin: [1.7, 1.55, 0.02], fire: [0.2, 2.95, 0.3], plug: [0.1, 5.0, 0], film: [0.55, 2.75, 0.3], wall: [1.1, 0.9, 0.02],
   jet: [0.35, -0.2, 0.3], pan: [15, -2.4, 3.2], drop: [15, -2.35, 3.2], jar1: [-4.9, -1.6, 4.6], jar4: [3.2, -1.6, 5.2],
 };
-export const ORBITS = {hook: {c: [0, 0.7, 0], r: [17, 20.5], h: [0.5, 4.2], a: [-28, 46], fov: 40}};
+export const ORBITS = {hook: {c: [0, 0.7, 0], r: [16.5, 18], h: [0.5, 4.0], a: [-28, 46], fov: 40}};
 export const CAMS = {
   h0: {pos: [10, 6, 15.5], look: [0.2, 1.4, 0], fov: 38}, h1: {pos: [12.5, 5.2, 19], look: [0.2, 0.8, 0], fov: 38},
   o0: {pos: [13.5, 4.6, 19], look: [0.3, 0.8, 0], fov: 38}, o1: {pos: [11, 4.4, 16], look: [0.3, 1.0, 0], fov: 38},
@@ -24,7 +24,7 @@ export const CAMS = {
   w0: {pos: [13, 3.6, 14.5], look: [0.5, 1.1, 0], fov: 38}, w1: {pos: [15.5, 5, 16], look: [0.3, 0.7, 0], fov: 38},
   c0: {pos: [7.2, 0.6, 9.6], look: [0.3, 0.2, 0], fov: 42}, c1: {pos: [6.2, 0.2, 8.4], look: [0.3, 0.5, 0], fov: 42},
   s0: {pos: [19.5, 1.6, 12.5], look: [15, -2.5, 3], fov: 40}, s1: {pos: [17.6, -0.3, 9.4], look: [15, -2.4, 3.1], fov: 40},
-  j0: {pos: [6, 3.4, 21], look: [-0.6, 0.0, 1], fov: 42}, j1: {pos: [4, 2.8, 19.5], look: [-0.7, -0.1, 1], fov: 42},
+  j0: {pos: [6.5, 4.4, 28], look: [-0.7, 0.1, 1], fov: 42}, j1: {pos: [3.6, 3.6, 26], look: [-0.75, 0.0, 1], fov: 42},
   e0: {pos: [9, 4.6, 21], look: [0.2, 0.8, 0], fov: 38}, e1: {pos: [10, 6, 15.5], look: [0.2, 1.4, 0], fov: 38},
   cover: {pos: [9.5, 4.8, 14.5], look: [0.3, 1.5, 0], fov: 38},
 };
@@ -86,7 +86,7 @@ export function build(scene, sky) {
   const puff = [0, 1, 2].map((i) => H.vapor(scene, jars[i].g.position.x, BY + 2.5, jars[i].g.position.z, {s: 1.5, color: '#d9d2c8'}));
   // сковорода с каплей
   const pan = H.grp(scene, 15, BY, 3); H.turned([[0, 0.12], [2.0, 0.12], [2.2, 0.25], [2.6, 0.95], [2.72, 0.97], [2.72, 0.9], [2.3, 0.12], [2.1, 0], [0, 0]], 'black', pan); H.bbox(4.4, 0.24, 0.5, 'black', pan, 4.8, 0.9, 0); H.rod(0.27, 2.4, 'woodDark', pan, 7.2, 0.95, 0, 'x');
-  const wd = H.add(new THREE.SphereGeometry(0.62, 40, 28), new THREE.MeshPhysicalMaterial({color: '#8fd4f2', roughness: 0.04, metalness: 0.1, clearcoat: 1, transparent: true, opacity: 0.82}), pan); wd.scale.set(1, 0.62, 1); wd.castShadow = true; const stm = H.add(new THREE.CylinderGeometry(0.62, 0.66, 0.05, 40), new THREE.MeshBasicMaterial({color: '#cfeeff', transparent: true, opacity: 0.55, depthWrite: false}), pan, 0, 0.26, 0); const psm = H.vapor(scene, 15, BY + 1.1, 3, {s: 0.95, op: 0.4});
+  const wd = H.add(new THREE.SphereGeometry(0.62, 40, 28), new THREE.MeshPhysicalMaterial({color: '#8fd4f2', roughness: 0.04, metalness: 0.1, clearcoat: 1, transparent: true, opacity: 0.82}), pan); wd.scale.set(1, 0.62, 1); wd.castShadow = true; const stm = H.add(new THREE.CylinderGeometry(0.62, 0.66, 0.05, 40), new THREE.MeshBasicMaterial({color: '#cfeeff', transparent: true, opacity: 0.22, depthWrite: false}), pan, 0, 0.26, 0); const psm = H.vapor(scene, 15, BY + 1.1, 3, {s: 0.95, op: 0.4});
 
   const c1 = new THREE.Color(), hot = new THREE.Color('#ff5a18');
   const animate = (q) => {
