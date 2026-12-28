@@ -28,7 +28,7 @@
 3. Озвучку делает Claude сам через подключённый ElevenLabs (решение Дениса, 12.11): `creative_generate_speech`,
    модель **`eleven_v4`** (проверено 14.11: Денис на слух выбрал её, и спектр совпал с его файлами — корр. 0,993
    против 0,95 у v3; на v3 голос глуше и ниже — «не тот»), голос «Евгений» = `Eugene - Bright, Clear & Engaging` (voice_id `m0OQuJtWCw1V23P0pQmG`),
-   `generations_count: 1` (один дубль), текст с тегами эмоций в [скобках]. Ссылку на готовый MP3 взять из
+   `generations_count: 1` (один дубль), текст со СПОКОЙНЫМИ тегами в [скобках] (список — PRODUCER.md §00а; `[impressed]`, `[excited]`, `[dramatically]` запрещены). Ссылку на готовый MP3 взять из
    `creative_get_flow_run_status` (поле `content_url`) и скачать workflow `fetch.yml` (inputs: episode, url) —
    из облака Claude домен ElevenLabs закрыт, а Actions качает и коммитит `voice.mp3` сам.
    **Ударения (обязательно):** перед отправкой найти в тексте все слова, где ElevenLabs может ошибиться с ударением
