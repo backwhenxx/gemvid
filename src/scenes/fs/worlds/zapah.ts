@@ -27,13 +27,13 @@ export const CAMS = {
   b1: {pos: [-1, 14.5, 38], look: [0, 12.2, -9], fov: 44}, h1: {pos: [3, 14, 56], look: [1, 11, -6], fov: 44},
   f1: {pos: [-4.5, 8.6, 11], look: [-8.6, 5.6, -11], fov: 44}, e1: {pos: [12, 15, 66], look: [7, 9.5, -5], fov: 44},
   n0: {pos: [-1, 9, 31], look: [-0.5, 7.4, -9], fov: 44}, n1: {pos: [-1.5, 8.6, 27], look: [-1, 7.4, -9], fov: 44},
-  s0: {pos: [36, 9, 48], look: [33, -1.5, -6], fov: 46}, s1: {pos: [30, 2.5, 38], look: [30, -5.5, -4], fov: 46},
-  s2: {pos: [14, 0.5, 42], look: [13, -4.6, -5], fov: 46}, s3: {pos: [5, 0, 40], look: [5, -3.8, -6], fov: 46},
-  d0: {pos: [4.5, 8.4, 11], look: [1, 8.6, -14], fov: 44}, d1: {pos: [3, 8.6, 5], look: [1, 9.2, -14], fov: 44},
-  q0: {pos: [9.6, 9.8, 2.6], look: [7.4, 5.7, -13], fov: 44},
-  m0: {pos: [3, 11, 17], look: [0.2, 8.2, 0], fov: 44}, m1: {pos: [2, 11.4, 20], look: [0.6, 8.6, 0], fov: 44},
-  w0: {pos: [2, 15, 46], look: [2, 10, -3], fov: 44}, w1: {pos: [32, 21, 72], look: [GLX, 14.5, -5], fov: 44},
-  c0: {pos: [-16, 12, 78], look: [-1, 3.5, -8], fov: 44}, c1: {pos: [-7, 7, 62], look: [0, 0.6, -8], fov: 44}, c2: {pos: [-3, 5, 57], look: [0, -1, -8], fov: 44},
+  s0: {pos: [36, 10, 48], look: [33, 2.5, -6], fov: 46}, s1: {pos: [31, 4, 38], look: [31, -2, -4], fov: 46},
+  s2: {pos: [14, 2, 42], look: [13, -0.8, -5], fov: 46}, s3: {pos: [5, 1.5, 40], look: [5, -0.2, -6], fov: 46},
+  d0: {pos: [3.5, 7.4, 13], look: [1, 6.8, -14], fov: 44}, d1: {pos: [2.6, 7.6, 7], look: [1, 7.6, -14], fov: 44},
+  q0: {pos: [9.8, 10.6, 6], look: [7.4, 5.9, -13], fov: 44}, q1: {pos: [9.4, 10.4, 4.6], look: [7.3, 5.9, -13], fov: 44},
+  m0: {pos: [4, 13, 25], look: [0.6, 10.4, 0], fov: 44}, m1: {pos: [2, 12.4, 27], look: [1, 10.2, 0], fov: 44},
+  w0: {pos: [2, 15, 46], look: [2, 10, -3], fov: 44}, w1: {pos: [32, 21, 72], look: [GLX, 18.5, -5], fov: 44},
+  c0: {pos: [-16, 13, 78], look: [-1, 7.5, -8], fov: 44}, c1: {pos: [-9, 9, 64], look: [-1, 5.2, -8], fov: 44}, c2: {pos: [-12, 7, 60], look: [-7, 3.4, -8], fov: 44},
   cover: {pos: [5, 13, 50], look: [1, 8.5, -6], fov: 44},
 };
 export const ORBITS = {};
@@ -85,6 +85,7 @@ export function build(scene, sky) {
   for (const s of [-1, 1]) { box(1.0, BC - BF + 1.2, 16.4, 'brickH', s * (HX - 0.1), (BC + BF - 1.2) / 2, -8.2, {parent: A, r: 0.05}); }
   box(1.0, KC - KF, 16.4, 'brickH', -HX + 0.1, (KC + KF) / 2, -8.2, {parent: A, r: 0.05});
   // правая стена кухни — кирпичные блоки, которые вылетят
+  { const mm = new THREE.MeshBasicMaterial({color: new THREE.Color().setRGB(0.5, 0.5, 1), fog: false}); scene.userData.maskMat = mm; }
   const chunks = []; { const r = rnd(5), ny = 6, nz = 8, hy = (KC - KF) / ny, hz = 16.4 / nz; for (let j = 0; j < ny; j++) for (let i = 0; i < nz; i++) {
     const m = box(1.0, hy, hz, (i + j) % 2 ? 'brickH' : 'brickD', HX - 0.1, KF + hy * (j + 0.5), -hz * (i + 0.5), {parent: A, r: 0.06});
     const y0 = m.position.y, vx = 13 + r() * 15, vy = 3 + r() * 13 + j * 1.2, vz = (r() - 0.5) * 9, g = 34, yl = 0.6, tl = (vy + Math.sqrt(vy * vy + 2 * g * (y0 - yl))) / g;
@@ -121,8 +122,8 @@ export function build(scene, sky) {
     const sp = cyl(0.14, 0.26, 1.1, 'red', -1.1, 1.0, 0.1, {parent: g}); sp.rotation.z = 0.8; const h = add(new THREE.TorusGeometry(0.85, 0.09, 6, 16, Math.PI), 'dark', 0, 1.35, 0, {parent: g}); }
   // пламя: внутренние голубые язычки
   const flM = glow('#4aa3ff', {transparent: true, opacity: 0.85, depthWrite: false}), flI = glow('#d6f0ff', {transparent: true, opacity: 0.9, depthWrite: false});
-  const flames = []; for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; const g = new THREE.Group(); g.position.set(FX + Math.cos(a) * 0.52, ST + 0.34, FZ + Math.sin(a) * 0.52); g.rotation.set(Math.sin(a) * 0.55, 0, -Math.cos(a) * 0.55); A.add(g);
-    for (const [mt, r, h] of [[flM, 0.2, 1.15], [flI, 0.1, 0.55]]) { const c = new THREE.ConeGeometry(r, h, 7); c.translate(0, h / 2, 0); const m = new THREE.Mesh(c, mt); m.renderOrder = mt === flI ? 9 : 8; m.layers.enable(0); m.userData.noLine = true; g.add(m); } flames.push(g); }
+  const flames = []; for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; const g = new THREE.Group(); g.position.set(FX + Math.cos(a) * 0.52, ST + 0.34, FZ + Math.sin(a) * 0.52); g.rotation.set(Math.sin(a) * 0.3, 0, -Math.cos(a) * 0.3); A.add(g);
+    for (const [mt, r, h] of [[flM, 0.23, 1.05], [flI, 0.12, 0.5]]) { const c = new THREE.ConeGeometry(r, h, 7); c.translate(0, h / 2, 0); const m = new THREE.Mesh(c, mt); m.renderOrder = mt === flI ? 9 : 8; m.layers.enable(1); m.userData.noLine = true; g.add(m); } flames.push(g); }
   box(5.6, 4.2, 4.4, 'cab', 10.1, KF + 2.1, SZ, {parent: A, r: 0.08}); box(5.7, 0.34, 4.7, 'counter', 10.1, ST - 0.17, SZ, {parent: A, r: 0.06});
   for (const s of [-1, 1]) { box(2.4, 3.4, 0.16, 'cabD', 10.1 + s * 1.35, KF + 2.2, SZ + 2.28, {parent: A, r: 0.05, cast: false}); cyl(0.09, 0.09, 1.0, 'metal', 10.1 + s * 0.4, KF + 3, SZ + 2.5, {parent: A}); }
   box(4.2, 0.24, 3.4, 'dark', 9.9, ST + 0.14, SZ + 0.3, {parent: A, r: 0.1});
@@ -140,7 +141,7 @@ export function build(scene, sky) {
   // стол, чашка, стул, часы, лампа, цветок
   cyl(3.1, 3.1, 0.35, 'wood', -2.6, KF + 3.7, -6.4, {parent: A, seg: 20}); cyl(0.3, 0.4, 3.4, 'woodDark', -2.6, KF + 1.8, -6.4, {parent: A}); cyl(1.4, 1.6, 0.3, 'woodDark', -2.6, KF + 0.2, -6.4, {parent: A, seg: 12});
   cyl(0.45, 0.34, 0.7, 'red', -1.4, KF + 4.25, -5.6, {parent: A, seg: 12}); cyl(0.8, 0.5, 0.5, 'white', -3.6, KF + 4.15, -6.4, {parent: A, seg: 14}); for (const [dx, dz] of [[-0.25, 0], [0.25, 0.1], [0, -0.3]]) add(new THREE.IcosahedronGeometry(0.33, 1), 'jarA', -3.6 + dx, KF + 4.6, -6.4 + dz, {parent: A});
-  { const g = new THREE.Group(); g.position.set(3.1, KF, -4.6); A.add(g); for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) box(0.25, 2.4, 0.25, 'woodDark', a * 0.9, 1.2, b * 0.9, {parent: g, r: 0.03}); box(2.3, 0.3, 2.3, 'wood', 0, 2.5, 0, {parent: g, r: 0.06}); box(0.25, 2.8, 2.2, 'wood', 1.05, 3.9, 0, {parent: g, r: 0.06}); }
+  { const g = new THREE.Group(); g.position.set(1.0, KF, -3.0); A.add(g); for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) box(0.25, 2.4, 0.25, 'woodDark', a * 0.9, 1.2, b * 0.9, {parent: g, r: 0.03}); box(2.3, 0.3, 2.3, 'wood', 0, 2.5, 0, {parent: g, r: 0.06}); box(0.25, 2.8, 2.2, 'wood', 1.05, 3.9, 0, {parent: g, r: 0.06}); }
   cyl(0.06, 0.06, 1.8, 'dark', -2.6, KC - 0.9, -6.4, {parent: A}); add(new THREE.ConeGeometry(1.5, 1.2, 14, 1, true), 'red', -2.6, KC - 2.2, -6.4, {parent: A, mat: {side: DS}}); add(new THREE.SphereGeometry(0.5, 12, 8), 'lamp', -2.6, KC - 2.6, -6.4, {parent: A, cast: false, mat: {emissive: 1, win: 1, ei: 0.7}});
   for (const [y, z, b] of [[KC - 3.4, -5, 60], [BF + 6, -7, 46], [CF + 8.6, -5, 46]]) { const L = new THREE.PointLight('#ffd9a0', b, 40, 1.6); L.position.set(0, y, z); L.userData.base = b; A.add(L); K.lamps.push(L); }
   // датчик на стене под потолком и красный клапан на трубе
@@ -168,7 +169,7 @@ export function build(scene, sky) {
   for (const [x, z, s] of [[-24, -14, 4.6], [-31, -26, 6], [-22, -46, 6.5], [-60, -40, 7], [-52, -84, 8], [20, -44, 4.6], [84, -60, 7], [58, -14, 4.4], [66, -8, 3.6], [22, -110, 7], [90, -20, 6]]) { const g = new THREE.Group(); A.add(g); const n0 = scene.children.length; K.fir(x, 0, z, s, true); while (scene.children.length > n0) g.add(scene.children[n0]); }
   { const g = new THREE.Group(); g.position.set(-20, 0, -3.4); A.add(g); [[0, 1.6, 1.9], [0, 4.2, 1.4], [0, 6.2, 0.95]].forEach(([x, y, r], i) => add(blob(r, 70 + i, 0.05, 1, 1, 0.95, 1, 2), 'snow', x, y, 0, {parent: g})); add(new THREE.ConeGeometry(0.22, 1.2, 7), 'jarA', 0, 6.2, 1.4, {parent: g, rot: [Math.PI / 2, 0, 0]}); cyl(0.7, 0.8, 0.9, 'red', 0, 7.4, 0, {parent: g}); for (const s of [-1, 1]) add(new THREE.SphereGeometry(0.13, 8, 6), 'dark', s * 0.35, 6.5, 0.85, {parent: g}); }
   // мёрзлый слой: ползёт сверху вниз, с кристаллами
-  const frM = new THREE.MeshStandardMaterial({color: '#cfe9f7', emissive: '#7db6dc', emissiveIntensity: 0.25, transparent: true, opacity: 0.8, depthWrite: false, roughness: 0.5}); const frs = [];
+  const frM = new THREE.MeshStandardMaterial({color: '#cfe9f7', emissive: '#7db6dc', emissiveIntensity: 0.25, transparent: true, opacity: 0.93, depthWrite: false, roughness: 0.5}); const frs = [];
   for (const [a, b] of [[HX + 0.6, 80], [-80, -HX - 0.6]]) { const g = new THREE.PlaneGeometry(b - a, 1); g.translate((a + b) / 2, -0.5, 0); const m = new THREE.Mesh(g, frM); m.position.set(0, -0.75, 0.22); m.renderOrder = 3; m.receiveShadow = true; A.add(m); frs.push(m); }
   const crys = []; { const r = rnd(61); for (let i = 0; i < 90; i++) { let x = -46 + r() * 108; if (Math.abs(x) < 14.6) continue; const u = r(); const m = add(new THREE.OctahedronGeometry(0.34 + r() * 0.34, 0), 'ice', x, -1.2 - u * 3.0, 0.5, {parent: A, cast: false, material: std('#f2fbff', {emissive: '#a9d8f2', emissiveIntensity: 0.35, roughness: 0.3})}); m.scale.z = 0.5; m.rotation.z = r() * 3; m.userData.u = u; crys.push(m); } }
 
@@ -181,7 +182,7 @@ export function build(scene, sky) {
   box(1.7, 9.8, 0.3, 'white', 0, -4.9, 0, {parent: scale, r: 0.1, cast: false}); const barM = glow(GREEN); const bar = new THREE.Mesh((() => { const g = new THREE.BoxGeometry(1.1, 1, 0.2); g.translate(0, -0.5, 0); return g; })(), barM); bar.position.set(0, -0.3, 0.3); scale.add(bar);
   for (let i = 1; i <= 5; i++) box(1.7, 0.14, 0.2, i === 5 ? 'red' : 'dark', 0, -0.3 - i * 1.84, 0.42, {parent: scale, r: 0.02, cast: false}); 
   // взрыв: огненные комья и дым — вылетают из кухни вправо и вверх
-  const fireN = 46, fires = []; { const r = rnd(91); for (let i = 0; i < fireN; i++) { const m = new THREE.Mesh(blob(1.5, i * 2.3, 0.25, 1.5), new THREE.MeshBasicMaterial({color: '#ffb23c'})); m.visible = false; m.userData = {noLine: true, x: -10 + r() * 21, y: KF + 1.5 + r() * 8.5, z: -14 + r() * 12, vx: 5 + r() * 19, vy: 1 + r() * 9, d: r() * 0.25, s: 0.9 + r() * 1.3, l: 0.7 + r() * 0.8}; A.add(m); fires.push(m); } }
+  const fireN = 46, fires = []; { const r = rnd(91); for (let i = 0; i < fireN; i++) { const m = new THREE.Mesh(blob(1.5, i * 2.3, 0.25, 1.5), new THREE.MeshBasicMaterial({color: '#ffb23c'})); m.visible = false; m.layers.enable(1); m.userData = {noLine: true, x: -10 + r() * 21, y: KF + 1.5 + r() * 8.5, z: -14 + r() * 12, vx: 5 + r() * 19, vy: 1 + r() * 9, d: r() * 0.25, s: 1.2 + r() * 1.7, l: 0.7 + r() * 0.8}; A.add(m); fires.push(m); } }
   const smk = []; { const r = rnd(92); for (let i = 0; i < 16; i++) { const m = add(blob(2.2, i * 5.1, 0.2, 1.4), 'smoke', 0, 0, 0, {parent: A, cast: false, material: std('#5b5458', {roughness: 1})}); m.visible = false; m.userData = {x: 10 + r() * 9, y: 4 + r() * 6, z: -12 + r() * 9, vx: 2 + r() * 3, vy: 4 + r() * 4, d: 0.35 + r() * 0.8, s: 0.7 + r() * 0.8}; smk.push(m); } }
   const sootM = new THREE.MeshBasicMaterial({color: '#2b2326', transparent: true, opacity: 0, depthWrite: false}); const soot = new THREE.Mesh(new THREE.PlaneGeometry(2 * HX - 1.4, KC - KF), sootM); soot.position.set(0, (KC + KF) / 2, ZB + 3.4); soot.renderOrder = 7; soot.userData.noLine = true; A.add(soot);
 
@@ -197,15 +198,16 @@ export function build(scene, sky) {
   field(B, 'snow', 'hillMid', 'hillFar', ['snow', 'topsoil', 'loam', 'clayR', 'stoneL', 'deepR'], wave, [], 110);
   const glassM = new THREE.MeshStandardMaterial({color: '#dcebf2', transparent: true, opacity: 0.28, depthWrite: false, roughness: 0.15, side: DS});
   const TY = 6, TR = 2.4;
-  { const g = new THREE.CylinderGeometry(TR, TR, 26, 28, 1, true); g.rotateZ(Math.PI / 2); const m = new THREE.Mesh(g, glassM); m.position.set(3, TY, 0); m.renderOrder = 12; B.add(m); }
+  { const g = new THREE.CylinderGeometry(TR, TR, 26, 28, 1, true); g.rotateZ(Math.PI / 2); const m = new THREE.Mesh(g, glassM); m.position.set(3, TY, 0); m.renderOrder = 12; B.add(m);
+    const gb2 = new THREE.CylinderGeometry(TR + 0.05, TR + 0.05, 26, 28, 1, true, Math.PI, Math.PI); gb2.rotateZ(Math.PI / 2); const m2 = new THREE.Mesh(gb2, new THREE.MeshStandardMaterial({color: '#9fc3da', side: DS, roughness: 0.6})); m2.position.set(3, TY, 0); B.add(m2); for (const x of [-4.5, 7.5]) { const k = add(new THREE.TorusGeometry(TR + 0.1, 0.22, 8, 36), 'steelB', x, TY, 0, {parent: B}); k.rotation.y = Math.PI / 2; } }
   K.pipe([[-90, TY, 0], [-10, TY, 0]], TR, 'gasPipe', {parent: B, rs: 20, n: 8}); K.pipe([[16, TY, 0], [19, TY, 0], [19, TY - 9, 0]], TR, 'gasPipe', {parent: B, rs: 20, bend: 1.6}); for (const x of [-10, 16]) for (const d of [-0.5, 0.5]) cyl(TR + 0.8, TR + 0.8, 0.7, 'steelB', x + d, TY, 0, {parent: B, rot: [0, 0, Math.PI / 2], seg: 24});
   for (const x of [-22, -10, 16]) { box(2.2, 3.6, 5, 'concrete', x, 1.7, 0, {parent: B, r: 0.1}); add(blob(2.2, x, 0.15, 1.2, 1.7, 0.4, 1.2), 'snow', x, 0.3, 3, {parent: B, cast: false}); }
   // бочка с вонью, окошко уровня, вентиль, трубка с каплей
   cyl(4.2, 4.2, 8.6, 'stink', 0, 19.4, 0, {parent: B, seg: 22}); for (const y of [15.6, 19.4, 23.2]) cyl(4.36, 4.36, 0.5, 'leafDark', 0, y, 0, {parent: B, seg: 22}); cyl(4.4, 4.4, 0.4, 'snow', 0, 24.0, 0, {parent: B, seg: 22, cast: false});
-  for (const [x, z] of [[-4, -3], [4, -3], [-4, 3], [4, 3]]) box(0.5, 15, 0.5, 'steelB', x, 7.6, z, {parent: B, r: 0.05}); box(9, 0.5, 7, 'steelB', 0, 14.8, 0, {parent: B, r: 0.08});
+  for (const [x, z] of [[-6.4, -3.6], [6.4, -3.6]]) box(0.7, 15, 0.7, 'steelB', x, 7.6, z, {parent: B, r: 0.05}); box(14, 0.6, 9, 'steelB', 0, 14.8, 0, {parent: B, r: 0.08});
   cyl(0.55, 0.55, 3.0, 'steelB', 0, 13.2, 0, {parent: B, seg: 14}); add(new THREE.SphereGeometry(0.95, 14, 10), 'steelB', 0, 12.0, 0, {parent: B}); cyl(0.42, 0.42, 1.4, 'steelB', 0, 11.0, 0, {parent: B, seg: 14});
   cyl(0.62, 0.42, 0.5, 'dark', 0, 10.4, 0, {parent: B, seg: 14}); { const g = new THREE.CylinderGeometry(0.95, 0.95, 2.2, 18, 1, true); const m = new THREE.Mesh(g, glassM); m.position.set(0, 9.3, 0); m.renderOrder = 12; B.add(m); }
-  const wheel = new THREE.Group(); wheel.position.set(0, 12, 1.7); B.add(wheel); cyl(0.16, 0.16, 1.2, 'metal', 0, 0, -0.5, {parent: wheel, rot: [Math.PI / 2, 0, 0]}); add(new THREE.TorusGeometry(1.15, 0.17, 8, 22), 'red', 0, 0, 0, {parent: wheel}); for (let i = 0; i < 3; i++) box(2.2, 0.2, 0.16, 'red', 0, 0, 0, {parent: wheel, r: 0.04}).rotation.z = i * Math.PI / 3;
+  const wheel = new THREE.Group(); wheel.position.set(0, 12.4, 1.7); B.add(wheel); cyl(0.16, 0.16, 1.2, 'metal', 0, 0, -0.5, {parent: wheel, rot: [Math.PI / 2, 0, 0]}); add(new THREE.TorusGeometry(1.15, 0.17, 8, 22), 'red', 0, 0, 0, {parent: wheel}); for (let i = 0; i < 3; i++) box(2.2, 0.2, 0.16, 'red', 0, 0, 0, {parent: wheel, r: 0.04}).rotation.z = i * Math.PI / 3;
   const dropM = std('#8ccc22', {roughness: 0.2, emissive: '#5a9a10', emissiveIntensity: 0.35, flatShading: false}); const drop = add(new THREE.SphereGeometry(0.42, 14, 12), 'stink', 0, 10, 0, {parent: B, material: dropM, cast: false});
   // будка станции, забор, ели
   { const g = new THREE.Group(); g.position.set(-14, 0, -26); B.add(g); box(18, 9, 12, 'brickH', 0, 4.5, 0, {parent: g, r: 0.1}); box(20, 0.8, 14, 'steelB', 0, 9.4, 0, {parent: g, r: 0.1}); box(19.6, 0.7, 13.6, 'snow', 0, 10.2, 0, {parent: g, r: 0.3, cast: false}); box(3.4, 6.4, 0.3, 'cabD', -4.6, 3.3, 6.1, {parent: g, r: 0.05}); box(4, 3, 0.3, 'glass', 3.6, 5, 6.1, {parent: g, r: 0.05, cast: false, mat: {emissive: 1, win: 1, ei: 0.7}}); box(4.6, 0.3, 0.5, 'white', 3.6, 3.3, 6.3, {parent: g, r: 0.05}); }
