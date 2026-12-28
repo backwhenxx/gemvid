@@ -1,6 +1,6 @@
-[0;93m2026-12-28 00:16:26.238138272 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 5828.93it/s]
-=== sekvoya
-  ⚠ без метки, словари спорят: смолы → смо́лы / смолы́
-  ⚠ без метки, словари спорят: семена → семена́ / семе́на
-  решить вручную (словарь, правило): смолы, семена
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 8093.99it/s]
+Traceback (most recent call last):
+  File "/home/runner/work/gemvid/gemvid/scripts/stress_ai.py", line 138, in <module>
+    d = f'{ROOT}/episodes/{slug}'; t = open(d + '/voice.txt', encoding='utf8').read(); rows = text_check(clean(t), acc)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/gemvid/gemvid/episodes/sekvoya/voice.txt'
