@@ -76,8 +76,7 @@ export function build(scene, sky) {
   // подвал
   box(2 * HX, 0.8, 16.4, 'cellarD', 0, CF - 0.4, -8.2, {parent: A, r: 0.05}); box(2 * HX, -CF, 0.8, 'cellar', 0, CF / 2, ZB - 0.4, {parent: A, r: 0.05});
   box(0.9, -CF, 16, 'cellar', -HX + 0.45, CF / 2, -8, {parent: A, r: 0.05});
-  box(0.9, -CF - 5.0, 16, 'cellar', HX - 0.45, CF + (-CF - 5.0) / 2, -8, {parent: A, r: 0.05}).scale.y = 0.4; // низ правой стены: щель у ввода трубы
-  { const h = 5.4; box(0.9, h, 16, 'cellar', HX - 0.45, -h / 2, -8, {parent: A, r: 0.05}); }
+  box(0.9, -CF, 16, 'cellar', HX - 0.45, CF / 2, -8, {parent: A, r: 0.05});
   for (let j = 0; j < 6; j++) for (let i = 0; i < 8; i++) box(3.0, 1.5, 0.12, (i + j) % 3 ? 'cellar' : 'cellarD', -HX + 2.4 + i * 3.2 + (j % 2) * 0.8 - 0.4, CF + 1 + j * 1.75, ZB + 0.18, {parent: A, r: 0.05, cast: false});
   // перекрытия, стены, кухня и спальня
   box(2 * HX + 0.8, 1.0, 17, 'wood', 0, KF - 0.5, -8.4, {parent: A, r: 0.05}); box(2 * HX, 1.2, 16.6, 'wood', 0, KC + 0.6, -8.3, {parent: A, r: 0.05}); box(2 * HX + 0.8, 1.0, 17, 'wood', 0, BC + 0.5, -8.4, {parent: A, r: 0.05});
@@ -141,9 +140,9 @@ export function build(scene, sky) {
   // стол, чашка, стул, часы, лампа, цветок
   cyl(3.1, 3.1, 0.35, 'wood', -2.6, KF + 3.7, -6.4, {parent: A, seg: 20}); cyl(0.3, 0.4, 3.4, 'woodDark', -2.6, KF + 1.8, -6.4, {parent: A}); cyl(1.4, 1.6, 0.3, 'woodDark', -2.6, KF + 0.2, -6.4, {parent: A, seg: 12});
   cyl(0.45, 0.34, 0.7, 'red', -1.4, KF + 4.25, -5.6, {parent: A, seg: 12}); cyl(0.8, 0.5, 0.5, 'white', -3.6, KF + 4.15, -6.4, {parent: A, seg: 14}); for (const [dx, dz] of [[-0.25, 0], [0.25, 0.1], [0, -0.3]]) add(new THREE.IcosahedronGeometry(0.33, 1), 'jarA', -3.6 + dx, KF + 4.6, -6.4 + dz, {parent: A});
-  { const g = new THREE.Group(); g.position.set(1.0, KF, -3.0); A.add(g); for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) box(0.25, 2.4, 0.25, 'woodDark', a * 0.9, 1.2, b * 0.9, {parent: g, r: 0.03}); box(2.3, 0.3, 2.3, 'wood', 0, 2.5, 0, {parent: g, r: 0.06}); box(0.25, 2.8, 2.2, 'wood', 1.05, 3.9, 0, {parent: g, r: 0.06}); }
+  const chair = new THREE.Group(); { const g = chair; g.position.set(1.0, KF, -3.0); A.add(g); for (const [a, b] of [[-1, -1], [1, -1], [-1, 1], [1, 1]]) box(0.25, 2.4, 0.25, 'woodDark', a * 0.9, 1.2, b * 0.9, {parent: g, r: 0.03}); box(2.3, 0.3, 2.3, 'wood', 0, 2.5, 0, {parent: g, r: 0.06}); box(0.25, 2.8, 2.2, 'wood', 1.05, 3.9, 0, {parent: g, r: 0.06}); }
   cyl(0.06, 0.06, 1.8, 'dark', -2.6, KC - 0.9, -6.4, {parent: A}); add(new THREE.ConeGeometry(1.5, 1.2, 14, 1, true), 'red', -2.6, KC - 2.2, -6.4, {parent: A, mat: {side: DS}}); add(new THREE.SphereGeometry(0.5, 12, 8), 'lamp', -2.6, KC - 2.6, -6.4, {parent: A, cast: false, mat: {emissive: 1, win: 1, ei: 0.7}});
-  for (const [y, z, b] of [[KC - 3.4, -5, 60], [BF + 6, -7, 46], [CF + 8.6, -5, 46]]) { const L = new THREE.PointLight('#ffd9a0', b, 40, 1.6); L.position.set(0, y, z); L.userData.base = b; A.add(L); K.lamps.push(L); }
+  let kLight = null; for (const [y, z, b] of [[KC - 3.4, -5, 60], [BF + 6, -7, 46], [CF + 8.6, -5, 46]]) { const L = new THREE.PointLight('#ffd9a0', b, 40, 1.6); L.position.set(0, y, z); L.userData.base = b; A.add(L); K.lamps.push(L); kLight ??= L; }
   // датчик на стене под потолком и красный клапан на трубе
   const sens = new THREE.Group(); sens.position.set(0.9, KC - 1.5, ZB + 0.4); A.add(sens); box(2.2, 1.5, 0.6, 'white', 0, 0, 0.1, {parent: sens, r: 0.2}); for (let i = 0; i < 4; i++) box(0.1, 0.7, 0.1, 'dark', -0.7 + i * 0.25, 0, 0.45, {parent: sens, r: 0.02, cast: false});
   const senM = glow('#4fae5a'); const senL = new THREE.Mesh(new THREE.SphereGeometry(0.28, 12, 8), senM); senL.position.set(0.65, 0, 0.45); sens.add(senL);
@@ -182,9 +181,9 @@ export function build(scene, sky) {
   box(1.7, 9.8, 0.3, 'white', 0, -4.9, 0, {parent: scale, r: 0.1, cast: false}); const barM = glow(GREEN); const bar = new THREE.Mesh((() => { const g = new THREE.BoxGeometry(1.1, 1, 0.2); g.translate(0, -0.5, 0); return g; })(), barM); bar.position.set(0, -0.3, 0.3); scale.add(bar);
   for (let i = 1; i <= 5; i++) box(1.7, 0.14, 0.2, i === 5 ? 'red' : 'dark', 0, -0.3 - i * 1.84, 0.42, {parent: scale, r: 0.02, cast: false}); 
   // взрыв: огненные комья и дым — вылетают из кухни вправо и вверх
-  const fireN = 46, fires = []; { const r = rnd(91); for (let i = 0; i < fireN; i++) { const m = new THREE.Mesh(blob(1.5, i * 2.3, 0.25, 1.5), new THREE.MeshBasicMaterial({color: '#ffb23c'})); m.visible = false; m.layers.enable(1); m.userData = {noLine: true, x: -10 + r() * 21, y: KF + 1.5 + r() * 8.5, z: -14 + r() * 12, vx: 5 + r() * 19, vy: 1 + r() * 9, d: r() * 0.25, s: 1.2 + r() * 1.7, l: 0.7 + r() * 0.8}; A.add(m); fires.push(m); } }
+  const fireN = 120, fires = []; { const r = rnd(91); for (let i = 0; i < fireN; i++) { const m = new THREE.Mesh(blob(1.5, i * 2.3, 0.25, 1.5), new THREE.MeshBasicMaterial({color: '#ffb23c'})); m.visible = false; m.layers.enable(1); m.userData = {noLine: true, x: -10 + r() * 21, y: KF + 1.5 + r() * 8.5, z: -14 + r() * 12, vx: 5 + r() * 19, vy: 1 + r() * 9, d: r() * 0.25, s: 0.45 + r() * 0.75, l: 0.6 + r() * 0.9}; A.add(m); fires.push(m); } }
   const smk = []; { const r = rnd(92); for (let i = 0; i < 16; i++) { const m = add(blob(2.2, i * 5.1, 0.2, 1.4), 'smoke', 0, 0, 0, {parent: A, cast: false, material: std('#5b5458', {roughness: 1})}); m.visible = false; m.userData = {x: 10 + r() * 9, y: 4 + r() * 6, z: -12 + r() * 9, vx: 2 + r() * 3, vy: 4 + r() * 4, d: 0.35 + r() * 0.8, s: 0.7 + r() * 0.8}; smk.push(m); } }
-  const sootM = new THREE.MeshBasicMaterial({color: '#2b2326', transparent: true, opacity: 0, depthWrite: false}); const soot = new THREE.Mesh(new THREE.PlaneGeometry(2 * HX - 1.4, KC - KF), sootM); soot.position.set(0, (KC + KF) / 2, ZB + 3.4); soot.renderOrder = 7; soot.userData.noLine = true; A.add(soot);
+  const sootM = new THREE.MeshBasicMaterial({color: '#2b2326', transparent: true, opacity: 0, depthWrite: false}); const soot = new THREE.Mesh(new THREE.PlaneGeometry(2 * HX - 1.4, KC - KF), sootM); soot.position.set(0, (KC + KF) / 2, -0.4); soot.renderOrder = 11; soot.userData.noLine = true; A.add(soot);
 
   // утечка под улицей: вверх до мёрзлого слоя → вдоль трубы → в подвал
   const NL = 230, lb = dots(NL, BLUE, A, 0.24), lg = dots(NL, GREEN, A, 0.26), LD = []; { const r = rnd(44); for (let i = 0; i < NL; i++) LD.push({g: i / NL * 0.5, y: -5.3 - r() * 5.0, bx: -11 + r() * 21, by: CF + 2 + r() * 8.6, bz: -13.6 + r() * 12.4, stick: 16 + r() * 17, up: -5.1 - r() * 0.9, jx: (r() - 0.5) * 7, p: r() * 6.28}); }
@@ -200,7 +199,7 @@ export function build(scene, sky) {
   const TY = 6, TR = 2.4;
   { const g = new THREE.CylinderGeometry(TR, TR, 26, 28, 1, true); g.rotateZ(Math.PI / 2); const m = new THREE.Mesh(g, glassM); m.position.set(3, TY, 0); m.renderOrder = 12; B.add(m);
     const gb2 = new THREE.CylinderGeometry(TR + 0.05, TR + 0.05, 26, 28, 1, true, Math.PI, Math.PI); gb2.rotateZ(Math.PI / 2); const m2 = new THREE.Mesh(gb2, new THREE.MeshStandardMaterial({color: '#9fc3da', side: DS, roughness: 0.6})); m2.position.set(3, TY, 0); B.add(m2); for (const x of [-4.5, 7.5]) { const k = add(new THREE.TorusGeometry(TR + 0.1, 0.22, 8, 36), 'steelB', x, TY, 0, {parent: B}); k.rotation.y = Math.PI / 2; } }
-  K.pipe([[-90, TY, 0], [-10, TY, 0]], TR, 'gasPipe', {parent: B, rs: 20, n: 8}); K.pipe([[16, TY, 0], [19, TY, 0], [19, TY - 9, 0]], TR, 'gasPipe', {parent: B, rs: 20, bend: 1.6}); for (const x of [-10, 16]) for (const d of [-0.5, 0.5]) cyl(TR + 0.8, TR + 0.8, 0.7, 'steelB', x + d, TY, 0, {parent: B, rot: [0, 0, Math.PI / 2], seg: 24});
+  K.pipe([[-90, TY, 0], [-10, TY, 0]], TR, 'gasPipe', {parent: B, rs: 20, n: 8}); K.pipe([[16, TY, 0], [19, TY, 0], [19, -70, 0]], TR, 'gasPipe', {parent: B, rs: 20, bend: 1.6}); for (const x of [-10, 16]) for (const d of [-0.5, 0.5]) cyl(TR + 0.8, TR + 0.8, 0.7, 'steelB', x + d, TY, 0, {parent: B, rot: [0, 0, Math.PI / 2], seg: 24});
   for (const x of [-22, -10, 16]) { box(2.2, 3.6, 5, 'concrete', x, 1.7, 0, {parent: B, r: 0.1}); add(blob(2.2, x, 0.15, 1.2, 1.7, 0.4, 1.2), 'snow', x, 0.3, 3, {parent: B, cast: false}); }
   // бочка с вонью, окошко уровня, вентиль, трубка с каплей
   cyl(4.2, 4.2, 8.6, 'stink', 0, 19.4, 0, {parent: B, seg: 22}); for (const y of [15.6, 19.4, 23.2]) cyl(4.36, 4.36, 0.5, 'leafDark', 0, y, 0, {parent: B, seg: 22}); cyl(4.4, 4.4, 0.4, 'snow', 0, 24.0, 0, {parent: B, seg: 22, cast: false});
@@ -268,10 +267,10 @@ export function build(scene, sky) {
       // взрыв
       const bo = Math.max(0, q.bo ?? 0);
       chunks.forEach((m) => { const d = m.userData, tau = Math.min(bo, d.tl); m.position.set(d.p0.x + d.vx * tau, d.p0.y + d.vy * tau - d.g * tau * tau / 2, d.p0.z + d.vz * tau); m.rotation.set(d.w[0] * tau, d.w[1] * tau, d.w[2] * tau); });
-      fires.forEach((m) => { const d = m.userData, a = (bo - d.d) / d.l; m.visible = bo > 0 && a > 0 && a < 1; if (!m.visible) return; const e = 1 - Math.pow(1 - a, 2.2); m.position.set(d.x + d.vx * e, d.y + d.vy * e, d.z + e * 2); m.scale.setScalar(Math.max(0.02, d.s * Math.sin(Math.PI * Math.pow(a, 0.6)) * 1.5)); m.rotation.set(d.x + a, d.y + a, 0);
+      fires.forEach((m) => { const d = m.userData, a = (bo - d.d) / d.l; m.visible = bo > 0 && a > 0 && a < 1; if (!m.visible) return; const e = 1 - Math.pow(1 - a, 2.2), sc = Math.max(0.02, d.s * Math.sin(Math.PI * Math.pow(a, 0.6)) * 1.5), R = 1.9 * sc, x = d.x + d.vx * e, y = d.y + d.vy * e, out = sm((x - HX - R) / 3); m.position.set(x, Math.max(KF + R, lerp(Math.min(y, KC - R), y, out)), Math.min(-R, d.z + e * 2)); m.scale.setScalar(sc); m.rotation.set(d.x + a, d.y + a, 0);
         const c = a * 3, i = Math.min(2, Math.floor(c)); m.material.color.copy(fc[i]).lerp(fc[i + 1], c - i); });
       smk.forEach((m) => { const d = m.userData, a = Math.max(0, bo - d.d); m.visible = a > 0; if (!m.visible) return; m.position.set(d.x + d.vx * a, d.y + d.vy * a, d.z); m.scale.setScalar(Math.max(0.02, d.s * (1 - Math.exp(-a * 1.3)) * 1.5)); m.rotation.set(d.x + a * 0.3, d.y, 0); });
-      sootM.opacity = 0.62 * sm(cl((bo - 0.25) / 0.9)); soot.visible = bo > 0.25; if (bo > 0) { layM.color.set('#ff9a3a'); layM.opacity = 0.5 * Math.max(0, 1 - bo * 1.4); lay.visible = layM.opacity > 0.01; kg.m.visible = bo < 0.12; } else kg.m.visible = true;
+      const bk = sm(cl((bo - 0.2) / 0.8)); sootM.opacity = 0.6 * bk; soot.visible = bo > 0.2; kLight.intensity *= 1 - 0.9 * bk; chair.rotation.z = 1.52 * sm(cl((bo - 0.1) / 0.45)); chair.position.y = KF + 1.2 * sm(cl((bo - 0.1) / 0.45)); if (bo > 0) { layM.color.set('#ff9a3a'); layM.opacity = 0.5 * Math.max(0, 1 - bo * 1.4); lay.visible = layM.opacity > 0.01; kg.m.visible = bo < 0.12; } else kg.m.visible = true;
       // мороз и утечка
       const f = cl(q.fr ?? 0); frs.forEach((m) => { m.visible = f > 0.01; m.scale.y = Math.max(0.01, 3.7 * f); }); crys.forEach((m) => { const s = sm((f - m.userData.u * 0.85) * 7); m.visible = s > 0.02; m.scale.set(Math.max(0.01, s), Math.max(0.01, s), Math.max(0.01, 0.5 * s)); });
       const ck = cl(q.crk ?? 0); crack.visible = ck > 0.02; crack.scale.set(1.5 * Math.max(0.01, ck), 1.5 * Math.max(0.01, ck), 1);
