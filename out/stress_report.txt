@@ -1,7 +1,4 @@
-[0;93m2026-12-28 21:34:08.207303291 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 9469.38it/s]
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 7259.09it/s]
 === ledkor
   ⚠ без метки, словари спорят: дерева → дерева́ / де́рева
   решить вручную (словарь, правило): дерева
-  🔊 30.1 с: слышно «носа́», нужно «но́са» (уверенность 1.00)
-  🔊 30.4 с: слышно «ко́рмы», нужно «кормы́» (уверенность 1.00)
