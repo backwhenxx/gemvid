@@ -82,5 +82,9 @@ export function makeHero(scene) {
   const fire = (p, n = 26) => { const L = []; for (let i = 0; i < n; i++) { const e = add(new THREE.SphereGeometry(1, 16, 12), new THREE.MeshBasicMaterial({color: '#ffa640', transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false}), p, 0, 0, 0, {cast: false, recv: false}); const a = i * 2.4, r = Math.sqrt((i + 0.5) / n); L.push([e, Math.cos(a) * r, Math.sin(a) * r, 0.5 + ((i * 7) % 11) / 14, r]); }
     const l = new THREE.PointLight('#ff7a22', 0, 9, 1.6); p.add(l);
     return (t, k, y0, h, R) => { L.forEach(([e, x, z, q, r], i) => { e.visible = k > 0.01; if (!e.visible) return; const w = R * (0.2 + 0.4 * q) * (0.4 + 0.6 * k) * (0.92 + 0.08 * Math.sin(t * 9 + i * 1.7)), j = R * 0.72; e.position.set(x * j, y0 + h * (0.15 + 0.7 * q * (0.6 + 0.4 * r)), z * j); e.scale.set(w, Math.max(0.05, Math.min(w * 1.2, h * 0.55)), w); e.material.opacity = 0.22 * k; e.material.color.setHSL(0.055 + 0.07 * (1 - r), 1, 0.56); }); l.position.set(R * 0.3, y0 + h * 0.6, R * 0.3); l.intensity = 26 * k; }; };
-  return {M, add, grp, turned, qcut, plate, bbox, rod, ring, hose, spring, bolts, flow, water, fire, vapor};
+  // открыть разрез: долька сначала отходит от предмета, потом плавно уезжает вбок ЗА край кадра (не на зрителя и не исчезая на виду — Денис 28.12).
+  // k 0..1 — ход; side: 1 вправо, -1 влево; far — насколько далеко увезти (подбирать, чтобы в конце хода была за краем)
+  const slide = (plugs, k, o = {}) => { const a = Math.min(1, k / 0.35), b = Math.max(0, (k - 0.2) / 0.8), e = (x) => x * x * (3 - 2 * x), s = o.side ?? 1, g0 = o.gap ?? 1.6;
+    plugs.forEach((g) => { g.visible = k < 0.999; g.position.set(s * (g0 * e(a) + (o.far ?? 10) * e(b)), (o.lift ?? 0.5) * e(a), g0 * e(a) * 0.9 - (o.back ?? 3) * e(b)); }); };
+  return {M, slide, add, grp, turned, qcut, plate, bbox, rod, ring, hose, spring, bolts, flow, water, fire, vapor};
 }

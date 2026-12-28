@@ -93,7 +93,7 @@ export function build(scene, sky) {
     const t = q.t ?? 0, cy = q.cy ?? 0.55, c = ((cy % 1) + 1) % 1, th = cy * Math.PI * 4;
     const px = CR * Math.sin(th), py = CY + CR * Math.cos(th), pin = py + Math.sqrt(L * L - px * px); cr.rotation.z = -th; pis.position.y = pin; rodG.position.set(px, py, 0); rodG.rotation.z = Math.atan2(px, pin - py);
     const li = c < 0.25 ? Math.sin(Math.PI * sm(c / 0.25)) * 0.24 : 0, le = c > 0.75 ? Math.sin(Math.PI * sm((c - 0.75) / 0.25)) * 0.24 : 0; [li, le].forEach((d, i) => { valves[i].g.position.y = 3.12 - d; valves[i].s.scale.y = 0.72 - d; });
-    const op = sm(q.open ?? 1); plugs.forEach((g) => { g.visible = op < 0.995; g.position.set(op * 5.5, op * 1.2, op * 5.5); }); E.traverse; // долька уезжает к зрителю и вбок
+    const op = sm(q.open ?? 1); H.slide(plugs, q.open ?? 1); E.traverse; // долька уезжает к зрителю и вбок
     const top = pin + 0.6, room = 3.05 - top, b = sm((c - 0.485) / 0.035) * (1 - sm((c - 0.56) / 0.2)); fire(t, b * op, top, room, 0.95);
     mix(t * 0.8, (c < 0.25 ? sm(c / 0.04) * (1 - sm((c - 0.2) / 0.05)) : 0) * op); exh(t * 0.9, (c > 0.77 ? sm((c - 0.77) / 0.04) * (1 - sm((c - 0.95) / 0.05)) : 0) * op);
     const ht = q.heat ?? 0, me = sm(q.melt ?? 0); pm.emissive.copy(hot); pm.emissiveIntensity = ht * 0.55 + me * 1.5; pb.scale.set(1 + 0.012 * me, 1 - 0.3 * me, 1 + 0.012 * me); pb.position.y = -0.12 * me;
