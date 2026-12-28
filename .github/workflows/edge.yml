@@ -1,0 +1,21 @@
+name: Голос Edge (запасной)
+on:
+  workflow_dispatch:
+    inputs:
+      file: {description: "текст, например research/edge/t.txt", required: true}
+      voice: {description: "ru-RU-DmitryNeural | ru-RU-SvetlanaNeural", required: true, default: "ru-RU-DmitryNeural"}
+      out: {description: "куда, например research/edge/d.mp3", required: true}
+      rate: {description: "скорость", default: "+0%"}
+permissions: {contents: write}
+jobs:
+  edge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env: {F: "${{ inputs.file }}", V: "${{ inputs.voice }}", O: "${{ inputs.out }}", R: "${{ inputs.rate }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q edge-tts
+      - run: edge-tts --list-voices | grep "^ru-" ; edge-tts --file "$F" --voice "$V" --rate="$R" --write-media "$O"
+      - run: |
+          git config user.name "gemvid-bot"; git config user.email "actions@github.com"
+          git add -f "$O"; git commit -m "Голос Edge [skip ci]"; for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break; sleep 4; done
