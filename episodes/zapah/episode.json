@@ -4,7 +4,7 @@
  "whisper": "medium",
  "captionStyle": "word",
  "autoOutro": false,
- "stillPairs": true,
+ "stillPairs": false,
  "parts": 12,
  "tail": 0.4,
  "ambience": [],
