@@ -24,11 +24,11 @@ export const CAMS = {
   r0: {pos: [-6, 5.2, 8.8], look: [0.6, 0, -0.4], fov: 42}, r1: {pos: [-3.4, 4.4, 7.6], look: [0.8, 0, -0.2], fov: 42}, r2: {pos: [-7, 6.8, 10], look: [2, 0.4, -0.6], fov: 42}, r3: {pos: [-9, 7.4, 9.5], look: [3, 0.2, -0.6], fov: 42},
   k0: {pos: [-4.6, 7.2, 12.5], look: [0, 0, 0], fov: 42}, k1: {pos: [-2, 6.4, 11], look: [0, -0.2, 0], fov: 42},
   l0: {pos: [-10.5, 3.6, 3.0], look: [5, 0.2, -0.3], fov: 48}, l1: {pos: [-9, 4.4, 4.2], look: [4, 0, -0.3], fov: 48}, l2: {pos: [-5.5, 6.6, 9.6], look: [0.8, 0, 0], fov: 44},
-  w0: {pos: [-3.4, 1.4, 9.6], look: [0, -0.5, 0], fov: 42}, w1: {pos: [-2.2, 0.9, 7.6], look: [0, -0.3, 0], fov: 42}, w2: {pos: [2.4, 1.1, 7.8], look: [0, -0.35, 0], fov: 42}, w3: {pos: [1.2, 0.6, 7.2], look: [0, -0.2, 0], fov: 42},
+  w0: {pos: [-3.4, 1.4, 9.6], look: [0, -0.5, 0], fov: 42}, w1: {pos: [-2.2, 0.9, 7.6], look: [0, -0.3, 0], fov: 42}, w2: {pos: [-5.2, 1.7, 6.6], look: [0.1, -0.35, 0], fov: 42}, w3: {pos: [-0.6, 0.6, 7.2], look: [0, -0.2, 0], fov: 42},
 };
 export const T = {
   tin: [3.4, 0, 3.2], tin2: [5, 0, 3.4], sand: [-1.2, 2.6, 1], melt: [0, 0.5, 4], frame: [0, 0.2, 0.95], honey: [-1.6, 0.5, 1.1], table: [-4, 0.1, 3], roll: [0, 1.6, 0], disc: [2, 0.8, 1], lake: [-3.6, 0.2, 2.6],
-  cGl: [2.6, 1, 0.1], cTin: [-3.5, -2.6, 0.1], teeth: [2.5, 0.3, 1.9], crust: [2.2, 0, 3.4], n2: [3, 2.2, -1.4], solid: [1.6, 0.2, 1.2], cutr: [0.2, 1.1, 0], out: [0.9, 0.6, -0.4], inn: [-1.0, -0.9, 0.3], uvl: [1.6, -0.6, 0.6], pane: [-0.6, 0.5, 0.05],
+  cGl: [2.6, 1, 0.1], cTin: [-3.5, -2.6, 0.1], teeth: [2.5, 0.3, 1.9], crust: [2.2, 0, 3.4], n2: [3, 2.2, -1.4], solid: [1.6, 0.2, 1.2], cutr: [0.2, 1.1, 0], out: [0.75, 0.5, -1.0], inn: [-0.8, -0.35, 1.0], uvl: [1.6, -0.6, 0.6], pane: [-0.6, 0.5, 0.05],
 };
 const VS = `varying vec3 vN, vW, vL; void main(){ vL = position; vec4 w = modelMatrix*vec4(position,1.); vW = w.xyz; vN = normalize(mat3(modelMatrix)*normal); gl_Position = projectionMatrix*viewMatrix*w; }`;
 const NOI = `float h2(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7)))*43758.5453); }
@@ -61,7 +61,7 @@ export function build(scene, sky) {
       gl_FragColor = vec4(c, 1.); }`});
   // ── стекло ленты: жар по длине, рисунок потока, остывшее — прозрачное с бликом
   const glM = (o = {}) => new THREE.ShaderMaterial({transparent: true, depthWrite: true, side: DS, uniforms: {uT, uPh: {value: 0}, uA: {value: o.a ?? 0}, uH: {value: o.h ?? -1}}, vertexShader: VS, fragmentShader: `varying vec3 vN, vW, vL; uniform float uT, uPh, uA, uH; ${NOI}
-    void main(){ float t = uH >= 0. ? uH : 1. - smoothstep(-2., 47., vL.x); vec3 v = normalize(vW - cameraPosition), n = normalize(vN); if(!gl_FrontFacing) n = -n; float f = pow(1. - abs(dot(n, v)), 2.5);
+    void main(){ float t = uH >= 0. ? uH : 1. - smoothstep(6., 48., vL.x); vec3 v = normalize(vW - cameraPosition), n = normalize(vN); if(!gl_FrontFacing) n = -n; float f = pow(1. - abs(dot(n, v)), 2.5);
       float s = fb(vec2((vL.x - uPh)*.35, vL.z*1.7)); vec3 h = heat(t)*(.62 + .62*s); h += vec3(.35,.16,.03)*smoothstep(.62,.8,s)*t; float ed = smoothstep(.75, .1, abs(n.y)); h *= 1. - .22*ed;
       float bl = smoothstep(.34,.3,abs(fract((vW.x*.7 + vW.z*.5)*.11 + .2)-.5)); vec3 g = mix(vec3(.50,.76,.76), vec3(.95,1.02,1.05), .25*bl + .55*f); g = mix(g, vec3(.20,.55,.50), ed*.75);
       float k = smoothstep(.0, .28, t); gl_FragColor = vec4(mix(g, h, k), mix(.36 + .2*f + .12*bl + .45*ed, .97, k)); }`});
@@ -121,7 +121,7 @@ export function build(scene, sky) {
   const ribbon = (x0, x1, n, w, y, th, m, parent) => { const P = [], I = []; for (let i = 0; i <= n; i++) { const x = lerp(x0, x1, i / n), a = w(x), b = y(x), t = th(x); for (const [z, h] of [[-a, b - t * 0.6], [-a, b], [-a * 0.96, b + t * 0.4], [a * 0.96, b + t * 0.4], [a, b], [a, b - t * 0.6]]) P.push(x, h, z); } for (let i = 0; i < n; i++) for (let j = 0; j < 5; j++) { const q = i * 6 + j; I.push(q, q + 1, q + 6, q + 1, q + 7, q + 6); } const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setIndex(I); g.computeVertexNormals(); const me = new THREE.Mesh(g, m); me.receiveShadow = false; me.renderOrder = 4; me.frustumCulled = false; parent.add(me); return me; };
   const gM = glM(); ribbon(-4.4, 161, 420, wAt, yAt, thAt, gM, W);
   box(4.4, 0.7, 3.6, 'brickD', -2.2, -0.42, 0, {parent: W}); for (const s of [-1, 1]) box(4.0, 0.75, 0.6, 'brickR', -2.3, 0.3, s * 1.55, {parent: W}); box(2.6, 1.2, 4.6, 'brickR', -1.9, -1.2, 0, {parent: W});
-  box(0.35, 3.4, 2.5, 'tile', -2.5, 2.42, 0, {parent: W}); for (const s of [-1, 1]) box(0.4, 5.6, 0.35, 'steelD', -2.5, 2.4, s * 2.1, {parent: W}); box(0.5, 0.4, 4.7, 'yellow', -2.5, 5.1, 0, {parent: W});
+  box(0.35, 2.3, 2.5, 'tile', -2.5, 1.9, 0, {parent: W}); for (const s of [-1, 1]) box(0.4, 4.2, 0.35, 'steelD', -2.5, 1.7, s * 2.1, {parent: W}); box(0.5, 0.4, 4.7, 'yellow', -2.5, 3.9, 0, {parent: W});
   // зубчатые ролики на кромках
   const gearG = (() => { const s = new THREE.Shape(), n = 14; for (let i = 0; i < n * 4; i++) { const a = i / (n * 4) * Math.PI * 2, r = i % 4 < 2 ? 0.62 : 0.48; s[i ? 'lineTo' : 'moveTo'](Math.cos(a) * r, Math.sin(a) * r); } s.closePath(); return new THREE.ExtrudeGeometry(s, {depth: 0.26, bevelEnabled: false}).translate(0, 0, -0.13); })();
   const gears = []; for (const x of [8, 11.5, 15, 18.5]) for (const s of [-1, 1]) { const g = new THREE.Group(); g.position.set(x, 0.74, s * 1.86); g.rotation.y = s * 0.12; W.add(g); const w = new THREE.Mesh(gearG, M('steelL', {})); w.castShadow = true; g.add(w); cyl(0.2, 0.2, 0.36, 'red', 0, 0, 0, {parent: g, rot: [Math.PI / 2, 0, 0], seg: 12}); cyl(0.1, 0.1, s > 0 ? 3.6 : 2.6, 'iron', 0, 0.02, s * (s > 0 ? 1.95 : 1.45), {parent: g, rot: [Math.PI / 2, 0, 0], seg: 10}); if (s > 0) box(0.7, 0.8, 0.8, 'mug', 0, -0.1, 3.6, {parent: g}); gears.push(w); }
@@ -203,7 +203,7 @@ export function build(scene, sky) {
   const lamp = new THREE.Group(); L[4].add(lamp); const lb = box(0.9, 0.34, 0.34, 'dark', 0, 0, 0, {parent: lamp, r: 0.08}); const tubeM = new THREE.MeshBasicMaterial({color: '#8f6bff'}); const lt = new THREE.Mesh(new THREE.BoxGeometry(0.74, 0.16, 0.06), tubeM); lt.position.set(0, 0, -0.19); lamp.add(lt); cyl(0.09, 0.09, 0.9, 'dark', 0, -0.55, 0.05, {parent: lamp, seg: 10}); cyl(0.36, 0.42, 0.12, 'dark', 0, -1.0, 0.05, {parent: lamp, seg: 16});
   // стрелки «к улице» / «к комнате»
   const arr = (col, dir) => { const g = new THREE.Group(); L[4].add(g); const mt = new THREE.MeshBasicMaterial({color: col}); const a = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 1, 10).rotateX(Math.PI / 2), mt), b = new THREE.Mesh(new THREE.ConeGeometry(0.26, 0.5, 14).rotateX(dir * Math.PI / 2), mt); a.position.z = dir * 0.5; b.position.z = dir * 1.2; g.add(a, b); return g; };
-  const aOut = arr('#5fb4ff', -1), aIn = arr('#ffc04a', 1); aOut.position.set(0.75, 0.62, -0.3); aIn.position.set(-0.85, -0.45, -0.1);
+  const aOut = arr('#5fb4ff', -1), aIn = arr('#ffc04a', 1); aOut.position.set(0.7, 0.45, -0.3); aIn.position.set(-0.8, -0.35, -0.1);
 
   const DM = new THREE.Object3D();
   const put = (m, i, x, y, z, a = 1, b = a, c = a, rx = 0, ry = 0, rz = 0) => { DM.position.set(x, y, z); DM.scale.set(a, b, c); DM.rotation.set(rx, ry, rz); DM.updateMatrix(); m.setMatrixAt(i, DM.matrix); };
@@ -231,7 +231,7 @@ export function build(scene, sky) {
       const dr = q.drop ?? 0, sp = q.spr ?? 0, th = q.thin ?? 0, E = lerp(1.5, 3.5, sm(sp)), h = lerp(lerp(4.6, 7 * MM, sm(sp)), 4 * MM, sm(th)), f = sm(cl(dr / 0.35) ), rise = sm(cl((dr - 0.2) / 0.8)), e = lerp(1.1, E, rise > 0 ? 1 : 1);
       for (let i = 0; i <= GN; i++) { const u = i / GN * 2 - 1, x = u * e, pw = lerp(2.0, 14, sm(sp)), pf = Math.pow(Math.max(0, 1 - Math.pow(Math.abs(u), pw)), 0.55), top = Math.max(0.01, h * pf * Math.max(rise, 0.01)) * 0.86, bot = -Math.max(0.0, h * pf * rise) * 0.14, W3 = [[x, bot, 0.5], [x, top, 0.5], [x, top, -4.6], [x, bot, -4.6]]; W3.forEach((v, k) => { sP[(i * 4 + k) * 3] = v[0]; sP[(i * 4 + k) * 3 + 1] = v[1]; sP[(i * 4 + k) * 3 + 2] = v[2]; }); }
       secG.attributes.position.needsUpdate = true; secG.computeVertexNormals(); secB.visible = rise > 0.001; const fade = 1 - cl((sp - 0.05) / 0.3); const y1 = 12, y0 = lerp(12, 0.05, f), yT = lerp(12.2, 1.5, 1 - fade); strm.visible = f > 0.01 && fade > 0.01; { const yt = lerp(1.0, 12, fade), yb = Math.min(y0, yt - 0.01); strm.scale.set(1, yt - yb, 1); strm.position.set(0, (yt + yb) / 2, -0.6); }
-      mark.visible = (q.rm ?? 0) > 0.01; mark.position.y = h * 0.86 + 0.05; rul.position.y = lerp(-9, -0.35, sm(q.rm ?? 0)); mk4.visible = (q.m4 ?? 0) > 0.5;
+      mark.visible = (q.rm ?? 0) > 0.01; mark.position.y = h * 0.86 + 0.05; rul.position.y = lerp(-9, -0.35, sm(q.rm ?? 0)); rul.visible = (q.rm ?? 0) > 0.01; mk4.visible = (q.m4 ?? 0) > 0.5;
     } else if (loc === 3) {
       const cr = q.cr ?? 0, sh = q.sh ?? 0; crM.uniforms.uH.value = lerp(0.3, 0.0, q.coo ?? 0); seams.forEach(({e, d}) => { const k = cl((cr * 8.5 - d) / 1.1); e.visible = k > 0.01 && sh < 0.5; e.scale.set(k, 1, 1); });
       shards.forEach(({m, c, r, k}) => { const o = sm(cl(sh * 1.2)), fall = Math.max(0, sh - 0.2); m.position.set(c[0] + (c[0] + 1.2) * 0.42 * o, 0 + 1.5 * k * Math.sin(Math.PI * cl(sh)) * (1 + r[0]) + 0.02, c[1] + (c[1] - 0.6) * 0.42 * o); m.rotation.set(r[0] * 1.5 * o, r[1] * 0.8 * o, r[2] * 1.5 * o); });
