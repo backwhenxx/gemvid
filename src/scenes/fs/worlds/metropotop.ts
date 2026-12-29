@@ -10,21 +10,21 @@ import {makeHero, pbr} from '../hero';
 
 export const LOOK = 2, NEAR = 1, FAR = 1400, FOG = [130, 620], SHADOW = 34, SUNAT = [0, 0, -8], SKYR = 1200, SKYFOLLOW = 1;
 const FLO = -9.2, CE = -2.8, HW = 8.2, PL = -8.0, SH = 0.8, RW = 6.4, ROWS = 16, RD = 4.8, PITB = -14.0, PW = 2.9;
-export const T = {ocean: [-120, 0, -20], motor: [0.9, -11.4, -1.0], pipe: [6, -12.3, 0.4], well: [17, -9, 0.3], rail: [2.5, -9, -3], gwl: [-13, -14.8, 0.3], earth: [-12, -8, 0.3], colm: [0, -5.4, -9], river: [0, -1.2, -16], leak: [-4.2, -4.4, -4]};
+export const T = {ocean: [-118, -1, -38], motor: [0.9, -11.4, -1.0], pipe: [6, -12.3, 0.4], well: [17, -9, 0.3], rail: [2.5, -9, -3], gwl: [-13, -14.8, 0.3], earth: [-12, -8, 0.3], colm: [0, -5.4, -9], river: [0, -1.2, -16], leak: [-4.2, -4.4, -4]};
 export const CAMS = {
   a0: {pos: [-3.6, -4.9, 15], look: [0.9, -6.6, -10], fov: 42}, a1: {pos: [-1.6, -4.6, 17.5], look: [0.7, -6.4, -10], fov: 42},
   b0: {pos: [16, 8, 44], look: [0.5, 0.2, -8], fov: 42},
   p0: {pos: [6.4, -8.6, 13.5], look: [0.9, -11.0, -1.2], fov: 40}, p1: {pos: [4.2, -9.8, 10.2], look: [0.5, -11.4, -1.2], fov: 40},
   i0: {pos: [-5.6, -5.0, 9], look: [1.8, -7.6, -14], fov: 44}, i1: {pos: [-4.6, -4.4, 11], look: [1.6, -7.2, -14], fov: 44},
   s0: {pos: [3, -3.4, 32], look: [0.2, -5.2, -4], fov: 42}, s1: {pos: [5, -2.0, 40], look: [0.2, -4.6, -4], fov: 42},
-  o0: {pos: [-52, 44, 128], look: [-76, 4, -40], fov: 44}, o1: {pos: [-34, 36, 112], look: [-64, 3, -40], fov: 44},
+  o0: {pos: [-178, 20, -14], look: [-70, 9, -58], fov: 42}, o1: {pos: [-160, 17, -20], look: [-70, 9, -58], fov: 42},
   g0: {pos: [-13, -3.6, 25], look: [-6.4, -7.4, -2], fov: 42}, g1: {pos: [-11, -4.6, 19], look: [-6.4, -7.6, -2], fov: 42},
   r0: {pos: [-7, -2.0, 25], look: [0.6, -5.6, -6], fov: 42}, r1: {pos: [-4, -2.8, 21], look: [0.8, -6.0, -6], fov: 42},
   w0: {pos: [27, 6.5, 27], look: [16, 0.6, -4], fov: 42}, w1: {pos: [24, 1.0, 38], look: [11.5, -7.4, 0], fov: 42}, w2: {pos: [14, 0.0, 52], look: [7.6, -7.0, 0], fov: 42},
   v0: {pos: [22, 3.4, 17], look: [16.6, 1.0, -2], fov: 40}, v1: {pos: [21, 3.0, 14.5], look: [16.6, 1.2, -2], fov: 40}, v2: {pos: [9, -1.6, 44], look: [4.6, -6.8, 0], fov: 42},
   c0: {pos: [-3.9, -4.6, 7], look: [0.2, -5.6, -9], fov: 42}, c1: {pos: [-3.0, -4.7, 3], look: [0.1, -5.5, -9], fov: 42},
-  d0: {pos: [10, 15, 34], look: [0, -0.4, -20], fov: 42}, d1: {pos: [8, 14, 30], look: [0, -1.2, -20], fov: 42}, d2: {pos: [4, 8.5, 26], look: [0, -1.4, -22], fov: 42},
-  e0: {pos: [20, 3, 62], look: [5.2, -5.4, -4], fov: 42}, e1: {pos: [17, 1.6, 56], look: [5.2, -5.6, -4], fov: 42},
+  d1: {pos: [9, 13, 38], look: [0, -2.0, -14], fov: 42}, d2: {pos: [4, 8.5, 27], look: [0, -1.4, -22], fov: 42},
+  e0: {pos: [22, 3, 74], look: [4.8, -1.4, -4], fov: 42}, e1: {pos: [18, 1.4, 67], look: [5.0, -1.8, -4], fov: 42},
   cover: {pos: [-4.4, -3.6, 20], look: [0.6, -6.2, -10], fov: 42},
 };
 const hs = (i, k) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
@@ -49,12 +49,12 @@ export function build(scene, sky) {
   const bound = (k, x) => k === 0 ? 0 : [0, -1.6, -7.2, -15.5, -70][k] + (k < 4 ? 0.7 * (vnoise(x * 0.09, k * 3, 0) - 0.5) : 0);
   const S7 = HW + SH;
   const faceG = grab(() => cutFace(K, ['soilA', 'soilB', 'soilC', 'soilD'], bound, OX, 150, [{x0: -RW, x1: RW, y0: CE - 0.01, y1: 0.02}, {x0: -S7, x1: S7, y0: FLO - SH, y1: CE + SH}, {x0: -PW - 0.6, x1: PW + 0.6, y0: PITB - 0.6, y1: FLO}], ZF, 0.2));
-  { const g = H.grp(), r = rnd(5); for (let i = 0; i < 210; i++) { const x = -42 + r() * 84, y = -1.9 - r() * 24, s = 0.12 + r() * r() * 0.55; if (Math.abs(x) < S7 + 0.7 && y > FLO - 1.6) continue; if (Math.abs(x) < 13 && y > -15.4) continue; if (Math.abs(x - 17) < 0.9) continue; const e = H.add(blob(s, i, 0.25, 1.5, 1.3, 0.8, 0.3, 0), K.M(i % 3 ? 'stone' : 'rock'), g, x, y, ZF, {cast: false}); e.rotation.z = r() * 3; } bake(g); }
+  { const g = H.grp(), r = rnd(5); for (let i = 0; i < 210; i++) { const x = -42 + r() * 84, y = -1.9 - r() * 24, s = 0.12 + r() * r() * 0.55; if (Math.abs(x) < S7 + 0.7 && y > FLO - 1.6) continue; if (Math.abs(x) < 13 && y > -15.4) continue; if (Math.abs(x - 17) < 0.9) continue; const e = H.add(blob(s, i, 0.25, 1.5, 1.3, 0.8, 0.3, 0), K.M(i % 3 ? 'stone' : 'rock'), g, x, y, ZF, {cast: false}); e.rotation.z = r() * 3; } for (let i = 0; i < 46; i++) { const x = -40 + r() * 80, y = -17 - r() * 18; if (Math.abs(x - 17) < 2.4) continue; const e = H.add(blob(0.8 + r() * 1.5, 300 + i, 0.25, 1.5, 1.3, 0.75, 0.14, 1), K.M(i % 2 ? 'stone' : 'rock'), g, x, y, ZF, {cast: false}); e.rotation.z = r() * 3; } bake(g); }
   // вода в земле: полупрозрачный слой ниже уровня uL, у скважины — воронка
   const gu = {uL: {value: -4}, uD: {value: 0}, uT: {value: 0}, uW: {value: 17}};
   const gwm = new THREE.ShaderMaterial({transparent: true, depthWrite: false, uniforms: gu, vertexShader: 'varying vec3 vP; void main(){ vP = (modelMatrix*vec4(position,1.)).xyz; gl_Position = projectionMatrix*viewMatrix*vec4(vP,1.); }',
     fragmentShader: `varying vec3 vP; uniform float uL, uD, uT, uW; void main(){ float l = uL - uD*7.5*exp(-abs(vP.x-uW)/4.2) - uD*4.*exp(-abs(vP.x+24.)/4.) + .09*sin(vP.x*.9+uT*1.3); float d = l - vP.y; if (d < 0.) discard;
-      float e = 1.-smoothstep(.1,.3,d); float s = .5+.5*sin(vP.x*1.1+sin(vP.y*1.7+uT*.8)*1.2+uT*.5); vec3 c = mix(vec3(.03,.24,.46), vec3(.06,.36,.58), s*.25); c = mix(c, vec3(.55,.85,.95), e); gl_FragColor = vec4(c, mix(.74, .95, e)); }`});
+      float e = 1.-smoothstep(.1,.3,d); float s = .5+.5*sin(vP.x*1.1+sin(vP.y*1.7+uT*.8)*1.2+uT*.5); vec3 c = mix(vec3(.03,.24,.46), vec3(.06,.36,.58), s*.25); c = mix(c, vec3(.55,.85,.95), e); gl_FragColor = vec4(c, mix(.84, .96, e)); }`});
   { const s = new THREE.Shape([[OX, -70], [150, -70], [150, -0.5], [OX, -0.5]].map((v) => new THREE.Vector2(...v))); const p = [[-S7, CE + SH], [S7, CE + SH], [S7, FLO - SH], [PW + 0.6, FLO - SH], [PW + 0.6, PITB - 0.6], [-PW - 0.6, PITB - 0.6], [-PW - 0.6, FLO - SH], [-S7, FLO - SH]]; s.holes.push(new THREE.Path(p.map((v) => new THREE.Vector2(...v)))); const e = H.add(new THREE.ShapeGeometry(s), gwm, scene, 0, 0, 0.16, {cast: false, recv: false}); e.renderOrder = 2; }
 
   // поверхность: плита с вырезом под дорогу
@@ -63,6 +63,9 @@ export function build(scene, sky) {
   // океан слева
   const sea = H.water(1400, 1600, scene, OX - 700, -1.2, ZF - 800, {f: 0.4, a: 0.05, color: '#2a7896'}); sea.material.roughness = 0.7;
   H.add(new THREE.PlaneGeometry(500, 60), pbr('#2f7f9e', 0, 0.7), scene, OX - 250, -31.2, ZF - 0.03, {cast: false}); H.add(B(1.6, 9, 160), 'concrete', scene, OX - 0.6, -4.2, -80.5, {cast: false});
+
+  // паром у берега: чтобы океан был живым
+  const ferry = H.grp(scene, -112, -1.2, -44); { const h = new THREE.Shape([[-9, 0], [9, 0], [11, 2.4], [-11, 2.4]].map((v) => new THREE.Vector2(...v))); H.plate(h, 5, 'yellow', ferry, 0, -0.4, -2.5); H.bbox(18, 1.9, 4.6, 'white', ferry, 0, 3.0, 0); H.bbox(12, 1.6, 4.0, 'white', ferry, 0, 4.8, 0); for (let i = 0; i < 9; i++) for (const s of [-1, 1]) H.add(B(1.2, 0.8, 0.1), pane, ferry, -7.2 + i * 1.8, 3.2, s * 2.32, {cast: false}); H.rod(0.6, 2, 'red', ferry, -1.5, 6.4, 0); H.bbox(3, 1.4, 3, 'yellow', ferry, 3.5, 6.2, 0); bake(ferry); ferry.rotation.y = 1.2; }
 
   // ════ ТОННЕЛЬ
   const TL = 132, tileT = canvasTex(256, 256, (g) => { g.fillStyle = '#b9b4a6'; g.fillRect(0, 0, 256, 256); for (let y = 0; y < 8; y++) for (let x = -1; x < 4; x++) { const v = 236 + Math.round(16 * hs(x + 5 + y * 7, 2)); g.fillStyle = `rgb(${v},${v - 3},${v - 12})`; g.fillRect(x * 64 + (y % 2) * 32 + 2, y * 32 + 2, 60, 28); } });
@@ -119,7 +122,7 @@ export function build(scene, sky) {
   const wfm = new THREE.MeshStandardMaterial({color: '#2f8fbd', transparent: true, opacity: 0.62, depthWrite: false, roughness: 0.25}), unit = new THREE.PlaneGeometry(1, 1); unit.translate(0, 0.5, 0);
   const wf1 = H.add(unit, wfm, scene, 0, FLO, 0.02, {cast: false}), wf2 = H.add(unit, wfm, scene, 0, CE, 0.02, {cast: false}), wf0 = H.add(unit, wfm, scene, 0, PITB, 0.02, {cast: false}); [wf0, wf1, wf2].forEach((e) => (e.renderOrder = 4)); const edge = H.add(B(1, 0.09, 0.06), new THREE.MeshBasicMaterial({color: '#bfeaf7'}), scene, 0, 0, 0.06, {cast: false});
   // течь: струи с потолка и стен, бусины из земли
-  const LK = [[-6.0, -2.6, -6.0, 0.9], [-4.4, -4.2, -4.4, 0.05], [0.9, -9, -0.9, 0.05], [6.0, -6, 6.0, 0], [4.6, -14, 4.4, 0], [-3.6, -17, -3.6, 0]].map(([x, z, x2, a]) => H.flow([[x, CE - (Math.abs(x) > 7 ? 1.6 : 0), z], [lerp(x, x2, 0.6), lerp(CE, PL, 0.42), z], [x2, Math.abs(x2) > 5.2 ? PL : FLO + 0.4, z]], 34, 0.085, '#8fd6f2', scene, {stretch: 4.2, op: 0.9}));
+  const LK = [[-6.0, -2.6, -6.0, 0.9], [-4.4, -4.2, -4.4, 0.05], [0.95, -9, 0.95, 0.05], [6.0, -6, 6.0, 0], [4.5, -14, 4.5, 0], [-3.6, -17, -3.6, 0]].map(([x, z, x2, a]) => H.flow([[x, CE - (Math.abs(x) > 7 ? 1.6 : 0), z], [lerp(x, x2, 0.6), lerp(CE, PL, 0.42), z], [x2, Math.abs(x2) > 5.2 ? PL : FLO + 0.4, z]], 34, 0.085, '#8fd6f2', scene, {stretch: 4.2, op: 0.9}));
   const spl = [[-6.0, PL + 0.1, -2.6], [-4.4, FLO + 0.5, -4.2], [6.0, PL + 0.1, -6]].map(([x, y, z]) => H.vapor(scene, x, y, z, {s: 0.55, op: 0.5, color: '#dff4fb', v: 0.9, n: 6}));
   const SP = [[[-19, -10.5], [-13, -8.4], [-8.4, -6.8]], [[-18, -5.2], [-12.5, -5], [-8.4, -4.4]], [[-14, -14.5], [-10.4, -11.8], [-7.2, -9.9]], [[20, -6.2], [13, -5.6], [8.4, -4.8]], [[19, -12.6], [13.4, -10], [8.4, -7.6]]].map((p) => H.flow(p.map(([x, y]) => [x, y, 0.55]), 13, 0.2, '#7fd4f5', scene));
 
@@ -176,7 +179,7 @@ export function build(scene, sky) {
   const animate = (q) => { const t = q.t ?? 0, w = q.w ?? -20, col = q.col ?? 0, gr = q.gr ?? 0, run = q.run ?? 1, vz = q.vz ?? 0, lk = q.lk ?? 0;
     if (sun) { const s = q.ss ?? 34; off.copy(sun.position).sub(sun.target.position).normalize().multiplyScalar(130); sun.target.position.set(q.sx ?? 0, q.sy ?? 0, q.sz ?? -8); sun.position.copy(sun.target.position).add(off); const c = sun.shadow.camera; Object.assign(c, {left: -s, right: s, top: s, bottom: -s, near: 1, far: 300}); c.updateProjectionMatrix(); }
     clouds.forEach((g, i) => { g.userData.x0 ??= g.position.x; g.position.x = g.userData.x0 + t * (1.6 + 0.4 * i); });
-    sea.userData.setT(t); wat.userData.setT(t); train.position.z = q.tr ?? -100; trL.intensity = (q.tr ?? -100) > -70 ? 26 : 0;
+    sea.userData.setT(t); ferry.position.z = -40 - ((t * 0.9) % 60) * 0.35; wat.userData.setT(t); train.position.z = q.tr ?? -100; trL.intensity = (q.tr ?? -100) > -70 ? 26 : 0;
     gu.uL.value = q.gw ?? -3.4; gu.uD.value = q.dip ?? 0; gu.uT.value = t;
     // вода в приямке и в тоннеле
     const pitLv = Math.min(FLO, Math.max(PITB + 0.05, w > FLO ? FLO : lerp(PITB + 0.5, FLO, sm((w + 14) / (14 + FLO))))); wf0.scale.set(PW * 2, pitLv - PITB, 1);
