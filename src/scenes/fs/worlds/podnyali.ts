@@ -13,13 +13,13 @@ import {makeHero, pbr} from '../hero';
 export const LOOK = 2, NEAR = 1, FAR = 1400, FOG = [130, 760], SHADOW = 34, SUNAT = [0, 0, -4], SKYR = 1200, SKYFOLLOW = 1;
 const ZF = 1.5, FL = -2.4, RISE = 1.83, LAKE = -0.35;
 const PX = 24, PY0 = -2.3; // начало трубы, глубина закопанной
-export const T = {pipe: [44, 1.0, 2.0], pipeLow: [44, -2.3, 2.0], lake: [92, -0.6, 1.6], street: [16, 1.7, 1.5], door: [34.7, 1.2, -5.9], screw: [0.0, -1.0, 1.0], bed: [0, 2.4, 1.4], levl: [70, -0.35, 1.7]};
+export const T = {lake: [92, -0.6, 1.6], street: [16, 1.7, 1.5], door: [34.7, 1.2, -5.9], screw: [0.0, -1.0, 1.0], bed: [0, 2.4, 1.4], levl: [70, -0.35, 1.7]};
 export const CAMS = {
-  h0: {pos: [40, 14, 52], look: [1, 8.4, -5], fov: 40}, h1: {pos: [33, 9, 50], look: [1, 8.0, -5], fov: 40},
+  h0: {pos: [35.5, 11.5, 40], look: [1, 8.6, -5], fov: 40}, h1: {pos: [39.79, 14.2, 44.64], look: [1, 8.2, -5], fov: 40},
   r0: {pos: [0.75, 1.95, 4.3], look: [0.05, 1.42, -1], fov: 40}, r1: {pos: [0.45, 1.8, 3.4], look: [0.05, 1.4, -1], fov: 40},
   s0: {pos: [36, 12, 42], look: [10, 4.6, -6], fov: 40}, s1: {pos: [32, 10.5, 36], look: [11, 4.0, -6], fov: 40}, s2: {pos: [28, 9.5, 31], look: [12, 3.6, -6], fov: 40},
   c0: {pos: [128, 26, 62], look: [72, 7, -14], fov: 42}, c1: {pos: [116, 17, 50], look: [70, 5.5, -12], fov: 42},
-  m0: {pos: [50, 4.6, 15], look: [43, 1.6, -5], fov: 42}, m1: {pos: [47, 4.2, 13], look: [40, 1.8, -6], fov: 42},
+  m0: {pos: [50, 5.2, 14], look: [43, 3.1, -5], fov: 42}, m1: {pos: [47, 4.8, 12], look: [40, 3.2, -6], fov: 42},
   p0: {pos: [66, 4.6, 27], look: [66, 0.4, 0], fov: 42}, p1: {pos: [70, 4.2, 25], look: [70, 0.3, 0], fov: 42}, p2: {pos: [66, 5.4, 26], look: [66, 1.0, 0], fov: 42}, p3: {pos: [58, 7, 26], look: [55, 1.4, -2], fov: 42},
   d0: {pos: [47, 8.4, 18], look: [41, 1.4, -5], fov: 42}, d1: {pos: [41.5, 8.4, 13], look: [35.6, 1.7, -5.4], fov: 42},
   j0: {pos: [13, 5, 30], look: [0, 1.6, -2], fov: 40}, j1: {pos: [5.4, 0.2, 13], look: [0.2, -0.9, 0], fov: 40}, j2: {pos: [2.0, -0.55, 6.6], look: [0.05, -1.2, 0.9], fov: 40}, j3: {pos: [1.6, -0.5, 6.1], look: [0.05, -1.0, 0.9], fov: 40},
@@ -202,16 +202,16 @@ export function build(scene, sky) {
     if (sun) { const s = [36, 62, 9, 24][set], f = [[q.sx ?? 0, 3, -5], [q.sx ?? 20, 3, -5], [0, 1.5, 0], [0, 1, 0]][set]; off.copy(sun.position).sub(sun.target.position).normalize().multiplyScalar(130); sun.target.position.set(...f); sun.position.copy(sun.target.position).add(off); const c = sun.shadow.camera; Object.assign(c, {left: -s, right: s, top: s, bottom: -s, near: 1, far: 300}); c.updateProjectionMatrix(); }
     lakeW.userData.setT(t); chim.forEach((f) => f(t, A || Q ? 1 : 0));
     const up = q.up ?? 0, dig = q.dig ?? 0, yy = up0 * up; plug.visible = A && dig < 0.999; plug.position.y = -2.47 * sm(dig);
-    HG.position.y = yy; if (A) { const a = up * 75.4; jacks(yy - 0.65, a); HS.position.y = yy - 0.65; HS.rotation.y = a; H.slide([jb.plug], q.open ?? 0, {far: 5, gap: 1.15, lift: 0.1, back: 0}); JG.visible = dig > 0.001; }
+    HG.position.y = yy; if (A) { const a = up * 24; jacks(yy - 0.65, a); HS.position.y = yy - 0.65; HS.rotation.y = a; H.slide([jb.plug], q.open ?? 0, {far: 5, gap: 1.15, lift: 0.1, back: 0}); JG.visible = dig > 0.001; }
     if (A) { const p = flagG.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, 0.28 * (p.getX(i) + 1.5) / 3 * Math.sin(p.getX(i) * 2.2 - t * 4)); p.needsUpdate = true; flagG.computeVertexNormals(); } smk.forEach((f) => f(t, A ? 1 : 0));
     const lit = q.lit ?? 0; hot.forEach((m, i) => (m.emissiveIntensity = 0.06 + 1.25 * sm(lit * 2.2 - i * 0.4))); const dk = q.dark ?? 0, gl = q.glow ?? 0; hw.forEach((m, i) => (m.emissiveIntensity = 0.05 + 1.2 * gl * (1 - sm(dk * 7 - [2, 4, 0, 5, 1, 3][i])))); cityG.emissiveIntensity = 0.05 + 0.9 * gl * (1 - 0.7 * dk); qg.forEach((m, i) => (m.emissiveIntensity = i === 2 ? 0.75 : 0.12 + 0.5 * gl)); carW.emissiveIntensity = 1.3; lampM.emissiveIntensity = 0.3 + 1.6 * Math.max(gl, lit);
     // насыпь, труба, вода
     const f = A ? q.fill ?? 0 : 0; setFill(f); cl.visible = f > 0.02 && f < 0.985; if (cl.visible) { const fx = lerp(86, 2, f) + 4.5; for (let i = 0; i < 130; i++) { const u = (t * 1.1 + hs(i, 1)) % 1, x = fx + (hs(i, 2) - 0.5) * 7, h = hAt(x, f), s = 0.05 + 0.13 * hs(i, 3); D.position.set(x, h + 0.1 + 3.4 * (1 - u * u), lerp(-4, 1.2, hs(i, 4))); D.rotation.set(i + t * 2, i * 2, 0); D.scale.set(1.4, 0.8, 1).multiplyScalar((x < 11 || x > 79 ? 0.001 : s) * Math.min(1, u * 6)); D.updateMatrix(); cl.setMatrixAt(i, D.matrix); } cl.instanceMatrix.needsUpdate = true; }
-    const pp = q.pipe ?? -1.01, k = sm(Math.max(0, pp)); PG.visible = A && pp > -1; PG.position.set(PX + 90 * Math.max(0, -pp), lerp(PY0, 1.02, k), lerp(1.72, 1.74, k)); PG.rotation.z = lerp(-0.004, -0.0095, k);
+    const pp = q.pipe ?? -1.01, k = sm(Math.max(0, pp)); PG.visible = A && pp > -1; PG.position.set(PX + 62 * Math.max(0, -pp), lerp(PY0, 1.02, k), 2.36); PG.rotation.z = lerp(-0.004, -0.0095, k);
     const fw = q.flow ?? 0, bb = q.back ?? 0; wat.scale.x = Math.max(0.01, (PL - 0.3) * Math.max(fw, 0.42 * bb)); wat.visible = fw > 0.01 || bb > 0.01; watB.scale.set(Math.max(0.01, 34 * bb), 1.04, 1); watB.visible = bb > 0.01; fl(t * 0.12, Math.max(fw > 0.5 ? (fw - 0.5) * 2 : 0, 0)); bk(-t * -0.1, bb > 0.2 ? bb : 0); FALL(t, A && fw > 0.9 ? 1 : 0);
     const lv = q.lev ?? 0; dash.visible = A && lv > 0.01; dash.children.forEach((e, i) => { const s = sm(lv * 27 - i); e.scale.x = Math.max(0.001, s); });
     CART.visible = A && f < 0.02; const md = q.mud ?? 1; PUD.visible = A && f < 0.6; PUD.children.forEach((e) => { const s = Math.max(0.01, 0.25 + 0.85 * md); e.scale.set(e.userData.s[0] * s, 1, e.userData.s[1] * s); }); LAMPS.position.y = hAt(16, f) - (f > 0.9 ? 0 : 0);
-    if (Q) { const r = q.rq ?? 0; QG.position.y = 1.42 * r; qj(1.42 * r - 0.65, r * 60); }
+    if (Q) { const r = q.rq ?? 0; QG.position.y = 1.42 * r; qj(1.42 * r - 0.65, r * 30); }
     if (set === 2) OUT.position.y = -up0 * (q.rm ?? 0); tea(t * 0.7, set === 2 ? 1 : 0); rl.intensity = set === 2 ? 6 : 0;
     CARS.position.x = q.tr ?? 0;
     clouds.forEach((g, i) => { g.userData.x0 ??= g.position.x; g.position.x = g.userData.x0 + t * (1.6 + 0.4 * i); });
