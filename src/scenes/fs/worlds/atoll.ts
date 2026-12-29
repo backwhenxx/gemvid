@@ -19,13 +19,13 @@ export const T = {
 export const CAMS = {
   x1: {pos: [17, 25, 56], look: [0, -1.5, 0], fov: 46}, x2: {pos: [3, 60, 34], look: [0, -1, 0.5], fov: 44},
   v0: {pos: [10, 3, 76], look: [0, -13, 0], fov: 46}, v1: {pos: [14, 16, 72], look: [0, -7, 0], fov: 46},
-  r0: {pos: [24, 7.5, 24], look: [13.2, -2, 0], fov: 44}, k0: {pos: [18, 12, 72], look: [0, -9, 0], fov: 46},
+  r0: {pos: [25, 6.5, 25], look: [15.6, -2, 0], fov: 44}, k0: {pos: [18, 12, 72], look: [0, -9, 0], fov: 46},
   g0: {pos: [-14, 10, 74], look: [0, -11, 0], fov: 46}, g1: {pos: [-3, 14, 72], look: [0, -11, 0], fov: 46}, g2: {pos: [4, 42, 62], look: [0, -5, -4], fov: 46},
-  b0: {pos: [21.5, 4.8, 15], look: [15.2, 0.6, 0], fov: 44}, b1: {pos: [20.5, -9, 21], look: [14.6, -10.5, 0], fov: 44}, b2: {pos: [18.5, -21, 25], look: [13.4, -23.4, 0], fov: 44},
+  b0x: {pos: [21.5, 4.8, 15], look: [15.2, 0.6, 0], fov: 41.8}, b0: {pos: [21.5, 4.8, 15], look: [15.2, 0.6, 0], fov: 44}, b1: {pos: [20.5, -9, 21], look: [14.6, -10.5, 0], fov: 44}, b2: {pos: [18.5, -21, 25], look: [13.4, -23.4, 0], fov: 44},
   f0: {pos: [12.2, 2.6, 8.6], look: [14.9, 0.5, -0.9], fov: 42}, f1: {pos: [8, 12, 80], look: [0, -11, 0], fov: 46},
   c0: {pos: [3.4, 1.4, 11], look: [0, -0.8, 0], fov: 46}, c1: {pos: [2.6, -4.2, 11], look: [0, -6.0, 0], fov: 46}, c2: {pos: [1.6, -7.2, 9.6], look: [0, -8.6, 0], fov: 46}, c3: {pos: [-2.6, -1.8, 13], look: [0, -3.4, 0], fov: 46},
-  d0: {pos: [2.0, 9.4, 10.6], look: [0, 0.1, 0.9], fov: 42}, d1: {pos: [0.6, 8.6, 9.6], look: [0, 0.1, 1.0], fov: 42}, d2: {pos: [0.5, 4.9, 7.6], look: [0.1, 4.1, -5], fov: 44},
-  p0: {pos: [-3.5, 2.6, 15], look: [0.3, 1.7, -2], fov: 46}, p1: {pos: [0.5, 2.4, 11.8], look: [0.15, 0.95, 5.4], fov: 42}, p2: {pos: [0.2, 2.2, 11.3], look: [0.2, 0.95, 5.4], fov: 42}, p3: {pos: [2.2, 3.0, 14.6], look: [0.7, 1.3, -1], fov: 46},
+  d0: {pos: [2.0, 9.4, 10.6], look: [0, 0.1, 0.9], fov: 42}, d1: {pos: [0.6, 8.6, 9.6], look: [0, 0.1, 1.0], fov: 42}, d2: {pos: [0.4, 5.3, 7.4], look: [0.1, 3.7, -5], fov: 44},
+  p0b: {pos: [-2.6, 2.6, 14.6], look: [0.3, 1.5, -1], fov: 46}, p0: {pos: [-3.5, 2.6, 15], look: [0.3, 1.7, -2], fov: 46}, p1: {pos: [0.6, 2.6, 12.6], look: [0.2, 0.9, 5.4], fov: 50}, p2: {pos: [0.2, 2.4, 12.1], look: [0.2, 0.9, 5.4], fov: 50}, p3: {pos: [2.2, 3.0, 14.6], look: [0.7, 1.3, -1], fov: 46},
   cover: {pos: [8, 30, 60], look: [0, -8, 0], fov: 46},
 };
 export const ORBITS = {hook: {c: [0, -1.5, 0], r: [66, 58.523], h: [30, 26.5], a: [-70, 16.887], fov: [48, 46]}};
@@ -33,16 +33,16 @@ export const ORBITS = {hook: {c: [0, -1.5, 0], r: [66, 58.523], h: [30, 26.5], a
 // ── форма острова ──
 const rw = (a) => 1 + 0.09 * Math.sin(2 * a + 0.9) + 0.05 * Math.sin(3 * a + 2.4) + 0.03 * Math.sin(5 * a);
 const volc = (r, a) => {
-  const x = Math.cos(a), z = Math.sin(a); let h = r < 13 ? 10.5 * Math.pow(1 - r / 13, 1.18) : -0.62 * (r - 13);
+  const x = Math.cos(a), z = Math.sin(a); let h = r < 13 ? 10.5 * Math.pow(1 - r / 13, 1.18) : -1.6 * (r - 13);
   h += (r < 13 ? 2.4 : 1.6) * (vnoise(x * 3.4 + 7, z * 3.4 + 3, r * 0.16) - 0.5) * Math.min(1, r / 5) * (0.35 + 0.65 * Math.min(1, Math.abs(r - 13.4) / 3));
   if (r < 2) h -= 2.2 * (1 - (r / 2) ** 2); return h;
 };
 const isl = (a) => { const v = vnoise(Math.cos(a) * 2.1 + 5, Math.sin(a) * 2.1 + 2, 1.5), c = Math.max(Math.exp(-((a / 0.4) ** 2)), Math.exp(-(((Math.abs(a) - Math.PI) / 0.4) ** 2)), Math.exp(-(((a - PI2) / 0.4) ** 2))); return Math.max(sm((v - 0.42) / 0.14), sm(c * 1.6)); };
 const reef0 = (r, a, k) => { // верх известняка
-  const n = 0.35 * (hash3(Math.round(a * 40), Math.round(r * 4), 3) - 0.5);
+  const n = 0.35 * sm(r / 9) * (hash3(Math.round(a * 40), Math.round(r * 4), 3) - 0.5);
   if (r < 12.2) return lerp(-2.7, -0.35, sm((r - 10.2) / 2)) + n * 0.6;
   if (r < 15.2) return -0.3 + n * 0.3 * (1 - k) + k * 1.05 * isl(a) * sm(1 - Math.abs(r - 13.9) / 1.25);
-  return -0.3 - 2.1 * (r - 15.2) + n * 2.2;
+  return -0.3 - 2.7 * (r - 15.2) + n * 2.2;
 };
 const flex = (r, s) => -SK * s * Math.exp(-((r / 38) ** 2));
 // все высоты разом: [вулкан, верх]
@@ -90,13 +90,13 @@ export function build(scene, sky) {
     const tr = polar(RR, na, a0, a1), col = new Float32Array(tr.N * 3); tr.g.setAttribute('color', new THREE.BufferAttribute(col, 3));
     const m = new THREE.Mesh(tr.g, VM({roughness: 0.95})); m.castShadow = m.receiveShadow = true; m.frustumCulled = false; P.add(m);
     const w = polar(RW, na, a0, a1), wc = new Float32Array(w.N * 4); w.g.setAttribute('color', new THREE.BufferAttribute(wc, 4)); w.g.setAttribute('normal', new THREE.BufferAttribute(new Float32Array(w.N * 3).map((_, i) => (i % 3 === 1 ? 1 : 0)), 3)); w.g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(w.N * 2), 2));
-    const wm = water(10, 10, P, 0, 0, 0, {color: '#ffffff', op: 0.99, f: 1.3, a: 0.03}); wm.geometry = w.g; wm.rotation.set(0, 0, 0); wm.material.vertexColors = true; wm.material.depthWrite = false; wm.material.side = 2; wm.material.roughness = 0.24; wm.material.customProgramCacheKey = () => 'atollw' + (half ? 0 : 1); wm.frustumCulled = false; wm.renderOrder = 4; WAT.push(wm);
+    const wm = water(10, 10, P, 0, 0, 0, {color: '#ffffff', op: 0.99, f: 1.3, a: 0.03}); wm.geometry = w.g; wm.rotation.set(0, 0, 0); wm.material.vertexColors = true; wm.material.depthWrite = false; wm.material.side = 2; wm.material.roughness = 0.5; wm.material.customProgramCacheKey = () => 'atollw' + (half ? 0 : 1); wm.frustumCulled = false; wm.renderOrder = 4; WAT.push(wm);
     // деревья на склонах, пальмы на островках, кораллы на кромке
     const mk = (g, n, mat) => { const im = new THREE.InstancedMesh(g, mat, n); im.castShadow = true; im.receiveShadow = true; im.frustumCulled = false; P.add(im); return im; };
     const span = a1 - a0, r0 = rnd(31), TR = [], PL = [], CO = [];
     for (let i = 0; i < 620; i++) { const R = 2.6 + 10.0 * Math.sqrt(r0()), a = a0 + span * r0(); if (half && Math.sin(a) * R < 0.5) continue; TR.push([R * rw(a), a, 0.3 + 0.34 * r0(), r0() * 6]); }
     for (let i = 0; i < 1500 && PL.length < (half ? 46 : 95); i++) { const R = 13.9 + (r0() - 0.5) * 1.3, a = a0 + span * r0(); if (isl(a) < 0.8 || (half && (Math.sin(a) * R < 0.35 || (a < 0.16)))) continue; PL.push([R * rw(a), a, 1.0 + 0.7 * r0(), r0() * 6]); }
-    if (half) PL.push([12.95 * rw(0.05), 0.05, 1.7, 2.6], [14.6 * rw(0.07), 0.07, 1.35, 0.2], [13.5 * rw(Math.PI - 0.05), Math.PI - 0.05, 1.6, 1]);
+    if (half) PL.push([12.9 * rw(0.15), 0.15, 1.7, 2.6], [14.6 * rw(0.07), 0.07, 1.35, 0.2], [13.5 * rw(Math.PI - 0.05), Math.PI - 0.05, 1.6, 1]);
     for (let i = 0; i < 420; i++) { const R = 12.3 + 3.9 * r0(), a = a0 + span * (i < 90 && half ? (i % 2 ? 0.05 * r0() : 1 - 0.05 * r0()) : r0()); CO.push([R * rw(a), a, 0.24 + 0.3 * r0(), r0() * 6]); }
     const tg = mergeGeometries([[0, 0.5, 0, 0.62, '#4f8f49'], [0.35, 0.3, 0.2, 0.45, '#6bab51'], [-0.3, 0.35, -0.15, 0.48, '#3f7f4a']].map(([x, y, z, s, c]) => { const g = new THREE.IcosahedronGeometry(s, 0); g.translate(x, y, z); return vcol(g, c); }));
     const trees = mk(tg, TR.length, VM()), palms = mk(palmGeo(3), PL.length, VM()), corals = [0, 2, 3].map((k) => mk(coralGeo(k, 4 + k), 140, new THREE.MeshStandardMaterial({color: '#ffffff', roughness: 0.7})));
@@ -109,7 +109,7 @@ export function build(scene, sky) {
           if (q.yng > 0.01 && q.grow > 0.05) { const lv = Math.max(sm((1.9 - r) / 0.8), sm((vnoise(Math.cos(a) * 5, Math.sin(a) * 5, 9) - 0.66) / 0.06) * sm((9 - r) / 5)) * q.yng; C1.lerp(C2.copy(cs.lava).multiplyScalar(2.2), lv); } }
         if (y < 0) C1.lerp(cs.deep, 0.86 * (1 - Math.exp(y / 9))); col[k] = C1.r; col[k + 1] = C1.g; col[k + 2] = C1.b; });
       tr.g.attributes.position.needsUpdate = tr.g.attributes.color.needsUpdate = true; tr.g.computeVertexNormals();
-      w.A.forEach(([r, a], i) => { const D = -H(Math.min(r, 95), a, q)[1], k = 4 * i, u = cl(D / 3), d = sm((D - 2.4) / 9); C1.set('#a9efe0').lerp(C2.set('#35c0c2'), u).lerp(C2.set('#1d6f9f'), d); wc[k] = C1.r; wc[k + 1] = C1.g; wc[k + 2] = C1.b; wc[k + 3] = D < 0 ? 0.3 : lerp(lerp(0.38, 0.74, u), 0.93, d); }); w.g.attributes.color.needsUpdate = true;
+      w.A.forEach(([r, a], i) => { const D = -H(Math.min(r, 95), a, q)[1], k = 4 * i, u = cl(D / 3), d = sm((D - 2.4) / 9); C1.set('#a9efe0').lerp(C2.set('#35c0c2'), u).lerp(C2.set('#1d6f9f'), d); wc[k] = C1.r; wc[k + 1] = C1.g; wc[k + 2] = C1.b; wc[k + 3] = D < 0 ? 0.3 : lerp(lerp(lerp(0.38, 0.74, u), 0.93, d), 1, sm((r - 34) / 26)); }); w.g.attributes.color.needsUpdate = true;
       const put = (im, i, r, a, y, s, ry, sy = 1) => { O.position.set(Math.cos(a) * r, y, -Math.sin(a) * r); O.rotation.set(0, ry, 0); O.scale.set(s, s * sy, s); O.updateMatrix(); im.setMatrixAt(i, O.matrix); };
       TR.forEach(([r, a, s, ry], i) => { const y = H(r, a, q)[0]; put(trees, i, r, a, y, Math.max(1e-4, s * 1.5 * (1 - q.yng) * sm((y + 0.9) / 1.3) * sm(q.grow * 2 - 1)), ry); }); trees.instanceMatrix.needsUpdate = true;
       const pk = sm((q.s - 0.72) / 0.24); PL.forEach(([r, a, s, ry], i) => { const y = H(r, a, q)[1]; put(palms, i, r, a, y, Math.max(1e-4, s * pk), ry); }); palms.instanceMatrix.needsUpdate = true;
@@ -154,9 +154,10 @@ export function build(scene, sky) {
   const pk = new THREE.InstancedMesh(new THREE.SphereGeometry(0.03, 8, 6), new THREE.MeshBasicMaterial({color: '#dffaf4', transparent: true, opacity: 0.55}), 60); pk.frustumCulled = false; pk.userData.noLine = true; S[2].add(pk);
 
   // ═══ 3: каюта, стол, чертёж ═══
-  { const R = S[3]; for (let i = 0; i < 9; i++) bbox(13, 0.24, 0.86, i % 2 ? 'woodDark' : 'wood', R, 0, -0.14, -3.4 + i * 0.88, {b: 0.03});
+  { const R = S[3]; for (let i = 0; i < 17; i++) bbox(13, 0.24, 0.86, i % 2 ? 'woodDark' : 'wood', R, 0, -0.14, -3.4 + i * 0.88, {b: 0.03});
     const w = new THREE.Shape(); w.moveTo(-14, -9); w.lineTo(14, -9); w.lineTo(14, 13); w.lineTo(-14, 13); w.closePath(); const h = new THREE.Path(); h.absarc(0.1, 5.0, 1.75, 0, PI2, true); w.holes.push(h); add(new THREE.ExtrudeGeometry(w, {depth: 0.35, bevelEnabled: false, curveSegments: 48}), pbr('#b5835a', 0, 0.75), R, 0, 0, -5.6);
     for (let i = 0; i < 15; i++) if (Math.abs(-13 + i * 1.9 - 0.1) > 2.1) bbox(0.12, 22, 0.1, 'woodDark', R, -13 + i * 1.9, 2, -5.2, {b: 0.02});
+    for (let i = 0; i < 11; i++) { const y = -0.6 + i * 1.05, h = Math.abs(y - 5) < 2.15; for (const s of h ? [-1, 1] : [0]) bbox(h ? 7 : 19, 0.07, 0.06, 'woodDark', R, s * 5.7 + 0.1, y, -5.24, {b: 0.015}); }
     ring(1.86, 0.2, 'brass', R, 0.1, 5, -5.18, 'z'); for (let i = 0; i < 8; i++) { const a = i / 8 * PI2 + 0.2; rod(0.09, 0.14, 'brass', R, 0.1 + Math.cos(a) * 1.87, 5 + Math.sin(a) * 1.87, -4.96, 'z', {seg: 12}); }
     for (const s of [-1, 1]) add(new THREE.BoxGeometry(0.3, 24, 26), pbr('#6d4a34', 0, 0.8), R, s * 9.5, 2, 6); add(new THREE.BoxGeometry(28, 0.3, 26), pbr('#6d4a34', 0, 0.8), R, 0, 10.6, 6); for (let i = 0; i < 4; i++) bbox(20, 0.5, 0.45, 'woodDark', R, 0, 10.2, -3.5 + i * 2.6, {b: 0.05});
     const sea = water(900, 500, R, 0, 0.4, -262, {color: '#2f86a8', f: 0.32, a: 0.06}); sea.material.customProgramCacheKey = () => 'atollw3'; WAT.push(sea);
@@ -177,9 +178,9 @@ export function build(scene, sky) {
   const shore = (x) => -3.2 + 1.3 * Math.sin(x * 0.11 + 0.6) + 0.35 * Math.sin(x * 0.4), SY = (x, z) => { const d = z - shore(x); return (d > 0 ? 0.42 * (1 - Math.exp(-d / 5)) + 0.012 * d : 0.13 * d - 0.004 * d * d * 0) + 0.05 * (vnoise(x * 0.8, 1, z * 0.8) - 0.5) * cl(d + 1) + 0.35 * Math.exp(-(((x + 9) / 5) ** 2) - (((z - 1) / 5) ** 2)); };
   { const g = new THREE.PlaneGeometry(90, 60, 180, 120); g.rotateX(-Math.PI / 2); g.translate(0, 0, -8); const p = g.attributes.position, c = []; for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i), y = Math.max(-3, SY(x, z)); p.setY(i, y); C1.set('#f3e6c8').lerp(C2.set('#e3cb9c'), 0.5 * vnoise(x * 1.3, 2, z * 1.3)); if (z - shore(x) < 0.9) C1.lerp(C2.set('#dcbf8e'), 0.6 * sm((0.9 - z + shore(x)) / 0.8)); c.push(C1.r, C1.g, C1.b); } g.setAttribute('color', new THREE.Float32BufferAttribute(c, 3)); g.computeVertexNormals(); const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({vertexColors: true, roughness: 1})); m.receiveShadow = true; S[4].add(m);
     const w = water(10, 10, S[4], 0, 0, 0, {color: '#ffffff', op: 0.99, f: 0.9, a: 0.05}); const wg = new THREE.PlaneGeometry(700, 420, 150, 160); wg.rotateX(-Math.PI / 2); wg.translate(0, 0, -210); const q = wg.attributes.position, k = []; for (let i = 0; i < q.count; i++) { const u = -q.getZ(i) / 420, z = -420 * Math.pow(u, 2.4) + 0.5, ux = q.getX(i) / 350, x = 350 * Math.sign(ux) * Math.pow(Math.abs(ux), 1.7); q.setX(i, x); q.setZ(i, z); const d = shore(x) - z; C1.set('#c9f5e6').lerp(C2.set('#46cdc6'), sm(d / 9)).lerp(C2.set('#1f86b0'), sm((d - 45) / 60)); k.push(C1.r, C1.g, C1.b, d < 0 ? 0 : lerp(0.12, 0.93, sm(d / 14))); } wg.setAttribute('color', new THREE.Float32BufferAttribute(k, 4)); w.geometry = wg; w.rotation.set(0, 0, 0); w.material.vertexColors = true; w.material.depthWrite = false; w.material.customProgramCacheKey = () => 'atollw4'; w.renderOrder = 3; WAT.push(w);
-    const g1 = palmGeo(3, 2), g2 = palmGeo(8, 2), pm = VM(); for (const [x, z, s, ry, k] of [[-5.4, -0.6, 6.4, 0.4, 0], [-7.6, 1.4, 5.2, 5.6, 1], [5.6, 1.6, 6.8, 2.9, 1], [8.0, -0.4, 5.4, 3.6, 0], [-10.5, 0, 6, 0.1, 0], [11.5, 2, 6.2, 2.4, 1]]) { const e = new THREE.Mesh(k ? g2 : g1, pm); e.position.set(x, SY(x, z), z); e.scale.setScalar(s); e.rotation.y = ry; e.castShadow = e.receiveShadow = true; S[4].add(e); }
+    const g1 = palmGeo(3, 2), g2 = palmGeo(8, 2), pm = VM(); for (const [x, z, s, ry, k] of [[-5.4, -0.6, 6.4, 0.4, 0], [-7.6, 1.4, 5.2, 5.6, 1], [5.6, 1.6, 6.8, 2.9, 1], [8.0, -0.4, 5.4, 3.6, 0], [-10.5, 0, 6, 0.1, 0], [11.5, 2, 6.2, 2.4, 1], [-6.2, 12.4, 6.6, 0.2, 0], [-9, 9, 6, 0.5, 1]]) { const e = new THREE.Mesh(k ? g2 : g1, pm); e.position.set(x, SY(x, z), z); e.scale.setScalar(s); e.rotation.y = ry; e.castShadow = e.receiveShadow = true; S[4].add(e); }
     for (let i = 0; i < 9; i++) { const x = -78 + i * 21 + 8 * hash3(i, 1, 1), z = -95 - 20 * hash3(i, 2, 1) + 0.006 * x * x, s = 7 + 4 * hash3(i, 3, 1); const b = add(K.blob(s, 60 + i, 0.12, 1.2, 1.6, 0.1, 0.6, 2), pbr('#f6e8c6', 0, 1), S[4], x, 0.05, z, {cast: false}); for (let j = 0; j < 7; j++) { const e = new THREE.Mesh(j % 2 ? palmGeo(3) : palmGeo(8), pm); e.position.set(x + (j - 3) * s * 0.33, 0.5, z + 2 * hash3(i, j, 5)); e.scale.setScalar(4.5 + 2 * hash3(i, j, 4)); e.rotation.y = j * 1.3; S[4].add(e); } }
-    lounge(S[4], 1.9, SY(1.9, 0.6), 0.6, 1.15, -0.5); const r = rnd(5); for (let i = 0; i < 22; i++) { const x = -5 + 10 * r(), z = 4 + 6 * r(); if (Math.abs(x) < 2.4 && z < 7) continue; const e = add(i % 3 ? new THREE.IcosahedronGeometry(0.05 + 0.06 * r(), 1).scale(1.3, 0.6, 1) : coralGeo(3, i), pbr(['#f7ead2', '#eec3a6', '#d9cbb8'][i % 3], 0, 0.8), S[4], x, SY(x, z), z); if (!(i % 3)) e.scale.setScalar(0.16); } }
+    lounge(S[4], 1.9, SY(1.9, 0.6), 0.6, 1.15, -0.5); for (const [x, z, k, sc, ry] of [[-1.5, 9.2, 0, 0.42, 1], [1.7, 9.4, 3, 0.34, 2], [0.9, 10.6, 2, 0.4, 0.4], [-1.9, 7.4, 3, 0.3, 5], [2.4, 7.2, 0, 0.4, 3]]) { const e = add(coralGeo(k, 30 + k), pbr(k === 3 ? '#f0b49a' : '#fbf1df', 0, 0.85), S[4], x, SY(x, z) - 0.02, z); e.scale.setScalar(sc); e.rotation.set(k === 0 ? 1.1 : 0.4, ry, 0.5); } const r = rnd(5); for (let i = 0; i < 22; i++) { const x = -5 + 10 * r(), z = 4 + 6 * r(); if (Math.abs(x) < 2.4 && z < 7) continue; const e = add(i % 3 ? new THREE.IcosahedronGeometry(0.05 + 0.06 * r(), 1).scale(1.3, 0.6, 1) : coralGeo(3, i), pbr(['#f7ead2', '#eec3a6', '#d9cbb8'][i % 3], 0, 0.8), S[4], x, SY(x, z), z); if (!(i % 3)) e.scale.setScalar(0.16); } }
   // коралл с укусами
   const chz = 5.4, chy = SY(-1, chz), cw = grp(S[4], -0.95, chy, chz); add(K.blob(0.55, 9, 0.25, 1.4, 1.25, 0.5, 1, 2), pbr('#bfa88a', 0, 1), cw, 0, 0.12, 0); const bg = new THREE.IcosahedronGeometry(0.68, 26), bp = bg.attributes.position, b0 = Float32Array.from(bp.array), bc = new Float32Array(bp.count * 3); bg.setAttribute('color', new THREE.BufferAttribute(bc, 3)); const brain = new THREE.Mesh(bg, new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.7})); brain.position.y = 0.62; brain.castShadow = brain.receiveShadow = true; cw.add(brain);
   const BT = [[0.5, 0.75, 0.55], [0.85, 0.3, 0.45], [0.2, 0.55, 0.85], [0.6, 0.1, 0.8], [0.9, 0.62, 0.0], [-0.1, 0.92, 0.45], [-0.25, 0.3, 0.92], [0.35, 0.98, -0.1]].map((a) => new THREE.Vector3(...a).normalize()); const groove = Float32Array.from({length: bp.count}, (_, i) => { const x = b0[3 * i], y = b0[3 * i + 1], z = b0[3 * i + 2]; return Math.sin(17 * x + 4 * Math.sin(8 * y + 1) + 4 * Math.sin(7 * z + 2)); });

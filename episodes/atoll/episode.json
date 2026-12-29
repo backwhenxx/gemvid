@@ -1,0 +1,582 @@
+{
+ "title": "Гора утонула. Кольцо вокруг неё живёт до сих пор",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "parts": 12,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "ГОРА УТОНУЛА",
+   "*КОЛЬЦО ЖИВЁТ*"
+  ],
+  "sub": "что лежит под островом",
+  "fs": {
+   "world": "atoll",
+   "tod": "day",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "set": 0,
+   "s": 1,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эта гора утонула в океане.",
+   "props": {
+    "world": "atoll",
+    "tod": "day",
+    "cont": false,
+    "orbit": "hook",
+    "set": 1,
+    "s": [
+     0.02,
+     0.9,
+     0.12,
+     1
+    ],
+    "hook": {
+     "lines": [
+      "ГОРА *УТОНУЛА*"
+     ],
+     "y": 290,
+     "size": 116
+    },
+    "sfx": [
+     {
+      "file": "kit/waves",
+      "at": 0.1,
+      "volume": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А кольцо вокруг неё осталось живым.",
+   "props": {
+    "world": "atoll",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "x1",
+     "x2"
+    ],
+    "set": 1,
+    "s": [
+     0.9,
+     1,
+     0,
+     0.6
+    ],
+    "banner": "кольцо осталось",
+    "bannerAt": 0.35,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Похоже на край кратера? Нет.",
+   "props": {
+    "world": "atoll",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "x2",
+     "x2"
+    ],
+    "set": 1,
+    "s": 1,
+    "fovK": [
+     1,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "край кратера?",
+      "t": "ring",
+      "dx": 170,
+      "dy": 330,
+      "at": 0.1,
+      "end": 0.72
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Построим такое сами. Поднимаем со дна вулкан.",
+   "props": {
+    "world": "atoll",
+    "tod": [
+     "morning",
+     "day"
+    ],
+    "cont": false,
+    "cam": [
+     "v0",
+     "v1"
+    ],
+    "set": 0,
+    "rf": 0,
+    "yng": 1,
+    "grow": [
+     0,
+     1,
+     0.1,
+     0.95
+    ],
+    "sfx": [
+     {
+      "file": "kit/rocks",
+      "at": 0.35,
+      "volume": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "У берега поселяются кораллы и растут живой стеной.",
+   "props": {
+    "world": "atoll",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "v1",
+     "r0"
+    ],
+    "set": 0,
+    "yng": [
+     1,
+     0,
+     0,
+     0.35
+    ],
+    "rf": [
+     0,
+     1,
+     0.35,
+     0.95
+    ],
+    "camDur": 0.7,
+    "tags": [
+     {
+      "s": "кораллы",
+      "t": "reef",
+      "dx": -40,
+      "dy": 300,
+      "at": 0.62
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но вулкан остывает, и дно под ним проседает.",
+   "props": {
+    "world": "atoll",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "r0",
+     "k0"
+    ],
+    "set": 0,
+    "s": [
+     0,
+     0.22,
+     0.25,
+     1
+    ],
+    "camDur": 0.65,
+    "sfx": [
+     {
+      "file": "kit/rocks",
+      "at": 0.5,
+      "volume": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Кораллы уходят вниз вместе с ним.",
+   "props": {
+    "world": "atoll",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "c0",
+     "c1"
+    ],
+    "set": 2,
+    "st": [
+     0,
+     5,
+     0.05,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "kit/bubbles",
+      "at": 0.15,
+      "volume": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А в темноте они умирают.",
+   "props": {
+    "world": "atoll",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "c1",
+     "c2"
+    ],
+    "set": 2,
+    "st": [
+     5,
+     9
+    ],
+    "banner": "нет света",
+    "bannerAt": 0.3,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому новые растут прямо на старых, ближе к солнцу.",
+   "props": {
+    "world": "atoll",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "c2",
+     "c3"
+    ],
+    "set": 2,
+    "st": 9,
+    "nw": [
+     0,
+     4.2,
+     0.05,
+     0.95
+    ],
+    "camDur": 0.9,
+    "tags": [
+     {
+      "s": "новые",
+      "t": "fresh",
+      "dx": -220,
+      "dy": -240,
+      "at": 0.72
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Гора вниз, кораллы вверх. И так миллионы лет.",
+   "props": {
+    "world": "atoll",
+    "tod": [
+     "day",
+     "golden",
+     "day",
+     "golden",
+     "day"
+    ],
+    "cont": false,
+    "cam": [
+     "g0",
+     "g1"
+    ],
+    "set": 0,
+    "s": [
+     0.12,
+     0.72
+    ],
+    "banner": "миллионы лет",
+    "bannerAt": 0.5,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вершина скрылась. Осталось кольцо — атолл.",
+   "props": {
+    "world": "atoll",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "g1",
+     "g2"
+    ],
+    "set": 0,
+    "s": [
+     0.72,
+     1,
+     0,
+     0.7
+    ],
+    "camDur": 0.85,
+    "banner": "атолл",
+    "bannerAt": 0.62,
+    "bannerSize": 110,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "До этого додумался молодой Чарльз Дарвин.",
+   "props": {
+    "world": "atoll",
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "d0",
+     "d1"
+    ],
+    "set": 3,
+    "ink": [
+     0.4,
+     3,
+     0,
+     1
+    ],
+    "banner": "Чарльз Дарвин, 1835",
+    "bannerAt": 0.35,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ни одного атолла он тогда ещё не видел.",
+   "props": {
+    "world": "atoll",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "d1",
+     "d2"
+    ],
+    "set": 3,
+    "ink": 3,
+    "camDur": 0.8
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Проверить смогли через сто с лишним лет: такое кольцо пробурили насквозь.",
+   "props": {
+    "world": "atoll",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "b0",
+     "b0"
+    ],
+    "set": 0,
+    "s": 1,
+    "rig": 1,
+    "fovK": [
+     1.12,
+     0.95
+    ],
+    "dr": [
+     0,
+     0.14,
+     0.45,
+     1
+    ],
+    "banner": "1952 год",
+    "bannerAt": 0.2,
+    "bannerEnd": 0.75,
+    "bannerY": 230,
+    "sfx": [
+     {
+      "file": "kit/drill",
+      "at": 0.5,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Больше километра старых кораллов.",
+   "props": {
+    "world": "atoll",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "b0x",
+     "b1"
+    ],
+    "set": 0,
+    "s": 1,
+    "rig": 1,
+    "dr": [
+     0.14,
+     0.62
+    ],
+    "banner": "1267 метров",
+    "bannerAt": 0.35,
+    "bannerSize": 96,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А под ними — вулкан.",
+   "props": {
+    "world": "atoll",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "b1",
+     "b2"
+    ],
+    "set": 0,
+    "s": 1,
+    "rig": 1,
+    "dr": [
+     0.62,
+     1,
+     0,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "вулкан",
+      "t": "volc",
+      "dx": 60,
+      "dy": 300,
+      "at": 0.6
+     }
+    ],
+    "sfx": [
+     {
+      "file": "kit/thud",
+      "at": 0.72,
+      "volume": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И белый песок там тоже не простой.",
+   "props": {
+    "world": "atoll",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "p0",
+     "p0b"
+    ],
+    "set": 4,
+    "sfx": [
+     {
+      "file": "kit/waves",
+      "at": 0.05,
+      "volume": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Рыба-попугай грызёт коралл, а песок выходит из неё с другой стороны.",
+   "props": {
+    "world": "atoll",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "p0b",
+     "p2"
+    ],
+    "set": 4,
+    "camDur": 0.4,
+    "bite": [
+     0,
+     1,
+     0.15,
+     0.95
+    ],
+    "pour": [
+     0,
+     1,
+     0.2,
+     0.3
+    ],
+    "tags": [
+     {
+      "s": "укусы",
+      "t": "bites",
+      "dx": 30,
+      "dy": 330,
+      "at": 0.28,
+      "end": 0.6
+     },
+     {
+      "s": "готовый песок",
+      "t": "pile",
+      "dx": -60,
+      "dy": 330,
+      "at": 0.66
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ты бы лёг на такой пляж?",
+   "props": {
+    "world": "atoll",
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": true,
+    "cam": [
+     "p2",
+     "p3"
+    ],
+    "set": 4,
+    "bite": 1,
+    "pour": [
+     1,
+     0,
+     0,
+     0.3
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись!",
+   "props": {
+    "world": "atoll",
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "f0",
+     "f1"
+    ],
+    "set": 0,
+    "s": 1,
+    "lo": 1
+   }
+  }
+ ]
+}
