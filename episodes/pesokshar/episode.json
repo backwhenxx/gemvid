@@ -1,0 +1,676 @@
+{
+ "title": "Бумажный шар перелетел океан. Его выдал песок",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "parts": 12,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "БУМАЖНЫЙ ШАР",
+   "*ЧЕРЕЗ ОКЕАН*"
+  ],
+  "sub": "без мотора и без пилота",
+  "fs": {
+   "world": "pesokshar",
+   "tod": "golden",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "set": 0,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот шар склеили из бумаги.",
+   "props": {
+    "world": "pesokshar",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "a0",
+     "a00"
+    ],
+    "set": 0,
+    "go": [
+     0,
+     14
+    ],
+    "banner": "шар из бумаги",
+    "bannerAt": 0.15,
+    "sfx": [
+     {
+      "file": "kit/wind",
+      "at": 0.05,
+      "volume": 0.6
+     }
+    ],
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И он перелетел Тихий океан. Без мотора и без пилота.",
+   "props": {
+    "world": "pesokshar",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "a00",
+     "a2"
+    ],
+    "set": 0,
+    "go": [
+     14,
+     48
+    ],
+    "tags": [
+     {
+      "s": "мотора нет",
+      "t": "wheel",
+      "dx": 250,
+      "dy": 230,
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Думаешь, просто ветер?",
+   "props": {
+    "world": "pesokshar",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "m0",
+     "m1"
+    ],
+    "set": 1,
+    "way": [
+     0,
+     0.13
+    ],
+    "river": 0,
+    "sx": -33
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ветер там и правда особый: выше облаков течёт целая река воздуха.",
+   "props": {
+    "world": "pesokshar",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "m1",
+     "m15"
+    ],
+    "set": 1,
+    "way": [
+     0.13,
+     0.4
+    ],
+    "river": [
+     0,
+     1,
+     0.25,
+     0.6
+    ],
+    "sx": [
+     -33,
+     -15
+    ],
+    "banner": "высота 9 км",
+    "bannerAt": 0.5,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Два-три дня — и шар над Америкой.",
+   "props": {
+    "world": "pesokshar",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "m15",
+     "m2"
+    ],
+    "set": 1,
+    "way": [
+     0.4,
+     0.93
+    ],
+    "river": 1,
+    "sx": [
+     -15,
+     34
+    ],
+    "banner": "2–3 дня",
+    "bannerAt": 0.05,
+    "bannerSize": 90,
+    "bannerEnd": 0.8,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но одного ветра мало.",
+   "props": {
+    "world": "pesokshar",
+    "tod": [
+     "golden",
+     "dusk"
+    ],
+    "cont": false,
+    "cam": [
+     "n0",
+     "n05"
+    ],
+    "set": 0,
+    "go": [
+     60,
+     74
+    ],
+    "gas": 1,
+    "alt": [
+     0,
+     0.04
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ночью газ остывает, шар сжимается и падает к океану.",
+   "props": {
+    "world": "pesokshar",
+    "tod": [
+     "dusk",
+     "night"
+    ],
+    "cont": true,
+    "cam": [
+     "n05",
+     "n1"
+    ],
+    "set": 0,
+    "go": [
+     74,
+     92
+    ],
+    "gas": [
+     1,
+     0.22,
+     0.1,
+     0.75
+    ],
+    "alt": [
+     0.04,
+     0.93,
+     0.15,
+     1
+    ],
+    "star": [
+     0,
+     1,
+     0.2,
+     0.8
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому под ним висит колесо с мешочками песка.",
+   "props": {
+    "world": "pesokshar",
+    "tod": [
+     "night",
+     "dusk"
+    ],
+    "cont": true,
+    "cam": [
+     "n1",
+     "g0"
+    ],
+    "set": 0,
+    "go": [
+     92,
+     102
+    ],
+    "gas": 0.22,
+    "alt": 0.93,
+    "star": [
+     1,
+     0,
+     0.1,
+     1
+    ],
+    "camDur": 0.85,
+    "banner": "32 мешочка",
+    "bannerAt": 0.62,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Шар опустился — барометр это почувствовал и сбросил мешочек.",
+   "props": {
+    "world": "pesokshar",
+    "tod": "dusk",
+    "cont": true,
+    "cam": [
+     "g0",
+     "g1"
+    ],
+    "set": 0,
+    "go": [
+     102,
+     110
+    ],
+    "gas": [
+     0.22,
+     0.35
+    ],
+    "alt": 0.93,
+    "camDur": 0.4,
+    "open": [
+     0,
+     1,
+     0.06,
+     0.42
+    ],
+    "press": [
+     0,
+     1,
+     0.38,
+     0.62
+    ],
+    "drop": [
+     0,
+     1,
+     0.76,
+     1
+    ],
+    "tags": [
+     {
+      "s": "барометр",
+      "t": "baro",
+      "dx": 60,
+      "dy": -430,
+      "at": 0.42,
+      "end": 0.97
+     }
+    ],
+    "sfx": [
+     {
+      "file": "kit/click",
+      "at": 0.63,
+      "volume": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Шар снова наверху. И так всю дорогу, без людей.",
+   "props": {
+    "world": "pesokshar",
+    "tod": [
+     "dusk",
+     "morning",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "g1",
+     "z0"
+    ],
+    "set": 0,
+    "go": [
+     110,
+     140
+    ],
+    "gas": [
+     0.35,
+     1
+    ],
+    "alt": [
+     0.93,
+     0,
+     0,
+     0.8
+    ],
+    "open": 1,
+    "press": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "drop": [
+     1,
+     6
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Шла война.",
+   "props": {
+    "world": "pesokshar",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "b0",
+     "b05"
+    ],
+    "set": 2,
+    "sw": [
+     0.15,
+     0.45
+    ],
+    "up": 0,
+    "sfx": [
+     {
+      "file": "kit/waves",
+      "at": 0.1,
+      "volume": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Япония запустила девять тысяч таких шаров, и несли они бомбы.",
+   "props": {
+    "world": "pesokshar",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "b05",
+     "b1"
+    ],
+    "set": 2,
+    "sw": [
+     0.45,
+     1,
+     0,
+     0.7
+    ],
+    "up": [
+     0,
+     0.8,
+     0.1,
+     1
+    ],
+    "banner": "9000 шаров",
+    "bannerAt": 0.22,
+    "bannerSize": 90,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "В Америке их находили и гадали: откуда?",
+   "props": {
+    "world": "pesokshar",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "f0",
+     "f1"
+    ],
+    "set": 3,
+    "sfx": [
+     {
+      "file": "kit/snow",
+      "at": 0.2,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ответ лежал в мешочках.",
+   "props": {
+    "world": "pesokshar",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "f1",
+     "f2"
+    ],
+    "set": 3,
+    "spill": [
+     0,
+     1
+    ],
+    "camDur": 0.85
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Геологи положили песок под микроскоп.",
+   "props": {
+    "world": "pesokshar",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "l0",
+     "l1"
+    ],
+    "set": 4,
+    "put": [
+     0,
+     1,
+     0.15,
+     0.75
+    ],
+    "sx": 0,
+    "sfx": [
+     {
+      "file": "kit/glass",
+      "at": 0.75,
+      "volume": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Крошечные ракушки. И ни одного коралла.",
+   "props": {
+    "world": "pesokshar",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "s0",
+     "s1"
+    ],
+    "set": 5,
+    "lift": [
+     0,
+     1,
+     0.05,
+     0.6
+    ],
+    "banner": "кораллов — 0",
+    "bannerAt": 0.55,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Где есть такой пляж?",
+   "props": {
+    "world": "pesokshar",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "q0",
+     "q1"
+    ],
+    "set": 1,
+    "pin": 0,
+    "way": 0,
+    "river": 0,
+    "sx": -33
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Назвали два места в Японии. И одно оказалось тем самым.",
+   "props": {
+    "world": "pesokshar",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "q1",
+     "q2"
+    ],
+    "set": 1,
+    "pin": [
+     0.01,
+     1,
+     0.05,
+     0.42
+    ],
+    "ok": [
+     0,
+     1,
+     0.62,
+     0.8
+    ],
+    "way": 0,
+    "river": 0,
+    "sx": -33,
+    "camDur": 0.7
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Песок держал шар в небе.",
+   "props": {
+    "world": "pesokshar",
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "y0",
+     "y1"
+    ],
+    "set": 2,
+    "pour": [
+     0.05,
+     0.6
+    ],
+    "sw": 0,
+    "up": 0,
+    "sfx": [
+     {
+      "file": "kit/pour",
+      "at": 0.05,
+      "volume": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И он же выдал его дом.",
+   "props": {
+    "world": "pesokshar",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "y1",
+     "y2"
+    ],
+    "set": 2,
+    "pour": [
+     0.6,
+     0.97
+    ],
+    "sw": 0,
+    "up": [
+     0,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Власти просили газеты молчать.",
+   "props": {
+    "world": "pesokshar",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "w0",
+     "w1"
+    ],
+    "set": 4,
+    "sx": 20,
+    "put": 1,
+    "cens": [
+     0,
+     1,
+     0.2,
+     0.85
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А ты бы промолчал или предупредил людей?",
+   "props": {
+    "world": "pesokshar",
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "e0",
+     "e05"
+    ],
+    "set": 0,
+    "go": [
+     200,
+     216
+    ],
+    "more": [
+     0.6,
+     1
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись!",
+   "props": {
+    "world": "pesokshar",
+    "tod": [
+     "golden",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "e05",
+     "e1"
+    ],
+    "set": 0,
+    "go": [
+     216,
+     224
+    ],
+    "more": [
+     1,
+     1.1
+    ]
+   }
+  }
+ ]
+}
