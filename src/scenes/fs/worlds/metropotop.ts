@@ -10,7 +10,7 @@ import {makeHero, pbr} from '../hero';
 
 export const LOOK = 2, NEAR = 1, FAR = 1400, FOG = [130, 620], SHADOW = 34, SUNAT = [0, 0, -8], SKYR = 1200, SKYFOLLOW = 1;
 const FLO = -9.2, CE = -2.8, HW = 8.2, PL = -8.0, SH = 0.8, RW = 6.4, ROWS = 16, RD = 4.8, PITB = -14.0, PW = 2.9;
-export const T = {ocean: [-118, -1, -38], motor: [0.9, -11.4, -1.0], pipe: [6, -12.3, 0.4], well: [17, -9, 0.3], rail: [2.5, -9, -3], gwl: [-13, -14.8, 0.3], earth: [-12, -8, 0.3], colm: [0, -5.4, -9], river: [0, -1.2, -16], leak: [-4.2, -4.4, -4]};
+export const T = {ocean: [-134, -1, -36], motor: [0.9, -11.4, -1.0], pipe: [6, -12.3, 0.4], well: [17, -9, 0.3], rail: [2.5, -9, -3], gwl: [-13, -14.8, 0.3], earth: [-12, -8, 0.3], colm: [0, -5.4, -9], river: [0, -1.2, -16], leak: [-4.2, -4.4, -4]};
 export const CAMS = {
   a0: {pos: [-3.6, -4.9, 15], look: [0.9, -6.6, -10], fov: 42}, a1: {pos: [-1.6, -4.6, 17.5], look: [0.7, -6.4, -10], fov: 42},
   b0: {pos: [16, 8, 44], look: [0.5, 0.2, -8], fov: 42},
