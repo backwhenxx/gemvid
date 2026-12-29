@@ -76,8 +76,8 @@ export function build(scene, sky) {
     H.rod(0.045, 0.52, 'copper', B, -0.44, -0.24, 0.05); H.bbox(0.22, 0.06, 0.22, 'ceramic', B, -0.44, -0.48, 0.05); const wire = H.hose([[-0.44, -0.4, 0.05], [-0.5, -0.36, 0.3], [-0.3, -0.45, 0.4], [0.1, -0.46, 0.42], [0.5, -0.46, 0.4]], 0.022, 'red', B);
     const spM = new THREE.MeshBasicMaterial({color: '#ffd873', transparent: true, opacity: 0, depthWrite: false}), sp = H.add(new THREE.SphereGeometry(0.13, 20, 14), spM, B, -0.44, 0.04, 0.05, {cast: false}); sp.userData.noLine = true;
     return {G, bags, lid, set: (press, open, drop) => { const k = 0.15 - 0.036 * press; discs.forEach((g, i) => { g.scale.y = k / 0.15; g.position.y = i * k; }); pin.position.y = 4 * k + 0.07; const yTop = -0.47 + 4 * k + 0.15; lev.rotation.z = Math.asin(Math.max(-0.5, Math.min(0.5, (0.28 - 0.03 - yTop) / 0.32))) ; const hit = sm((press - 0.9) / 0.1); spM.opacity = 0.85 * hit; sp.scale.setScalar(0.6 + 0.6 * hit);
-      H.slide([lid], open, {side: -1, far: 7, gap: 0.5, lift: 0.1, back: 0});
-      bags.forEach((b, i) => { const u = Math.max(0, drop - i); b.visible = i < nBags && u < 1; b.position.y = b.userData.y - 34 * u * u; b.rotation.set(u * 2.2 * Math.cos(b.userData.a), 0, u * 1.4); }); }};
+      H.slide([lid], open, {side: -1, far: 7, gap: 1.05, lift: 0.1, back: 0});
+      bags.forEach((b, i) => { const u = Math.max(0, drop - i); b.visible = i < nBags && u < 1; b.position.y = b.userData.y - 9 * u * u - 25 * u ** 6; b.rotation.set(u * 2.2 * Math.cos(b.userData.a), 0, u * 1.4); }); }};
   };
   // ── шар
   const mkBalloon = (p) => {
@@ -105,7 +105,7 @@ export function build(scene, sky) {
   const fleet = inst(14, S[0]);
 
   // ════ КАРТА: объёмные берега на тёмной воде
-  const seaM = H.water(900, 700, S[1], 0, 0, -80, {color: '#1f5f86', f: 0.32, a: 0.022}); seaM.material.roughness = 0.55; seaM.material.envMapIntensity = 0.35;
+  const seaM = H.water(900, 700, S[1], 0, 0, -80, {color: '#1f5f86', f: 0.32, a: 0.014}); seaM.material.roughness = 0.55; seaM.material.envMapIntensity = 0.35;
   { const inside = (P, x, y) => { let c = false; for (let i = 0, j = P.length - 1; i < P.length; j = i++) if ((P[i][1] > y) !== (P[j][1] > y) && x < (P[j][0] - P[i][0]) * (y - P[i][1]) / (P[j][1] - P[i][1]) + P[i][0]) c = !c; return c; };
     const G1 = [], G2 = [], cones = [], cc = [], r = rnd(71); Object.entries(LAND).forEach(([name, L], q) => { const P = L.map(([a, b]) => [MX(a), b - 42]), O = []; P.forEach((a, i) => { const b = P[(i + 1) % P.length], l = Math.hypot(b[0] - a[0], b[1] - a[1]), n = Math.max(1, Math.round(l / 0.45)), f = Math.min(0.28, l * 0.12); for (let k = 0; k < n; k++) { const u = k / n, e = Math.sin(u * Math.PI) * f * 2; O.push([lerp(a[0], b[0], u) + (vnoise(a[0] + u * l * 1.3, q, a[1]) - 0.5) * e * 2, lerp(a[1], b[1], u) + (vnoise(a[1] + u * l * 1.3, q + 9, a[0]) - 0.5) * e * 2]); } });
       const s = new THREE.Shape(O.map((a) => new THREE.Vector2(...a))); G1.push(new THREE.ExtrudeGeometry(s, {depth: 0.36, bevelEnabled: true, bevelSize: 0.05, bevelThickness: 0.08, bevelSegments: 1})); G2.push(new THREE.ExtrudeGeometry(s, {depth: 0.1, bevelEnabled: true, bevelSize: 0.2, bevelThickness: 0.06, bevelSegments: 1}));
@@ -197,7 +197,7 @@ export function build(scene, sky) {
     }
     if (set === 3) { const s = q.spill ?? 0; pileF.scale.setScalar(0.55 + 0.45 * sm(s)); stream(stF, 2.6 + 1.0, fy + 0.62, FB[1] + 0.55, 0.45, t * 0.7, 0, 0.2, 0.4); }
     if (set === 4) { const p = sm(q.put ?? 0), c = sm(q.cens ?? 0); slide.position.set(4.6 * (1 - p), 2.78 + 0.5 * Math.sin(p * Math.PI) * 0.6, 0.25 + 2.2 * (1 - p)); CEN.position.x = 11 * (1 - c); CEN.position.y = 0.12 + 0.6 * Math.sin(c * Math.PI); CEN.rotation.y = 0.5 * (1 - c); }
-    if (set === 5) { const l = sm(q.lift ?? 0); shells.forEach((g, i) => { const k = sm((l * 1.7 - hs(i, 1) * 0.7)); g.position.y = lerp(0.25, 1.7, k) + 0.08 * Math.sin(t * 1.1 + i); g.rotation.set(g.userData.tilt * (0.6 + 0.4 * k), g.userData.ry + 0.25 * k + 0.05 * t, 0); }); scene.fog.near = 60; scene.fog.far = 200; } else if (set === 1) { scene.fog.near = 60; scene.fog.far = 230; } else { scene.fog.near = FOG[0]; scene.fog.far = FOG[1]; }
+    if (set === 5) { const l = sm(q.lift ?? 0); shells.forEach((g, i) => { const k = sm((l * 1.7 - hs(i, 1) * 0.7)); g.position.y = lerp(0.25, 1.7, k) + 0.08 * Math.sin(t * 1.1 + i); g.rotation.set(g.userData.tilt * (0.6 + 0.4 * k), g.userData.ry + 0.25 * k + 0.05 * t, 0); }); scene.fog.near = 60; scene.fog.far = 200; } else if (set === 1) { scene.fog.near = 48; scene.fog.far = 170; } else { scene.fog.near = FOG[0]; scene.fog.far = FOG[1]; }
   };
   animate({t: 0});
   return {animate, T, wins: K.wins, lamps: K.lamps};
