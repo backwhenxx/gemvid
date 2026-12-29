@@ -1,0 +1,776 @@
+{
+ "title": "Отель подняли на 2 метра. Гости даже не заметили",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "parts": 12,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "ОТЕЛЬ ПОДНЯЛИ",
+   "*С ГОСТЯМИ*"
+  ],
+  "sub": "и они не заметили",
+  "fs": {
+   "world": "podnyali",
+   "tod": "golden",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "set": 0,
+   "dig": 1,
+   "fill": 1,
+   "up": 0.7,
+   "lit": 0.8,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот кирпичный отель подняли почти на два метра.",
+   "props": {
+    "world": "podnyali",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "h1",
+     "h1"
+    ],
+    "orbit": "hook",
+    "hook": {
+     "lines": [
+      "ОТЕЛЬ ПОДНЯЛИ",
+      "*С ГОСТЯМИ*"
+     ],
+     "y": 230,
+     "size": 104
+    },
+    "set": 0,
+    "dig": 1,
+    "fill": 1,
+    "up": [
+     0,
+     0.85,
+     0.05,
+     0.95
+    ],
+    "lit": 0.25,
+    "sfx": [
+     {
+      "file": "kit/creak",
+      "at": 0.1,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вместе с гостями.",
+   "props": {
+    "world": "podnyali",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "h1",
+     "h0"
+    ],
+    "set": 0,
+    "dig": 1,
+    "fill": 1,
+    "up": [
+     0.85,
+     1
+    ],
+    "lit": 0.25
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И некоторые этого даже не заметили.",
+   "props": {
+    "world": "podnyali",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "r0",
+     "r1"
+    ],
+    "set": 2,
+    "rm": [
+     0,
+     1,
+     0.05,
+     1
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Думаешь, он тонул в болоте?",
+   "props": {
+    "world": "podnyali",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "s0",
+     "s1"
+    ],
+    "set": 0,
+    "dig": 0,
+    "up": 0,
+    "fill": 0,
+    "mud": [
+     0.3,
+     1
+    ],
+    "pipe": -1.01
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Нет. Это улица стала выше.",
+   "props": {
+    "world": "podnyali",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "s1",
+     "s2"
+    ],
+    "set": 0,
+    "dig": 0,
+    "up": 0,
+    "fill": [
+     0.55,
+     1,
+     0.1,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "улица",
+      "t": "street",
+      "dx": 60,
+      "dy": -430,
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Чикаго стоял почти вровень с озером.",
+   "props": {
+    "world": "podnyali",
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": false,
+    "cam": [
+     "c0",
+     "c1"
+    ],
+    "set": 0,
+    "sx": 50,
+    "fill": 0,
+    "mud": 0.6,
+    "lev": [
+     0,
+     1,
+     0.3,
+     0.9
+    ],
+    "banner": "Чикаго, 1850-е",
+    "bannerAt": 0.1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Грязная вода никуда не уходила,",
+   "props": {
+    "world": "podnyali",
+    "tod": [
+     "golden",
+     "dusk"
+    ],
+    "cont": false,
+    "cam": [
+     "m0",
+     "m1"
+    ],
+    "set": 0,
+    "sx": 42,
+    "fill": 0,
+    "mud": [
+     0.5,
+     1.5
+    ],
+    "glow": 1,
+    "dark": 0,
+    "sfx": [
+     {
+      "file": "kit/drip",
+      "at": 0.2,
+      "volume": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "и в город пришла холера.",
+   "props": {
+    "world": "podnyali",
+    "tod": [
+     "dusk",
+     "night"
+    ],
+    "cont": true,
+    "cam": [
+     "m1",
+     "m1"
+    ],
+    "set": 0,
+    "sx": 42,
+    "fill": 0,
+    "mud": 1.5,
+    "glow": 1,
+    "dark": [
+     0,
+     1,
+     0.05,
+     0.9
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Нужны были трубы.",
+   "props": {
+    "world": "podnyali",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "p0",
+     "p0"
+    ],
+    "set": 0,
+    "sx": 60,
+    "fill": 0,
+    "mud": 1,
+    "pipe": [
+     -1,
+     0,
+     0,
+     0.95
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но закопаешь их — и вода не потечёт: озеро выше.",
+   "props": {
+    "world": "podnyali",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "p0",
+     "p1"
+    ],
+    "set": 0,
+    "sx": 60,
+    "fill": 0,
+    "mud": 1,
+    "pipe": 0,
+    "lev": [
+     0,
+     1,
+     0.45,
+     0.85
+    ],
+    "back": [
+     0,
+     1,
+     0.3,
+     0.95
+    ],
+    "tags": [
+     {
+      "s": "уровень озера",
+      "t": "levl",
+      "dx": -120,
+      "dy": -380,
+      "at": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому трубы положили прямо на улицы.",
+   "props": {
+    "world": "podnyali",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "p1",
+     "p2"
+    ],
+    "set": 0,
+    "sx": 60,
+    "fill": 0,
+    "mud": [
+     1,
+     0.3
+    ],
+    "pipe": [
+     0,
+     1,
+     0.05,
+     0.65
+    ],
+    "lev": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "back": [
+     1,
+     0,
+     0,
+     0.4
+    ],
+    "flow": [
+     0,
+     1,
+     0.65,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "kit/thud",
+      "at": 0.62,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И засыпали землёй.",
+   "props": {
+    "world": "podnyali",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "p2",
+     "p3"
+    ],
+    "set": 0,
+    "sx": 60,
+    "fill": [
+     0,
+     0.45
+    ],
+    "mud": 0.3,
+    "pipe": 1,
+    "flow": 1,
+    "sfx": [
+     {
+      "file": "kit/rocks",
+      "at": 0.1,
+      "volume": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Улицы выросли, а дома оказались в яме.",
+   "props": {
+    "world": "podnyali",
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": false,
+    "cam": [
+     "d0",
+     "d1"
+    ],
+    "set": 0,
+    "sx": 40,
+    "fill": [
+     0.45,
+     1,
+     0,
+     0.55
+    ],
+    "mud": 0.3,
+    "pipe": 1,
+    "flow": 1,
+    "glow": 0.4,
+    "tags": [
+     {
+      "s": "дверь",
+      "t": "door",
+      "dx": 230,
+      "dy": -420,
+      "at": 0.62
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Тогда под отель завели винтовые домкраты.",
+   "props": {
+    "world": "podnyali",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "j0",
+     "j1"
+    ],
+    "set": 0,
+    "dig": [
+     0,
+     1,
+     0.02,
+     0.6
+    ],
+    "fill": 1,
+    "up": 0,
+    "lit": 0.3,
+    "sfx": [
+     {
+      "file": "kit/dig",
+      "at": 0.05,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "По десять на каждого рабочего.",
+   "props": {
+    "world": "podnyali",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "j1",
+     "j2"
+    ],
+    "set": 0,
+    "dig": 1,
+    "fill": 1,
+    "up": 0,
+    "lit": 0.3,
+    "open": [
+     0,
+     1,
+     0.1,
+     1
+    ],
+    "banner": "10 на одного",
+    "bannerAt": 0.3,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сигнал — и все чуть повернули винты. Ещё сигнал. Ещё.",
+   "props": {
+    "world": "podnyali",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "j2",
+     "j3"
+    ],
+    "set": 0,
+    "dig": 1,
+    "fill": 1,
+    "open": 1,
+    "lit": 0.3,
+    "up": {
+     "k": [
+      0,
+      0,
+      0.075,
+      0.075,
+      0.15,
+      0.15,
+      0.225
+     ],
+     "at": [
+      0,
+      0.13,
+      0.42,
+      0.56,
+      0.76,
+      0.82,
+      1
+     ]
+    },
+    "sfx": [
+     {
+      "file": "kit/clank",
+      "at": 0.16,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Отель поднимался, а гости жили в своих номерах.",
+   "props": {
+    "world": "podnyali",
+    "tod": [
+     "dusk",
+     "night",
+     "morning"
+    ],
+    "cont": false,
+    "cam": [
+     "n0",
+     "n1"
+    ],
+    "set": 0,
+    "dig": 1,
+    "fill": 1,
+    "up": [
+     0.225,
+     1
+    ],
+    "open": 1,
+    "lit": [
+     0.3,
+     1,
+     0,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Так подняли и целый квартал: сто метров домов,",
+   "props": {
+    "world": "podnyali",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "q0",
+     "q1"
+    ],
+    "set": 1,
+    "rq": [
+     0,
+     0.6
+    ],
+    "sx": [
+     10,
+     30
+    ],
+    "banner": "100 метров",
+    "bannerAt": 0.6,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "шесть тысяч домкратов. Магазины в нём работали.",
+   "props": {
+    "world": "podnyali",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "q1",
+     "q2"
+    ],
+    "set": 1,
+    "rq": [
+     0.6,
+     1
+    ],
+    "sx": 30,
+    "banner": "6000 домкратов",
+    "bannerAt": 0.05,
+    "bannerEnd": 0.6,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А кто поднимал отель?",
+   "props": {
+    "world": "podnyali",
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "u0",
+     "u1"
+    ],
+    "set": 0,
+    "dig": 1,
+    "fill": 1,
+    "up": 1,
+    "lit": 0.6
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Среди подрядчиков был Джордж Пульман.",
+   "props": {
+    "world": "podnyali",
+    "tod": [
+     "golden",
+     "dusk"
+    ],
+    "cont": true,
+    "cam": [
+     "u1",
+     "e0"
+    ],
+    "set": 0,
+    "dig": 1,
+    "fill": 1,
+    "up": 1,
+    "lit": [
+     0.6,
+     1
+    ],
+    "banner": "Джордж Пульман",
+    "bannerAt": 0.35,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Позже он построил ещё один отель. На колёсах.",
+   "props": {
+    "world": "podnyali",
+    "tod": "dusk",
+    "cont": false,
+    "cam": [
+     "t0",
+     "t1"
+    ],
+    "set": 3,
+    "tr": {
+     "h": [
+      [
+       0,
+       1,
+       -34,
+       -4,
+       9,
+       3
+      ]
+     ]
+    },
+    "glow": 1,
+    "sfx": [
+     {
+      "file": "kit/train",
+      "at": 0.05,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Спальный вагон.",
+   "props": {
+    "world": "podnyali",
+    "tod": "dusk",
+    "cont": true,
+    "cam": [
+     "t1",
+     "t2"
+    ],
+    "set": 3,
+    "tr": {
+     "h": [
+      [
+       0,
+       1,
+       -4,
+       0,
+       3,
+       1
+      ]
+     ]
+    },
+    "glow": 1,
+    "tags": [
+     {
+      "s": "койки в два яруса",
+      "t": "bed",
+      "dx": -20,
+      "dy": -470,
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А ты бы остался ночевать в доме, который крутят на винтах?",
+   "props": {
+    "world": "podnyali",
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "e0",
+     "e1"
+    ],
+    "set": 0,
+    "dig": 1,
+    "fill": 1,
+    "up": [
+     0,
+     0.75
+    ],
+    "lit": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись!",
+   "props": {
+    "world": "podnyali",
+    "tod": [
+     "golden",
+     "morning"
+    ],
+    "cont": true,
+    "cam": [
+     "e1",
+     "e1"
+    ],
+    "set": 0,
+    "dig": 1,
+    "fill": 1,
+    "up": [
+     0.75,
+     0.98
+    ],
+    "lit": [
+     1,
+     0.25
+    ]
+   }
+  }
+ ]
+}
