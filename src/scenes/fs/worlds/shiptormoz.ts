@@ -15,24 +15,25 @@ const SL = 0.055, AN = Math.atan(SL), WR = 0.95, PITCH = 17.6, BX = 5.2, WB = 1.
 const loc = (x, y = 0, z = 0) => [x * Math.cos(AN) - y * Math.sin(AN), x * Math.sin(AN) + y * Math.cos(AN), z];
 export const base = (s) => loc(s);
 // точки для подписей относительно героя (@имя)
-export const FT = {shoeB: loc(2.75, 1.0, 1.7), pipe: loc(-5.5, 2.25, 2.45), tank: loc(-2.0, 2.0, 2.2), cyl: loc(1.0, 1.7, 2.3), hose: loc(8.6, 1.3, 2.45), wheel: loc(-6.6, 10.1, 0), skid: loc(-7.9, 0.5, 1.5)};
+export const FT = {shoeB: loc(2.75, 1.0, 1.7), pipe: loc(-5.5, 2.25, 2.45), tank: loc(-2.0, 2.0, 2.2), cyl: loc(1.0, 1.7, 2.3), hose: loc(8.6, 1.3, 2.45), gap: loc(2.72, 1.5, 1.7), wheel: loc(-6.6, 10.1, 0), skid: loc(-7.9, 0.5, 1.5)};
 export const T = {};
 const F = (pos, look, fov = 40) => ({pos: loc(...pos), look: loc(...look), fov});
 export const FOL = {
-  a0: F([19.5, 7.0, 16.5], [8.4, 3.0, 0.6]), a1: F([22, 8.5, 20], [9.0, 2.6, 0]),
+  a0: F([19.5, 7.0, 16.5], [8.4, 3.0, 0.6]), a1: F([28, 10.5, 25], [12.5, 2.4, 0]),
   b0: F([30, 13, 34], [0, 1.8, 0]), b1: F([25, 9.5, 28], [-1, 1.8, 0]),
-  c0: F([9.4, 2.2, 10.4], [3.6, 1.7, 1.2]), c1: F([8.2, 2.6, 9.2], [3.4, 1.7, 1.2]),
+  c0: F([10.4, 3.6, 13.4], [3.9, 1.0, 1.2]), c1: F([8.2, 2.6, 9.2], [3.4, 1.7, 1.2]),
   d0: F([16, 8.6, 25], [0, 4.2, 0]),
   r0: F([-20, 15.6, 7.0], [3, 8.0, -0.6], 44), r1: F([-13, 14.2, 5.0], [9, 7.8, -0.6], 44),
-  p0: F([24, 6.5, 26], [6, 2.4, 0]), p1: F([9.5, 4.4, 19], [0.4, 2.0, 1]),
-  m0: F([4.6, 3.1, 12.2], [0.7, 1.75, 1.6]), m1: F([3.2, 2.9, 11.4], [0.6, 1.75, 1.6]),
-  h0: F([15, 4.6, 14.5], [7.0, 1.8, 1.4]), h1: F([12, 4.2, 16], [4.6, 1.8, 1.4]),
-  k0: F([2.6, 3.0, 13.4], [-0.2, 1.75, 1.6]), k1: F([1.8, 2.8, 12.6], [0.1, 1.75, 1.6]),
-  w0: F([96, 15, 27], [40, 2.6, 0]), w1: F([90, 11, 24], [44, 2.8, 0]),
-  n0: F([17, 9.5, 25], [-1.5, 4.0, 0]), n1: F([7.5, 3.2, 13], [0.6, 2.1, 1.4]),
+  p0: F([24, 6.5, 26], [6, 2.4, 0]), p1: F([10, 4.8, 21], [1.0, 1.6, 1]),
+  m0: F([5.6, 4.2, 16.2], [2.1, 0.75, 1.6]), m1: F([4.4, 3.8, 15.2], [2.0, 0.75, 1.6]),
+  h0: F([15.5, 5.2, 15], [7.2, 1.0, 1.4]), h1: F([13.5, 5.0, 16.5], [6.0, 0.9, 1.4]),
+  k0: F([5.4, 4.0, 16.4], [1.7, 0.75, 1.6]), k1: F([4.2, 3.7, 15.2], [1.9, 0.75, 1.6]),
+  w0: F([116, 19, 36], [48, 4.4, 0]), w1: F([110, 15, 32], [50, 4.4, 0]),
+  n0: F([17, 9.5, 25], [-1.5, 4.0, 0]), n1: F([4.6, 4.0, 16.6], [1.0, 0.85, 1.4]),
   g0: F([30, 13, 22], [-6, 3.0, -2]), g1: F([33, 15, 23], [-14, 2.0, -3]),
   s0: F([-13.6, 2.3, 8.0], [-7.4, 0.95, 1.2]), s1: F([-14.6, 3.0, 9.6], [-7.0, 1.4, 1.2]),
   e0: F([-30, 11, 27], [-1, 3.6, 0]), e1: F([-24, 7, 24], [-2.5, 3.2, 0]),
+  t0: F([-1.0, 3.9, 13.6], [-1.7, 0.75, 1.6]), q0: F([15, 7.5, 27], [1.5, 2.2, 0]),
   z0: F([26, 9, 30], [6, 3.0, 0]), z1: F([18, 5.6, 15.5], [8.6, 3.0, 0.6]),
   cover: F([17, 5.0, 16], [8.2, 3.4, 0.6]),
 };
@@ -52,20 +53,20 @@ export function build(scene, sky) {
   { const g = new THREE.PlaneGeometry(1500, 620, 230, 100); g.rotateX(-Math.PI / 2); g.translate(0, 0, -210); const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i); p.setY(i, G(x, z) + (Math.abs(z) > 9 ? 0.35 * vnoise(x * 0.3, 1, z * 0.3) : 0)); } g.computeVertexNormals(); kadd(g, 'meadow', 0, 0, 0, {cast: false}); }
   { const g = new THREE.PlaneGeometry(1500, 60, 120, 14); g.rotateX(-Math.PI / 2); const mt = (h, role, z, k) => { const c = g.clone(), p = c.attributes.position; for (let i = 0; i < p.count; i++) { const u = (30 - p.getZ(i)) / 60; p.setY(i, -34 + (h * (0.55 + 0.6 * vnoise(p.getX(i) * 0.006 + k, 3, 0)) + 12) * sm(u * 1.3) + 6 * u * vnoise(p.getX(i) * 0.03, k, u * 4)); } c.computeVertexNormals(); kadd(c, role, 0, 0, z, {cast: false, recv: false}); }; mt(105, 'far2', -330, 1); mt(165, 'far1', -470, 5); }
   // горы вниз по склону, за городком: конец пути не обрывается в пустоту
-  { const g = new THREE.PlaneGeometry(900, 80, 80, 12); g.rotateX(-Math.PI / 2); const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const u = (40 - p.getZ(i)) / 80; p.setY(i, -30 + 75 * sm(u * 1.2) * (0.5 + 0.7 * vnoise(p.getX(i) * 0.011, 8, 0)) + 5 * u * vnoise(p.getX(i) * 0.05, 1, u * 5)); } g.computeVertexNormals(); kadd(g, 'far1', -640, 0, -60, {rot: [0, Math.PI / 2, 0], cast: false, recv: false}); }
+  { const g = new THREE.PlaneGeometry(900, 80, 80, 12); g.rotateX(-Math.PI / 2); const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const u = (40 - p.getZ(i)) / 80; p.setY(i, -30 + (75 * sm(u * 1.2) * (0.5 + 0.7 * vnoise(p.getX(i) * 0.011, 8, 0)) + 5 * u * vnoise(p.getX(i) * 0.05, 1, u * 5)) * sm((400 - p.getX(i)) / 420)); } g.computeVertexNormals(); kadd(g, 'far1', -640, 0, 120, {rot: [0, Math.PI / 2, 0], cast: false, recv: false}); }
   const NAT = H.grp(); { const n0 = scene.children.length, r = rnd(17);
     for (let i = 0; i < 74; i++) { const x = -300 + i * 8.4 + r() * 6, z = -17 - r() * r() * 80; K.fir(x, G(x, z) - 0.4, z, 3.0 + r() * 2.4); }
     for (let i = 0; i < 20; i++) { const x = -290 + i * 31 + r() * 14, z = -19 - r() * 22; K.tree(x, G(x, z) - 0.3, z, 4.6 + r() * 1.6, 2.4 + r() * 0.8, 40 + i); }
     for (let i = 0; i < 34; i++) { const x = -300 + i * 18 + r() * 9, z = -11 - r() * 5, s = 0.8 + r() * 1.1; kadd(blob(s, 90 + i, 0.2, 1.6, 1.3, 0.75, 1), i % 2 ? 'leaf' : 'leaf2', x, G(x, z) + 0.35 * s, z); }
     for (let i = 0; i < 130; i++) { const x = -300 + i * 4.7 + r() * 4, z = 7.2 + r() * 13, s = 0.18 + r() * r() * 0.75; kadd(blob(s, 140 + i, 0.3, 1.4, 1.3, 0.75, 1, 0), i % 3 ? 'stone' : 'rock', x, G(x, z) + 0.15 * s, z); }
-    for (let i = 0; i < 1500; i++) { const cl = Math.floor(i / 5), x = -240 + cl * 1.35 + 3 * hs(cl, 1) + r() * 1.3, z = 5.6 + 15 * hs(cl, 2) ** 1.3 + r() * 1.2, h = 0.5 + r() * 0.9; kadd(new THREE.ConeGeometry(0.16 + r() * 0.16, h, 4), i % 4 ? 'leaf' : 'leaf2', x, G(x, z) + h * 0.4, z, {rot: [(r() - 0.5) * 0.5, r() * 3, (r() - 0.5) * 0.5]}); if (i % 6 === 0) kadd(blob(0.2, i, 0.1, 1, 1, 0.7, 1, 0), i % 12 ? 'flower' : 'white', x + 0.4, G(x, z) + h * 0.8, z + 0.2); }
+    for (let i = 0; i < 1500; i++) { const cl = Math.floor(i / 5), x = -240 + cl * 1.35 + 3 * hs(cl, 1) + r() * 1.3, z = 5.6 + 15 * hs(cl, 2) ** 1.3 + r() * 1.2, h = z < 9 ? 0.9 + r() * 1.2 : 0.5 + r() * 0.9; kadd(new THREE.ConeGeometry(0.16 + r() * 0.16, h, 4), i % 4 ? 'leaf' : 'leaf2', x, G(x, z) + h * 0.4, z, {rot: [(r() - 0.5) * 0.5, r() * 3, (r() - 0.5) * 0.5]}); if (i % 6 === 0) kadd(blob(0.2, i, 0.1, 1, 1, 0.7, 1, 0), i % 12 ? 'flower' : 'white', x + 0.4, G(x, z) + h * 0.8, z + 0.2); }
     // городок в долине
     const wall = ['wall', 'clay', 'white'], winM = K.M('glass', {emissive: 1, win: 1, ei: 1.1});
     for (let i = 0; i < 30; i++) { const x = -262 - r() * 74, z = i < 9 ? -10 - i * 5 - r() * 2 : 9 - r() * 92, w = 6 + r() * 3, h = 5 + r() * 4, d = 6 + r() * 2; if (Math.abs(z) < 9) continue; const y = G(x, z); K.box(w, h, d, wall[i % 3], x, y + h / 2 - 0.4, z, {r: 0.05}); const s = new THREE.Shape(); s.moveTo(-d / 2 - 0.5, 0); s.lineTo(d / 2 + 0.5, 0); s.lineTo(0, 3.4); s.closePath(); kadd(new THREE.ExtrudeGeometry(s, {depth: w + 0.8, bevelEnabled: false}), 'roof', x + w / 2 + 0.4, y + h - 0.45, z, {rot: [0, -Math.PI / 2, 0]});
       for (const a of [-1.6, 1.6]) for (let k = 0; k < (h > 7 ? 2 : 1); k++) { kadd(new THREE.BoxGeometry(0.12, 1.7, 1.3), 'glass', x + w / 2 + 0.05, y + 2.4 + k * 3, z + a, {material: winM, cast: false}); kadd(new THREE.BoxGeometry(1.3, 1.7, 0.12), 'glass', x + a, y + 2.4 + k * 3, z + d / 2 + 0.05, {material: winM, cast: false}); } }
     { const x = -286, z = -34, y = G(x, z); K.box(5, 15, 5, 'white', x, y + 7, z); kadd(new THREE.ConeGeometry(4.2, 9, 4), 'roof', x, y + 19, z, {rot: [0, Math.PI / 4, 0]}); }
     scene.children.slice(n0).forEach((c) => NAT.add(c)); bake(NAT); }
-  const clouds = [cloud(sky, -210, 190, -700, 28, 51), cloud(sky, 150, 250, -760, 32, 52), cloud(sky, 340, 150, -660, 22, 53), cloud(sky, -480, 170, -420, 24, 54), cloud(sky, 30, 135, -780, 20, 55), cloud(sky, -760, 190, -90, 28, 56)];
+  const clouds = [cloud(sky, -210, 190, -700, 28, 51), cloud(sky, 150, 250, -760, 32, 52), cloud(sky, 340, 150, -660, 22, 53), cloud(sky, -480, 200, -700, 22, 54), cloud(sky, 30, 135, -780, 20, 55)];
 
   // ════ ПУТЬ (всё ниже — вдоль рельсов)
   const R = H.grp(); R.rotation.z = AN; const TR = H.grp(R);
