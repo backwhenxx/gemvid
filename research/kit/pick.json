@@ -222,5 +222,38 @@
   "url": "https://cdn.freesound.org/previews/554/554513_7241289-hq.mp3",
   "l": "cc0",
   "len": 7
+ },
+ "bell": {
+  "id": "f6ea7db2-8c9c-4677-b26d-d72e4a0370f0",
+  "t": "Church Bell.wav",
+  "d": 7.4,
+  "by": "MVMTech",
+  "tags": "Church-Bells,Bells,Church",
+  "url": "https://cdn.freesound.org/previews/569/569356_2496360-hq.mp3",
+  "l": "cc0",
+  "len": 6,
+  "fi": 0.01
+ },
+ "belltoll": {
+  "id": "5ae36688-f0cf-4d4b-9faf-cfa2b1b65226",
+  "t": "R04-59-Short Bell Tolls.wav",
+  "d": 23.5,
+  "by": "craigsmith",
+  "tags": "Bells,Church,Optical,Vintage",
+  "url": "https://cdn.freesound.org/previews/479/479985_2524442-hq.mp3",
+  "l": "cc0",
+  "len": 7,
+  "fi": 0.01
+ },
+ "tick": {
+  "id": "e3e1203d-f08b-4d36-af74-3b2ed98eccd4",
+  "t": "Clock OWI.wav",
+  "d": 9.4,
+  "by": "miekyj",
+  "tags": "OWI,clock,clockwork,grandfather-clock,pendulum,tick-tock,ticking,time",
+  "url": "https://cdn.freesound.org/previews/326/326458_5639585-hq.mp3",
+  "l": "cc0",
+  "len": 4,
+  "fi": 0.01
  }
 }
