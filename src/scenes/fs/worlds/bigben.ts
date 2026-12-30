@@ -16,10 +16,13 @@ export const CAMS = {
   c0: {pos: [-5.4, 0.2, 18.5], look: [-1.0, 0.9, 6.4], fov: 40}, c1: {pos: [-4.4, 0.4, 16.2], look: [-1.1, 1.1, 6.5], fov: 40}, c2: {pos: [-2.6, -1.0, 21], look: [-0.4, 0.4, 6.4], fov: 40},
   s0: {pos: [36, 5, 17], look: [0.2, 1.6, 0.6], fov: 40}, s1: {pos: [27, 1.5, 11], look: [0.8, -1.2, 1.4], fov: 40}, s2: {pos: [21, 0.6, 9], look: [1.2, -1.6, 1.0], fov: 40},
   e0: {pos: [8.6, 0.9, 3.2], look: [1.9, 0.1, 0.95], fov: 40}, e1: {pos: [7.4, 0.5, 2.4], look: [1.9, 0.0, 0.95], fov: 40}, e2: {pos: [12.5, 0.8, 6.0], look: [1.2, -0.2, 1.8], fov: 40},
-  k0: {pos: [6.6, -0.7, 2.7], look: [1.95, -1.75, 0.95], fov: 40}, k1: {pos: [5.9, -0.9, 2.2], look: [1.95, -1.85, 0.95], fov: 40}, k2: {pos: [16, -0.6, 7.5], look: [1.4, -1.9, 0.9], fov: 40},
+  k0: {pos: [6.4, -0.6, 2.6], look: [1.95, -2.0, 0.95], fov: 40}, k1: {pos: [5.9, -0.7, 2.3], look: [1.98, -2.1, 0.92], fov: 40}, k2: {pos: [16, -0.6, 7.5], look: [1.4, -1.9, 0.9], fov: 40},
   b0: {pos: [33, 6.4, 15], look: [0.4, 4.6, 0.9], fov: 40}, b1: {pos: [21, 10.4, 9.5], look: [0.2, 9.0, 0.2], fov: 40},
   r0: {pos: [3.4, 0.6, 15], look: [0, -0.2, 0], fov: 40}, r1: {pos: [2.4, 0.2, 13], look: [0, -0.4, 0], fov: 40},
   w0: {pos: [12, 2, 46], look: [0, 3.4, 0], fov: 40}, w1: {pos: [30, 14, 88], look: [0, -6, 0], fov: 40}, w2: {pos: [36, 18, 98], look: [0, -8, 0], fov: 40},
+  c3: {pos: [-3.2, -0.6, 17.6], look: [-0.7, 1.2, 6.4], fov: 40}, o0: {pos: [30, 0.5, 27], look: [0, 1.8, 0.8], fov: 40},
+  b2: {pos: [18.5, 10.2, 8.2], look: [0.2, 9.2, -0.3], fov: 40}, r2: {pos: [2.6, 0.3, 14], look: [0, -0.2, 0], fov: 40},
+  e3: {pos: [7.0, 0.1, 3.0], look: [1.9, -0.25, 0.95], fov: 40},
   cover: {pos: [5, -4.4, 30], look: [0, -0.6, 6], fov: 40},
 };
 const hs = (i, k) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
@@ -40,7 +43,7 @@ export function build(scene, sky) {
     for (let i = 0; i < 60; i++) { g.save(); g.rotate(i * Math.PI / 30); g.fillStyle = INK; if (i % 5) g.fillRect(-4, -0.97 * R, 8, 0.06 * R); else { g.beginPath(); g.moveTo(-15, -0.98 * R); g.lineTo(15, -0.98 * R); g.lineTo(0, -0.9 * R); g.fill(); } g.restore(); }
     for (let i = 0; i < 12; i++) { g.save(); g.rotate(i * Math.PI / 6); g.strokeStyle = INK; g.lineWidth = 4; g.beginPath(); g.moveTo(0, -0.13 * R); g.lineTo(0, -0.6 * R); g.stroke(); g.beginPath(); g.ellipse(0, -0.45 * R, 0.085 * R, 0.14 * R, 0, 0, 7); g.stroke(); g.rotate(Math.PI / 12); g.beginPath(); g.moveTo(0, -0.66 * R); g.lineTo(0, -0.9 * R); g.lineWidth = 3; g.stroke(); g.restore(); }
     ['XII', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'].forEach((s, i) => { g.save(); g.rotate(i * Math.PI / 6); g.translate(0, -0.78 * R); g.font = 'bold 122px serif'; const w = g.measureText(s).width; g.scale(Math.min(0.92, 150 / w), 1); g.fillStyle = INK; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, 0, 4); g.restore(); }); });
-  const f1 = face(false), f2 = face(true), glassM = new THREE.MeshStandardMaterial({map: f1, emissive: '#ffcf80', emissiveMap: f1, emissiveIntensity: 0.62, roughness: 0.4}), glassI = new THREE.MeshStandardMaterial({map: f2, emissive: '#ffc873', emissiveMap: f2, emissiveIntensity: 0.4, roughness: 0.5});
+  const f1 = face(false), f2 = face(true), glassM = new THREE.MeshStandardMaterial({map: f1, emissive: '#ffcf80', emissiveMap: f1, emissiveIntensity: 0.5, roughness: 0.4}), glassI = new THREE.MeshStandardMaterial({map: f2, emissive: '#ffc873', emissiveMap: f2, emissiveIntensity: 0.4, roughness: 0.5});
 
   const EXT = H.grp(), RT = H.grp(EXT), CUTS = H.grp(EXT); // RT — правая часть, уезжает при разрезе
   // плита, разделённая плоскостью среза
@@ -50,7 +53,7 @@ export function build(scene, sky) {
 
   // ════ БАШНЯ
   { const g = core; H.add(B(12.2, 48, 12.2), stone, g, 0, -30.65, 0); for (let i = 0; i < 9; i++) for (const s of [-1, 1]) { const u = -5.6 + i * 1.4; H.add(B(0.42, 47.6, 0.5), stone, g, u, -30.6, s * 6.2); H.add(B(0.5, 47.6, 0.42), stone, g, s * 6.2, -30.6, u); }
-    for (let k = 0; k < 6; k++) { H.add(B(13.2, 0.5, 13.2), stoneD, g, 0, -10.6 - k * 8, 0); for (let i = 0; i < 8; i++) { const u = -4.9 + i * 1.4, lit = hs(i, k) > 0.55; for (const [x, z, r] of [[u, 6.13, 0], [6.13, u, 1]]) { const e = H.add(B(0.5, 4.6, 0.06), lit ? K.M('glass', {emissive: 1, win: 1, ei: 0.5}) : navy, g, x, -14.6 - k * 8, z, {cast: false}); if (r) e.rotation.y = Math.PI / 2; } } }
+    for (let k = 0; k < 6; k++) { H.add(B(13.2, 0.5, 13.2), stoneD, g, 0, -10.6 - k * 8, 0); for (let i = 0; i < 8; i++) { const u = -4.9 + i * 1.4, lit = hs(i, k) > 0.78; for (const [x, z, r] of [[u, 6.13, 0], [6.13, u, 1]]) { const e = H.add(B(0.5, 4.6, 0.06), lit ? K.M('glass', {emissive: 1, win: 1, ei: 0.28}) : navy, g, x, -14.6 - k * 8, z, {cast: false}); if (r) e.rotation.y = Math.PI / 2; } } }
     // угловые столбы часового яруса и звонницы
     for (const sx of [-1, 1]) for (const sz of [-1, 1]) { const p = sx > 0 ? RT : g; H.bbox(1.55, 11.6, 1.55, stone, p, sx * 5.42, -0.4, sz * 5.42, {b: 0.08}); H.bbox(1.45, 6.6, 1.45, stone, p, sx * 5.45, 9.4, sz * 5.45, {b: 0.08}); for (const y of [-3.6, 0, 3.6]) H.bbox(0.7, 2.6, 0.12, stoneD, p, sx * 5.42, y, sz * 6.22, {b: 0.04}); for (const y of [-3.6, 0, 3.6]) H.bbox(0.12, 2.6, 0.7, stoneD, p, sx * 6.22, y, sz * 5.42, {b: 0.04});
       H.bbox(1.0, 2.2, 1.0, stone, p, sx * 6.0, 14.4, sz * 6.0, {b: 0.06}); const e = H.add(new THREE.ConeGeometry(0.75, 2.6, 4), roofM, p, sx * 6.0, 16.8, sz * 6.0); e.rotation.y = Math.PI / 4; H.add(new THREE.SphereGeometry(0.2, 12, 8), gold, p, sx * 6.0, 18.15, sz * 6.0); } }
@@ -78,14 +81,13 @@ export function build(scene, sky) {
   const mkMin = (p) => { H.plate([[-0.17, -1.05], [0.17, -1.05], [0.2, 0], [0.13, 2.5], [0.2, 2.62], [0, 3.3], [-0.2, 2.62], [-0.13, 2.5], [-0.2, 0]], 0.1, handM, p, 0, 0, 0, {b: 0.03}); H.rod(0.36, 0.14, handM, p, 0, -1.05, 0.05, 'z'); H.rod(0.27, 0.3, gold, p, 0, 0, 0.1, 'z'); };
   const mkHour = (p) => H.plate([[-0.2, -0.75], [0.2, -0.75], [0.26, 0], [0.2, 1.35], [0.36, 1.6], [0, 2.25], [-0.36, 1.6], [-0.2, 1.35], [-0.26, 0]], 0.1, handM, p, 0, 0, 0, {b: 0.03});
   const mH = H.grp(EXT, 0, 0, 6.62), hH = H.grp(EXT, 0, 0, 6.38); mkMin(mH); mkHour(hH); bake(mH); bake(hH);
-  for (const k of [1, 2, 3]) { const g = H.grp(k === 1 ? RT : core); g.rotation.y = k * Math.PI / 2; const a = H.grp(g, 0, 0, 6.55), b = H.grp(g, 0, 0, 6.35); mkMin(a); mkHour(b); a.rotation.z = Math.PI / 3; b.rotation.z = 0.087; }
-  const SN = []; for (let i = 0; i < 17; i++) { const y = 0.45 + i * 0.165, r = 0.17 + 0.15 * hs(i, 4) + (i > 8 ? 0.05 : 0); const e = H.add(blob(r, i * 3.1, 0.22, 1.4, 1.0, 1.25, 0.95, 1), snow, mH, 0.17 + r * 0.45, y, 0.08); e.rotation.z = hs(i, 6) * 3; SN.push({e, x: e.position.x, y, d: hs(i, 8) * 0.45}); }
+  const SN = []; for (let i = 0; i < 17; i++) { const y = 0.45 + i * 0.165, r = 0.13 + 0.12 * hs(i, 4) + (i > 8 ? 0.03 : 0); const e = H.add(blob(r, i * 3.1, 0.22, 1.4, 1.0, 1.25, 0.95, 1), snow, mH, 0.16 + r * 0.55, y, 0.08); e.rotation.z = hs(i, 6) * 3; SN.push({e, x: e.position.x, y, d: hs(i, 8) * 0.45}); }
   for (let i = 0; i < 4; i++) H.add(blob(0.2 - i * 0.02, i + 70, 0.2, 1.4, 1.1, 0.8, 1, 1), snow, hH, -0.12 + i * 0.09, 2.06 + 0.1 * (1.5 - Math.abs(i - 1.5)), 0.06);
 
   // ════ МЕХАНИЗМ: чугунная станина, шестерни по линии от стрелок к маятнику
   const ME = H.grp(EXT); { const g = H.grp(ME), grn = M.green; for (const z of [-2.9, 2.6]) { H.bbox(2.6, 4.7, 0.9, pbr('#a8553f', 0, 0.85, {bump: 'conc', bk: 0.6}), g, -0.2, -3.85, z); H.bbox(2.9, 0.22, 1.2, stone, g, -0.2, -1.62, z); }
     for (const x of [-1.0, 0.95]) { H.bbox(0.22, 0.42, 7.0, grn, g, x, -1.28, -0.1); for (const z of [-1.75, 0.0, PZ]) { H.plate([[-0.34, 0], [0.34, 0], [0.13, 1.35], [-0.13, 1.35]], 0.12, grn, g, x + 0.06, -1.1, z, {rot: [0, -Math.PI / 2, 0], b: 0.025}); H.rod(0.15, 0.2, 'brass', g, x, 0, z, 'x'); } } for (const z of [-3.4, 0.45, 3.2]) H.bbox(2.0, 0.34, 0.2, grn, g, 0, -1.28, z);
-    H.bbox(0.5, 0.42, 7.2, 'iron', g, PXX, PV + 0.34, -1.4); H.bbox(0.34, 0.5, 0.34, 'iron', g, PXX, PV + 0.05, PZ - 0.45); H.bbox(0.3, 3.1, 0.34, 'iron', g, PXX - 0.2, 0.1, -4.4);
+    H.bbox(0.3, 0.26, 7.0, M.green, g, PXX, PV + 0.28, -1.5); H.bbox(0.34, 0.5, 0.34, 'iron', g, PXX, PV + 0.05, PZ - 0.45); H.bbox(0.3, 8.0, 0.34, M.green, g, PXX - 0.02, -2.2, -4.6);
     H.rod(0.07, 5.9, 'steel', g, 0, 0, 3.2, 'z'); for (const z of [1.6, 3.4]) { H.bbox(0.16, 1.2, 0.16, 'iron', g, 0, -0.62, z); H.ring(0.14, 0.05, 'brass', g, 0, 0, z, 'z', {seg: 24}); } H.bbox(0.3, 0.2, 1.2, 'iron', g, 0, -1.2, 3.9); H.bbox(0.16, 5, 0.16, 'iron', g, 0, -3.7, 4.4);
     // лестница, ящик, масло, верёвка — чтобы низ комнаты жил
     for (let i = 0; i < 9; i++) H.rod(0.05, 1.1, 'woodDark', g, -3.4 + i * 0.12, -5.9 + i * 0.62, -3.9, 'x'); for (const s of [-0.55, 0.55]) { const e = H.rod(0.06, 5.6, 'woodDark', g, -2.9 + s, -3.4, -3.9); e.rotation.z = -0.19; } H.bbox(1.5, 0.9, 1.0, 'wood', g, 3.3, -5.62, 3.6); H.bbox(1.2, 0.12, 0.8, 'woodDark', g, 3.3, -5.12, 3.6); H.turned([[0, 0], [0.24, 0], [0.24, 0.32], [0.06, 0.62], [0.04, 0.8]], 'copper', g, 3.1, -5.06, 3.6); H.turned([[0, 0], [0.5, 0], [0.55, 0.9], [0, 0.9]], 'wood', g, 3.6, -6.08, -3.4); for (const y of [0.2, 0.7]) H.ring(0.54, 0.03, 'iron', g, 3.6, -6.08 + y, -3.4); for (let i = 0; i < 4; i++) H.ring(0.42, 0.06, pbr('#c9b285', 0, 0.9), g, 3.5, -6.0 + i * 0.1, 1.2); bake(g); }
@@ -115,7 +117,10 @@ export function build(scene, sky) {
   const bell = H.grp(EXT, 0, 11.3, 0); { const br = pbr('#9a7436', 0.8, 0.36); H.turned([[0, 0.1], [0.5, 0.06], [0.85, -0.12], [1.02, -0.5], [1.12, -1.3], [1.36, -2.1], [1.72, -2.62], [1.9, -2.85], [1.82, -2.95], [1.6, -2.75], [1.2, -2.1], [0.95, -1.3], [0, -0.4]], br, bell, 0, 0, 0, {seg: 72}); for (const [r, y] of [[1.06, -0.62], [1.09, -0.86], [1.52, -2.3], [1.62, -2.46]]) H.ring(r, 0.035, gold, bell, 0, y, 0); H.bbox(0.5, 0.6, 0.5, 'iron', bell, 0, 0.3, 0); }
   { const g = H.grp(EXT); H.bbox(0.7, 0.55, 9.6, 'green', g, 0, 12.0, 0); for (const z of [-4.2, 4.2]) H.bbox(0.5, 5.4, 0.5, 'green', g, 0, 9.0, z); H.bbox(0.3, 0.3, 1.2, 'iron', g, 0, 10.6, -3.5); H.rod(0.03, 11, 'steel', g, 0.1, 5.2, -3.2); }
   const ham = H.grp(EXT, 0, 10.6, -3.0); { H.rod(0.09, 0.6, 'chrome', ham, 0, 0, 0, 'x'); H.bbox(0.16, 1.7, 0.2, 'iron', ham, 0, -0.8, 0); H.turned([[0, -0.36], [0.26, -0.36], [0.32, -0.28], [0.32, 0.28], [0.26, 0.36], [0, 0.36]], 'cut2', ham, 0, -1.72, 0.1, {rot: [Math.PI / 2, 0, 0], seg: 32}); }
-  const waves = [0, 1, 2].map(() => { const e = H.add(new THREE.TorusGeometry(1, 0.012, 8, 96), new THREE.MeshBasicMaterial({color: '#ffd98a', transparent: true, opacity: 0, depthWrite: false}), EXT, 0, 9.6, 0, {cast: false}); e.rotation.x = Math.PI / 2; return e; });
+  const waves = [0, 1, 2].map(() => { const e = H.add(new THREE.TorusGeometry(1, 0.006, 8, 96), new THREE.MeshBasicMaterial({color: '#ffd98a', transparent: true, opacity: 0, depthWrite: false}), EXT, 0, 9.6, 0, {cast: false}); e.rotation.x = Math.PI / 2; return e; });
+
+  // прожекторы на камень снизу
+  const FLD = [[-9, -19, 21, 1000], [22, -17, 9, 850], [3, 8, 24, 230]].map(([x, y, z, i]) => { const l = new THREE.PointLight('#ffc27a', i, 70, 1.75); l.position.set(x, y, z); l.userData.i = i; EXT.add(l); return l; });
 
   // ════ ГОРОД ВНИЗУ
   const cityM = []; { const G0 = -55; H.add(new THREE.PlaneGeometry(1600, 1600), pbr('#8fa3bf', 0, 0.95), EXT, 0, G0, -300, {rot: [-Math.PI / 2, 0, 0], cast: false});
@@ -157,18 +162,19 @@ export function build(scene, sky) {
     rm = H.grp(RM, 0, 2.9, 0.62); rh = H.grp(RM, 0, 2.9, 0.54); for (const [p, s] of [[rm, 0.38], [rh, 0.38]]) { const e = H.grp(p); e.scale.setScalar(s); p === rm ? mkMin(e) : mkHour(e); }
     lumpE = H.grp(rm); for (let i = 0; i < 7; i++) H.add(blob(0.13 + 0.06 * hs(i, 2), i + 9, 0.2, 1.4, 1, 1, 1, 1), snow, lumpE, 0.12, 0.35 + i * 0.12, 0.06);
     const l = new THREE.PointLight('#ffd09a', 120, 22, 1.6); l.position.set(3.4, 4.2, 6); RM.add(l); const l2 = new THREE.PointLight('#ff9d4a', 16, 8, 1.6); l2.position.set(3.6, 0.2, 1.0); RM.add(l2); }
-  bake(RT); { const keep = []; bake(core); bake(CUTS); }
+  bake(RT); bake(core); bake(CUTS);
+  const SG = H.grp(RT); SG.rotation.y = Math.PI / 2; const sM = H.grp(SG, 0, 0, 6.55), sH = H.grp(SG, 0, 0, 6.35); mkMin(sM); mkHour(sH); bake(sM); bake(sH); // стрелки правого циферблата идут вместе с передними
 
   const pend = (t) => A7 * Math.sin(W4 * t);
   // угол рычага (по модулю): ждёт на HI, маятник отводит его, потом рычаг падает вместе с маятником до LO и там ждёт подъёма колесом
   const armAt = (t, s) => { const c = ((t / 4 - (s > 0 ? 0 : 0.5)) % 1 + 1) % 1, th = Math.sin(c * 6.2832), up = Math.asin(HI) / 6.2832, dn = 0.5 - Math.asin(LO) / 6.2832, lift = 0.5 + up; if (c < up) return HI; if (c < dn) return th; if (c < lift) return LO; return lerp(LO, HI, sm((c - lift) / 0.07)); };
   const wheelAt = (t) => { const u = t / 2 - Math.asin(HI) / Math.PI, n = Math.floor(u); return (n + sm((u - n) / 0.14)) * Math.PI / 3; };
   const animate = (q) => {
-    const t = q.t ?? 0, st = q.set ?? 0, op = (q.open ?? 0) > 0.5; EXT.visible = st < 0.5; RM.visible = !EXT.visible;
-    if (RM.visible) { const di = sm(q.die ?? 0), th = 0.12 * (1 - di) * Math.sin(Math.PI * t); rp.rotation.z = th; const stop = q.stop ?? 0, u = t - Math.floor(t); rg.rotation.z = -(Math.floor(t) + sm(u / 0.25)) * Math.PI / 18 * (1 - 0) * (stop ? 0 : 1); rm.rotation.z = -((q.rmm ?? 52) / 60) * 6.2832; rh.rotation.z = -(23 + (q.rmm ?? 52) / 60) / 12 * 6.2832; const lu = q.lump ?? 0; lumpE.visible = lu > 0.01; const a = rm.rotation.z, f = (1 - Math.min(1, lu)) ** 1 * 5; lumpE.position.set(Math.sin(a) * f, Math.cos(a) * f, f * 0.12); return; }
-    RT.visible = !op; CUTS.visible = op; ME.visible = op; L1.forEach((l, i) => (l.intensity = op ? l.userData.i : i === 3 ? 22 : 0));
+    const t = q.t ?? 0, st = q.set ?? 0, ok = sm(q.open ?? 0), op = ok > 0.002; EXT.visible = st < 0.5; RM.visible = !EXT.visible;
+    if (RM.visible) { const di = sm(q.die ?? 0), th = 0.12 * (1 - di) * Math.sin(Math.PI * t); rp.rotation.z = th; const tg = Math.min(t, q.tstop ?? 1e9), u = tg - Math.floor(tg); rg.rotation.z = -(Math.floor(tg) + sm(u / 0.25)) * Math.PI / 18; rm.rotation.z = -((q.rmm ?? 52) / 60) * 6.2832; rh.rotation.z = -(23 + (q.rmm ?? 52) / 60) / 12 * 6.2832; const lu = q.lump ?? 0; lumpE.visible = lu > 0.01; const a = rm.rotation.z, f = (1 - Math.min(1, lu)) ** 1 * 5; lumpE.position.set(Math.sin(a) * f, Math.cos(a) * f, f * 0.12); return; }
+    RT.visible = ok < 0.999; RT.position.set(0.02 + 1.6 * sm(ok / 0.25), 0, -46 * sm((ok - 0.08) / 0.92)); CUTS.visible = op; ME.visible = op; L1.forEach((l, i) => (l.intensity = op ? l.userData.i * Math.max(i === 3 ? 0.5 : 0, Math.min(1, ok * 2)) : i === 3 ? 20 : 0));
     // стрелки
-    const mm = q.mm ?? 50, a = -(mm / 60) * 6.2832 + (q.jit ?? 0) * 0.012 * (Math.sin(t * 5.2) + 0.5 * Math.sin(t * 8.1)); mH.rotation.z = a; hH.rotation.z = -(23 + mm / 60) / 12 * 6.2832;
+    const mm = q.mm ?? 50, a = -(mm / 60) * 6.2832 + (q.jit ?? 0) * 0.012 * (Math.sin(t * 5.2) + 0.5 * Math.sin(t * 8.1)); mH.rotation.z = a; hH.rotation.z = -(23 + mm / 60) / 12 * 6.2832; sM.rotation.z = a; sH.rotation.z = hH.rotation.z;
     const sn = q.sn ?? 1, sl = q.sl ?? 0, dx = -Math.sin(a), dy = -Math.cos(a); SN.forEach((o, i) => { const k = sm(sn * 1.8 - (i / 17) * 0.8), u = Math.max(0, sl * 1.45 - o.d), d = 26 * u * u; o.e.visible = k > 0.01 && d < 40; o.e.scale.setScalar(Math.max(0.01, k)); o.e.position.set(o.x + dx * d, o.y + dy * d, 0.08 + 0.9 * u); });
     // механизм
     const run = q.run ?? 1, wa = run ? wheelAt(t) : wheelAt(q.t0w ?? 0); ew.rotation.x = -wa; p3.rotation.x = -wa; g2.rotation.x = p2.rotation.x = wa * 8 / 30; g1.rotation.x = drum.rotation.x = -wa * 8 / 30 * 13 / 54; bv.rotation.z = shaftM.rotation.z = wa * 0.1;
