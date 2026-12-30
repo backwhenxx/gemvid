@@ -1,0 +1,729 @@
+{
+ "title": "Камень в 190 тонн бросили в шторм. Он не утонул",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "parts": 14,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "КАМЕНЬ В ШТОРМЕ",
+   "*НЕ УТОНУЛ*"
+  ],
+  "sub": "190 тонн посреди моря",
+  "fs": {
+   "world": "obelisk",
+   "tod": "storm",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "set": 0,
+   "amp": 1,
+   "open": 1,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "По морю плывёт камень.",
+   "props": {
+    "world": "obelisk",
+    "tod": "storm",
+    "cont": false,
+    "cam": [
+     "a0",
+     "a1"
+    ],
+    "set": 0,
+    "amp": 1,
+    "open": [
+     0.35,
+     1,
+     0,
+     0.8
+    ],
+    "sfx": [
+     {
+      "file": "kit/waves",
+      "at": 0.05,
+      "volume": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Он весит почти двести тонн.",
+   "props": {
+    "world": "obelisk",
+    "tod": "storm",
+    "cont": true,
+    "cam": [
+     "a1",
+     "a1b"
+    ],
+    "set": 0,
+    "amp": 1,
+    "open": 1,
+    "banner": "около 190 тонн",
+    "bannerAt": 0.3,
+    "bannerY": 210,
+    "bannerSize": 62
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вокруг шторм, а на борту никого. Как он сюда попал?",
+   "props": {
+    "world": "obelisk",
+    "tod": "storm",
+    "cont": true,
+    "cam": [
+     "a1b",
+     "a2"
+    ],
+    "set": 0,
+    "amp": 1,
+    "open": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Три с половиной тысячи лет назад его вырубили в Египте.",
+   "props": {
+    "world": "obelisk",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "e0",
+     "e1"
+    ],
+    "set": 1,
+    "fall": 0,
+    "sand": 0,
+    "lift": 0,
+    "asm": 0,
+    "sh": 0,
+    "banner": "3500 лет назад",
+    "bannerAt": 0.1,
+    "bannerY": 210,
+    "bannerSize": 62
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Потом камень упал, и его занёс песок.",
+   "props": {
+    "world": "obelisk",
+    "tod": [
+     "morning",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "e1",
+     "e2"
+    ],
+    "set": 1,
+    "fall": [
+     0,
+     1,
+     0.03,
+     0.38
+    ],
+    "sand": [
+     0,
+     1,
+     0.45,
+     1
+    ],
+    "lift": 0,
+    "asm": 0,
+    "sh": 0,
+    "sfx": [
+     {
+      "file": "kit/thud",
+      "at": 0.36,
+      "volume": 1
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Его подарили Англии. Но почти шестьдесят лет никто не брался его везти.",
+   "props": {
+    "world": "obelisk",
+    "tod": [
+     "day",
+     "golden",
+     "night",
+     "morning",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "e2",
+     "e3"
+    ],
+    "set": 1,
+    "fall": 1,
+    "sand": 1,
+    "lift": 0,
+    "asm": 0,
+    "sh": 0,
+    "banner": "1819 → 1877",
+    "bannerAt": 0.38,
+    "bannerY": 210,
+    "bannerSize": 62
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И тогда инженер сделал наоборот.",
+   "props": {
+    "world": "obelisk",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "e3",
+     "e4"
+    ],
+    "set": 1,
+    "sand": [
+     1,
+     0,
+     0,
+     0.5
+    ],
+    "lift": [
+     0,
+     1,
+     0.42,
+     0.95
+    ],
+    "asm": 0,
+    "sh": 0,
+    "sfx": [
+     {
+      "file": "kit/dig",
+      "at": 0.05,
+      "volume": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Не камень в корабль, а корабль вокруг камня.",
+   "props": {
+    "world": "obelisk",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "e4",
+     "e5"
+    ],
+    "set": 1,
+    "sand": 0,
+    "lift": 1,
+    "asm": [
+     0,
+     1,
+     0,
+     0.5
+    ],
+    "sh": [
+     0,
+     1,
+     0.38,
+     1
+    ],
+    "open": 1,
+    "sfx": [
+     {
+      "file": "kit/clank",
+      "at": 0.5,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Голый камень тонет.",
+   "props": {
+    "world": "obelisk",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "q0",
+     "q0b"
+    ],
+    "set": 2,
+    "sink": [
+     0,
+     0.62,
+     0,
+     1.3
+    ],
+    "air": 0
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А в железной трубе с воздухом плывёт.",
+   "props": {
+    "world": "obelisk",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "q0b",
+     "q1"
+    ],
+    "set": 2,
+    "sink": {
+     "k": [
+      0.578,
+      1,
+      1
+     ],
+     "at": [
+      0,
+      0.5,
+      1
+     ]
+    },
+    "air": [
+     0,
+     1,
+     0.15,
+     0.75
+    ],
+    "tags": [
+     {
+      "s": "воздух",
+      "t": "air",
+      "dx": -330,
+      "dy": -330,
+      "at": 0.5,
+      "size": 58
+     }
+    ],
+    "sfx": [
+     {
+      "file": "kit/bubbles",
+      "at": 0.05,
+      "volume": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Трубу скатили в море, как бревно.",
+   "props": {
+    "world": "obelisk",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "r0",
+     "r1"
+    ],
+    "set": 1,
+    "roll": {
+     "h": [
+      [
+       0,
+       1,
+       0.18,
+       0.84,
+       0.22,
+       0.36
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И сразу пробоина. На дне лежал другой камень.",
+   "props": {
+    "world": "obelisk",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "r1",
+     "r2"
+    ],
+    "set": 1,
+    "roll": {
+     "h": [
+      [
+       0,
+       0.27,
+       0.84,
+       1,
+       0.36,
+       0
+      ],
+      [
+       0.27,
+       1,
+       1,
+       1,
+       0,
+       0
+      ]
+     ]
+    },
+    "wet": [
+     0,
+     1,
+     -0.35,
+     1.0
+    ],
+    "hole": [
+     0,
+     1,
+     0.24,
+     0.32
+    ],
+    "camDur": 0.75,
+    "sfx": [
+     {
+      "file": "kit/splash",
+      "at": 0.03,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Дыру заделали, и пароход потянул трубу в Лондон.",
+   "props": {
+    "world": "obelisk",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "t0",
+     "t1"
+    ],
+    "set": 0,
+    "amp": 0.12,
+    "ol": 22,
+    "rope": 1,
+    "dx": {
+     "h": [
+      [
+       0,
+       1,
+       -9,
+       2,
+       2.9,
+       2.9
+      ]
+     ]
+    },
+    "banner": "сентябрь 1877",
+    "bannerAt": 0.3,
+    "bannerY": 210,
+    "bannerSize": 62
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но в океане ударил шторм.",
+   "props": {
+    "world": "obelisk",
+    "tod": [
+     "day",
+     "storm"
+    ],
+    "cont": true,
+    "cam": [
+     "t1",
+     "t2"
+    ],
+    "set": 0,
+    "amp": [
+     0.12,
+     1
+    ],
+    "ol": 22,
+    "rope": 1,
+    "dx": {
+     "h": [
+      [
+       0,
+       1,
+       2,
+       5,
+       2.9,
+       0
+      ]
+     ]
+    },
+    "sfx": [
+     {
+      "file": "kit/thunder",
+      "at": 0.35,
+      "volume": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Трубу положило набок.",
+   "props": {
+    "world": "obelisk",
+    "tod": "storm",
+    "cont": true,
+    "cam": [
+     "t2",
+     "b0"
+    ],
+    "set": 0,
+    "amp": 1,
+    "ol": 22,
+    "rope": 1,
+    "dx": 5,
+    "list": [
+     0,
+     -0.87,
+     0.05,
+     0.8
+    ],
+    "boat": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Шестеро моряков погибли, спасая её команду.",
+   "props": {
+    "world": "obelisk",
+    "tod": "storm",
+    "cont": true,
+    "cam": [
+     "b0",
+     "b1"
+    ],
+    "set": 0,
+    "amp": 1,
+    "ol": 22,
+    "rope": 1,
+    "dx": 5,
+    "list": -0.87,
+    "boat": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Канат обрубили. Все решили, что камень утонул.",
+   "props": {
+    "world": "obelisk",
+    "tod": "storm",
+    "cont": false,
+    "cam": [
+     "c0",
+     "c1"
+    ],
+    "set": 0,
+    "amp": 1,
+    "ol": [
+     12,
+     40,
+     0.25,
+     1.2
+    ],
+    "rope": 1,
+    "cutr": [
+     0,
+     1,
+     0.12,
+     0.45
+    ],
+    "dx": [
+     5,
+     -4,
+     0.2,
+     1
+    ],
+    "dz": [
+     0,
+     -34,
+     0.2,
+     1.1
+    ],
+    "list": -0.87,
+    "sfx": [
+     {
+      "file": "kit/crack",
+      "at": 0.13,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А он уплыл сам. Через несколько дней его нашли целым.",
+   "props": {
+    "world": "obelisk",
+    "tod": [
+     "morning",
+     "day"
+    ],
+    "cont": false,
+    "cam": [
+     "d0",
+     "d1"
+    ],
+    "set": 0,
+    "amp": 0.1,
+    "list": -0.87,
+    "dx": [
+     -5,
+     0
+    ],
+    "open": [
+     0,
+     1,
+     0.42,
+     0.85
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Теперь камень стоит в Лондоне.",
+   "props": {
+    "world": "obelisk",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "l0",
+     "l1"
+    ],
+    "set": 3,
+    "banner": "1878 год",
+    "bannerAt": 0.3,
+    "bannerY": 210,
+    "bannerSize": 62
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А под ним тайник.",
+   "props": {
+    "world": "obelisk",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "l1",
+     "l2"
+    ],
+    "set": 3,
+    "slab": [
+     0,
+     1,
+     0.4,
+     1
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Там шпильки, бритва, игрушки и расписание поездов.",
+   "props": {
+    "world": "obelisk",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "l2",
+     "l3"
+    ],
+    "set": 3,
+    "slab": 1,
+    "it": {
+     "k": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      4,
+      5
+     ],
+     "at": [
+      0,
+      0.13,
+      0.3,
+      0.45,
+      0.66,
+      0.9,
+      1
+     ]
+    }
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Посылка в будущее. Может, её откроют через три тысячи лет.",
+   "props": {
+    "world": "obelisk",
+    "tod": [
+     "day",
+     "day",
+     "golden"
+    ],
+    "cont": true,
+    "cam": [
+     "l3",
+     "l4"
+    ],
+    "set": 3,
+    "slab": [
+     1,
+     0,
+     0.12,
+     0.42
+    ],
+    "dune": [
+     0,
+     1,
+     0.36,
+     1
+    ],
+    "sfx": [
+     {
+      "file": "kit/wind",
+      "at": 0.45,
+      "volume": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А что бы положил ты? Подпишись!",
+   "props": {
+    "world": "obelisk",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "l4",
+     "l5"
+    ],
+    "set": 3,
+    "dune": 1,
+    "slab": 0
+   }
+  }
+ ]
+}
