@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 const UA = {'User-Agent': 'gemvid-shorts/1.0 (+https://github.com/backwhenxx/gemvid)'};
-const Q = {wind: 'wind blowing', rain: 'rain falling', thunder: 'thunder', river: 'river stream', waves: 'sea waves shore', drip: 'water drip', pour: 'water pouring', splash: 'water splash', bubbles: 'bubbles underwater', fire: 'campfire crackling', steam: 'steam hiss', clank: 'metal clank', metaldoor: 'heavy metal door close', creak: 'wood creak', thud: 'heavy thud', hammer: 'hammer nail', saw: 'hand saw wood', drill: 'electric drill', truck: 'truck engine idle', motor: 'electric motor hum', train: 'train passing', crack: 'ice crack', rocks: 'rocks falling', dig: 'shovel digging', glass: 'glass breaking', click: 'switch click', chain: 'chain rattle', coins: 'coins drop', whoosh: 'soft whoosh', snow: 'snow crunch', crickets: 'crickets night', birds: 'birds forest morning'};
+const Q = {wind: 'wind blowing', rain: 'rain falling', thunder: 'thunder', river: 'river stream', waves: 'sea waves shore', drip: 'water drip', pour: 'water pouring', splash: 'water splash', bubbles: 'bubbles underwater', fire: 'campfire crackling', steam: 'steam hiss', clank: 'metal clank', metaldoor: 'heavy metal door close', creak: 'wood creak', thud: 'heavy thud', hammer: 'hammer nail', saw: 'hand saw wood', drill: 'electric drill', truck: 'truck engine idle', motor: 'electric motor hum', train: 'train passing', crack: 'ice crack', rocks: 'rocks falling', dig: 'shovel digging', glass: 'glass breaking', click: 'switch click', chain: 'chain rattle', coins: 'coins drop', whoosh: 'soft whoosh', snow: 'snow crunch', crickets: 'crickets night', birds: 'birds forest morning', bell: 'big church bell single strike', bell2: 'church bell toll', tick: 'grandfather clock ticking'};
 const wait = (s) => new Promise((r) => setTimeout(r, s * 1000));
 fs.mkdirSync('research/kit', {recursive: true});
 if (process.argv[2] === 'list') {
@@ -25,12 +25,13 @@ if (process.argv[2] === 'list') {
   const pick = JSON.parse(fs.readFileSync('research/kit/pick.json', 'utf8'));
   fs.mkdirSync('public/kit', {recursive: true});
   for (const [k, p] of Object.entries(pick)) {
+    if (fs.existsSync(`public/kit/${k}.wav`)) continue; // уже в наборе — не перекачивать
     try {
       const r = await fetch(p.url, {headers: UA});
       if (!r.ok) throw new Error(r.status);
       fs.writeFileSync('/tmp/k.src', Buffer.from(await r.arrayBuffer()));
       const L = p.len, fo = Math.min(1.5, L * 0.4);
-      execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', '/tmp/k.src', '-ac', '2', '-ar', '44100', '-af', `silenceremove=start_periods=1:start_threshold=-45dB,atrim=0:${L},loudnorm=I=-20:TP=-3,afade=t=in:d=${Math.min(0.4, L * 0.08)}:curve=qsin,afade=t=out:st=${(L - fo).toFixed(2)}:d=${fo.toFixed(2)}:curve=qsin`, `public/kit/${k}.wav`]);
+      execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', '/tmp/k.src', '-ac', '2', '-ar', '44100', '-af', `silenceremove=start_periods=1:start_threshold=-45dB,atrim=0:${L},loudnorm=I=-20:TP=-3,afade=t=in:d=${p.fi ?? Math.min(0.4, L * 0.08)}:curve=qsin,afade=t=out:st=${(L - fo).toFixed(2)}:d=${fo.toFixed(2)}:curve=qsin`, `public/kit/${k}.wav`]);
       console.log('ок', k, p.t);
     } catch (e) { console.log('НЕТ', k, p.t, e.message); }
   }
