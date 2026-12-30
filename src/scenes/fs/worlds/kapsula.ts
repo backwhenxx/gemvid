@@ -69,8 +69,10 @@ export function build(scene, sky) {
   pipeRun(S0, PX0, PX1, YP, R);
   // старый кирпичный коллектор внизу: занимает низ кадра
   for (const PG of [S0, S1]) { const g = H.grp(PG), r = (SY1 - SY0) / 2, y = (SY0 + SY1) / 2, L = X1 - X0, xc = PG === S0 ? (X0 + X1) / 2 : 0; const c = new THREE.CylinderGeometry(r, r, L, 24, 1, true, Math.PI / 2, Math.PI); c.rotateZ(Math.PI / 2); const u = c.attributes.uv; for (let i = 0; i < u.count; i++) u.setXY(i, u.getY(i) * L / 2, u.getX(i) * 2.2); const bm = brick('#a9604a'); bm.side = 2; H.add(c, bm, g, xc, y, 0, {cast: false}); for (const s of [-1, 1]) H.add(B(L, 0.22, 0.2), 'cut2', g, xc, y + s * (r + 0.1), 0.02, {cast: false}); }
+  const calm = (e) => { e.material.roughness = 0.75; return e; };
   const drain2 = H.water(X1 - X0, 2.6, S1, 0, SY0 + 0.75, -0.7, {f: 1.6, a: 0.05, color: '#3d6f73'}); H.add(new THREE.PlaneGeometry(X1 - X0, 0.7), pbr('#2f6468', 0, 0.4), S1, 0, SY0 + 0.4, 0.03, {cast: false});
   const drain = H.water(X1 - X0, 2.6, S0, (X0 + X1) / 2, SY0 + 0.75, -0.7, {f: 1.6, a: 0.05, color: '#3d6f73'}); H.add(new THREE.PlaneGeometry(X1 - X0, 0.7), pbr('#2f6468', 0, 0.4), S0, (X0 + X1) / 2, SY0 + 0.4, 0.03, {cast: false});
+  calm(drain); calm(drain2);
   // газовая труба и кабель на срезе
   { const g = H.grp(S0); for (const [a, b] of [[-61, 139], [155, X1], [X0, -77]]) { H.rod(0.13, b - a, 'yellow', g, (a + b) / 2, -4.75, 0.05, 'x', {seg: 14}); for (let x = a + 4; x < b; x += 9) H.rod(0.2, 0.3, 'iron', g, x, -4.75, 0.05, 'x', {seg: 14}); } const r = rnd(9); for (let i = 0; i < 60; i++) { const x = X0 + r() * (X1 - X0); if (inHole(x, -0.9, 0.7)) continue; H.hose([[x, -0.35, 0], [x + 0.2 * r(), -0.7, 0.05], [x - 0.3 + 0.6 * r(), -1.1, 0.03], [x - 0.5 + r(), -1.45, 0]], 0.035, 'woodDark', g, {n: 8, rs: 5, cast: false}); } bake(g); }
 
