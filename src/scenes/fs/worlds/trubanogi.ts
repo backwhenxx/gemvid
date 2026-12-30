@@ -198,12 +198,12 @@ export function build(scene, sky) {
       z0 = 0.55; z1 = -300; fy = (z) => on ? PY + 13 * (1 - sm((legs * 1.25 - 0.5 + z * 0.0012) / 0.5)) - sink * (0.95 + 0.4 * Math.cos(z * 0.16)) * 0.9 : py + 0.35 * thaw * Math.sin(z * 0.2) * sm(-z / 8);
       cap.visible = true; cap.position.set(0, fy(0.55), 0.55); cap.rotation.z = sink * 0.02;
       setS0(thaw * thaw);
-      gU.uTh.value = thaw; gU.uPy.value = py; gU.uSo.value = q.soft ?? 0; gU.uFr.value = q.frz ?? 0; gU.uOil.value = q.brk ?? 0; gU.uLeg.value = on ? kl : -1; gU.uSk.value = sink * 1.0; gU.uSn.value = sn; gU.uHo.value = on ? 0 : 1; gU.uHeat.value = q.heat ?? 1;
+      gU.uTh.value = thaw; gU.uPy.value = py; gU.uSo.value = q.soft ?? 0; gU.uFr.value = q.frz ?? 0; gU.uOil.value = q.brk ?? 0; gU.uLeg.value = on ? Math.max(0, 1 - 15 * (1 - kl) / DEEP) : -1; gU.uSk.value = sink * 1.0; gU.uSn.value = sn; gU.uHo.value = on ? 0 : 1; gU.uHeat.value = q.heat ?? 1;
       oilD.material.emissiveIntensity = 0.55 + 0.12 * Math.sin(t * 2.2);
       crackE.visible = (q.brk ?? 0) > 0.01; crackE.scale.set(Math.min(1, (q.brk ?? 0) * 5), 1, 1); drops(t * 0.55, Math.min(1, (q.brk ?? 0) * 6)); heatF.forEach((f, i) => f(t * 0.3 + i * 0.13, on ? 0 : q.heat ?? 1));
       steam(t, on ? 0 : thaw * 0.8);
       for (const L of LEGS) { L.g.visible = on; L.g.position.set(L.s * LX, (1 - kl) * 15 - sink * (L.s > 0 ? 1.0 : 1.0), 0); L.t.visible = hp > 0.001; L.t.position.y = (1 - sm(hp)) * 15; L.up(t * 0.34, cyc); L.dn(t * 0.2, cyc); L.bub(t * 0.9, cyc); L.ht.forEach((f, i) => f(t * 0.4 + i * 0.37, cyc)); L.out.forEach((f, i) => f(t * 0.36 + i * 0.3, cyc)); }
-      beam0.visible = on; beam0.position.set(0, BY + (1 - kb) * 14 - sink, 0); beam0.rotation.z = 0; shoe0.visible = on; shoe0.position.set(0, py - PR - 0.16, 0);
+      beam0.visible = on; beam0.position.set(0, BY + (1 - kb) * 14 - sink, 0); beam0.rotation.z = 0; shoe0.visible = on; shoe0.position.set(0, fy(0) - PR - 0.16, 0);
       drunk.forEach(([x, z, sc, rz], i) => { const hide = on ? 0.001 : 1; dr.forEach((e) => put(e, i, x, surf(x, z, thaw * thaw) - 0.1, z, i, sc * hide, -rz * thaw)); }); dr.forEach((e) => (e.instanceMatrix.needsUpdate = true));
       for (let i = 0; i < NF; i++) { const z = -18 * (i + 1), k = on ? 1 : 0, a = sm((legs * 1.25 - 0.02 * i) / 0.42), v = k ? 1 : 0.0001; put(fr, i, 0, (1 - a) * 15 - sink * 0.9 * (0.6 + 0.5 * hs(i, 1)), z, 0, v); put(fi, i, 0, (1 - sm(hp * 1.3 - 0.01 * i)) * 15 + 0, z, 0, k && hp > 0.001 ? 1 : 0.0001); put(sh, i, 0, fy(z) - PR - 0.16, z, 0, v); }
     }
@@ -218,9 +218,9 @@ export function build(scene, sky) {
     if (s === 2) {
       const sl = q.slip ?? 0, k = q.shk ?? 0, crk = q.crk ?? 0, wob = k * 0.09 * Math.sin(t * 9);
       B.position.set(sl * SL, sl * 0.75, 0); A.position.set(wob, k * 0.05 * Math.sin(t * 11 + 1), 0);
-      const S = (z) => sm((ZF + 34 - z) / 68), lay = q.lay ?? 1; fx = (z) => (q.sway ?? 0) * 1.3 * Math.sin((q.sway ?? 0) * 6.2832 + 0.5) * sm((z + 95) / 60) + SL * sl * S(z) + k * 0.22 * Math.sin(t * 7 + z * 0.12); fy = (z) => PY2 + (1 - sm((lay - 0.4) / 0.6 + z * 0.0006 * (lay < 1 ? 1 : 0))) * 90 + sl * 0.75 * S(z) + k * 0.05 * Math.sin(t * 8 + z * 0.2) + (PY - PY2) * sm((-z - 72) / 40); z0 = 44;
+      const S = (z) => sm((ZF + 34 - z) / 68), lay = q.lay ?? 1; fx = (z) => (q.sway ?? 0) * 1.3 * Math.sin((q.sway ?? 0) * 6.2832 + 0.5) * sm((z + 95) / 60) + SL * sl * S(z) + k * 0.22 * Math.sin(t * 7 + z * 0.12); fy = (z) => PY2 + (1 - sm((lay - 0.36) / 0.64)) * (34 + 0.3 * Math.max(0, -z - 30)) + sl * 0.75 * S(z) + k * 0.05 * Math.sin(t * 8 + z * 0.2) + (PY - PY2) * sm((-z - 72) / 40); z0 = 44;
       cap.visible = false;
-      rails.forEach((r, i) => { r.g.position.y = (1 - sm(lay / 0.45 - 0.02 * i * (lay < 1 ? 1 : 0))) * 70; put(sh2, i, fx(r.z), fy(r.z) - PR - 0.16, r.z, Math.atan2(fx(r.z - 1) - fx(r.z + 1), 2) * -1); }); sh2.instanceMatrix.needsUpdate = true;
+      rails.forEach((r, i) => { r.g.position.y = (1 - sm((lay * 1.0 - 0.02 * i) / 0.42)) * 27; put(sh2, i, fx(r.z), fy(r.z) - PR - 0.16, r.z, Math.atan2(fx(r.z - 1) - fx(r.z + 1), 2) * -1); }); sh2.instanceMatrix.needsUpdate = true;
       for (let i = 0; i < NF; i++) { const z = -110 - 16 * i; put(fr, i, sl * SL, sl * 0.75, z); put(fi, i, sl * SL, sl * 0.75, z); put(sh, i, fx(z), fy(z) - PR - 0.16, z); }
       const a = cg.attributes.position; for (let i = 0; i <= NC; i++) { const x = -70 + 150 * i / NC, w = crk * (0.55 + 0.5 * hs(i, 3)) + 0.02, z = ZF + zz(x); a.setXYZ(i, x, 0.36 * Math.min(1, crk * 6) - 0.3, z + w); a.setXYZ(NC + 1 + i, x, 0.36 * Math.min(1, crk * 6) - 0.3 + sl * 0.75, z - w); } a.needsUpdate = true; gap.visible = crk > 0.01;
       for (let i = 0; i < nCl; i++) { const x = -52 + 112 * (i + hs(i, 5)) / nCl, e = sm(crk * 1.5 - 0.5 * hs(i, 6)), z = ZF + zz(x) + (hs(i, 7) - 0.5) * 2.6 * e; put(cl, i, x + (z < ZF ? sl * SL * 0.7 : 0), -0.9 + e * (0.95 + 0.35 * hs(i, 8)), z, i, 0.5 + 0.9 * hs(i, 9), hs(i, 4) - 0.5); } cl.instanceMatrix.needsUpdate = true;
