@@ -246,14 +246,14 @@
   "fi": 0.01
  },
  "tick": {
-  "id": "e3e1203d-f08b-4d36-af74-3b2ed98eccd4",
-  "t": "Clock OWI.wav",
-  "d": 9.4,
-  "by": "miekyj",
-  "tags": "OWI,clock,clockwork,grandfather-clock,pendulum,tick-tock,ticking,time",
-  "url": "https://cdn.freesound.org/previews/326/326458_5639585-hq.mp3",
+  "id": "0ec24320-c4ec-46e5-a2e8-3f09af64f510",
+  "t": "clock ticking",
+  "d": 4,
+  "by": "VoxHumanaMusiCurators",
+  "tags": "clock,clocks,grandfather-clock,ticking,time,timepiece",
+  "url": "https://cdn.freesound.org/previews/627/627144_25142-hq.mp3",
   "l": "cc0",
-  "len": 4,
+  "len": 3.5,
   "fi": 0.01
  }
 }
