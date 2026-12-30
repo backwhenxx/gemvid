@@ -44,13 +44,6 @@
      1,
      0,
      0.8
-    ],
-    "sfx": [
-     {
-      "file": "kit/waves",
-      "at": 0.05,
-      "volume": 0.7
-     }
     ]
    }
   },
@@ -71,7 +64,14 @@
     "banner": "около 190 тонн",
     "bannerAt": 0.3,
     "bannerY": 210,
-    "bannerSize": 62
+    "bannerSize": 62,
+    "sfx": [
+     {
+      "file": "kit/waves",
+      "at": 0.03,
+      "volume": 0.9
+     }
+    ]
    }
   },
   {
@@ -206,14 +206,7 @@
      0.95
     ],
     "asm": 0,
-    "sh": 0,
-    "sfx": [
-     {
-      "file": "kit/dig",
-      "at": 0.05,
-      "volume": 0.7
-     }
-    ]
+    "sh": 0
    }
   },
   {
@@ -311,13 +304,6 @@
       "dy": -330,
       "at": 0.5,
       "size": 58
-     }
-    ],
-    "sfx": [
-     {
-      "file": "kit/bubbles",
-      "at": 0.05,
-      "volume": 0.6
      }
     ]
    }
