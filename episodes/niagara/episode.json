@@ -351,7 +351,7 @@
     "sfx": [
      {
       "file": "kit/rain",
-      "at": 0.45,
+      "at": 0.3,
       "volume": 0.7
      }
     ]
@@ -394,7 +394,7 @@
     "sfx": [
      {
       "file": "kit/drill",
-      "at": 0.28,
+      "at": 0.45,
       "volume": 0.7
      }
     ]
