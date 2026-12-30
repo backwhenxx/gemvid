@@ -255,5 +255,14 @@
   "l": "cc0",
   "len": 3.5,
   "fi": 0.01
+ },
+ "shot": {
+  "id": "4c7d6a33-bccf-4a9c-b209-f7d0235db01c",
+  "t": "Single Pistol Gunshot 4.wav",
+  "by": "morganpurkis",
+  "url": "https://cdn.freesound.org/previews/391/391328_5937039-hq.mp3",
+  "l": "cc0",
+  "len": 2.2,
+  "fi": 0.003
  }
 }
