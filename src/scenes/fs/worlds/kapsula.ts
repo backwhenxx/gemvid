@@ -17,7 +17,7 @@ export const FOL = {
   in0: {pos: [2.4, 0.9, 8.6], look: [0.1, -0.5, -0.6], fov: 42}, near: {pos: [1.8, 0.7, 9.4], look: [-0.5, -0.6, 0], fov: 42},
   mid: {pos: [3.2, 3.6, 21], look: [0, 0.4, -1], fov: 42}, mid2: {pos: [5, 2.8, 17.5], look: [1.8, -0.2, -1], fov: 42}, jam: {pos: [5.4, 1.6, 15], look: [1.6, -0.7, 0], fov: 42},
   rod: {pos: [2.6, 0.8, 9.6], look: [0.2, -0.6, 0], fov: 42}, wv: {pos: [2.0, 2.4, 16.5], look: [0, -0.1, 0], fov: 42},
-  bw: {pos: [0, 11.7, 42], look: [14, 7.9, -10], fov: 42}, bn: {pos: [-1.6, 1.2, 13], look: [0.9, -0.5, 0], fov: 42},
+  bw: {pos: [0, 11.7, 42], look: [14, 7.9, -10], fov: 42}, bn: {pos: [-1.6, 1.0, 10.6], look: [0.6, -0.5, 0], fov: 42},
 };
 export const CAMS = {
   h0: {pos: [15.6, -0.2, 17.5], look: [12.6, -2.9, -1], fov: 42}, h1: {pos: [13.6, -1.6, 9.4], look: [12.2, -3.2, 0], fov: 42},
@@ -201,7 +201,7 @@ export function build(scene, sky) {
   { const bk = pbr('#4a5258', 0.2, 0.8); H.add(new THREE.PlaneGeometry(1.0, 2.0), bk, S1, FX, -0.9, -0.1, {cast: false}); H.add(new THREE.PlaneGeometry(FX + 9, 0.9), bk, S1, (FX - 9) / 2, -1.4, -0.12, {cast: false}); H.add(new THREE.PlaneGeometry(1.2, 2.2), bk, S1, WX, -1.05, -0.12, {cast: false}); }
   // мешки
   const bagM = [pbr('#1d2226', 0.15, 0.28, {phys: 1, clearcoat: 0.6}), pbr('#2f7fb0', 0.1, 0.35, {phys: 1, clearcoat: 0.5}), pbr('#f0ece0', 0.05, 0.45)], mkBag = (i) => { const g = H.grp(S1), m = bagM[i % 3]; H.add(blob(0.36, 70 + i, 0.24, 1.7, 1.25, 1, 1, 2), m, g); H.turned([[0.13, 0.3], [0.05, 0.42], [0.15, 0.58]], m, g, 0, 0, 0, {seg: 12}); H.ring(0.06, 0.025, 'red', g, 0, 0.42, 0, 'y', {ts: 6, seg: 14}); return bake(g); };
-  const BG = Array.from({length: 26}, (_, i) => mkBag(i)), dropB = mkBag(1);
+  const BG = Array.from({length: 52}, (_, i) => mkBag(i)), dropB = mkBag(1);
   const airB = H.flow([[-150, YP, 0.1], [-50, YP, 0.1], [50, YP, 0.1], [150, YP, 0.1]], 120, 0.035, '#9fdcf5', S1, {stretch: 26, j: 0.3, op: 0.7});
   const food = H.grp(S1); { const g = food; H.turned([[0.36, -0.36], [0.42, 0.02], [0.45, 0.04], [0.45, 0.1], [0.39, 0.1], [0.33, -0.3]], 'wood', g, 0, 0, 0, {seg: 36}); H.rod(0.36, 0.05, 'woodDark', g, 0, -0.35, 0); for (const y of [-0.24, -0.12, 0]) H.ring(0.385 + (y + 0.24) * 0.17, 0.022, 'woodDark', g, 0, y, 0, 'y', {ts: 6, seg: 36}); for (const [x, y, z, r, m] of [[-0.2, 0.2, 0.18, 0.18, 'red'], [0.16, 0.2, 0.2, 0.17, 'green'], [0.0, 0.36, 0.05, 0.17, 'yellow'], [-0.22, 0.22, -0.16, 0.18, 'yellow'], [0.24, 0.22, -0.1, 0.17, 'red']]) H.add(new THREE.SphereGeometry(r, 20, 14), m, g, x, y, z); const b = H.hose([[0.05, 0.1, -0.2], [0.12, 0.6, -0.16], [0.2, 0.98, -0.1]], 0.1, 'wood', g, {n: 14, rs: 14}); H.add(new THREE.SphereGeometry(0.1, 14, 10), 'wood', g, 0.2, 0.98, -0.1); H.add(new THREE.ConeGeometry(0.09, 0.5, 14), 'cut2', g, -0.12, 0.5, -0.05, {rot: [0, 0, 0.3]}); bake(g); }
 
@@ -227,8 +227,8 @@ export function build(scene, sky) {
       mound.forEach((m, k) => { m.visible = de > 0.01; if (m.visible) { for (let i = 0; i < 60; i++) { const id = i * 2 + k, u = hs(id, 51), a = hs(id, 52) * 6.283, ph = (1 - u) * 0.8, g = sm((de - ph * 0.8 - k * 0.1) / 0.16), r = Math.sqrt(u) * 1.75, s = (0.2 + 0.22 * hs(id, 53)) * g; dO.position.set(16.9 + Math.cos(a) * r * 1.0, 0.15 + (1.75 - r) * 0.95 * sm(de * 1.1) * hs(id, 54), -1.5 + Math.sin(a) * r * 0.75); dO.rotation.set(id, id * 2, 0); dO.scale.setScalar(Math.max(1e-4, s)); dO.updateMatrix(); m.setMatrixAt(i, dO.matrix); } m.instanceMatrix.needsUpdate = true; } });
       tools.visible = barr.visible = (q.dgs ?? 0) > 0.5; tools.position.y = 0.1 + 0.9 * sm(de);
       const tk = q.tk ?? -999; TK.forEach((e, i) => { e.g.visible = tk > -200; const x = tk + i * 7.6; e.g.position.set(x, 0.02, -5.2); e.W.forEach((w) => (w.rotation.z = -x / 0.55 * -1)); }); }
-    else { riv.userData.setT(t); drain2.userData.setT(t); tram.position.set(-36 + (t - 50) * 3.2, 20.3, -38.6);
-      const b = q.b ?? 0; BG.forEach((e, i) => { const x = ((b + i * 5.6 + 72.8) % 145.6 + 145.6) % 145.6 - 72.8; e.position.set(x, YP - 0.02 + 0.05 * Math.sin(x * 0.7 + i), 0.02); e.rotation.set(x * 0.8 + i, i * 2.1, x * 0.35 * (i % 2 ? 1 : -1) + i); });
+    else { riv.userData.setT(t); drain2.userData.setT(t); tram.position.set(-23.5 + (t - 50.5) * 1.6, 20.3, -38.6);
+      const b = q.b ?? 0; BG.forEach((e, i) => { const x = ((b + i * 2.8 + 72.8) % 145.6 + 145.6) % 145.6 - 72.8; e.position.set(x, YP - 0.02 + 0.05 * Math.sin(x * 0.7 + i), 0.02); e.rotation.set(x * 0.8 + i, i * 2.1, x * 0.35 * (i % 2 ? 1 : -1) + i); });
       airB(b / 300 * 1.12, q.air ?? 1); const bg = q.bag ?? 0; dropB.visible = bg > 0.001; { const u = sm(bg / 0.45), f = Math.max(0, (bg - 0.45) / 0.35), g = Math.max(0, (bg - 0.8) / 0.2); dropB.position.set(lerp(6.6, WX, u) + g * 40, bg < 0.45 ? 2.6 + Math.sin(u * Math.PI) * 0.5 : lerp(2.6, YP, Math.min(1, f * f)), 0.05); dropB.rotation.set(0, bg * 3, -g * 2); }
       const fd = q.fd ?? 1, fa = Math.min(1, fd / 0.6), fb = sm((fd - 0.55) / 0.45); food.position.set(lerp(-14, FX, sm(fa)), lerp(-1.4, 1.62, fb), 0.02); food.rotation.z = lerp(Math.PI / 2, 0, sm((fd - 0.5) / 0.15)) * 0; }
   };
