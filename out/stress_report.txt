@@ -1,8 +1,5 @@
-[0;93m2026-12-30 01:53:29.232482962 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 6120.09it/s]
+[0;93m2026-12-30 01:59:19.349903495 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 7124.28it/s]
 === bigben
   ⚠ без метки, словари спорят: стрелки → стрелки́ / стре́лки
   решить вручную (словарь, правило): стрелки
-  🔊 28.0 с: слышно «ше́стерня», нужно «шестерня́» (уверенность 0.98)
-  🔊 62.1 с: слышно «ми́нут», нужно «мину́т» (уверенность 0.98)
-  🔊 65.3 с: слышно «или́», нужно «и́ли» (уверенность 0.99)
