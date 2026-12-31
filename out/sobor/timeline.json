@@ -849,7 +849,7 @@
     "sfx": [
      {
       "file": "kit/rocks",
-      "at": 0.12,
+      "at": 0.22,
       "volume": 0.9
      }
     ],
@@ -1085,13 +1085,7 @@
       "at": 0.74
      }
     ],
-    "sfx": [
-     {
-      "file": "kit/dig",
-      "at": 0.25,
-      "volume": 0.8
-     }
-    ],
+    "sfx": [],
     "events": {}
    }
   },
@@ -1240,13 +1234,7 @@
      0,
      1
     ],
-    "sfx": [
-     {
-      "file": "kit/bubbles",
-      "at": 0.55,
-      "volume": 0.8
-     }
-    ],
+    "sfx": [],
     "events": {}
    }
   },
