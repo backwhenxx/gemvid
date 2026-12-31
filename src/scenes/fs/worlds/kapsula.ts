@@ -32,7 +32,7 @@ export const CAMS = {
   i0: {pos: [-44, 13, 58], look: [-27, 7.5, -10], fov: 42}, i1: {pos: [-46, 9, 42], look: [-32, 5.2, -10], fov: 42},
   k0: {pos: [3.0, 1.8, 26], look: [0.85, -0.3, -1], fov: 42}, k1: {pos: [1.8, 1.4, 22.5], look: [0.8, -0.5, -1], fov: 42},
 };
-export const T = {cap: [JX, YP + 0.5, 0.3], tip: [-48, YP + 0.2, 0.3], food: [FX, 2.5, 0], waste: [WX, 2.4, 0], bags: [2, YP, 0.4], gun: [-64.6, YP, 0.3], pipe: [44, YP, 0.3], jamT: [JX - 1.2, YP + 0.5, 0.2]};
+export const T = {cap: [JX, YP + 0.5, 0.3], tip: [-46.2, YP + 0.2, 0.3], food: [FX, 2.5, 0], waste: [WX, 2.4, 0], bags: [2, YP, 0.4], gun: [-64.6, YP, 0.3], pipe: [44, YP, 0.3], jamT: [JX - 1.2, YP + 0.5, 0.2]};
 const hs = (i, k) => { const x = Math.sin(i * 127.1 + k * 311.7) * 43758.5453; return x - Math.floor(x); };
 
 export function build(scene, sky) {
@@ -121,7 +121,7 @@ export function build(scene, sky) {
     const lid = H.grp(G, 0.88, 0.4, 0), lt = H.grp(lid, 0, -0.4, 0); lt.rotation.z = -Math.PI / 2; H.turned([[0.41, -0.03], [0.41, 0.04], [0.32, 0.12], [0, 0.15]], 'brass', lt, 0, 0, 0, {seg: 40}); H.add(new THREE.CircleGeometry(0.4, 32), 'iron', lt, 0, -0.03, 0, {rot: [Math.PI / 2, 0, 0], cast: false}); bake(lid); const e = envs(G); return {G, lid, e}; };
   const CP = Array.from({length: 6}, () => mkCap(S0));
   // груда мешающего железа: вмятина и камень, упавший на трубу
-  { const g = H.grp(S0); H.add(blob(0.42, 7, 0.2, 1.4, 1.3, 0.55, 0.8, 1), inner, g, JX - 1.55, YP + R - 0.02, -0.12, {cast: false}); H.add(blob(0.62, 12, 0.22, 1.4, 1.2, 0.75, 0.5, 1), K.M('rock'), g, JX - 1.9, YP + R + 0.75, 0.02, {cast: false}); bake(g); }
+  const rockG = H.grp(S0); { const g = rockG; H.add(blob(0.42, 7, 0.2, 1.4, 1.3, 0.55, 0.8, 1), inner, g, JX - 1.55, YP + R - 0.02, -0.12, {cast: false}); H.add(blob(0.62, 12, 0.22, 1.4, 1.2, 0.75, 0.5, 1), K.M('rock'), g, JX - 1.9, YP + R + 0.75, 0.02, {cast: false}); bake(g); }
   const dust = H.vapor(S0, JX - 0.6, YP - 0.1, 0.5, {s: 0.55, op: 0.55, color: '#e9dcc4', v: 0.7, n: 7});
   const alarmM = new THREE.MeshBasicMaterial({color: '#7a1c12'});
   const air = H.flow([[PX1 + 1, YP, 0.1], [PX1 - 60, YP, 0.1], [PX0 + 40, YP, 0.1], [PX0, YP, 0.1]], 110, 0.035, '#9fdcf5', S0, {stretch: 20, j: 0.3, op: 0.7});
@@ -217,11 +217,11 @@ export function build(scene, sky) {
     clouds.forEach((g, i) => { g.userData.x0 ??= g.position.x; g.position.x = g.userData.x0 + t * (1.6 + 0.4 * i); });
     const rx = set ? 1 : sx > 100 ? 147 : -69; RL.forEach((l) => { l.position.set(rx + l.userData.x, set ? l.userData.y + 5.0 : l.userData.y, l.userData.z); l.intensity = l.userData.i * (set ? 0.55 : 1) * (q.rl ?? 1); });
     if (!set) { drain.userData.setT(t); traffic(t, q.near ?? 1, q.tv ?? 0.7);
-      const c = q.c ?? JX, jam = q.jam ?? 0, n = q.n ?? 0, gap = q.gap ?? 9; CP.forEach((e, i) => { e.G.visible = i <= n || (i > 0 && (q.fl ?? 0) > 0.5); if (!e.G.visible) return; if (i > 0 && (q.fl ?? 0) > 0.5) { e.G.position.set(138.6 - ((t * 14 + i * 10.4) % 52), YP, 0); e.G.rotation.set(0, 0, 0); e.lid.rotation.z = 0; e.e.position.x = 0; return; } const stop = JX + i * 2.12, raw = c + i * gap, x = Math.max(stop, raw), hit = Math.max(0, stop - raw), a = i ? 0 : jam; e.G.position.set(x + (hit > 0 && hit < 6 ? 0.05 * Math.sin(hit * 5) * Math.exp(-hit) : 0), YP + a * 0.02 + (i ? 0 : (q.up ?? 0) * 3.9), i ? 0 : 0.0); e.G.rotation.set(0, 0, i ? 0 : a * 0.05 * (1 - (q.up ?? 0))); e.lid.rotation.z = i ? 0 : (q.lid ?? 0) * 1.9; e.e.position.x = i ? 0 : 3.1 * (1 - sm(q.ld ?? 1)); });
+      const jx = q.jx ?? JX; rockG.position.x = jx - JX; const c = q.c ?? jx, jam = q.jam ?? 0, n = q.n ?? 0, gap = q.gap ?? 9; CP.forEach((e, i) => { e.G.visible = i <= n || (i > 0 && (q.fl ?? 0) > 0.5); if (!e.G.visible) return; if (i > 0 && (q.fl ?? 0) > 0.5) { e.G.position.set(138.6 - ((t * 14 + i * 10.4) % 52), YP, 0); e.G.rotation.set(0, 0, 0); e.lid.rotation.z = 0; e.e.position.x = 0; return; } const stop = jx + i * 2.12, raw = c + i * gap, x = Math.max(stop, raw), hit = Math.max(0, stop - raw), a = i ? 0 : jam; e.G.position.set(x + (hit > 0 && hit < 6 ? 0.05 * Math.sin(hit * 5) * Math.exp(-hit) : 0), YP + a * 0.02 + (i ? 0 : (q.up ?? 0) * 3.9), i ? 0 : 0.0); e.G.rotation.set(0, 0, i ? 0 : a * 0.05 * (1 - (q.up ?? 0))); e.lid.rotation.z = i ? 0 : (q.lid ?? 0) * 1.9; e.e.position.x = i ? 0 : 3.1 * (1 - sm(q.ld ?? 1)); });
       dust(t, q.du ?? 0); air(t * 0.105, q.air ?? 0);
       const rod = q.rod ?? -999; rodG.visible = rod > -200; if (rodG.visible) { const a = -75, L = rod - a; rodS.scale.y = L; rodS.position.x = a + L / 2; rodT.position.x = rod; rodJ.forEach((e, i) => { const x = rod - 2.6 - i * 3.0; e.visible = x > a + 0.3; e.position.x = Math.max(x, a + 0.3); }); }
       gun.visible = (q.pi ?? 0) > 0.5; const f = q.fire ?? 0, fk = f > 0 && f < 0.2 ? Math.sin(f / 0.2 * Math.PI) : 0; flash.visible = fk > 0.01; flash.scale.set(3.0 * fk + 0.01, 2.0 * fk + 0.01, 1); flL.intensity = 40 * fk; gsm(f * 3, f > 0.06 ? Math.min(1, (f - 0.06) * 5) * (1 - 0.6 * f) : 0); const rc = f > 0 ? Math.exp(-f * 7) * Math.min(1, f * 30) : 0; gk.position.x = -0.16 * rc; gk.rotation.z = 0.1 * rc;
-      const wk = q.wk ?? 0, wd = (q.wd ?? 1) >= 0 ? 1 : -1; wvG.visible = wk > 0.01; WV.forEach((e, i) => { e.position.x = (q.wv ?? 0) - wd * i * 0.5; e.scale.x = wd; wvM[i].opacity = wk * (1 - i * 0.2) * (e.position.x > PX0 + 0.1 && e.position.x < JX - 0.9 ? 1 : 0); wvM[i].color.set(wd > 0 ? '#ffc93c' : '#4fd0ff'); });
+      const wk = q.wk ?? 0, wd = (q.wd ?? 1) >= 0 ? 1 : -1; wvG.visible = wk > 0.01; WV.forEach((e, i) => { e.position.x = (q.wv ?? 0) - wd * i * 0.5; e.scale.x = wd; wvM[i].opacity = wk * (1 - i * 0.2) * (e.position.x > PX0 + 0.1 && e.position.x < jx - 0.9 ? 1 : 0); wvM[i].color.set(wd > 0 ? '#ffc93c' : '#4fd0ff'); });
       swG.visible = (q.pi ?? 0) > 0.5; hand.rotation.z = -(q.sw ?? 0) * Math.PI / 5;
       const ln = q.ln ?? 0; dash.forEach((e, i) => { const u = sm((ln * 44 - i) / 3); e.visible = u > 0.01; e.scale.x = Math.max(0.01, u); }); const fu = sm((ln - 0.86) / 0.14); flag.visible = fu > 0.01; flag.scale.setScalar(Math.max(0.01, fu));
       const dg = q.dg ?? 0, ds = sm(dg / 0.25), de = Math.min(1, Math.max(0, (dg - 0.2) / 0.75)), lv = lerp(0, pB, de); slab.forEach((e, i) => { const h = Math.sin(ds * Math.PI) * 1.0; e.position.set(JX - 1.25 + i * 2.5 - ds * (6.0 + i * 2.5), 0.02 + ds * (0.3 + i * 0.32) + h, -1.45 - ds * 0.3); });
@@ -230,7 +230,7 @@ export function build(scene, sky) {
       tools.visible = barr.visible = (q.dgs ?? 0) > 0.5; tools.position.y = 0.1 + 0.9 * sm(de);
       const tk = q.tk ?? -999; TK.forEach((e, i) => { e.g.visible = tk > -200; const x = tk + i * 7.6; e.g.position.set(x, 0.02, -5.2); e.W.forEach((w) => (w.rotation.z = -x / 0.55 * -1)); }); }
     else { riv.userData.setT(t); drain2.userData.setT(t); tram.position.set(-23.5 + (t - 50.5) * 1.6, 20.3, -38.6);
-      const b = q.b ?? 0; BG.forEach((e, i) => { const x = ((b + i * 2.8 + 72.8) % 145.6 + 145.6) % 145.6 - 72.8; e.position.set(x, YP - 0.02 + 0.05 * Math.sin(x * 0.7 + i), 0.02); e.rotation.set(x * 0.8 + i, i * 2.1, x * 0.35 * (i % 2 ? 1 : -1) + i); });
+      const b = q.b ?? 0; BG.forEach((e, i) => { const x = ((b + i * 2.8 + 72.8) % 145.6 + 145.6) % 145.6 - 72.8; e.position.set(x, YP - 0.02 + 0.05 * Math.sin(x * 0.7 + i), 0.02); e.rotation.set(x * 0.2 + i, i * 2.1, x * 0.11 * (i % 2 ? 1 : -1) + i); });
       airB(b / 300 * 1.12, q.air ?? 1); const bg = q.bag ?? 0; dropB.visible = bg > 0.001; { const u = sm(bg / 0.45), f = Math.max(0, (bg - 0.45) / 0.35), g = Math.max(0, (bg - 0.8) / 0.2); dropB.position.set(lerp(6.6, WX, u) + g * 40, bg < 0.45 ? 2.6 + Math.sin(u * Math.PI) * 0.5 : lerp(2.6, YP, Math.min(1, f * f)), 0.05); dropB.rotation.set(0, bg * 3, -g * 2); }
       const fd = q.fd ?? 1, fa = Math.min(1, fd / 0.6), fb = sm((fd - 0.55) / 0.45); food.position.set(lerp(-14, FX, sm(fa)), lerp(-1.4, 1.62, fb), 0.02); food.rotation.z = lerp(Math.PI / 2, 0, sm((fd - 0.5) / 0.15)) * 0; }
   };
