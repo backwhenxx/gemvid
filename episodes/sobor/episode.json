@@ -1,0 +1,924 @@
+{
+ "title": "Собор тонул в болоте. Спас его один водолаз",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "parts": 12,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "СОБОР ТОНУЛ",
+   "*В БОЛОТЕ*"
+  ],
+  "sub": "спас один водолаз",
+  "fs": {
+   "world": "sobor",
+   "tod": "morning",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "dvx": 1,
+   "bag": 10.3,
+   "wl": -1.4,
+   "lean": 1.05,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Этот собор тонул в болоте.",
+   "props": {
+    "world": "sobor",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "w0",
+     "w1"
+    ],
+    "dvx": 1,
+    "bag": [
+     9.6,
+     10.6
+    ],
+    "lean": [
+     0.75,
+     1.05
+    ],
+    "crk": [
+     0.35,
+     1,
+     0.05,
+     0.8
+    ],
+    "shk": {
+     "k": [
+      0.6,
+      1,
+      0
+     ],
+     "at": [
+      0,
+      0.5,
+      1
+     ]
+    },
+    "fall": [
+     0,
+     1,
+     0.05,
+     1
+    ],
+    "dust": [
+     1,
+     0.6
+    ],
+    "sfx": [
+     {
+      "file": "kit/rocks",
+      "at": 0.12,
+      "volume": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А спас его один водолаз. На ощупь.",
+   "props": {
+    "world": "sobor",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "w1",
+     "w2"
+    ],
+    "dvx": 1,
+    "bag": [
+     10.6,
+     12.35
+    ],
+    "lean": 1.05,
+    "crk": 1,
+    "dust": [
+     0.6,
+     0,
+     0,
+     0.3
+    ],
+    "camDur": 0.85
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Попробуй и ты.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "a0",
+     "a1"
+    ],
+    "cath": 0,
+    "logs": 0,
+    "dig": 0,
+    "rot": 0,
+    "lean": 0,
+    "crk": 0
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Под собором мягкий торф.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "a1",
+     "a2"
+    ],
+    "cath": 0,
+    "logs": 0,
+    "dig": 0,
+    "rot": 0,
+    "lean": 0,
+    "crk": 0,
+    "tags": [
+     {
+      "s": "торф",
+      "t": "peat",
+      "dx": -40,
+      "dy": -520,
+      "at": 0.4
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Строители положили на него брёвна,",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "a2",
+     "a2"
+    ],
+    "cath": 0,
+    "logs": [
+     0,
+     1,
+     0.05,
+     0.97
+    ],
+    "dig": 0,
+    "rot": 0,
+    "lean": 0,
+    "crk": 0,
+    "sfx": [
+     {
+      "file": "kit/thud",
+      "at": 0.5,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "а сверху камень.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "a2",
+     "a3"
+    ],
+    "cath": [
+     0,
+     1,
+     0,
+     0.92
+    ],
+    "logs": 1,
+    "dig": 0,
+    "rot": 0,
+    "lean": 0,
+    "crk": 0
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Восемьсот лет брёвна держали.",
+   "props": {
+    "world": "sobor",
+    "tod": [
+     "day",
+     "dusk",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "a3",
+     "l0"
+    ],
+    "dig": 0,
+    "rot": 0,
+    "lean": 0,
+    "crk": 0,
+    "banner": "800 лет",
+    "bannerAt": 0.1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Потом сгнили, и стена поползла вниз.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "l0",
+     "l2"
+    ],
+    "dig": 0,
+    "rot": [
+     0,
+     1,
+     0,
+     0.42
+    ],
+    "lean": [
+     0,
+     1.05,
+     0.35,
+     0.95
+    ],
+    "crk": [
+     0,
+     1,
+     0.5,
+     1
+    ],
+    "shk": {
+     "k": [
+      0,
+      1,
+      0
+     ],
+     "at": [
+      0.4,
+      0.7,
+      1
+     ]
+    },
+    "dust": [
+     0,
+     1,
+     0.6,
+     0.8
+    ],
+    "sfx": [
+     {
+      "file": "kit/crack",
+      "at": 0.55,
+      "volume": 0.9
+     }
+    ],
+    "camDur": 0.9
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому копаешь под ней яму, до твёрдого гравия.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "l2",
+     "d1"
+    ],
+    "dig": [
+     0,
+     1,
+     0.12,
+     0.9
+    ],
+    "wl": -6.2,
+    "lean": 1.05,
+    "crk": 1,
+    "dust": [
+     1,
+     0,
+     0,
+     0.3
+    ],
+    "camDur": 0.8,
+    "tags": [
+     {
+      "s": "гравий",
+      "t": "gravel",
+      "dx": -60,
+      "dy": 260,
+      "at": 0.74
+     }
+    ],
+    "sfx": [
+     {
+      "file": "kit/dig",
+      "at": 0.25,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но яму тут же заливает вода.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "d1",
+     "d2"
+    ],
+    "dig": 1,
+    "wl": [
+     -6.2,
+     -1.4,
+     0.1,
+     0.95
+    ],
+    "seep": [
+     1,
+     0.3
+    ],
+    "lean": 1.05,
+    "crk": 1,
+    "sfx": [
+     {
+      "file": "kit/pour",
+      "at": 0.2,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Откачать насосом?",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "p0",
+     "p1"
+    ],
+    "dig": 1,
+    "pu": 1,
+    "pmp": 1,
+    "wl": [
+     -1.4,
+     -2.2
+    ],
+    "lean": 1.05,
+    "crk": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Нельзя. Уйдёт вода — и собор рухнет.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "p1",
+     "p2"
+    ],
+    "dig": 1,
+    "pu": 1,
+    "pmp": [
+     1,
+     1
+    ],
+    "wl": [
+     -2.2,
+     -4.6,
+     0,
+     0.9
+    ],
+    "lean": [
+     1.05,
+     1.9,
+     0.35,
+     1
+    ],
+    "crk": 1,
+    "shk": [
+     0,
+     1.2,
+     0.3,
+     0.8
+    ],
+    "fall": [
+     0,
+     1,
+     0.4,
+     1
+    ],
+    "dust": [
+     0,
+     1,
+     0.4,
+     0.7
+    ],
+    "camDur": 0.8,
+    "sfx": [
+     {
+      "file": "kit/creak",
+      "at": 0.5,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Поэтому вниз идёт водолаз, Уильям Уокер.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "v0",
+     "v1"
+    ],
+    "dig": 1,
+    "wl": -1.4,
+    "lean": 1.05,
+    "crk": 1,
+    "dv": [
+     0.12,
+     1,
+     0,
+     1.0
+    ],
+    "sfx": [
+     {
+      "file": "kit/bubbles",
+      "at": 0.55,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вода чёрная, фонарь бесполезен.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "g1",
+     "g0"
+    ],
+    "dig": 1,
+    "wl": -1.4,
+    "lean": 1.05,
+    "dvx": 1,
+    "bag": 8.6,
+    "grope": 1,
+    "black": [
+     0,
+     1,
+     0.1,
+     0.6
+    ],
+    "banner": "так видел он",
+    "bannerAt": 0.45,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Он работает руками, вслепую, по шесть часов в день.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "g0",
+     "g1"
+    ],
+    "dig": 1,
+    "wl": -1.4,
+    "lean": 1.05,
+    "dvx": 1,
+    "bag": [
+     8.6,
+     9.6
+    ],
+    "black": [
+     1,
+     0.12,
+     0.0,
+     0.4
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Кладёт на дно мешки с бетоном.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "g1",
+     "g2"
+    ],
+    "dig": 1,
+    "wl": -1.4,
+    "lean": 1.05,
+    "dvx": 1,
+    "bag": [
+     9.6,
+     11
+    ],
+    "black": 0.12,
+    "tags": [
+     {
+      "s": "бетон",
+      "t": "bag",
+      "dx": -60,
+      "dy": 420,
+      "at": 0.45
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Бетон твердеет прямо в воде и запирает её внизу.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "g2",
+     "b0"
+    ],
+    "dig": 1,
+    "wl": -1.4,
+    "lean": 1.05,
+    "bag": 36,
+    "hard": [
+     0,
+     1,
+     0.08,
+     0.5
+    ],
+    "seep": [
+     0,
+     1,
+     0.4,
+     0.6
+    ],
+    "qu": 0,
+    "tags": [
+     {
+      "s": "вода заперта",
+      "t": "seal",
+      "dx": -60,
+      "dy": 440,
+      "at": 0.62
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Вот теперь можно качать.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "b0",
+     "b0"
+    ],
+    "dig": 1,
+    "wl": [
+     -1.4,
+     -6.2,
+     0.05,
+     0.95
+    ],
+    "lean": 1.05,
+    "bag": 36,
+    "hard": 1,
+    "seep": [
+     1,
+     0.0
+    ],
+    "qu": 0
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И в сухой яме каменщики ставят под стену опору.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "b0",
+     "b1"
+    ],
+    "dig": 1,
+    "wl": -6.2,
+    "lean": 1.05,
+    "bag": 36,
+    "hard": 1,
+    "br": [
+     0,
+     1,
+     0.0,
+     0.95
+    ],
+    "qu": 0
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Одна яма готова.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "b1",
+     "b1"
+    ],
+    "dig": 1,
+    "bag": 36,
+    "hard": 1,
+    "br": 1,
+    "wl": -6.2,
+    "lean": 1.05,
+    "qu": 0
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А всего их двести тридцать пять.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "f0",
+     "f1"
+    ],
+    "dig": 1,
+    "bag": 36,
+    "hard": 1,
+    "br": 1,
+    "wl": -6.2,
+    "lean": 1.05,
+    "crk": 0,
+    "qu": 0,
+    "all": [
+     0.02,
+     0.62
+    ],
+    "banner": "235 ям",
+    "bannerAt": 0.35,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Шесть лет. Двадцать пять тысяч мешков.",
+   "props": {
+    "world": "sobor",
+    "tod": [
+     "day",
+     "dusk",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "f1",
+     "f2"
+    ],
+    "dig": 1,
+    "bag": 36,
+    "hard": 1,
+    "br": 1,
+    "wl": -6.2,
+    "lean": 1.05,
+    "crk": 0,
+    "qu": 0,
+    "all": [
+     0.62,
+     1,
+     0,
+     0.6
+    ],
+    "pile": [
+     0,
+     1,
+     0.08,
+     0.92
+    ],
+    "tags": [
+     {
+      "s": "25 тысяч мешков",
+      "t": "pile",
+      "dx": 0,
+      "dy": -330,
+      "at": 0.62
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И собор стоит до сих пор.",
+   "props": {
+    "world": "sobor",
+    "tod": [
+     "day",
+     "golden"
+    ],
+    "cont": true,
+    "cam": [
+     "f2",
+     "f3"
+    ],
+    "dig": 1,
+    "bag": 36,
+    "hard": 1,
+    "br": 1,
+    "wl": -6.2,
+    "lean": 1.05,
+    "crk": 0,
+    "qu": 0,
+    "all": 1,
+    "pile": 1,
+    "sfx": [
+     {
+      "file": "kit/bell",
+      "at": 0.45,
+      "volume": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Водолазу сделали памятник.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "s0",
+     "s1"
+    ],
+    "set": 1,
+    "eng": 0
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но скульптору дали не то фото.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "s1",
+     "s1"
+    ],
+    "set": 1,
+    "eng": 0,
+    "swap": [
+     0,
+     1,
+     0.3,
+     0.9
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И вышел другой человек — инженер.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "s1",
+     "s2"
+    ],
+    "set": 1,
+    "swap": 1,
+    "eng": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "camDur": 0.8,
+    "tags": [
+     {
+      "s": "инженер",
+      "t": "win1",
+      "dx": 230,
+      "dy": -330,
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Ошибку исправляли десятки лет.",
+   "props": {
+    "world": "sobor",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "s2",
+     "s3"
+    ],
+    "set": 1,
+    "swap": 1,
+    "eng": 1,
+    "fixs": [
+     0,
+     1,
+     0.15,
+     0.95
+    ],
+    "banner": "исправили в 2001",
+    "bannerAt": 0.55,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А ты бы спустился в такую яму?",
+   "props": {
+    "world": "sobor",
+    "tod": "morning",
+    "cont": false,
+    "cam": [
+     "y0",
+     "y1"
+    ],
+    "dig": 1,
+    "wl": -1.4,
+    "lean": 1.05,
+    "dv": [
+     0.05,
+     0.62
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись!",
+   "props": {
+    "world": "sobor",
+    "tod": "morning",
+    "cont": true,
+    "cam": [
+     "y1",
+     "w0"
+    ],
+    "dig": 1,
+    "wl": -1.4,
+    "lean": 1.05,
+    "dv": [
+     0.62,
+     1
+    ]
+   }
+  }
+ ]
+}
