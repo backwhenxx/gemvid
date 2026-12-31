@@ -98,7 +98,7 @@ export function build(scene, sky) {
     for (const x of PXs) for (const z of [2.6, 0, -2.6]) if (Math.abs(x) > 2 || z) part('post', 0.82 + 0.006 * (x + 6), [x, 2.4, z], [0, 0, 0], (g) => { H.rod(0.27, 4.9, mw, g, 0, 0, 0); });
     for (const s of [-1, 1]) part('post', 0.93, [s * 6.5, 3.75, 0], [0, 0, 0], (g) => { H.rod(0.36, 7.5, mw, g, 0, 0, 0, 'y', {r2: 0.4}); H.rod(0.42, 0.4, mg, g, 0, 3.3, 0); });
     parts.forEach((p) => p.g.children.forEach((e) => { e.receiveShadow = true; }));
-    const WN = new THREE.Color('#f0c184'), WO = new THREE.Color('#9d8a74'), SN = new THREE.Color('#dcb264'), SO = new THREE.Color('#86794f'), wdt = 0.1;
+    const WN = new THREE.Color('#f0c184'), WO = new THREE.Color('#9d8a74'), SN = new THREE.Color('#dcb264'), SO = new THREE.Color('#86794f'), wdt = 0.16;
     return {G, mw, ms, mg, set: (k, old) => { mw.color.copy(WN).lerp(WO, old); ms.color.copy(SN).lerp(SO, old); mg.color.set('#f0b93c').lerp(new THREE.Color('#b08a48'), old * 0.7); mg.roughness = 0.26 + 0.2 * old;
       for (const p of parts) { const u = cl((k * (1 + wdt) - p.d * 1.0) / wdt), a = sm(cl(u * 1.5)), b = sm(cl(u * 1.6 - 0.6)); p.g.position.lerpVectors(p.p, p.sp, b); p.g.position.y += p.up * a * (1 - b) + 3.2 * Math.sin(Math.PI * b) * (0.4 + 0.6 * (1 - b)); p.g.quaternion.slerpQuaternions(p.q, p.sq, b); } }};
   };
