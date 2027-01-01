@@ -1,0 +1,664 @@
+{
+ "title": "Лаву остановили морской водой. А потом грели ею дома",
+ "music": false,
+ "whisper": "medium",
+ "captionStyle": "word",
+ "autoOutro": false,
+ "parts": 14,
+ "ambience": [],
+ "cover": {
+  "lines": [
+   "ЛАВУ",
+   "*ОСТАНОВИЛИ ВОДОЙ*"
+  ],
+  "sub": "и она согрела город",
+  "fs": {
+   "world": "lavavoda",
+   "tod": "dusk",
+   "cam": [
+    "cover",
+    "cover"
+   ],
+   "front": 18,
+   "jets": 1,
+   "t": 3
+  }
+ },
+ "scenes": [
+  {
+   "type": "fs",
+   "say": "Эту лаву остановили морской водой. Из шлангов.",
+   "props": {
+    "world": "lavavoda",
+    "tod": "dusk",
+    "cont": false,
+    "cam": [
+     "h0",
+     "h1"
+    ],
+    "front": [
+     17.5,
+     19.5
+    ],
+    "jets": 1,
+    "sfx": [
+     {
+      "file": "kit/pour",
+      "at": 0.3,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Исландия. Ночью возле рыбацкого города раскрылась земля.",
+   "props": {
+    "world": "lavavoda",
+    "tod": "night",
+    "cont": false,
+    "cam": [
+     "n0",
+     "n1"
+    ],
+    "front": -100,
+    "cone": 0,
+    "fnt": 0,
+    "lit": 1,
+    "fis": [
+     0,
+     1,
+     0.28,
+     0.8
+    ],
+    "banner": "Исландия, 1973",
+    "bannerAt": 0.06,
+    "bannerY": 230,
+    "sfx": [
+     {
+      "file": "kit/fire",
+      "at": 0.5,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Лава сожгла сотни домов и поползла к гавани.",
+   "props": {
+    "world": "lavavoda",
+    "tod": [
+     "dusk",
+     "golden"
+    ],
+    "cont": false,
+    "cam": [
+     "e0",
+     "e1"
+    ],
+    "front": [
+     -14,
+     18
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Закроет вход — и городу конец.",
+   "props": {
+    "world": "lavavoda",
+    "tod": "golden",
+    "cont": true,
+    "cam": [
+     "e1",
+     "e2"
+    ],
+    "front": [
+     18,
+     26
+    ],
+    "gap": [
+     0,
+     1,
+     0.1,
+     0.5
+    ],
+    "tags": [
+     {
+      "s": "вход в гавань",
+      "t": "gapT",
+      "dx": -60,
+      "dy": 300,
+      "at": 0.3
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Залить её водой? Смешно.",
+   "props": {
+    "world": "lavavoda",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "s0",
+     "s1"
+    ],
+    "sec": 1,
+    "front": [
+     26,
+     28
+    ],
+    "run": [
+     0,
+     8
+    ],
+    "jets": [
+     0,
+     1,
+     0.05,
+     0.5
+    ],
+    "camDur": 1
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Сверху корка чернеет, а внутри лава течёт дальше.",
+   "props": {
+    "world": "lavavoda",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "s1",
+     "s1"
+    ],
+    "sec": 1,
+    "front": [
+     28,
+     32
+    ],
+    "run": [
+     8,
+     26
+    ],
+    "jets": 1,
+    "sp": 1,
+    "tags": [
+     {
+      "s": "корка",
+      "t": "crust",
+      "dx": -120,
+      "dy": -330,
+      "at": 0.08,
+      "end": 0.52
+     },
+     {
+      "s": "расплав",
+      "t": "core",
+      "dx": 170,
+      "dy": 420,
+      "at": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Но вода её и не тушит.",
+   "props": {
+    "world": "lavavoda",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "s1",
+     "s2"
+    ],
+    "sec": 1,
+    "front": [
+     32,
+     33
+    ],
+    "run": [
+     26,
+     32
+    ],
+    "jets": 1,
+    "sp": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Она уходит в трещины, закипает и уносит жар паром.",
+   "props": {
+    "world": "lavavoda",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "s2",
+     "s2"
+    ],
+    "sec": 1,
+    "front": 33,
+    "run": [
+     32,
+     42
+    ],
+    "jets": 1,
+    "thr": [
+     0,
+     1,
+     0.02,
+     0.5
+    ],
+    "sfx": [
+     {
+      "file": "kit/steam",
+      "at": 0.45,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "За сутки лава каменеет на метр вглубь.",
+   "props": {
+    "world": "lavavoda",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "s2",
+     "s3"
+    ],
+    "sec": 1,
+    "front": 33,
+    "run": [
+     42,
+     49
+    ],
+    "jets": 1,
+    "thr": 1,
+    "wall": [
+     0,
+     0.75,
+     0.05,
+     0.8
+    ],
+    "ru": [
+     0,
+     1,
+     0.3,
+     0.6
+    ],
+    "tags": [
+     {
+      "s": "1 метр",
+      "t": "ruler",
+      "dx": -60,
+      "dy": -400,
+      "at": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Лей дальше — и вырастет стена. Теперь лаву держит сама лава.",
+   "props": {
+    "world": "lavavoda",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "s3",
+     "s4"
+    ],
+    "sec": 1,
+    "front": [
+     33,
+     34
+    ],
+    "run": [
+     49,
+     58
+    ],
+    "jets": 1,
+    "thr": 1,
+    "wall": [
+     0.75,
+     5,
+     0,
+     0.6
+    ],
+    "ru": [
+     1,
+     0,
+     0,
+     0.25
+    ],
+    "sp": [
+     0,
+     1,
+     0.4,
+     0.6
+    ],
+    "camDur": 0.75,
+    "tags": [
+     {
+      "s": "каменная стена",
+      "t": "wallT",
+      "dx": -120,
+      "dy": 430,
+      "at": 0.6
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Одна тонна воды делает почти две тонны камня.",
+   "props": {
+    "world": "lavavoda",
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "w0",
+     "w1"
+    ],
+    "jets": 1,
+    "cool": 0.3,
+    "wt": [
+     0,
+     1,
+     0.08,
+     0.9
+    ],
+    "banner": "1 т воды → 1,7 т камня",
+    "bannerAt": 0.45,
+    "bannerY": 230,
+    "sfx": [
+     {
+      "file": "kit/thud",
+      "at": 0.55,
+      "volume": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А насосы качали море на вулкан",
+   "props": {
+    "world": "lavavoda",
+    "tod": "day",
+    "cont": false,
+    "cam": [
+     "p0",
+     "p1"
+    ],
+    "jets": 1,
+    "cool": 0.3,
+    "sfx": [
+     {
+      "file": "kit/motor",
+      "at": 0.1,
+      "volume": 0.8
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "пять месяцев. Шесть миллионов тонн.",
+   "props": {
+    "world": "lavavoda",
+    "tod": [
+     "day",
+     "dusk",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "p1",
+     "a1"
+    ],
+    "jets": 1,
+    "cool": [
+     0.3,
+     0.6
+    ],
+    "pipes": [
+     0,
+     1,
+     0.15,
+     0.9
+    ],
+    "camDur": 0.85,
+    "banner": "6 000 000 тонн",
+    "bannerAt": 0.45,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "И лава встала. До скалы напротив оставалось сто метров.",
+   "props": {
+    "world": "lavavoda",
+    "tod": "day",
+    "cont": true,
+    "cam": [
+     "a1",
+     "g1"
+    ],
+    "jets": 1,
+    "pipes": 1,
+    "cool": [
+     0.6,
+     1
+    ],
+    "glow": [
+     1,
+     0.35
+    ],
+    "gap": [
+     0,
+     1,
+     0.38,
+     0.7
+    ],
+    "camDur": 0.8,
+    "tags": [
+     {
+      "s": "100 метров",
+      "t": "gapT",
+      "dx": -60,
+      "dy": 330,
+      "at": 0.55
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Новый берег закрыл гавань от штормов.",
+   "props": {
+    "world": "lavavoda",
+    "tod": "storm",
+    "cont": false,
+    "cam": [
+     "b0",
+     "b0b"
+    ],
+    "cool": 1,
+    "wav": 1,
+    "fnt": 0,
+    "glow": 0.2,
+    "sfx": [
+     {
+      "file": "kit/waves",
+      "at": 0.1,
+      "volume": 0.9
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Она стала лучше прежней.",
+   "props": {
+    "world": "lavavoda",
+    "tod": [
+     "storm",
+     "day"
+    ],
+    "cont": true,
+    "cam": [
+     "b0b",
+     "b1"
+    ],
+    "cool": 1,
+    "wav": 1,
+    "fnt": 0,
+    "glow": 0.2
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А внутри лава осталась горячей.",
+   "props": {
+    "world": "lavavoda",
+    "tod": "golden",
+    "cont": false,
+    "cam": [
+     "c0",
+     "c1"
+    ],
+    "sec": 1,
+    "wall": 5,
+    "cool": 1,
+    "glow": 0.05,
+    "fnt": 0,
+    "steam": 0.3,
+    "run": [
+     58,
+     61
+    ],
+    "tags": [
+     {
+      "s": "ещё горячая",
+      "t": "core",
+      "dx": 170,
+      "dy": 420,
+      "at": 0.35
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Её снова стали поливать, и пар грел воду для батарей.",
+   "props": {
+    "world": "lavavoda",
+    "tod": "dusk",
+    "cont": false,
+    "cam": [
+     "k0",
+     "k2"
+    ],
+    "set": 1,
+    "lit": 1,
+    "run": [
+     0,
+     3
+    ],
+    "heat": [
+     0,
+     1,
+     0.45,
+     0.9
+    ],
+    "tags": [
+     {
+      "s": "пар",
+      "t": "well",
+      "dx": 170,
+      "dy": 330,
+      "at": 0.2,
+      "end": 0.6
+     },
+     {
+      "s": "батарея",
+      "t": "rad",
+      "dx": 60,
+      "dy": -560,
+      "at": 0.68
+     }
+    ]
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Больше десяти лет вулкан отапливал город, который чуть не сжёг.",
+   "props": {
+    "world": "lavavoda",
+    "tod": [
+     "dusk",
+     "night"
+    ],
+    "cont": false,
+    "cam": [
+     "f0",
+     "f1"
+    ],
+    "lit": 1,
+    "snow": 1,
+    "fnt": 0,
+    "glow": 0.05,
+    "cool": 1,
+    "steam": 0.5,
+    "banner": "больше 10 лет",
+    "bannerAt": 0.1,
+    "bannerY": 230
+   }
+  },
+  {
+   "type": "fs",
+   "say": "А ты бы вернулся туда жить?",
+   "props": {
+    "world": "lavavoda",
+    "tod": "night",
+    "cont": true,
+    "cam": [
+     "f1",
+     "f2"
+    ],
+    "lit": 1,
+    "snow": 1,
+    "fnt": 0,
+    "glow": 0.05,
+    "cool": 1,
+    "steam": 0.5
+   }
+  },
+  {
+   "type": "fs",
+   "say": "Подпишись!",
+   "props": {
+    "world": "lavavoda",
+    "tod": "dusk",
+    "cont": false,
+    "cam": [
+     "h0",
+     "h0"
+    ],
+    "front": 17.5,
+    "jets": 1
+   }
+  }
+ ]
+}
