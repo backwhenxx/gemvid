@@ -55,7 +55,8 @@
     "banner": "125 лет",
     "bannerAt": 0.42,
     "bannerEnd": 1,
-    "bannerY": 200
+    "bannerY": 170,
+    "bannerSize": 104
    }
   },
   {
