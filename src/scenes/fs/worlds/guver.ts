@@ -15,7 +15,7 @@ const cl = (v) => Math.min(1, Math.max(0, v)), PI2 = Math.PI * 2;
 const NX = 10, NJ = 5, NL = 20, LH = 3.5, TOP = 70, ZE = [-8, 2, 12, 22, 32, 42];
 const zd = (y) => -2 + 44 * Math.pow(cl((TOP - y) / TOP), 1.25), arch = (x) => -9 * (1 - Math.min(1, (x / 40) ** 2));
 const HI = 5, HJ = 2, HT = 21; // столб-герой: x 0..8, верх 21
-const DA = 0.468, D0 = [46, 86, 96], dk = (x, y, z) => [D0[0] + x * Math.cos(DA) + z * Math.sin(DA), D0[1] + y, D0[2] - x * Math.sin(DA) + z * Math.cos(DA)]; // стол Кроу: местные → мировые
+const DA = 0.468, D0 = [33, 64, 100], dk = (x, y, z) => [D0[0] + x * Math.cos(DA) + z * Math.sin(DA), D0[1] + y, D0[2] - x * Math.sin(DA) + z * Math.cos(DA)]; // стол Кроу: местные → мировые
 export const T = {
   mid: [0.2, 30, 2], edge: [0.2, 42, 4.5], coil: [4, 21.6, 8], plant: [-6, 8.5, 84], ice: [8, 6, 80], gap: [8, 40, 9], lake: [6, 66, -60], pipes: [10, 34, 16], hat: dk(-0.75, 1.95, 0.1), crack: [0.2, 50, -4], hero: [4, 24, 10],
 };
@@ -145,8 +145,9 @@ export function build(scene, sky) {
   const pipA = add(mergeGeometries(pipG), pipM, scene, 0, 0, 0, {cast: false});
 
   // ── гора хлеба
-  const LV = []; for (let k = 0; k < 15; k++) { const R0 = 15.5 - k * 1.05, n = Math.floor((PI2 * R0) / 3.3); for (let q = 0; q < 4; q++) { const rr = R0 - q * 2.5; if (rr < 0.5) break; const m = Math.max(1, Math.floor((PI2 * rr) / 3.3)); for (let i = 0; i < m; i++) LV.push([rr * Math.cos((i / m) * PI2 + k), 1 + k * 1.45, 72 + rr * 0.9 * Math.sin((i / m) * PI2 + k), r() * 3]); } }
-  const lf = K.blob(1, 5, 0.05, 1, 1.75, 0.95, 1.05, 2), loaf = new THREE.InstancedMesh(lf, new THREE.MeshStandardMaterial({color: '#cf8a44', roughness: 0.7}), LV.length); loaf.castShadow = loaf.receiveShadow = true; loaf.frustumCulled = false; scene.add(loaf); const o3 = new THREE.Object3D(), col = new THREE.Color(); LV.forEach((_, i) => loaf.setColorAt(i, col.set(['#d2904a', '#c27a38', '#dda05a', '#b56f33'][i % 4])));
+  const LV = []; for (let k = 0; k < 15; k++) { const R0 = 15.5 - k * 1.05, n = Math.floor((PI2 * R0) / 3.3); for (let q = 0; q < 4; q++) { const rr = R0 - q * 2.5; if (rr < 0.5) break; const m = Math.max(1, Math.floor((PI2 * rr) / 4.1)); for (let i = 0; i < m; i++) LV.push([rr * Math.cos((i / m) * PI2 + k), 1 + k * 1.6, 72 + rr * 0.9 * Math.sin((i / m) * PI2 + k), -((i / m) * PI2 + k) + Math.PI / 2 + (r() - 0.5) * 0.7]); } }
+  const lfG = [vcol(new THREE.SphereGeometry(1, 20, 12).scale(2.1, 1.05, 1.2), '#ffffff')]; for (let k = -1; k < 2; k++) { const e = new THREE.SphereGeometry(1, 10, 6); e.scale(0.2, 0.16, 0.72); e.rotateY(0.5); e.translate(k * 0.85, 0.98 - Math.abs(k) * 0.12, 0); lfG.push(vcol(e, '#fff0cc')); } lfG.forEach((g, i) => { if (i) { const c = g.attributes.color.array; for (let n = 0; n < c.length; n += 3) { c[n] = 1.25; c[n + 1] = 1.55; c[n + 2] = 2.1; } } });
+  const lf = mergeGeometries(lfG), loaf = new THREE.InstancedMesh(lf, new THREE.MeshStandardMaterial({vertexColors: true, roughness: 0.62}), LV.length); loaf.castShadow = loaf.receiveShadow = true; loaf.frustumCulled = false; scene.add(loaf); const o3 = new THREE.Object3D(), col = new THREE.Color(); LV.forEach((_, i) => loaf.setColorAt(i, col.set(['#d2904a', '#c27a38', '#dda05a', '#b56f33'][i % 4])));
   const setLoaf = (k) => { loaf.visible = k > 0.001; if (!loaf.visible) return; const e = k * (LV.length + 40); LV.forEach((p, i) => { const u = cl((e - i) / 40), s = u > 0 ? 1 : 1e-4; o3.position.set(p[0], p[1] + (1 - u) * (1 - u) * 46, p[2]); o3.rotation.set((1 - u) * 2, p[3], 0); o3.scale.setScalar(s * (0.25 + 0.75 * Math.min(1, u * 5))); o3.updateMatrix(); loaf.setMatrixAt(i, o3.matrix); }); loaf.instanceMatrix.needsUpdate = true; };
 
   // ── стол Фрэнка Кроу на краю каньона
