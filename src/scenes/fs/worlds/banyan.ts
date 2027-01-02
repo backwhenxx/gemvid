@@ -165,7 +165,7 @@ export function build(scene, sky) {
       wf.forEach((f, i) => f(t * 0.3 + i * 0.21, q.wt ?? 0)); GV.visible = (q.gv ?? 0) > 0.5; const f1 = q.f1 ?? 0; FE1.visible = f1 > 0.001; FE1.position.y = 20 * (1 - sm(f1)); const f2 = q.f2 ?? 0; FE2.visible = f2 > 0.001; FE2.position.y = 20 * (1 - sm(f2));
     }
     if (S2.visible) {
-      const sd = q.sd ?? 1, dn = q.dn ?? 0, th = q.th ?? 0, lf = q.lf ?? 0, dy = q.dy ?? 0; SEED.scale.setScalar(Math.max(1e-3, sm(sd) * 2.7)); SEED.visible = lf < 0.6;
+      const sd = q.sd ?? 1, dn = q.dn ?? 0, th = q.th ?? 0, lf = q.lf ?? 0, dy = q.dy ?? 0; SEED.scale.setScalar(Math.max(1e-3, sm(sd) * 2.1 * (1 - sm(cl(lf / 0.6))))); SEED.visible = lf < 0.6;
       PFR.forEach(([e, r0, h], i) => { const k = sm(cl(dy * 1.5 - h * 0.5)); e.rotation.z = lerp(r0, -0.55 - 0.3 * h, k) + 0.02 * Math.sin(t * 1.3 + i); });
       ST.forEach(([e, a0, s, h], i) => { const d = sm(cl(dn * 1.45 - h * 0.45)); e.visible = d > 0.01; if (!e.visible) return; const R = lerp(0.42, 0.78, th), W = lerp(0.055 + 0.03 * h, 0.36, sm(th)); e.userData.set((u) => { const v = u * d, a = a0 + s * (1 - 0.35 * th) * (1.1 * v + 0.35 * Math.sin(v * 7 + i)), fl = Math.exp(-(1 - v) * 13) * (0.5 + 0.9 * th); return [Math.cos(a) * (R + fl), lerp(9.3, -0.15, v), Math.sin(a) * (R + fl)]; }, (u, a) => W * (1 - 0.5 * u * (1 - th)) * (1 + 0.1 * Math.sin(a * 3 + u * 20))); });
       SBR.forEach(([e, x, y, z]) => { const k = sm(lf); e.visible = k > 0.02; if (e.visible) e.userData.set((u) => [x * u * k * 1.3, 9.0 + y * u * k, z * u * k * 1.3], (u) => 0.42 * k * (1 - 0.65 * u)); });
