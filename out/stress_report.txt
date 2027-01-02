@@ -1,7 +1,5 @@
-[0;93m2027-01-02 00:28:47.349625850 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 4607.61it/s]
-=== vasa
-  ⚠ без метки, словари спорят: подняли → подня́ли / по́дняли
-  ⚠ без метки, словари спорят: подняли → подня́ли / по́дняли
-  ⚠ без метки, словари спорят: поднял → подня́л / по́днял
-  решить вручную (словарь, правило): подняли, подняли, поднял
+[0;93m2027-01-02 01:45:21.437681567 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 4424.99it/s]
+=== uros
+  ⚠ без метки, словари спорят: титикака → тити́кака / титика́ка
+  решить вручную (словарь, правило): Титикака
